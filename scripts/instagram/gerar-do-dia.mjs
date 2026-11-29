@@ -54,6 +54,7 @@ try {
     const { reflexaoDoEvangelho } = await import("/src/reflexoes/reflexoes.ts");
     const { misteriosDoDia } = await import("/src/liturgia/terco.ts");
     const { santosDaDataMMDD, lembradosDaDataMMDD, fotoDoSanto } = await import("/src/santos/santos.ts");
+    const { santosDoDia } = await import("/src/divulgacao/santosDoDia.ts");
     await document.fonts.ready;
 
     const arquivos = {};
@@ -227,7 +228,8 @@ try {
     const [doDia, lembrados] = await Promise.all([santosDaDataMMDD(mmdd), lembradosDaDataMMDD(mmdd)]);
     const doCalendario = doDia.filter((s) => s.calendario);
     const solenidade = ["solenidade", "dia-santo"].includes(l.celebracao?.grau ?? "");
-    const santos = (doCalendario.length ? doCalendario : solenidade ? [] : [...doDia, ...lembrados].filter((s) => s.imagem).slice(0, 3)).slice(0, 10);
+    const escolha = santosDoDia(doDia, lembrados, solenidade);
+    const santos = escolha.post;
     if (santos.length) {
       const feed = [];
       const stories = [];
@@ -251,9 +253,7 @@ try {
       itens.push({ slot: "santos", nome: santos.map((s) => s.nome).join("; "), feed, stories, legenda });
     }
 
-    const doReel = temConheca
-      ? null
-      : (doCalendario[0] ?? (solenidade ? null : [...doDia, ...lembrados].find((s) => s.imagem && s.historia.join(" ").length >= 300))) ?? null;
+    const doReel = temConheca ? null : escolha.reel;
     if (doReel) {
       const s = doReel;
       const W = 1080, H = 1920;
