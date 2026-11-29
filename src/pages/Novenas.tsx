@@ -1,3 +1,4 @@
+import { centrarNoFoco } from "@/lib/foco";
 import { useMemo } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
@@ -35,7 +36,7 @@ function ItemDeNovena({ n }: { n: Novena }) {
       to={`/rezar/novenas/${n.id}`}
       className={`${LINHA} min-h-16`}
     >
-      {img && <img src={caminhoDeDevocao(img)} alt="" loading="lazy" className="size-14 shrink-0 rounded-2xl bg-marca-fundo object-cover" style={{ objectPosition: img.foco ?? "50% 30%" }} />}
+      {img && <img src={caminhoDeDevocao(img)} alt="" loading="lazy" className="size-14 shrink-0 rounded-2xl bg-marca-fundo object-cover" style={{ objectPosition: img.foco ?? "50% 30%" }} onLoad={centrarNoFoco(img.foco)} />}
       <span className="min-w-0 flex-1">
         <span className="block text-[1.0625rem] font-semibold text-tinta">{n.nome}</span>
         <span className="block text-sm text-tinta-suave">{quando(n)}</span>

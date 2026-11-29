@@ -1,3 +1,4 @@
+import { centrarNoFoco } from "@/lib/foco";
 import { useState, type CSSProperties } from "react";
 import { focoDaImagem, fotoDoSanto } from "./santos";
 import type { FotoDoIndice } from "./tipos";
@@ -42,6 +43,7 @@ export function FotoDoSanto({
       loading="lazy"
       decoding="async"
       crossOrigin="anonymous"
+      onLoad={ajuste === "cover" && santo?.imagem && !style?.objectPosition ? centrarNoFoco(focoDaImagem(santo)) : undefined}
       onError={() => {
         setFalhou(url);
         aoFalhar?.();

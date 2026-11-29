@@ -1,3 +1,4 @@
+import { centrarNoFoco } from "@/lib/foco";
 import { useEffect, useState } from "react";
 import { Link, Navigate, useParams, useSearchParams } from "react-router-dom";
 import { BookOpen, CalendarDays, ChevronDown, ChevronRight, Cross, FileText, Flame, Hammer, HandHeart, Heart, HeartHandshake, Languages, Moon, Music, ScrollText, Search, Sparkles, Sun, Users, Crown, type LucideIcon } from "lucide-react";
@@ -25,7 +26,7 @@ function ItemDeOracao({ o, recuo = false }: { o: Oracao; recuo?: boolean }) {
       to={`/rezar/oracoes/${o.id}`}
       className={`${LINHA} ${recuo ? "pl-12" : ""}`}
     >
-      {img && <img src={caminhoDeDevocao(img)} alt="" loading="lazy" className="size-14 shrink-0 rounded-2xl bg-marca-fundo object-cover" style={{ objectPosition: img.foco ?? "50% 30%" }} />}
+      {img && <img src={caminhoDeDevocao(img)} alt="" loading="lazy" className="size-14 shrink-0 rounded-2xl bg-marca-fundo object-cover" style={{ objectPosition: img.foco ?? "50% 30%" }} onLoad={centrarNoFoco(img.foco)} />}
       <span className="min-w-0 flex-1">
         <span className="block text-[1.0625rem] font-semibold text-tinta">{o.nome}</span>
         {o.latim && <span className="block text-sm italic text-tinta-suave">{o.latim}</span>}
