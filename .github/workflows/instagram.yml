@@ -128,10 +128,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          n=$(gh run list -R "$GITHUB_REPOSITORY" -w instagram-relogio.yml -L 20 --json status --jq '[.[]|select(.status!="completed")]|length')
-          if [ "$n" = "0" ]; then
+          n=""
+          for i in 1 2 3; do
+            n=$(gh run list -R "$GITHUB_REPOSITORY" -w instagram-relogio.yml -L 20 --json status --jq '[.[]|select(.status!="completed")]|length') && break
+            sleep 20
+          done
+          if [ -z "$n" ]; then
+            echo "::warning::O GitHub não respondeu; o relógio fica para a próxima conferência."
+          elif [ "$n" = "0" ]; then
             echo "O relógio estava parado: ligando de novo."
-            gh workflow run instagram-relogio.yml -R "$GITHUB_REPOSITORY"
+            gh workflow run instagram-relogio.yml -R "$GITHUB_REPOSITORY" || { sleep 20; gh workflow run instagram-relogio.yml -R "$GITHUB_REPOSITORY"; } || echo "::warning::O relógio não foi religado; a próxima publicação tenta de novo."
           else
             echo "Relógio ligado."
           fi
