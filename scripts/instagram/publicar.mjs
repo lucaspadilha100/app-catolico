@@ -89,7 +89,8 @@ function especiaisDo(s) {
 }
 
 function itensDo(s) {
-  return [...itensDoHorario(s), ...especiaisDo(s)];
+  const especiais = especiaisDo(s);
+  return especiais.some((i) => i.substitui) ? especiais : [...itensDoHorario(s), ...especiais];
 }
 
 function itensDoHorario(s) {
