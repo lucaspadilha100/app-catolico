@@ -82,6 +82,12 @@ def main():
         while j < len(planos) and planos[j]["f"] == planos[i]["f"]:
             j += 1
         grupo = planos[i:j]
+        if grupo[0].get("mudo"):
+            for p in grupo:
+                p["palavras"], p["ini"] = [], round(max(0, agora - 0.12), 3)
+                agora += p["mudo"]
+            i = j
+            continue
         texto = " ".join(p["t"] for p in grupo)
         wav = os.path.join(pasta, f"fala{len(falas)}.wav")
         marcas = narrar(texto, wav)
@@ -99,7 +105,7 @@ def main():
         agora += fim + max(ENTRE_FALAS, grupo[-1].get("pausa", 0))
         i = j
     for n, p in enumerate(planos):
-        p["ini"] = 0 if n == 0 else round(max(0, p["palavras"][0][1] - 0.12), 3)
+        p["ini"] = 0 if n == 0 else p["ini"] if p.get("mudo") else round(max(0, p["palavras"][0][1] - 0.12), 3)
     total = round(agora + planos[-1].get("sobra", 2.0), 3)
     for n, p in enumerate(planos):
         p["dur"] = round((planos[n + 1]["ini"] if n + 1 < len(planos) else total) - p["ini"], 3)

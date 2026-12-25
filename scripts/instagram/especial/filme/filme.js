@@ -260,7 +260,9 @@ const deitado = (tipo, t, o = {}) => g(96, -74, 1, `<g transform="rotate(-90)">$
 const palma = (s = 1, r = 0) => g(0, 0, s, `<path d="M0 30 Q18 -110 70 -230" stroke="#3d7f46" stroke-width="10" fill="none" stroke-linecap="round"/>${vezes(11, (i) => { const u = i / 10, x = 6 + 64 * u * u + 10 * u, y = -30 - 190 * u, l = 92 * (1 - u * 0.55); return `<path d="M${n1(x)} ${n1(y)} q${n1(l * 0.5)} ${n1(-l * 0.55)} ${n1(l)} ${n1(-l * 0.35)} q${n1(-l * 0.4)} ${n1(l * 0.3)} ${n1(-l)} ${n1(l * 0.35)}Z M${n1(x)} ${n1(y)} q${n1(-l * 0.35)} ${n1(-l * 0.65)} ${n1(-l * 0.8)} ${n1(-l * 0.7)} q${n1(l * 0.2)} ${n1(l * 0.6)} ${n1(l * 0.8)} ${n1(l * 0.7)}Z" fill="${i % 2 ? "#5fae5a" : "#4f9a55"}"/>`; })}`, r);
 const cartela = (x, y, s, r, c, cor = "#f6e4b8") => g(x, y, s, `<rect x="-260" y="-260" width="520" height="520" rx="22" fill="#6b4426"/><rect x="-226" y="-226" width="452" height="452" rx="10" fill="${cor}"/>${c}`, r);
 
-const DEFS = `<defs><clipPath id="tela-inteira"><rect width="1080" height="1920"/></clipPath>
+const VISTA = window.FORMATO === "deitado" ? [-484, 168, 2048, 1152] : [0, 0, W, H];
+const QUADRO = `x="${VISTA[0]}" y="${VISTA[1]}" width="${VISTA[2]}" height="${VISTA[3]}"`;
+const DEFS = `<defs><clipPath id="tela-inteira"><rect ${QUADRO}/></clipPath>
 <radialGradient id="clarao"><stop offset="0" stop-color="#fffbe6"/><stop offset=".22" stop-color="#ffdf85" stop-opacity=".85"/><stop offset=".55" stop-color="#ffa52e" stop-opacity=".34"/><stop offset="1" stop-color="#ff7a10" stop-opacity="0"/></radialGradient>
 <radialGradient id="raio"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#ffc658" stop-opacity="0"/></radialGradient>
 <radialGradient id="treva"><stop offset="0" stop-color="#03040b"/><stop offset=".6" stop-color="#05071a" stop-opacity=".8"/><stop offset="1" stop-color="#05071a" stop-opacity="0"/></radialGradient>
@@ -303,11 +305,15 @@ window.montar = (dados, planos) => {
       else {
         const ant = a.d(a.dur + t, a.dur);
         if (p.tr === "funde") s = ant + op(ease(u), s);
-        if (p.tr === "desliza") s = g(-W * ease(u), 0, 1, ant) + `<g transform="translate(${n1(W * (1 - ease(u)))} 0)" clip-path="url(#tela-inteira)">${s}</g>`;
-        if (p.tr === "sobe") s = g(0, H * ease(u), 1, ant) + `<g transform="translate(0 ${n1(-H * (1 - ease(u)))})" clip-path="url(#tela-inteira)">${s}</g>`;
+        if (p.tr === "desliza") s = g(-VISTA[2] * ease(u), 0, 1, ant) + `<g transform="translate(${n1(VISTA[2] * (1 - ease(u)))} 0)" clip-path="url(#tela-inteira)">${s}</g>`;
+        if (p.tr === "sobe") s = g(0, VISTA[3] * ease(u), 1, ant) + `<g transform="translate(0 ${n1(-VISTA[3] * (1 - ease(u)))})" clip-path="url(#tela-inteira)">${s}</g>`;
       }
     }
-    svg.innerHTML = DEFS + s + (p.claro && t > p.claro ? "" : `<rect width="${W}" height="${H}" fill="url(#vinheta)"/>`) + (p.limpo ? "" : `<rect y="1130" width="${W}" height="790" fill="url(#base)"/>`);
+    if (VISTA[0]) {
+      s = s.replaceAll('<rect width="1080" height="1920"', `<rect ${QUADRO}`).replaceAll('<rect width="1080" height="760"', `<rect x="${VISTA[0]}" y="${VISTA[1]}" width="${VISTA[2]}" height="600"`);
+      if (p.larga) s = cam(p.larga, s);
+    }
+    svg.innerHTML = DEFS + s + (p.claro && t > p.claro ? "" : `<rect ${QUADRO} fill="url(#vinheta)"/>`) + (p.limpo ? "" : (VISTA[0] ? `<rect x="${VISTA[0]}" y="1040" width="${VISTA[2]}" height="280" fill="url(#base)"/>` : `<rect y="1130" width="${W}" height="790" fill="url(#base)"/>`));
     let html = "";
     if (!p.limpo) {
       let b = p.blocos[0];

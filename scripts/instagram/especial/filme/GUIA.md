@@ -37,3 +37,6 @@ Padrão aprovado pelo dono em 25/12/2026. O que ele pediu: nada estático. Cada 
 
 ## Conferir
 `PYTHON_VOZ=<python com edge-tts> python3 conferir.py <ref> <evangelhos.json> <pasta>` narra, compara o texto, acusa plano longo ou parado e monta a folha com dois quadros por plano: OLHE a folha inteira e corrija rosto cortado ou coberto, personagem escondido, objeto flutuando, cena que não diz o que a frase diz. `--ids 3,7` refaz só alguns. `evangelhos.mjs` gera a lista. Vídeo inteiro: `filme.py <roteiro.js> <pasta>`.
+
+## Capítulo inteiro e versão deitada
+A mesma cena sai em pé e deitada (`FORMATO=deitado`: a janela vai de x = -484 a 1564 e de y = 168 a 1320, com a legenda a partir de y = 1090). Ao escrever, deixe rostos, nomes e balões abaixo de y = 230, cenário sem buraco dos lados, e ninguém parado "fora da tela" em x entre -400 e 0 ou 1080 e 1500: deitado, ele aparece. Capítulos: `docs/marca/filmes/PLANO.md`.
