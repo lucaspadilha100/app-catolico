@@ -23,7 +23,7 @@ with zipfile.ZipFile(destino, "w", zipfile.ZIP_STORED) as z:
         marcas = json.load(open(wav + ".json"))
         if not marcas:
             raise SystemExit(f"a fala {i} saiu na voz de reserva: narre de novo")
-        z.writestr(f"{i}.mp3", subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-b:a", "64k", "-f", "mp3", "pipe:1"], capture_output=True, check=True).stdout)
+        z.writestr(zipfile.ZipInfo(f"{i}.mp3"), subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-b:a", "64k", "-f", "mp3", "pipe:1"], capture_output=True, check=True).stdout)
         falas[" ".join(g)] = {"arquivo": f"{i}.mp3", "marcas": marcas}
-    z.writestr("falas.json", json.dumps(falas, ensure_ascii=False))
+    z.writestr(zipfile.ZipInfo("falas.json"), json.dumps(falas, ensure_ascii=False))
 print(destino, len(falas), "falas", round(os.path.getsize(destino) / 1e6, 1), "MB")
