@@ -1,7 +1,7 @@
 import { execFileSync, execSync } from "node:child_process";
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
-import { publicarReelDoArquivo, publicarReelDoEndereco } from "./api.mjs";
+import { publicarReelDoEndereco } from "./api.mjs";
 
 const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
@@ -53,14 +53,7 @@ if (acao === "publicar") {
   const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/${basename(resolve(pasta))}/capitulo-capa.jpg`;
   const legenda = readFileSync(`${base}.txt`, "utf8").trim();
   console.log(`${item.capitulo}: ${mb.toFixed(0)} MB\nCapa: ${url}\nLegenda:\n${legenda}`);
-  let reel;
-  try {
-    reel = await publicarReelDoEndereco(hospedar(), legenda, url, teste);
-  } catch (e) {
-    if (/media_publish/.test(e.message)) throw e;
-    console.log(`::warning::Pelo endereço não foi (${e.message}). Enviando o arquivo.`);
-    reel = await publicarReelDoArquivo(video, legenda, url, teste);
-  }
+  const reel = await publicarReelDoEndereco(hospedar(), legenda, url, teste);
   if (teste) console.log("Teste: o Instagram recebeu e aceitou o vídeo; nada foi publicado.");
   else {
     writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString() } }, null, 1));
