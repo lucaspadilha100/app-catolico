@@ -3,7 +3,7 @@ import json, os, subprocess, sys
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "../../reel"))
 from falar import sintetizar
-from montar import TRILHA, duracao
+from montar import TRILHA, compressao, duracao, reduzir
 
 ANTES, DEPOIS = 0.4, 0.9
 roteiro, pasta = sys.argv[1], sys.argv[2]
@@ -40,7 +40,6 @@ fil.append("".join(f"[f{i}]" for i in range(1, ent)) + f"amix=inputs={n}:normali
 fil.append(f"[{ent}:a]aresample=48000,volume=0.22,atrim=0:{total:.3f},afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[fundo]")
 fil.append("[voz][fundo]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]")
 saida = os.path.join(pasta, "desenho.mp4")
-args += ["-filter_complex", ";".join(fil), "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "20",
-         "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{total:.3f}", saida]
+args += ["-filter_complex", ";".join(fil), "-map", "0:v", "-map", "[a]", *(["-vf", "scale=720:1280"] if reduzir(total) else []), *compressao(total), "-t", f"{total:.3f}", saida]
 subprocess.run(args, check=True)
 print(saida, round(total, 1))

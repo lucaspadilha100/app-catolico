@@ -7,6 +7,21 @@ TRILHA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "trilha.m4a")
 T, ANTES, DEPOIS = 0.5, 0.3, 0.7
 
 
+LIMITE_BYTES = 17_000_000
+
+
+def compressao(total):
+    alvo = LIMITE_BYTES * 8 / total / 1000
+    audio = 128 if alvo > 1200 else 64
+    video = int(min(4000, alvo - audio - 20))
+    return ["-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "21", "-maxrate", f"{video}k", "-bufsize", f"{2 * video}k",
+                     "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", f"{audio}k", "-ar", "48000", "-movflags", "+faststart"]
+
+
+def reduzir(total):
+    return LIMITE_BYTES * 8 / total / 1000 - 148 < 450
+
+
 def duracao(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]))
 
@@ -42,8 +57,10 @@ def montar(pasta, nome):
     fil.append(f"[{2 * n}:a]aresample=48000,volume=0.22,atrim=0:{total:.3f},afade=t=in:d=1.5,afade=t=out:st={total - 2.5:.3f}:d=2.5[fundo]")
     fil.append("[voz][fundo]amix=inputs=2:normalize=0,alimiter=limit=0.95[a]")
     saida = os.path.join(pasta, f"{nome}.mp4")
-    args += ["-filter_complex", ";".join(fil), "-map", f"[{ac}]", "-map", "[a]", "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "21",
-             "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", "-t", f"{total:.3f}", saida]
+    if reduzir(total):
+        fil.append(f"[{ac}]scale=720:1280[menor]")
+        ac = "menor"
+    args += ["-filter_complex", ";".join(fil), "-map", f"[{ac}]", "-map", "[a]", *compressao(total), "-t", f"{total:.3f}", saida]
     subprocess.run(args, check=True)
     for w in wavs:
         os.remove(w)
