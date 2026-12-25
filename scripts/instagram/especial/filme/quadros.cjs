@@ -4,7 +4,11 @@ const path = require("path");
 const { chromium } = require("playwright");
 const RAIZ = path.resolve(__dirname, "../../../..");
 const [modo, roteiro, ...resto] = process.argv.slice(2);
-const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" + fs.readFileSync(roteiro, "utf8");
+const ler = (arq) => {
+  const c = fs.readFileSync(arq, "utf8"), m = c.match(/^\/\/ inclui: (\S+)/);
+  return (m ? ler(path.join(path.dirname(arq), m[1])).replace("const planos =", "const planosBase =").replace("const TITULO =", "const TITULO_BASE =") + "\n" : "") + c;
+};
+const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" + ler(path.resolve(roteiro));
 if (modo === "planos") {
   const planos = new Function("window", codigo + "\nreturn planos;")({});
   fs.writeFileSync(resto[0], JSON.stringify(planos.map(({ d, ...p }) => p), null, 1));
