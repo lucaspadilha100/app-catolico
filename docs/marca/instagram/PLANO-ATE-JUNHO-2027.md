@@ -1,0 +1,74 @@
+# Plano do Instagram até 01/06/2027
+
+Proposta de 25/12/2026, à espera da aprovação do dono. Pedido dele: parar depois de Marcos e da Semana Santa, ver até onde há posts e organizar o primeiro semestre, com prioridade para Reels em 2D, que alcançam mais que o carrossel. Datas conferidas no motor litúrgico do app.
+
+## Até onde já há posts
+| O quê | Pronto até | Falta |
+|---|---|---|
+| Evangelho narrado (05:40), santos (08:40), santo do dia em Reels (12:40), terço, stories | sem data para acabar | nada |
+| Evangelho do dia em desenho (10:10) | 28/2 | 93 dias, 90 Evangelhos diferentes: 59 são de João. Sem roteiro, sai o desenho simples |
+| Post das 17:40 (carrossel) | 31/1 | de 1/2 em diante |
+| Bíblia em desenho (18:40) | Marcos, 27/1 | João, 21 capítulos, a partir de 29/1 |
+| Semana Santa | desenhada, 21 a 28/3 | aprovação do dono |
+| Datas grandes | 1/1 | as da lista abaixo |
+
+**Um trabalho serve a dois:** os 59 Evangelhos do dia que são de João saem dos capítulos de João, e os de Marcos já estão desenhados. Por isso João vem primeiro.
+
+## O horário das 17:40 vira Reels em desenho
+O carrossel sai no dia 31/1. De 1/2 em diante, um Reels curto em 2D (30 a 60 segundos), um assunto por dia, com as mesmas regras de fonte.
+
+| Período | Série | Vídeos |
+|---|---|---|
+| 1 a 9/2 | "Você sabia?": as melhores curiosidades já publicadas, em desenho | 9 |
+| 10/2 a 6/3 | "Quaresma em desenho": cinzas, 40 dias, jejum, esmola, oração, abstinência, confissão, roxo | 25 |
+| 7 a 20/3 | "Via-Sacra em desenho": uma estação por dia, 14 dias, terminando na véspera de Ramos | 14 |
+| 21 a 28/3 | Semana Santa: só a série dela | 0 |
+| 29/3 a 3/4 | "Oitava da Páscoa": os encontros com Jesus ressuscitado | 6 |
+| 4 a 30/4 | "Você sabia?": Páscoa, missa, sacramentos e santos do mês | 27 |
+| 1 a 31/5 | "Maio com Maria": um título ou uma passagem de Nossa Senhora por dia | 31 |
+| 1/6 | Abertura do mês do Sagrado Coração | 1 |
+
+## Dias especiais (vídeo próprio, além da grade)
+| Data | Dia |
+|---|---|
+| ter 2/2 | Apresentação do Senhor, Nossa Senhora das Candeias |
+| qua 3/2 | São Brás, a bênção da garganta |
+| **qua 10/2** | **Quarta-feira de Cinzas** |
+| qui 11/2 | Nossa Senhora de Lourdes, Dia Mundial do Enfermo |
+| **sex 19/3** | **São José** |
+| **21 a 28/3** | **Semana Santa e Páscoa** |
+| dom 4/4 | Divina Misericórdia |
+| seg 5/4 | Anunciação do Senhor (transferida, porque 25/3 é Quinta-feira Santa) |
+| sex 23/4 | São Jorge |
+| sáb 1/5 | São José Operário e abertura do mês de Maria |
+| **dom 9/5** | **Ascensão do Senhor e Dia das Mães** |
+| **qui 13/5** | **Nossa Senhora de Fátima** |
+| **dom 16/5** | **Pentecostes** |
+| sáb 22/5 | Santa Rita de Cássia |
+| dom 23/5 | Santíssima Trindade |
+| seg 24/5 | Nossa Senhora Auxiliadora |
+| **qui 27/5** | **Corpus Christi** |
+| seg 31/5 | Visitação de Nossa Senhora, coroação de Maria |
+
+Novenas que começam no período já entram sozinhas pela grade.
+
+## Bíblia em desenho (18:40)
+| Livro | Datas | Vídeos até 1/6 | Duração estimada |
+|---|---|---|---|
+| João | 29/1 a 10/3 | 21 | 2h08 |
+| Lucas | 30/3 a 15/5 | 24 | 2h50 |
+| Mateus | 17/5 em diante | 8 (até o cap. 8, em 31/5) | 35 min |
+
+Duração pela medida de Marcos: 97 minutos para 12.958 palavras.
+
+## Semana Santa: o que sai do ar
+O dono pediu a semana toda dedicada. Proposta: ficam o Evangelho narrado das 05:40, o terço, os stories de oração e a série; saem santos, santo do dia, desenho do Evangelho e o post das 17:40. Falta programar. A Paixão, na Sexta-feira, sairia às 15h, a hora da morte de Jesus, em vez das 18:40.
+
+## Ordem do trabalho
+1. João, capítulos 1 a 21 (o primeiro vai ao ar em 29/1).
+2. Reels das 17:40 de fevereiro e a Quaresma; Cinzas, Candeias e Lourdes.
+3. Via-Sacra e São José.
+4. Roteiros do Evangelho do dia de 1/3 em diante que não vierem de João e de Marcos.
+5. Lucas; Páscoa e abril.
+6. Maio com Maria, Dia das Mães, Fátima, Pentecostes, Corpus Christi.
+7. Mateus.
