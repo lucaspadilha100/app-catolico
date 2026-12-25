@@ -12,8 +12,8 @@ const ler = (arq) => {
 const capitulo = (arq) => {
   const c = ler(arq), m = c.match(/^\/\/ partes: (.+)$/m);
   if (!m) return c;
-  const partes = m[1].trim().split(/\s+/).map((n) => `PARTES[${JSON.stringify(path.basename(n))}] = (() => {\n${ler(path.join(path.dirname(arq), n + ".js"))}\nreturn planos;\n})();`);
-  return ["const PARTES = {};", ...partes, fs.readFileSync(path.join(__dirname, "livros/capitulo.js"), "utf8"), c].join("\n");
+  const partes = m[1].trim().split(/\s+/).map((n) => `PARTES[${JSON.stringify(path.basename(n))}] = (() => {\n${ler(path.join(path.dirname(arq), n + ".js"))}\nreturn doTrecho(planos);\n})();`);
+  return ["const PARTES = {}, POSES_BASE = { ...POSES };\nconst doTrecho = (planos) => { const minhas = { ...POSES }; for (const k of Object.keys(POSES)) delete POSES[k]; Object.assign(POSES, POSES_BASE); return planos.map((p) => ({ ...p, d: (...a) => { const antes = { ...POSES }; Object.assign(POSES, minhas); try { return p.d(...a); } finally { for (const k of Object.keys(POSES)) delete POSES[k]; Object.assign(POSES, antes); } } })); };", ...partes, fs.readFileSync(path.join(__dirname, "livros/capitulo.js"), "utf8"), c].join("\n");
 };
 const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" + capitulo(path.resolve(roteiro));
 if (modo === "planos") {

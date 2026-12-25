@@ -1,8 +1,11 @@
 // peças dos capítulos: junta os trechos já desenhados, põe os respiros, a abertura com a capa e o fim
 const DEITADO = VISTA[0] !== 0;
 const versiculo = (p) => +((p.ref ?? "").match(/,(\d+)$/) ?? [0, 0])[1];
+// lados: [[cor, y de cima, y de baixo], ...] cobre o que sobra dos lados na versão deitada
+const comLados = (p) => !p.lados || !DEITADO ? p : { ...p, d: (t, d) => p.d(t, d) + p.lados.map(([cor, a, b]) => `<path d="M-900 ${a} H2 V${b} H-900Z M1078 ${a} H2000 V${b} H1078Z" fill="${cor}"/>`).join("") };
 const trecho = (nome, de = 1, ate = 999, o = {}) => PARTES[nome]
   .map((p, i) => ({ ...p, f: `${nome}:${p.f}`, ...(o.ajustes?.[i] ?? {}) }))
+  .map(comLados)
   .filter((p) => p.ref && versiculo(p) >= de && versiculo(p) <= ate)
   .map((p, i, todos) => ({ ...p, ...(i === 0 ? { tr: o.tr ?? "funde" } : {}), ...(i === 0 && o.musica ? { musica: o.musica } : {}), ...(todos[i + 1]?.f !== p.f ? { pausa: i === todos.length - 1 ? 0.7 : 0.5 } : {}) }));
 const respiro = (mudo, d, o = {}) => ({ f: `respiro:${sem(mudo * 7 + (o.k ?? 1))}`, t: "", mudo, limpo: 1, tr: "funde", d, ...o });
