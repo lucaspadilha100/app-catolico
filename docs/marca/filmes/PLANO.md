@@ -88,7 +88,7 @@ Os vídeos são gravados com antecedência e ficam guardados com a data marcada.
 - **Instagram:** o robô manda os bytes (`upload_type=resumable`, `rupload.facebook.com`), sem precisar de endereço público. Limites: 15 minutos e 300 MB. A capa vai por `cover_url`, que precisa ser pública: o robô a põe no ramo `instagram` na hora. O envio por bytes exige aplicativo com login do Facebook para empresas: testar com o nosso token antes de contar com isso.
 - **YouTube:** o dono sobe vários de uma vez e deixa agendados no YouTube Studio.
 - **O que pode parar o robô:** o GitHub desliga tarefa agendada de repositório público depois de 60 dias sem atividade. Os registros diários no ramo `instagram` são atividade, mas falta confirmar que contam. O relógio (`instagram-relogio.yml`) se religa sozinho. O token da Meta é de usuário do sistema e não vence.
-- **O que acaba se ninguém fizer mais:** desenho do Evangelho do dia em 28/2 e curiosidades em 31/1. Evangelho narrado, santos, terço e stories são gerados sem data para acabar.
+- **O que acaba se ninguém fizer mais:** curiosidades em 31/1. O desenho do Evangelho do dia tem roteiro caprichado até 28/2; depois, onde não houver roteiro, sai o desenho simples automático. Evangelho narrado, santos, terço e stories são gerados sem data para acabar.
 
 ## A resolver antes de publicar
 - **Voz:** a atual vem de um acesso não oficial. A mesma voz (`pt-BR-AntonioNeural`) existe no serviço oficial da Microsoft (Azure Speech), com 500 mil caracteres por mês grátis; os quatro Evangelhos somam 404 mil. Falta o dono criar a conta, e conferir os termos de uso. A gravação final sai com ela; os desenhos não mudam, só se grava de novo.
