@@ -1,5 +1,5 @@
-# python narrar.py <planos.json> <pasta>: narra cada fala, acha o tempo de cada palavra e grava <pasta>/tempos.json
-import asyncio, json, os, re, subprocess, sys
+# python narrar.py <planos.json> <pasta> [voz.zip]: narra cada fala, acha o tempo de cada palavra e grava <pasta>/tempos.json. Fala que está em voz.zip não é narrada de novo
+import asyncio, json, os, re, subprocess, sys, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "../../reel"))
@@ -28,10 +28,24 @@ async def ouvir(texto, mp3):
     return marcas
 
 
+def da_guarda(texto, wav):
+    if len(sys.argv) < 4 or not os.path.exists(sys.argv[3]):
+        return None
+    with zipfile.ZipFile(sys.argv[3]) as z:
+        f = json.loads(z.read("falas.json")).get(texto)
+        if f:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", "24000", wav], input=z.read(f["arquivo"]), check=True)
+            return f["marcas"]
+
+
 def narrar(texto, wav):
     guardado = wav + ".json"
     if os.path.exists(wav) and os.path.exists(guardado):
         return json.load(open(guardado))
+    marcas = da_guarda(texto, wav)
+    if marcas is not None:
+        json.dump(marcas, open(guardado, "w"), ensure_ascii=False)
+        return marcas
     marcas = []
     for tentativa in range(3):
         try:

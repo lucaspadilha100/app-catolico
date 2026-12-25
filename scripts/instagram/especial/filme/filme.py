@@ -1,6 +1,6 @@
 # python filme.py <roteiro.js> <pasta> [--so-som]: narra, desenha e monta <pasta>/filme.mp4 (um plano por frase, legenda palavra por palavra, efeitos sonoros)
 # FORMATO=deitado desenha em 1920 x 1080 (filme-deitado.mp4). Capítulo com `musica` nos planos usa a trilha que muda com a cena e a qualidade alta
-import json, os, shutil, subprocess, sys
+import json, os, re, shutil, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [AQUI, os.path.join(AQUI, "../../reel")]
@@ -13,7 +13,7 @@ nome = "filme-deitado" if os.environ.get("FORMATO") == "deitado" else "filme"
 planos, tempos, quadros = (os.path.join(pasta, n) for n in ("planos.json", "tempos.json", "quadros-" + nome))
 node = ["node", os.path.join(AQUI, "quadros.cjs")]
 subprocess.run([*node, "planos", roteiro, planos], check=True)
-subprocess.run([sys.executable, os.path.join(AQUI, "narrar.py"), planos, pasta], check=True)
+subprocess.run([sys.executable, os.path.join(AQUI, "narrar.py"), planos, pasta, re.sub(r"([^/]+)\.js$", r"voz/\1.zip", roteiro)], check=True)
 dados = json.load(open(tempos))
 total = dados["total"]
 faixa([(p["ini"] + em, nome) for p in dados["planos"] for em, nome in p.get("som", [])], total, os.path.join(pasta, "efeitos.wav"))

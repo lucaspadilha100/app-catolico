@@ -1,0 +1,46 @@
+import { execFileSync, execSync } from "node:child_process";
+import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { basename, join, resolve } from "node:path";
+import { publicarReelDoArquivo } from "./api.mjs";
+
+const FILME = "scripts/instagram/especial/filme";
+const FILA = "docs/marca/filmes/fila.json";
+const SAIDA = "/tmp/capitulo";
+const [acao, pasta, data] = process.argv.slice(2);
+const teste = process.env.TESTE === "true";
+const pedido = process.env.CAPITULO?.trim();
+const item = teste && pedido ? { capitulo: pedido } : JSON.parse(readFileSync(FILA, "utf8")).find((x) => x.data === data);
+const REGISTRO = join(pasta, "publicados.json");
+const registro = () => (existsSync(REGISTRO) ? JSON.parse(readFileSync(REGISTRO, "utf8")) : {});
+const base = item && `${FILME}/livros/${item.capitulo}`;
+const capa = join(pasta, "capitulo-capa.jpg");
+const video = join(SAIDA, "filme.mp4");
+
+if (acao === "falta") {
+  const motivo = !item ? "não há capítulo marcado para hoje" : !teste && !item.aprovado ? `${item.capitulo} ainda não foi aprovado` : !teste && registro().capitulo ? "já publicado" : null;
+  if (motivo) console.log(`${data}/capitulo: ${motivo}.`);
+  process.exit(motivo ? 1 : 0);
+}
+
+if (acao === "gravar") {
+  const [livro, cap] = item.capitulo.split("/");
+  if (!existsSync(`${FILME}/livros/${livro}/voz/${cap}.zip`)) throw new Error("falta a voz guardada do capítulo");
+  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...process.env, IG_TOKEN: "", IG_USER_ID: "", FORMATO: "" } });
+  const { planos } = JSON.parse(readFileSync(join(SAIDA, "tempos.json"), "utf8"));
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (planos[0].dur * 0.62).toFixed(2), "-i", video, "-frames:v", "1", "-q:v", "2", capa]);
+}
+
+if (acao === "publicar") {
+  const mb = statSync(video).size / 1e6;
+  if (mb > 295) throw new Error(`o vídeo tem ${mb.toFixed(0)} MB e o Instagram aceita 300`);
+  const commit = execSync("git rev-parse HEAD", { cwd: resolve(pasta) }).toString().trim();
+  const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/${basename(resolve(pasta))}/capitulo-capa.jpg`;
+  const legenda = readFileSync(`${base}.txt`, "utf8").trim();
+  console.log(`${item.capitulo}: ${mb.toFixed(0)} MB\nCapa: ${url}\nLegenda:\n${legenda}`);
+  const reel = await publicarReelDoArquivo(video, legenda, url, teste);
+  if (teste) console.log("Teste: o Instagram recebeu e aceitou o vídeo; nada foi publicado.");
+  else {
+    writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString() } }, null, 1));
+    console.log(`Publicado ${data}/capitulo: reels ${reel}.`);
+  }
+}

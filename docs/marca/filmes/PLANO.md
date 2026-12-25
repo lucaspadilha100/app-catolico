@@ -41,34 +41,48 @@ Cerca de 1h40 no total. Cenas que faltam, contando os Evangelhos do dia já dese
 | 15 | 6 min | 143 | |
 | 16 | 3 min | 57 | |
 
-## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não)
-O primeiro dia depende de o dono aprovar o Marcos 1. Começando em 10/1:
+## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não, começando já)
+A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 18:40.
 
-| Livro | Capítulos | De | Até |
+| O quê | Vídeos | De | Até |
 |---|---|---|---|
-| Marcos | 16 | 10/1 | 9/2 |
-| João | 21 | 11/2 | 23/3 (terça-feira santa) |
-| **Filme da Paixão** | 1 | 26/3 (Sexta-feira Santa) | |
+| Marcos | 16 | 28/12 | 27/1 |
+| João | 21 | 29/1 | 10/3 |
+| Folga para atraso (ou os primeiros de Lucas) | | 12/3 | 20/3 |
+| **Série da Semana Santa** | 8, um por dia | 21/3 | 28/3 |
 | Lucas | 24 | 30/3 | 15/5 |
 | Mateus | 28 | 17/5 | 10/7 |
 
-Marcos inteiro antes da Páscoa é o compromisso. João antes da Páscoa cabe no calendário, mas são cerca de 3.100 cenas em 40 dias: só entra se Marcos estiver pronto com folga. Se atrasar, continua depois da Páscoa. A ordem dos livros depois de Marcos é sugestão.
+Se um capítulo não ficar pronto na data, a fila inteira anda para a frente: nunca se pula capítulo. Na Semana Santa não sai capítulo. No fim de cada livro, o filme completo no YouTube. Por ora, só os Evangelhos.
 
-No fim de cada livro, o filme completo no YouTube. Por ora, só os Evangelhos; os outros livros da Bíblia vêm depois.
+## A série da Semana Santa (21 a 28 de março de 2027)
+Pedido do dono: a semana inteira dedicada, um Reels por dia, como uma série. Cada dia segue o que a Igreja lê naquele dia. Capa própria: "Semana Santa" e o nome do dia.
 
-## O filme da Paixão (Páscoa de 2027)
-Pedido do dono: só a Paixão de Cristo, bem detalhada, juntando o que a Bíblia inteira traz.
+| Dia | Vídeo | Base |
+|---|---|---|
+| Domingo de Ramos, 21/3 | A entrada em Jerusalém | Mc 11, Mt 21, Lc 19, Jo 12, Zc 9 |
+| Segunda, 22/3 | A unção em Betânia | Jo 12, Is 42 |
+| Terça, 23/3 | "Um de vós me vai entregar" | Jo 13, Is 49 |
+| Quarta, 24/3 | As trinta moedas | Mt 26, Zc 11, Is 50 |
+| Quinta-feira Santa, 25/3 | A Ceia, o lava-pés, o Getsêmani e a prisão | Jo 13, Lc 22, Mt 26, Mc 14, 1Cor 11, Ex 12 |
+| **Sexta-feira Santa, 26/3** | **A Paixão, completa e detalhada** | os quatro Evangelhos, Is 52-53, Sl 21(22) e as passagens abaixo |
+| Sábado Santo, 27/3 | O silêncio do sepulcro | Mt 27,57-66, Lc 23,50-56, 1Pd 3 |
+| Domingo de Páscoa, 28/3 | A Ressurreição | Mt 28, Mc 16, Lc 24, Jo 20, 1Cor 15 |
+
+### Como se escreve, e o filme da Sexta-feira
+Pedido do dono: a Paixão de Cristo bem detalhada, juntando o que a Bíblia inteira traz.
 - **Texto:** só versículos da nossa Bíblia, com a referência na tela em cada cena. Nada de emenda nossa entre um e outro.
 - **Base:** Mt 26-28, Mc 14-16, Lc 22-24 e Jo 13 e 18-21, em ordem, com o que só um deles conta no lugar certo (o suor de sangue em Lucas, a túnica e o lado aberto em João, o sonho da mulher de Pilatos em Mateus, o bom ladrão em Lucas).
 - **O que foi anunciado antes e o que se disse depois:** Is 50 e 52-53, Sl 21(22), 30(31) e 68(69), Zc 9, 11, 12 e 13, Sb 2, Ex 12, At 2, 1Cor 11 e 15, Fl 2, Hb 5, 1Pd 2. Conferir cada um antes de escrever.
 - **Quando os Evangelhos contam de modo diferente** (a hora, a ordem das negações), não se força um acordo: fica a versão de um deles, com a referência.
 - **Cuidado:** o povo judeu não é culpado pela morte de Jesus (Concílio Vaticano II, Nostra Aetate 4; CIC 597-598). Sofrimento mostrado com respeito, sem sangue explícito, porque criança assiste.
-- Termina na Ressurreição.
-- Roteiro inteiro para o dono ler antes de desenhar. Meta: roteiro até o fim de fevereiro, filme até 20/3.
+- Limite do Instagram: 15 minutos por vídeo. Se a Sexta-feira passar disso, sai em partes, ao longo do dia.
+- Os oito juntos viram um filme só no YouTube.
+- Roteiros para o dono ler antes de desenhar. Meta: roteiros até meados de fevereiro, vídeos até 10/3.
 
 ## Tudo pronto e guardado antes (dono, 25/12/2026)
-Os vídeos são gravados com antecedência e ficam guardados com a data marcada. No dia, o robô do GitHub só envia o arquivo: não desenha, não narra e não depende do Claude.
-- **Onde ficam:** GitHub Releases do repositório, um por livro, em rascunho (o público não vê antes da hora). Sem limite de total nem de banda; cada arquivo até 2 GiB, 1.000 por release (documentação do GitHub, conferida em 25/12/2026). Uma cópia fica com o dono, no computador ou no Drive.
+Os vídeos são gravados com antecedência e ficam guardados com a data marcada. No dia, o robô do GitHub monta e envia sozinho, sem depender do Claude.
+- **O que fica guardado:** roteiro, cenas, música e a voz já gravada (`livros/<livro>/voz/<cap>.zip`, uns 3 MB por capítulo; `python livros/voz.py mc/1 <pasta>`). O robô monta o vídeo com isso, sem narrar de novo: só precisa do GitHub e do Instagram. O vídeo pronto, em Full HD, fica também com o dono, no computador ou no Drive.
 - **O que acompanha cada capítulo:** vídeo em pé, vídeo deitado, as duas capas, a legenda do Instagram, título e descrição do YouTube, a data.
 - **Só entra na fila o que o dono assistiu e aprovou.**
 - **Instagram:** o robô manda os bytes (`upload_type=resumable`, `rupload.facebook.com`), sem precisar de endereço público. Limites: 15 minutos e 300 MB. A capa vai por `cover_url`, que precisa ser pública: o robô a põe no ramo `instagram` na hora. O envio por bytes exige aplicativo com login do Facebook para empresas: testar com o nosso token antes de contar com isso.
@@ -78,6 +92,5 @@ Os vídeos são gravados com antecedência e ficam guardados com a data marcada.
 
 ## A resolver antes de publicar
 - **Voz:** a atual vem de um acesso não oficial. A mesma voz (`pt-BR-AntonioNeural`) existe no serviço oficial da Microsoft (Azure Speech), com 500 mil caracteres por mês grátis; os quatro Evangelhos somam 404 mil. Falta o dono criar a conta, e conferir os termos de uso. A gravação final sai com ela; os desenhos não mudam, só se grava de novo.
-- **Envio ao Instagram:** montar a fila dos capítulos e testar antes de 10/1.
 - **YouTube:** o dono cria o canal. "Para crianças" desliga comentários e parte da renda: decidir com a regra do YouTube na mão.
 - **Facebook:** o dono cria a página.

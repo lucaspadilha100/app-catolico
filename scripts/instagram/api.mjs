@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+
 const VERSAO = "v23.0";
 const loginDoInstagram = () => (process.env.IG_TOKEN ?? "").trim().startsWith("IG");
 const base = () => `https://graph.${loginDoInstagram() ? "instagram" : "facebook"}.com/${VERSAO}`;
@@ -73,6 +75,23 @@ export async function publicarReel(url, legenda) {
   const { id } = credenciais();
   const c = await chamar(`/${id}/media`, { media_type: "REELS", video_url: url, caption: legenda.slice(0, 2200), share_to_feed: "true" });
   return publicarContainer(c.id, 120);
+}
+
+export async function publicarReelDoArquivo(arquivo, legenda, capa, soTeste = false) {
+  const { token, id } = credenciais();
+  const bytes = readFileSync(arquivo);
+  const c = await chamar(`/${id}/media`, { media_type: "REELS", upload_type: "resumable", caption: legenda.slice(0, 2200), share_to_feed: "true", ...(capa ? { cover_url: capa } : {}) });
+  const destino = c.uri ?? `https://rupload.facebook.com/ig-api-upload/${VERSAO}/${c.id}`;
+  for (let tentativa = 1; ; tentativa++) {
+    const r = await fetch(destino, { method: "POST", headers: { Authorization: `OAuth ${token}`, offset: "0", file_size: String(bytes.length) }, body: bytes }).catch((e) => ({ ok: false, status: e.message, json: async () => ({}) }));
+    const json = await r.json().catch(() => ({}));
+    if (r.ok && json.success !== false) break;
+    if (tentativa >= 3) throw new Error(`Envio do vídeo: ${json.debug_info?.message ?? json.error?.message ?? r.status}`);
+    await esperar(20000);
+  }
+  if (!soTeste) return publicarContainer(c.id, 400);
+  await aguardarPronto(c.id, 400);
+  return null;
 }
 
 export async function publicarStory(url) {

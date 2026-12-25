@@ -11,6 +11,7 @@ on:
     - cron: "40 15 * * *"
     - cron: "50 17 * * *"
     - cron: "40 20 * * *"
+    - cron: "40 21 * * *"
     - cron: "10 23 * * *"
     - cron: "40 0 * * *"
   push:
@@ -21,7 +22,7 @@ on:
       slot:
         description: "O que publicar"
         type: choice
-        options: [evangelho, data, santos, novena, reflexao, angelus, conheca, misericordia, curiosidade, terco, noite]
+        options: [evangelho, data, santos, novena, reflexao, angelus, conheca, misericordia, curiosidade, capitulo, terco, noite]
         required: true
       data:
         description: "AAAA-MM-DD (vazio = hoje em Brasília)"
@@ -53,7 +54,7 @@ jobs:
           case "${{ github.event_name }}" in
             push)
               p=docs/marca/instagram/automatico/pedido.json
-              s=$(jq -r '.slot // ""' $p); d=$(jq -r '.data // ""' $p); t=$(jq -r 'if .teste == false then "false" else "true" end' $p) ;;
+              s=$(jq -r '.slot // ""' $p); echo "capitulo=$(jq -r '.capitulo // ""' $p)" >> "$GITHUB_OUTPUT"; d=$(jq -r '.data // ""' $p); t=$(jq -r 'if .teste == false then "false" else "true" end' $p) ;;
             schedule)
               c="${{ github.event.schedule }}"; t=false ;;
           esac
@@ -134,6 +135,7 @@ jobs:
           fi
 
       - name: Publicar
+        if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '40 21 * * *' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -171,6 +173,33 @@ jobs:
             git -C .ig commit -qm "Instagram: desenho $D"
             git -C .ig push origin HEAD:refs/heads/instagram
           fi
+
+      - name: Capítulo da Bíblia em desenho
+        if: ${{ !cancelled() }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          D: ${{ steps.h.outputs.data }}
+          TESTE: ${{ steps.h.outputs.teste }}
+          CAPITULO: ${{ steps.h.outputs.capitulo }}
+        run: |
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|terco|noite|"40 21 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
+          [ -f ".ig/$D/dia.json" ] || exit 0
+          node scripts/instagram/capitulo.mjs falta ".ig/$D" "$D" || exit 0
+          [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          if [ ! -x /tmp/voz/bin/python ]; then
+            python3 -m venv /tmp/voz
+            /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
+          fi
+          PYTHON=/tmp/voz/bin/python node scripts/instagram/capitulo.mjs gravar ".ig/$D" "$D"
+          if [ -n "$(git -C .ig status --porcelain)" ]; then
+            git -C .ig add -A
+            git -C .ig commit -qm "Instagram: capa do capítulo $D"
+            git -C .ig push origin HEAD:refs/heads/instagram
+          fi
+          node scripts/instagram/capitulo.mjs publicar ".ig/$D" "$D"
 
       - name: Registrar
         if: always()
