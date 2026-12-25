@@ -14,9 +14,14 @@ R = os.path.join(AQUI, livro, cap + ".js")
 node = ["node", os.path.join(FILME, "quadros.cjs")]
 subprocess.run([*node, "planos", R, O + "/planos.json"], check=True)
 P = json.load(open(O + "/planos.json"))
-estado = json.load(open(glob.glob(f"{RAIZ}/public/biblia/f1/{LIVROS[livro]}.*.json")[0]))["capitulos"]
-c = estado[int(cap) - 1] if isinstance(estado, list) else estado[cap]
-certo = " ".join(v for v in (c if isinstance(c, list) else c["versiculos"]) if v)
+if livro == "ss":
+    subprocess.run([sys.executable, os.path.join(AQUI, "ss", "conferir_textos.py")], check=True, stdout=subprocess.DEVNULL)
+    dia = next(x for x in json.load(open(os.path.join(AQUI, "ss", "textos.json"))) if x["id"] == cap)
+    certo = " ".join(" ".join(x["partes"]) for x in dia["trechos"])
+else:
+    estado = json.load(open(glob.glob(f"{RAIZ}/public/biblia/f1/{LIVROS[livro]}.*.json")[0]))["capitulos"]
+    c = estado[int(cap) - 1] if isinstance(estado, list) else estado[cap]
+    certo = " ".join(v for v in (c if isinstance(c, list) else c["versiculos"]) if v)
 dito = " ".join(p["t"] for p in P[1:] if p["t"])
 if certo != dito:
     k = next((i for i, (x, y) in enumerate(zip(certo, dito)) if x != y), min(len(certo), len(dito)))

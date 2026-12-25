@@ -27,3 +27,13 @@ A cena é uma só para em pé (x de 0 a 1080, y de 0 a 1920) e deitado (x de -48
 
 ## Conferir
 `/tmp/claude-0/s/557698442951/scratchpad/cap.sh mc/3` compara o texto, narra e faz duas folhas com um quadro por cena, `capitulos/mc-3.jpg` (em pé) e `capitulos/mc-3-deitado.jpg`. `--ids 3,7` refaz só alguns. Olhe todas as cenas nas duas folhas, corte a folha em pedaços para enxergar, corrija e confira de novo.
+
+## Semana Santa (`ss/`)
+Oito vídeos, um por dia, com o texto fechado em `ss/textos.json` (não se muda: `partes` é a narração, na ordem; `clima` é a música). O roteiro para o dono é `docs/marca/filmes/semana-santa-roteiros.md`; o plano, a seção "A série da Semana Santa" de `docs/marca/filmes/PLANO.md`.
+- `ss/<dia>.js` junta tudo (`ramos`, `segunda`, `terca`, `quarta`, `quinta`, `sexta`, `sabado`, `pascoa`), com `ss/<dia>-<nome>.js` por história e `ss/<dia>-respiros.js`. As partes podem vir de `../mc/` (`// partes: ramos-respiros ../mc/11-ramos`).
+- Cada parte de `textos.json` vira um plano, ou dois se a frase for longa; duas partes curtas podem virar um plano só. A referência na tela é a do trecho (`ref: "Is 53,4"`).
+- Texto igual ao de Marcos já desenhado: aproveite a cena pronta (`trecho`, ou o `d` de `PARTES["14-ceia"][i]`). Texto diferente da mesma hora: reaproveite cenário, personagens e peças de `mc/11-pecas`, `mc/14-pecas`, `mc/15-pecas` e `mc/16-pecas`, com enquadramento e gesto novos. A série tem de parecer um filme só.
+- Profecia, salmo e carta têm uma cara própria que se reconhece: o rolo antigo que se abre, o profeta ou o rei Davi na noite de estrelas, a luz que liga a palavra antiga ao que acontece agora.
+- Capa: `cartaz("SEMANA SANTA", "SEXTA", "A Paixão do Senhor", CENA)`, narrada "Semana Santa. Sexta-feira Santa. A Paixão do Senhor.". Fim: `fimDoCapitulo(cena, "Amanhã: ...")`.
+- De quarta a sábado não há piada. O humor leve só cabe em Ramos e na alegria da Páscoa.
+- Conferir: `cap.sh ss/ramos`.
