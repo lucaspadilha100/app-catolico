@@ -1,0 +1,73 @@
+name: YouTube
+
+on:
+  schedule:
+    - cron: "20 4 * * *"
+    - cron: "20 9 * * *"
+  push:
+    branches: [main]
+    paths: [docs/marca/filmes/youtube-pedido.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  capitulo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: O que falta
+        id: f
+        run: |
+          echo "TESTE=false" >> "$GITHUB_ENV"
+          if [ "${{ github.event_name }}" = "push" ]; then
+            p=docs/marca/filmes/youtube-pedido.json
+            { echo "TESTE=$(jq -r .teste $p)"; echo "CAPITULO=$(jq -r .capitulo $p)"; } >> "$GITHUB_ENV"
+            export TESTE=$(jq -r .teste $p)
+          fi
+          tem=$(git ls-remote origin refs/youtube/registro)
+          if [ -n "$tem" ]; then
+            git fetch -q --depth 1 origin refs/youtube/registro
+            git show FETCH_HEAD:youtube.json > /tmp/youtube.json
+          fi
+          node scripts/youtube/capitulo.mjs falta /tmp/youtube.json && echo "vai=sim" >> "$GITHUB_OUTPUT" || true
+      - uses: actions/setup-node@v4
+        if: steps.f.outputs.vai == 'sim'
+        with:
+          node-version: 22
+          cache: npm
+      - name: Gravar e enviar
+        if: steps.f.outputs.vai == 'sim'
+        run: |
+          npm ci
+          npm i --no-save playwright@1
+          npx playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          python3 -m venv /tmp/voz
+          /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
+          PYTHON=/tmp/voz/bin/python node scripts/youtube/capitulo.mjs enviar /tmp/youtube.json
+      - name: Registrar
+        if: always() && steps.f.outputs.vai == 'sim' && env.TESTE != 'true'
+        run: |
+          [ -f /tmp/youtube.json ] || exit 0
+          git config --global user.name "Minha Igrejinha"
+          git config --global user.email "minhaigrejinha@users.noreply.github.com"
+          b=$(git hash-object -w /tmp/youtube.json)
+          a=$(printf '100644 blob %s\tyoutube.json\n' "$b" | git mktree)
+          c=$(git commit-tree "$a" -m "YouTube: capítulos enviados")
+          for i in 1 2 3 4 5; do
+            git push -q --force origin "$c:refs/youtube/registro" && exit 0
+            sleep 15
+          done
+          cat /tmp/youtube.json
+          exit 1
