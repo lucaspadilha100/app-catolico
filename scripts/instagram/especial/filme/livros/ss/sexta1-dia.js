@@ -6,7 +6,7 @@ const zum = (t, d, a, b, x = 540, y = 785) => [x, y, lerp(a, b, ease(t / d))];
 const COROA1 = `<path d="M-60 -18 Q0 -58 60 -18" stroke="#5a3d22" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M-61 -27 Q0 -50 61 -25" stroke="#8a6238" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M-58 -20 Q-20 -58 20 -36 T60 -24" stroke="#6f4c2a" stroke-width="5" fill="none"/>${vezes(9, (i) => { const x = -54 + i * 13.5, y = -20 - 21 * (1 - (x / 60) ** 2); return `<path d="M${n1(x)} ${n1(y)} l${i % 2 ? 7 : -7} ${i % 3 ? -15 : 11}" stroke="#5a3d22" stroke-width="4.500" stroke-linecap="round"/>`; })}`;
 const PURPURA = { manto: "#6a2f86", faixa: "#8a5aa6" };
 const coroado = (x, y, s, t, o = {}) => J(x, y, s, t, { pose: "amarrado", mao: CORDA, ...o, roupa: { ...PURPURA, ...(o.roupa ?? {}), coroa: 1 } }).replace(/<path d="M-46 -48 L-50 -100[^>]*\/>/, COROA1);
-const JUDAS = { tunica: "#8f8a6a", manto: "#5a5a4c", pele: 1, cabelo: "#3a2413", faixa: "#3f3f34" };
+const JUDAS = { tunica: "#8f8a6a", manto: "#5a5a4c", pele: 0, cabelo: "#3a2413", faixa: "#3f3f34" };
 const judas = (x, y, s, t, o = {}) => P("homem", x, y, s, t, { k: 15.3, cara: "triste", ...o, roupa: JUDAS });
 const moeda = (x, y, s = 1, r = 0) => g(x, y, s, `<circle r="24" fill="#d9dde2" stroke="#8f98a4" stroke-width="5"/><circle r="12" fill="none" stroke="#8f98a4" stroke-width="4"/>`, r);
 const bolsa = (s = 1) => g(0, 0, s, `<path d="M-58 16 Q-78 -48 -24 -72 H24 Q78 -48 58 16 Q0 34 -58 16Z" fill="#9a6f42"/><path d="M-28 -72 H28" stroke="#5a3a22" stroke-width="11"/><path d="M-30 -76 Q-34 -98 -14 -94 Q0 -106 14 -94 Q34 -98 30 -76Z" fill="#b5854f"/><path d="M-36 -20 q-6 14 0 26" stroke="#fff" stroke-opacity=".3" stroke-width="7" fill="none" stroke-linecap="round"/>`);
