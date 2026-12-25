@@ -148,12 +148,13 @@ function boneco(o, t) {
     ${T.coroa ? `<path d="M-46 -48 L-50 -100 L-24 -74 L0 -108 L24 -74 L50 -100 L46 -48 Q0 -66 -46 -48Z" fill="${OURO}" stroke="#b5822a" stroke-width="4"/>` : ""}`;
   const baixo = o.ajoelha ? 62 * ease(suave(o.ajoelha, t)) : 0;
   const bE = braco(-1, mao.e, T.manto === T.tunica ? T.tunica : T.manto, pele), bD = braco(1, mao.d, T.tunica, pele);
+  const altoD = !mao.frente && mao.d[1] < -215;
   const asas = T.asas ? vezes(2, (i) => { const L = i ? 1 : -1, a = S(t * 7 + k) * 20; return `<path d="M${20 * L} -150 Q${110 * L} ${n1(-290 - a)} ${196 * L} ${n1(-230 - a)} Q${180 * L} -140 ${120 * L} -110 Q${70 * L} -80 ${20 * L} -110Z" fill="#fff" opacity=".95"/><path d="M${40 * L} -150 Q${110 * L} ${n1(-230 - a * 0.7)} ${166 * L} ${n1(-200 - a * 0.7)}" stroke="#e9d9a8" stroke-width="6" fill="none"/>`; }) : "";
   const cab = g(0, -218 + (and ? S(f * 2) * 2.5 : S(t * 2.6 + k)), T.crianca ? 1.12 : 1, cabeca, suave(o.inclina, t) + S(t * 1.9 + k) * 2 + olhar * 3);
   const colo = o.colo ? g(10, -112, 1.12, nenem(t, { manta: "#ffe3a3", ...o.colo }), -6) + `<circle cx="-14" cy="-84" r="15" fill="${pele}"/><circle cx="52" cy="-88" r="15" fill="${pele}"/>` : "";
   const e = o.dir ?? 1, esc = T.crianca ? 0.68 : 1;
   const sombra = o.voa ? "" : `<ellipse cx="0" cy="0" rx="78" ry="13" fill="#000" opacity=".18"/>`;
-  return `<g transform="scale(${(e * esc).toFixed(3)} ${esc})">${sombra}<g transform="translate(0 ${n1(pulo + baixo)}) rotate(${lean.toFixed(2)}) scale(1 ${resp.toFixed(4)})">${asas}${o.ajoelha ? "" : pe(0) + pe(PI)}${mao.frente ? "" : bE}${corpo}${mao.frente ? bE + bD : ""}${colo}${cab}${mao.frente ? "" : bD}${o.mao ? g(mao.d[0], mao.d[1], 1, o.mao) : ""}</g></g>`;
+  return `<g transform="scale(${(e * esc).toFixed(3)} ${esc})">${sombra}<g transform="translate(0 ${n1(pulo + baixo)}) rotate(${lean.toFixed(2)}) scale(1 ${resp.toFixed(4)})">${asas}${o.ajoelha ? "" : pe(0) + pe(PI)}${mao.frente ? "" : bE}${corpo}${mao.frente ? bE + bD : altoD ? bD : ""}${colo}${cab}${mao.frente || altoD ? "" : bD}${o.mao ? g(mao.d[0], mao.d[1], 1, o.mao) : ""}</g></g>`;
 }
 const P = (tipo, x, y, s, t, o = {}) => g(x, y + (o.voa ? S(t * 2.2 + (o.k ?? 1)) * 12 : 0), s, boneco({ tipo, ...o }, t));
 
