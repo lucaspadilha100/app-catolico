@@ -6,6 +6,7 @@ import { publicarReelDoEndereco } from "./api.mjs";
 const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
 const SAIDA = "/tmp/capitulo";
+const SAI_AS = "18:40";
 const [acao, pasta, data] = process.argv.slice(2);
 const teste = process.env.TESTE === "true";
 const pedido = process.env.CAPITULO?.trim();
@@ -15,6 +16,13 @@ const registro = () => (existsSync(REGISTRO) ? JSON.parse(readFileSync(REGISTRO,
 const base = item && `${FILME}/livros/${item.capitulo}`;
 const capa = join(pasta, "capitulo-capa.jpg");
 const video = join(SAIDA, "filme.mp4");
+
+async function ateAHora() {
+  const falta = Date.parse(`${data}T${SAI_AS}:00-03:00`) - Date.now();
+  if (falta <= 0 || falta > 60 * 60000) return;
+  console.log(`Pronto. Esperando as ${SAI_AS} (${Math.round(falta / 60000)} min).`);
+  await new Promise((ok) => setTimeout(ok, falta));
+}
 
 function hospedar() {
   const leve = join(SAIDA, "instagram.mp4");
@@ -53,7 +61,7 @@ if (acao === "publicar") {
   const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/${basename(resolve(pasta))}/capitulo-capa.jpg`;
   const legenda = readFileSync(`${base}.txt`, "utf8").trim();
   console.log(`${item.capitulo}: ${mb.toFixed(0)} MB\nCapa: ${url}\nLegenda:\n${legenda}`);
-  const reel = await publicarReelDoEndereco(hospedar(), legenda, url, teste);
+  const reel = await publicarReelDoEndereco(hospedar(), legenda, url, { soTeste: teste, segurar: ateAHora });
   if (teste) console.log("Teste: o Instagram recebeu e aceitou o vídeo; nada foi publicado.");
   else {
     writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString() } }, null, 1));

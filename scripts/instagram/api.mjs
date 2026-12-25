@@ -75,12 +75,13 @@ export async function publicarReel(url, legenda) {
   return publicarContainer(c.id, 120);
 }
 
-export async function publicarReelDoEndereco(url, legenda, capa, soTeste = false) {
+export async function publicarReelDoEndereco(url, legenda, capa, { soTeste = false, segurar } = {}) {
   const { id } = credenciais();
   const c = await chamar(`/${id}/media`, { media_type: "REELS", video_url: url, caption: legenda.slice(0, 2200), share_to_feed: "true", ...(capa ? { cover_url: capa } : {}) });
-  if (!soTeste) return publicarContainer(c.id, 400);
   await aguardarPronto(c.id, 400);
-  return null;
+  if (soTeste) return null;
+  await segurar?.();
+  return publicarContainer(c.id);
 }
 
 export async function publicarStory(url) {

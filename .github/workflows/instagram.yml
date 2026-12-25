@@ -11,7 +11,7 @@ on:
     - cron: "40 15 * * *"
     - cron: "50 17 * * *"
     - cron: "40 20 * * *"
-    - cron: "40 21 * * *"
+    - cron: "5 21 * * *"
     - cron: "10 23 * * *"
     - cron: "40 0 * * *"
   push:
@@ -135,7 +135,7 @@ jobs:
           fi
 
       - name: Publicar
-        if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '40 21 * * *' }}
+        if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '5 21 * * *' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -183,7 +183,7 @@ jobs:
           TESTE: ${{ steps.h.outputs.teste }}
           CAPITULO: ${{ steps.h.outputs.capitulo }}
         run: |
-          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|terco|noite|"40 21 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|terco|noite|"5 21 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
           [ -f ".ig/$D/dia.json" ] || exit 0
           node scripts/instagram/capitulo.mjs falta ".ig/$D" "$D" || exit 0
           [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }
