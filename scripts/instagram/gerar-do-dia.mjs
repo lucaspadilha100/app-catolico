@@ -123,17 +123,18 @@ try {
         x.font = '600 34px "Inter Variable"';
         x.fillText("Minha Igrejinha", W / 2, H - 150);
       };
-      const frases = texto.replace(/\s+/g, " ").match(/[^.!?]+[.!?]+["”]?\s*/g) ?? [texto];
+      const frases = texto.replace(/\s+/g, " ").match(/[^.!?]+[.!?]+["”’']*\s*/g) ?? [texto];
       const blocos = [];
       let atual = "";
+      const MAXIMO = 60;
       for (const f of frases) {
         if ((atual + f).length > 170 && atual) {
           blocos.push(atual.trim());
           atual = f;
         } else atual += f;
-        if (blocos.length >= 5) break;
+        if (blocos.length >= MAXIMO) break;
       }
-      if (atual && blocos.length < 5) blocos.push(atual.trim());
+      if (atual && blocos.length < MAXIMO) blocos.push(atual.trim());
       const completo = blocos.join(" ").length >= texto.replace(/\s+/g, " ").trim().length - 2;
       const quadros = [];
       {
