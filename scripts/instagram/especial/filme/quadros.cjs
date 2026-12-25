@@ -7,7 +7,7 @@ const RAIZ = path.resolve(__dirname, "../../../..");
 const [modo, roteiro, ...resto] = process.argv.slice(2);
 const ler = (arq) => {
   const c = fs.readFileSync(arq, "utf8"), m = c.match(/^\/\/ inclui: (\S+)/);
-  return (m ? ler(path.join(path.dirname(arq), m[1])).replace("const planos =", "const planosBase =").replace("const TITULO =", "const TITULO_BASE =") + "\n" : "") + c;
+  return (m ? ler(path.join(path.dirname(arq), m[1])).replace(/^const (planos|TITULO)(Base\d*)? =/gm, (_, n, b) => `const ${n}Base${b ? +(b.slice(4) || 1) + 1 : ""} =`) + "\n" : "") + c;
 };
 const capitulo = (arq) => {
   const c = ler(arq), m = c.match(/^\/\/ partes: (.+)$/m);
