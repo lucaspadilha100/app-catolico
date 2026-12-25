@@ -127,7 +127,7 @@ function boneco(o, t) {
   const fx = olhar * 19, fy = -cima * 13;
   const pisc = ((t + sem(k) * 3) % (2.4 + sem(k + 5) * 1.6)) < 0.12 || cara === "dorme" || cara === "reza";
   const olho = (x) => pisc ? `<path d="M${x - 9} -2 q9 8 18 0" stroke="${TINTA}" stroke-width="5" fill="none" stroke-linecap="round"/>` : `<ellipse cx="${x}" cy="-3" rx="${cara === "surpresa" ? 10 : 8.2}" ry="${cara === "surpresa" ? 13 : 10.5}" fill="${TINTA}"/><circle cx="${x + 3}" cy="-8" r="3.4" fill="#fff"/><circle cx="${x - 3}" cy="1" r="1.7" fill="#fff" opacity=".7"/>`;
-  const sob = { feliz: [-27, 0], surpresa: [-37, 0], triste: [-27, 9], serio: [-22, -6], dorme: [-24, 0], reza: [-25, 3], bravo: [-20, -9] }[cara] ?? [-27, 0];
+  const sob = o.tipo === "jesus" && (cara === "serio" || cara === "bravo") ? (cara === "serio" ? [-26, -1.5] : [-24, -4]) : { feliz: [-27, 0], surpresa: [-37, 0], triste: [-27, 9], serio: [-22, -6], dorme: [-24, 0], reza: [-25, 3], bravo: [-20, -9] }[cara] ?? [-27, 0];
   const cs = T.cabelo ?? "#3b2412";
   const sobr = `<path d="M-32 ${sob[0] + sob[1]} Q-23 ${sob[0] - 5} -13 ${sob[0] - sob[1] * 0.4} M32 ${sob[0] + sob[1]} Q23 ${sob[0] - 5} 13 ${sob[0] - sob[1] * 0.4}" stroke="${cs}" stroke-width="5.5" fill="none" stroke-linecap="round"/>`;
   const ab = Math.abs(S(t * 12.5 + k)) * (0.45 + 0.55 * Math.abs(S(t * 4.7)));
