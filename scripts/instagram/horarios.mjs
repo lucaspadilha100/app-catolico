@@ -8,7 +8,7 @@ export const HORARIOS = [
   { slot: "conheca", brasilia: "12:40", cron: "40 15 * * *", recuperar: true },
   { slot: "misericordia", brasilia: "14:50", cron: "50 17 * * *", recuperar: false },
   { slot: "curiosidade", brasilia: "17:40", cron: "40 20 * * *", recuperar: true },
-  { slot: "capitulo", brasilia: "18:05", cron: "5 21 * * *", recuperar: false },
+  { slot: "capitulo", brasilia: "17:50", cron: "50 20 * * *", recuperar: false },
   { slot: "terco", brasilia: "20:10", cron: "10 23 * * *", recuperar: true },
   { slot: "noite", brasilia: "21:40", cron: "40 0 * * *", recuperar: false },
 ];

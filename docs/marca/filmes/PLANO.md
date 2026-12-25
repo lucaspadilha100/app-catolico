@@ -42,7 +42,7 @@ Cerca de 1h40 no total. Cenas que faltam, contando os Evangelhos do dia já dese
 | 16 | 3 min | 57 | |
 
 ## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não, começando já)
-A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 18:40 (o robô começa a montar às 18:05 e espera a hora).
+A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 18:40 (o robô começa a montar às 17:50 e espera a hora).
 
 | O quê | Vídeos | De | Até |
 |---|---|---|---|

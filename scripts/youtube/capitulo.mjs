@@ -10,6 +10,16 @@ const SAIDA = "/tmp/capitulo-youtube";
 const DIAS_ANTES = 4;
 const HORA = "18:40";
 const LIVROS = { mt: "Evangelho de Mateus", mc: "Evangelho de Marcos", lc: "Evangelho de Lucas", jo: "Evangelho de João" };
+const SEMANA_SANTA = {
+  ramos: "Domingo de Ramos: a entrada em Jerusalém",
+  segunda: "Segunda-feira Santa: o perfume de Betânia",
+  terca: "Terça-feira Santa: um de vós me há de entregar",
+  quarta: "Quarta-feira Santa: as trinta moedas",
+  quinta: "Quinta-feira Santa: a Ceia do Senhor",
+  sexta: "Sexta-feira Santa: a Paixão do Senhor",
+  sabado: "Sábado Santo: o silêncio do sepulcro",
+  pascoa: "Domingo de Páscoa: Jesus ressuscitou",
+};
 
 const [acao, registroEm] = process.argv.slice(2);
 const teste = process.env.TESTE === "true";
@@ -25,18 +35,19 @@ export function dadosDoVideo(capitulo, legenda, { data, paraCriancas, privado = 
   const partes = legenda.trim().split(/\n\s*\n/);
   const hashtags = partes.at(-1).split(/\s+/).filter((h) => h.startsWith("#"));
   const sai = Date.parse(`${data}T${HORA}:00-03:00`);
-  const title = `${LIVROS[livro]}, Capítulo ${cap} | Bíblia em desenho`;
+  const santa = livro === "ss";
+  const title = santa ? `${SEMANA_SANTA[cap]} | Semana Santa em desenho` : `${LIVROS[livro]}, Capítulo ${cap} | Bíblia em desenho`;
   return {
     snippet: {
       title: privado ? `Teste: ${title}` : title,
       description: [
         ...partes.slice(0, 2),
-        "Os Evangelhos completos em desenho, um capítulo dia sim, dia não. Inscreva-se para acompanhar.",
+        santa ? "A Semana Santa em desenho, um vídeo por dia, do Domingo de Ramos ao Domingo de Páscoa. Inscreva-se para acompanhar." : "Os Evangelhos completos em desenho, um capítulo dia sim, dia não. Inscreva-se para acompanhar.",
         "A Bíblia inteira, grátis e sem anúncio, no app Minha Igrejinha:\nhttps://minhaigrejinha.vercel.app",
         "Instagram: @minhaigrejinhaapp",
         hashtags.slice(0, 5).join(" "),
       ].join("\n\n"),
-      tags: [LIVROS[livro], `${LIVROS[livro]} capítulo ${cap}`, "Bíblia em desenho", "Bíblia narrada", "Evangelho", "Bíblia católica", "Minha Igrejinha"],
+      tags: [...(santa ? ["Semana Santa", SEMANA_SANTA[cap].split(":")[0], "Paixão de Cristo"] : [LIVROS[livro], `${LIVROS[livro]} capítulo ${cap}`]), "Bíblia em desenho", "Bíblia narrada", "Evangelho", "Bíblia católica", "Minha Igrejinha"],
       categoryId: "27",
       defaultLanguage: "pt-BR",
       defaultAudioLanguage: "pt-BR",
