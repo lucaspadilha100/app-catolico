@@ -3,7 +3,7 @@ const chamadas = [];
 globalThis.fetch = async (url, op = {}) => {
   const u = String(url);
   const metodo = op.method ?? "GET";
-  if (metodo === "HEAD") return new Response(null, { status: 200 });
+  if (metodo === "HEAD" || op.headers?.Range) return new Response(null, { status: 200 });
   if (/graph\.(facebook|instagram)\.com/.test(u)) {
     const corpo = op.body ? Object.fromEntries(new URLSearchParams(String(op.body))) : Object.fromEntries(new URL(u).searchParams);
     chamadas.push(`${metodo} ${new URL(u).pathname.replace(/^\/v[\d.]+/, "")} ${corpo.media_type ?? (corpo.image_url ? "IMAGE" : "")}`);

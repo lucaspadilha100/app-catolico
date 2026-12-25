@@ -57,13 +57,13 @@ function url(caminho) {
   return `https://raw.githubusercontent.com/${REPO}/${commitDe.get(raiz)}/${rel}`;
 }
 
-async function conferir(urls) {
+async function conferir(urls, maximo = 5) {
   for (const u of urls) {
     for (let tentativa = 1; ; tentativa++) {
-      const r = await fetch(u, { method: "HEAD" }).catch((e) => ({ ok: false, status: e.message }));
+      const r = await fetch(u, { headers: { Range: "bytes=0-1023" } }).catch((e) => ({ ok: false, status: e.message }));
       if (r.ok) break;
-      if (tentativa >= 5) throw new Error(`Arquivo fora do ar (${r.status}): ${u}`);
-      console.log(`Arquivo respondeu ${r.status}: tentando de novo (${tentativa + 1}/5).`);
+      if (tentativa >= maximo) throw new Error(`Arquivo fora do ar (${r.status}): ${u}`);
+      console.log(`Arquivo respondeu ${r.status}: tentando de novo (${tentativa + 1}/${maximo}).`);
       await new Promise((ok) => setTimeout(ok, Number(process.env.IG_ESPERA_REPETIR ?? 20000)));
     }
   }
@@ -136,7 +136,7 @@ for (const s of [...atrasados, slot]) {
         continue;
       }
       const video = item.video ? urlDoVideo(item.video) : null;
-      if (video) await conferir([video]);
+      if (video) await conferir([video], 15);
       let reel = null;
       if (video && !teste) {
         try {
