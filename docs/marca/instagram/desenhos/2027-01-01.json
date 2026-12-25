@@ -1,0 +1,228 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Santa Maria, Mãe de Deus",
+  "referencia": "Lc 2,16-21",
+  "fala": "Evangelho de Jesus Cristo segundo São Lucas.",
+  "min": 4.5
+ },
+ {
+  "palco": "noite",
+  "atores": [
+   {
+    "quem": "pastor",
+    "x": 200,
+    "de": -200,
+    "dur": 2.6
+   },
+   {
+    "quem": "pastor",
+    "x": 360,
+    "de": -60,
+    "dur": 2.6,
+    "cor": "#8a9a6a"
+   },
+   {
+    "quem": "maria",
+    "x": 640,
+    "acao": "ora",
+    "dir": -1
+   },
+   {
+    "quem": "jose",
+    "x": 900,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "manjedoura",
+    "x": 760,
+    "y": 1210,
+    "esc": 1.1
+   },
+   {
+    "o": "estrela",
+    "x": 760,
+    "y": 330
+   }
+  ],
+  "texto": "Foram com grande pressa e encontraram Maria, José e o menino deitado na manjedoura.",
+  "fala": "Foram com grande pressa e encontraram Maria, José e o menino deitado na manjedoura.",
+  "ref": "Lc 2,16"
+ },
+ {
+  "palco": "noite",
+  "atores": [
+   {
+    "quem": "pastor",
+    "x": 200,
+    "acao": "bracos"
+   },
+   {
+    "quem": "pastor",
+    "x": 360,
+    "cor": "#8a9a6a",
+    "acao": "fala"
+   },
+   {
+    "quem": "maria",
+    "x": 640,
+    "acao": "ora",
+    "dir": -1
+   },
+   {
+    "quem": "jose",
+    "x": 900,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "manjedoura",
+    "x": 760,
+    "y": 1210,
+    "esc": 1.1
+   },
+   {
+    "o": "estrela",
+    "x": 760,
+    "y": 330
+   },
+   {
+    "o": "ovelha",
+    "x": 120,
+    "y": 1260,
+    "esc": 0.7
+   }
+  ],
+  "texto": "Ao verem isso, reconheceram a verdade do que lhes tinha sido dito a respeito deste menino. Todos os que ouviram se admiraram, também do que os pastores lhes contavam.",
+  "fala": "Ao verem isso, reconheceram a verdade do que lhes tinha sido dito a respeito deste menino. Todos os que ouviram se admiraram, também do que os pastores lhes contavam.",
+  "ref": "Lc 2,17-18"
+ },
+ {
+  "palco": "noite",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "maria",
+    "x": 540,
+    "acao": "carrega",
+    "bebeAureola": true
+   }
+  ],
+  "objetos": [
+   {
+    "o": "coracao",
+    "x": 540,
+    "y": 640,
+    "surge": 1.5,
+    "flutua": true
+   },
+   {
+    "o": "estrela",
+    "x": 840,
+    "y": 300
+   }
+  ],
+  "texto": "Maria, porém, guardava todas estas coisas, meditando-as no fundo do seu coração.",
+  "fala": "Maria, porém, guardava todas estas coisas, meditando-as no fundo do seu coração.",
+  "ref": "Lc 2,19"
+ },
+ {
+  "palco": "estrada",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "pastor",
+    "x": 300,
+    "mov": [
+     [
+      0,
+      150
+     ],
+     [
+      12,
+      900
+     ]
+    ],
+    "acao": "bracos"
+   },
+   {
+    "quem": "pastor",
+    "x": 520,
+    "mov": [
+     [
+      0,
+      360
+     ],
+     [
+      12,
+      1100
+     ]
+    ],
+    "cor": "#8a9a6a"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "ovelha",
+    "x": 300,
+    "y": 1250,
+    "esc": 0.7,
+    "mov": [
+     [
+      0,
+      -60
+     ],
+     [
+      12,
+      700
+     ]
+    ]
+   }
+  ],
+  "texto": "Os pastores voltaram glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes tinha sido dito.",
+  "fala": "Os pastores voltaram glorificando e louvando a Deus por tudo o que tinham ouvido e visto, conforme lhes tinha sido dito.",
+  "ref": "Lc 2,20"
+ },
+ {
+  "palco": "casa",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "maria",
+    "x": 380,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 680,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "texto",
+    "x": 540,
+    "y": 640,
+    "t": "Jesus",
+    "tam": 120,
+    "cor": "#a9792a",
+    "surge": 1.5
+   }
+  ],
+  "texto": "Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como o anjo o tinha chamado antes de ser concebido no ventre de sua mãe.",
+  "fala": "Quando se completaram os oito dias para a circuncisão do menino, deram-lhe o nome de Jesus, como o anjo o tinha chamado antes de ser concebido no ventre de sua mãe. Palavra da Salvação.",
+  "ref": "Lc 2,21"
+ },
+ {
+  "cena": "fim",
+  "fala": "Santa Maria, Mãe de Deus, rogai por nós. Feliz Ano Novo.",
+  "linha1": "Santa Maria, Mãe de Deus,",
+  "linha2": "rogai por nós.",
+  "min": 4
+ }
+]

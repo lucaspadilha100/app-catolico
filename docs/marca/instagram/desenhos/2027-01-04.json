@@ -1,0 +1,246 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Uma grande luz na Galileia",
+  "referencia": "Mt 4,12-17.23-25",
+  "fala": "Evangelho de Jesus Cristo segundo São Mateus.",
+  "min": 4.5
+ },
+ {
+  "palco": "estrada",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 420,
+    "de": -200,
+    "dur": 3
+   }
+  ],
+  "texto": "Quando Jesus soube que João tinha sido preso, retirou-se para a Galileia.",
+  "fala": "Quando Jesus soube que João tinha sido preso, retirou-se para a Galileia.",
+  "ref": "Mt 4,12"
+ },
+ {
+  "palco": "praia",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 380,
+    "de": -200,
+    "dur": 3
+   },
+   {
+    "quem": "homem",
+    "x": 760,
+    "dir": -1,
+    "acao": "acena"
+   }
+  ],
+  "texto": "Deixou a cidade de Nazaré e foi morar em Cafarnaum, cidade à beira-mar, nos confins de Zabulon e Neftali,",
+  "fala": "Deixou a cidade de Nazaré e foi morar em Cafarnaum, cidade à beira-mar, nos confins de Zabulon e Neftali,",
+  "ref": "Mt 4,13"
+ },
+ {
+  "palco": "praia",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 380,
+    "acao": "abencoa"
+   }
+  ],
+  "texto": "para se cumprir o que tinha dito o profeta Isaías: “Terra de Zabulon e terra de Neftali, estrada que leva ao mar, além do Jordão, Galileia dos gentios:",
+  "fala": "para se cumprir o que tinha dito o profeta Isaías: “Terra de Zabulon e terra de Neftali, estrada que leva ao mar, além do Jordão, Galileia dos gentios:",
+  "ref": "Mt 4,14-15"
+ },
+ {
+  "palco": "noite",
+  "efeito": "luz",
+  "luzY": 430,
+  "atores": [
+   {
+    "quem": "homem",
+    "x": 280,
+    "acao": "senta"
+   },
+   {
+    "quem": "mulher",
+    "x": 520,
+    "acao": "senta"
+   },
+   {
+    "quem": "idoso",
+    "x": 780,
+    "acao": "senta",
+    "dir": -1
+   }
+  ],
+  "texto": "o povo que estava sentado nas trevas viu uma grande luz, e aos que estavam sentados na região da sombra da morte apareceu a luz.”",
+  "fala": "o povo que estava sentado nas trevas viu uma grande luz, e aos que estavam sentados na região da sombra da morte apareceu a luz.”",
+  "ref": "Mt 4,16"
+ },
+ {
+  "palco": "monte",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "ensina"
+   },
+   {
+    "quem": "homem",
+    "x": 700,
+    "dir": -1,
+    "acao": "senta"
+   },
+   {
+    "quem": "mulher",
+    "x": 880,
+    "dir": -1,
+    "acao": "senta"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 600,
+    "y": 1060,
+    "n": 8,
+    "esc": 0.6
+   }
+  ],
+  "texto": "Desde então Jesus começou a pregar, dizendo: “Fazei penitência, porque está perto o Reino dos Céus.”",
+  "fala": "Desde então Jesus começou a pregar, dizendo: “Fazei penitência, porque está perto o Reino dos Céus.”",
+  "ref": "Mt 4,17"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "ensina"
+   },
+   {
+    "quem": "fariseu",
+    "x": 700,
+    "dir": -1
+   },
+   {
+    "quem": "homem",
+    "x": 900,
+    "dir": -1,
+    "acao": "senta"
+   }
+  ],
+  "texto": "Jesus percorria toda a Galileia, ensinando nas sinagogas deles, pregando o Evangelho do Reino e curando no povo toda espécie de doenças e de enfermidades.",
+  "fala": "Jesus percorria toda a Galileia, ensinando nas sinagogas deles, pregando o Evangelho do Reino e curando no povo toda espécie de doenças e de enfermidades.",
+  "ref": "Mt 4,23"
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 300,
+    "acao": "cura"
+   },
+   {
+    "quem": "doente",
+    "x": 600,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "deitado"
+     ],
+     [
+      3.5,
+      "bracos"
+     ]
+    ]
+   },
+   {
+    "quem": "idoso",
+    "x": 840,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "ajoelha"
+     ],
+     [
+      4.5,
+      "bracos"
+     ]
+    ]
+   }
+  ],
+  "texto": "A sua fama se espalhou por toda a Síria, e lhe trouxeram todos os que estavam doentes, atormentados por vários males e dores, os possessos, os lunáticos e os paralíticos, e ele os curou.",
+  "fala": "A sua fama se espalhou por toda a Síria, e lhe trouxeram todos os que estavam doentes, atormentados por vários males e dores, os possessos, os lunáticos e os paralíticos, e ele os curou.",
+  "ref": "Mt 4,24"
+ },
+ {
+  "palco": "estrada",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 700,
+    "mov": [
+     [
+      0,
+      400
+     ],
+     [
+      7,
+      1000
+     ]
+    ]
+   },
+   {
+    "quem": "pedro",
+    "x": 500,
+    "mov": [
+     [
+      0,
+      200
+     ],
+     [
+      7,
+      800
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 300,
+    "y": 1100,
+    "n": 8,
+    "esc": 0.7,
+    "mov": [
+     [
+      0,
+      0
+     ],
+     [
+      7,
+      500
+     ]
+    ]
+   }
+  ],
+  "texto": "Uma grande multidão o seguia, vinda da Galileia, da Decápole, de Jerusalém, da Judeia e do outro lado do Jordão.",
+  "fala": "Uma grande multidão o seguia, vinda da Galileia, da Decápole, de Jerusalém, da Judeia e do outro lado do Jordão. Palavra da Salvação.",
+  "ref": "Mt 4,25"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

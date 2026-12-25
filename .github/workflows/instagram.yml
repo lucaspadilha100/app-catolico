@@ -42,7 +42,7 @@ concurrency:
 jobs:
   publicar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
 
@@ -104,6 +104,35 @@ jobs:
           git -C .ig commit -qm "Instagram: $D"
           git -C .ig push -f origin HEAD:refs/heads/instagram
 
+      - name: Desenho do dia (novena)
+        if: ${{ !cancelled() }}
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          s="${{ steps.h.outputs.slot }}"
+          [ -z "$s" ] && case "${{ steps.h.outputs.cron }}" in "40 8 * * *") s=evangelho ;; "10 13 * * *") s=novena ;; esac
+          [ "$s" = "novena" ] || exit 0
+          [ -f ".ig/$D/dia.json" ] || exit 0
+          grep -q '"reel-desenho.mp4"' ".ig/$D/dia.json" && exit 0
+          (
+            set -e
+            [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }
+            npx playwright install --with-deps chromium
+            command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+            if [ ! -x /tmp/voz/bin/python ]; then
+              python3 -m venv /tmp/voz
+              /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
+              mkdir -p ~/.cache/piper
+              for e in onnx onnx.json; do curl -sfL -o ~/.cache/piper/pt_BR-faber-medium.$e "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$e"; done
+            fi
+            /tmp/voz/bin/python scripts/instagram/especial/desenho/do-dia.py "$D" ".ig/$D"
+          ) || { echo "::warning::O desenho do Evangelho não saiu hoje."; exit 0; }
+          if [ -n "$(git -C .ig status --porcelain)" ]; then
+            git -C .ig add -A
+            git -C .ig commit -qm "Instagram: desenho $D"
+            git -C .ig push origin HEAD:refs/heads/instagram
+          fi
+
       - name: Publicar
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -113,6 +142,35 @@ jobs:
           if [ -n "${{ steps.h.outputs.slot }}" ]; then a+=(--slot "${{ steps.h.outputs.slot }}"); else a+=(--cron "${{ steps.h.outputs.cron }}"); fi
           [ "${{ steps.h.outputs.teste }}" = "true" ] && a+=(--teste)
           node scripts/instagram/publicar.mjs "${a[@]}"
+
+      - name: Desenho do dia (evangelho)
+        if: ${{ !cancelled() }}
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          s="${{ steps.h.outputs.slot }}"
+          [ -z "$s" ] && case "${{ steps.h.outputs.cron }}" in "40 8 * * *") s=evangelho ;; "10 13 * * *") s=novena ;; esac
+          [ "$s" = "evangelho" ] || exit 0
+          [ -f ".ig/$D/dia.json" ] || exit 0
+          grep -q '"reel-desenho.mp4"' ".ig/$D/dia.json" && exit 0
+          (
+            set -e
+            [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }
+            npx playwright install --with-deps chromium
+            command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+            if [ ! -x /tmp/voz/bin/python ]; then
+              python3 -m venv /tmp/voz
+              /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
+              mkdir -p ~/.cache/piper
+              for e in onnx onnx.json; do curl -sfL -o ~/.cache/piper/pt_BR-faber-medium.$e "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$e"; done
+            fi
+            /tmp/voz/bin/python scripts/instagram/especial/desenho/do-dia.py "$D" ".ig/$D"
+          ) || { echo "::warning::O desenho do Evangelho não saiu hoje."; exit 0; }
+          if [ -n "$(git -C .ig status --porcelain)" ]; then
+            git -C .ig add -A
+            git -C .ig commit -qm "Instagram: desenho $D"
+            git -C .ig push origin HEAD:refs/heads/instagram
+          fi
 
       - name: Registrar
         if: always()

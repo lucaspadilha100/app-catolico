@@ -1,0 +1,235 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Simeão no templo",
+  "referencia": "Lc 2,22-35",
+  "fala": "Evangelho de Jesus Cristo segundo São Lucas.",
+  "min": 4.5
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "jose",
+    "x": 480,
+    "de": -200,
+    "dur": 3
+   },
+   {
+    "quem": "maria",
+    "x": 300,
+    "de": -380,
+    "dur": 3,
+    "acao": "carrega",
+    "bebeAureola": true
+   }
+  ],
+  "texto": "Terminados os dias da purificação de Maria, segundo a lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”,",
+  "fala": "Terminados os dias da purificação de Maria, segundo a lei de Moisés, levaram o menino a Jerusalém para apresentá-lo ao Senhor, conforme está escrito na lei do Senhor: “Todo primogênito do sexo masculino será consagrado ao Senhor”,",
+  "ref": "Lc 2,22-23"
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "jose",
+    "x": 480,
+    "acao": "oferece"
+   },
+   {
+    "quem": "maria",
+    "x": 300,
+    "acao": "carrega",
+    "bebeAureola": true
+   }
+  ],
+  "objetos": [
+   {
+    "o": "rolas",
+    "x": 600,
+    "y": 1040,
+    "surge": 1.0
+   }
+  ],
+  "texto": "e para oferecer em sacrifício, como manda a lei do Senhor, um par de rolas ou dois pombinhos.",
+  "fala": "e para oferecer em sacrifício, como manda a lei do Senhor, um par de rolas ou dois pombinhos.",
+  "ref": "Lc 2,24"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 640,
+    "acao": "ora",
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "pomba",
+    "x": 640,
+    "y": 560,
+    "surge": 1.0,
+    "flutua": true
+   }
+  ],
+  "texto": "Havia então em Jerusalém um homem chamado Simeão. Este homem, justo e temente a Deus, esperava a consolação de Israel, e o Espírito Santo estava nele. Ele tinha recebido do Espírito Santo a revelação de que não veria a morte antes de ver o Cristo do Senhor.",
+  "fala": "Havia então em Jerusalém um homem chamado Simeão. Este homem, justo e temente a Deus, esperava a consolação de Israel, e o Espírito Santo estava nele. Ele tinha recebido do Espírito Santo a revelação de que não veria a morte antes de ver o Cristo do Senhor.",
+  "ref": "Lc 2,25-26"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 720,
+    "acao": [
+     [
+      0,
+      "ora"
+     ],
+     [
+      2.2,
+      "bracos"
+     ]
+    ],
+    "dir": -1
+   },
+   {
+    "quem": "maria",
+    "x": 380,
+    "de": -200,
+    "dur": 2.2,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 200,
+    "de": -380,
+    "dur": 2.2
+   }
+  ],
+  "texto": "Movido pelo Espírito, foi ao templo. E quando os pais trouxeram o menino Jesus, para cumprir por ele o que mandava o costume da lei,",
+  "fala": "Movido pelo Espírito, foi ao templo. E quando os pais trouxeram o menino Jesus, para cumprir por ele o que mandava o costume da lei,",
+  "ref": "Lc 2,27"
+ },
+ {
+  "palco": "templo",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 600,
+    "acao": "carrega",
+    "bebeAureola": true,
+    "dir": -1
+   },
+   {
+    "quem": "maria",
+    "x": 320,
+    "acao": "ora"
+   },
+   {
+    "quem": "jose",
+    "x": 140
+   }
+  ],
+  "texto": "Simeão o tomou nos braços, louvou a Deus e disse: “Agora, Senhor, despedes em paz o teu servo, segundo a tua palavra,",
+  "fala": "Simeão o tomou nos braços, louvou a Deus e disse: “Agora, Senhor, despedes em paz o teu servo, segundo a tua palavra,",
+  "ref": "Lc 2,28-29"
+ },
+ {
+  "palco": "templo",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 600,
+    "acao": "carrega",
+    "bebeAureola": true,
+    "dir": -1
+   },
+   {
+    "quem": "maria",
+    "x": 320,
+    "acao": "ora"
+   },
+   {
+    "quem": "jose",
+    "x": 140,
+    "acao": "ora"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "estrela",
+    "x": 600,
+    "y": 420,
+    "r": 40
+   }
+  ],
+  "texto": "porque os meus olhos já viram o Salvador que nos deste, que preparaste diante de todos os povos, como luz para ser revelada aos gentios e como glória do teu povo, Israel.”",
+  "fala": "porque os meus olhos já viram o Salvador que nos deste, que preparaste diante de todos os povos, como luz para ser revelada aos gentios e como glória do teu povo, Israel.”",
+  "ref": "Lc 2,30-32"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 660,
+    "acao": "abencoa",
+    "dir": -1
+   },
+   {
+    "quem": "maria",
+    "x": 380,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 190,
+    "acao": "ora"
+   }
+  ],
+  "texto": "O pai e a mãe do menino estavam admirados com o que se dizia dele.",
+  "fala": "O pai e a mãe do menino estavam admirados com o que se dizia dele.",
+  "ref": "Lc 2,33"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idoso",
+    "x": 660,
+    "acao": "fala",
+    "dir": -1
+   },
+   {
+    "quem": "maria",
+    "x": 380,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 190,
+    "acao": "ora"
+   }
+  ],
+  "texto": "Simeão os abençoou e disse a Maria, sua mãe: “Eis que este menino está posto para ruína e para salvação de muitos em Israel, e para ser o alvo da contradição. E uma espada traspassará a tua própria alma, a fim de que se revelem os pensamentos que muitos guardam escondidos no coração.”",
+  "fala": "Simeão os abençoou e disse a Maria, sua mãe: “Eis que este menino está posto para ruína e para salvação de muitos em Israel, e para ser o alvo da contradição. E uma espada traspassará a tua própria alma, a fim de que se revelem os pensamentos que muitos guardam escondidos no coração.” Palavra da Salvação.",
+  "ref": "Lc 2,34-35"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

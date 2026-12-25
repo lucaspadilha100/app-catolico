@@ -1,0 +1,166 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "A profetisa Ana",
+  "referencia": "Lc 2,36-40",
+  "fala": "Evangelho de Jesus Cristo segundo São Lucas.",
+  "min": 4.5
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idosa",
+    "x": 540,
+    "acao": "ora"
+   }
+  ],
+  "texto": "Havia também uma profetisa chamada Ana, filha de Fanuel, da tribo de Aser. Ela já tinha chegado a uma idade muito avançada e tinha vivido sete anos com o marido, desde a sua virgindade.",
+  "fala": "Havia também uma profetisa chamada Ana, filha de Fanuel, da tribo de Aser. Ela já tinha chegado a uma idade muito avançada e tinha vivido sete anos com o marido, desde a sua virgindade.",
+  "ref": "Lc 2,36"
+ },
+ {
+  "palco": "templo",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "idosa",
+    "x": 540,
+    "acao": "ora"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "fogo",
+    "x": 300,
+    "y": 1240,
+    "esc": 0.7
+   }
+  ],
+  "texto": "Estava então viúva, com oitenta e quatro anos. Não se afastava do templo, onde servia a Deus noite e dia, com jejuns e orações.",
+  "fala": "Estava então viúva, com oitenta e quatro anos. Não se afastava do templo, onde servia a Deus noite e dia, com jejuns e orações.",
+  "ref": "Lc 2,37"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "idosa",
+    "x": 820,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "maria",
+    "x": 380,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 190
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 540,
+    "y": 1060,
+    "n": 8,
+    "esc": 0.6
+   }
+  ],
+  "texto": "Chegando naquela mesma hora, ela dava graças a Deus e falava do menino a todos os que esperavam a redenção de Israel.",
+  "fala": "Chegando naquela mesma hora, ela dava graças a Deus e falava do menino a todos os que esperavam a redenção de Israel.",
+  "ref": "Lc 2,38"
+ },
+ {
+  "palco": "estrada",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jose",
+    "x": 620,
+    "mov": [
+     [
+      0,
+      300
+     ],
+     [
+      6,
+      900
+     ]
+    ]
+   },
+   {
+    "quem": "maria",
+    "x": 440,
+    "mov": [
+     [
+      0,
+      120
+     ],
+     [
+      6,
+      720
+     ]
+    ],
+    "acao": "carrega",
+    "bebeAureola": true
+   }
+  ],
+  "objetos": [
+   {
+    "o": "burro",
+    "x": 200,
+    "y": 1230,
+    "esc": 0.8,
+    "mov": [
+     [
+      0,
+      -120
+     ],
+     [
+      6,
+      480
+     ]
+    ]
+   }
+  ],
+  "texto": "Depois de terem cumprido tudo o que mandava a lei do Senhor, voltaram para a Galileia, para a sua cidade de Nazaré.",
+  "fala": "Depois de terem cumprido tudo o que mandava a lei do Senhor, voltaram para a Galileia, para a sua cidade de Nazaré.",
+  "ref": "Lc 2,39"
+ },
+ {
+  "palco": "casa",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "menino",
+    "x": 540,
+    "acao": "bracos"
+   },
+   {
+    "quem": "maria",
+    "x": 290,
+    "acao": "ora"
+   },
+   {
+    "quem": "jose",
+    "x": 800,
+    "dir": -1
+   }
+  ],
+  "texto": "O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele.",
+  "fala": "O menino crescia e se fortalecia, cheio de sabedoria, e a graça de Deus estava com ele. Palavra da Salvação.",
+  "ref": "Lc 2,40"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

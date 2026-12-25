@@ -1,0 +1,226 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Hoje se cumpriu esta Escritura",
+  "referencia": "Lc 4,14-22",
+  "fala": "Evangelho de Jesus Cristo segundo São Lucas.",
+  "min": 4.5
+ },
+ {
+  "palco": "estrada",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 420,
+    "de": -200,
+    "dur": 3
+   }
+  ],
+  "objetos": [
+   {
+    "o": "pomba",
+    "x": 420,
+    "y": 620,
+    "surge": 1.0,
+    "flutua": true
+   }
+  ],
+  "texto": "Jesus voltou para a Galileia no poder do Espírito, e a sua fama se espalhou por toda aquela região. Ele ensinava nas sinagogas deles, e todos o engrandeciam.",
+  "fala": "Jesus voltou para a Galileia no poder do Espírito, e a sua fama se espalhou por toda aquela região. Ele ensinava nas sinagogas deles, e todos o engrandeciam.",
+  "ref": "Lc 4,14-15"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 420,
+    "de": -200,
+    "dur": 3
+   },
+   {
+    "quem": "homem",
+    "x": 760,
+    "dir": -1
+   },
+   {
+    "quem": "fariseu",
+    "x": 930,
+    "dir": -1
+   }
+  ],
+  "texto": "Foi a Nazaré, onde tinha sido criado. No sábado, conforme o seu costume, entrou na sinagoga e se levantou para ler.",
+  "fala": "Foi a Nazaré, onde tinha sido criado. No sábado, conforme o seu costume, entrou na sinagoga e se levantou para ler.",
+  "ref": "Lc 4,16"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 420
+   },
+   {
+    "quem": "fariseu",
+    "x": 700,
+    "dir": -1,
+    "acao": "oferece"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "rolo",
+    "x": 560,
+    "y": 980,
+    "surge": 1.5
+   }
+  ],
+  "texto": "Deram-lhe o livro do profeta Isaías. Ao desenrolar o livro, encontrou o lugar onde estava escrito:",
+  "fala": "Deram-lhe o livro do profeta Isaías. Ao desenrolar o livro, encontrou o lugar onde estava escrito:",
+  "ref": "Lc 4,17"
+ },
+ {
+  "palco": "templo",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 480,
+    "acao": "fala"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "rolo",
+    "x": 480,
+    "y": 1020
+   }
+  ],
+  "texto": "“O Espírito do Senhor repousou sobre mim; por isso ele me consagrou com a sua unção e me enviou a pregar o Evangelho aos pobres, a curar os de coração quebrantado,",
+  "fala": "“O Espírito do Senhor repousou sobre mim; por isso ele me consagrou com a sua unção e me enviou a pregar o Evangelho aos pobres, a curar os de coração quebrantado,",
+  "ref": "Lc 4,18"
+ },
+ {
+  "palco": "templo",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 480,
+    "acao": "fala"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "rolo",
+    "x": 480,
+    "y": 1020
+   },
+   {
+    "o": "coracao",
+    "x": 760,
+    "y": 700,
+    "surge": 1.5,
+    "flutua": true
+   }
+  ],
+  "texto": "a anunciar a redenção aos cativos e a vista aos cegos, a pôr em liberdade os oprimidos para o seu resgate, a proclamar o ano favorável do Senhor e o dia da retribuição.”",
+  "fala": "a anunciar a redenção aos cativos e a vista aos cegos, a pôr em liberdade os oprimidos para o seu resgate, a proclamar o ano favorável do Senhor e o dia da retribuição.”",
+  "ref": "Lc 4,19"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 360,
+    "acao": "senta"
+   },
+   {
+    "quem": "homem",
+    "x": 700,
+    "dir": -1
+   },
+   {
+    "quem": "mulher",
+    "x": 860,
+    "dir": -1
+   },
+   {
+    "quem": "fariseu",
+    "x": 1000,
+    "dir": -1
+   }
+  ],
+  "texto": "Depois de enrolar o livro, entregou-o ao ministro e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele.",
+  "fala": "Depois de enrolar o livro, entregou-o ao ministro e sentou-se. Todos os que estavam na sinagoga tinham os olhos fixos nele.",
+  "ref": "Lc 4,20"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 360,
+    "acao": "ensina"
+   },
+   {
+    "quem": "homem",
+    "x": 700,
+    "dir": -1
+   },
+   {
+    "quem": "mulher",
+    "x": 860,
+    "dir": -1,
+    "acao": "ora"
+   },
+   {
+    "quem": "fariseu",
+    "x": 1000,
+    "dir": -1
+   }
+  ],
+  "texto": "Então começou a dizer-lhes: “Hoje se cumpriu esta Escritura aos vossos ouvidos.”",
+  "fala": "Então começou a dizer-lhes: “Hoje se cumpriu esta Escritura aos vossos ouvidos.”",
+  "ref": "Lc 4,21"
+ },
+ {
+  "palco": "templo",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 360
+   },
+   {
+    "quem": "homem",
+    "x": 700,
+    "dir": -1,
+    "acao": "bracos"
+   },
+   {
+    "quem": "mulher",
+    "x": 860,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 1000,
+    "dir": -1,
+    "acao": "fala"
+   }
+  ],
+  "texto": "Todos davam testemunho a seu favor e se admiravam das palavras cheias de graça que saíam da sua boca, e diziam: “Não é este o filho de José?”",
+  "fala": "Todos davam testemunho a seu favor e se admiravam das palavras cheias de graça que saíam da sua boca, e diziam: “Não é este o filho de José?” Palavra da Salvação.",
+  "ref": "Lc 4,22"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

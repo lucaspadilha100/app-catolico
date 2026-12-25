@@ -1,0 +1,207 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "É preciso que ele cresça",
+  "referencia": "Jo 3,22-30",
+  "fala": "Evangelho de Jesus Cristo segundo São João.",
+  "min": 4.5
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "abencoa"
+   },
+   {
+    "quem": "pedro",
+    "x": 650,
+    "dir": -1
+   },
+   {
+    "quem": "discipulo",
+    "x": 820,
+    "dir": -1
+   }
+  ],
+  "texto": "Depois disso, Jesus foi com os seus discípulos para a região da Judeia. Ali ficava com eles e batizava.",
+  "fala": "Depois disso, Jesus foi com os seus discípulos para a região da Judeia. Ali ficava com eles e batizava.",
+  "ref": "Jo 3,22"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 420,
+    "y": 1250,
+    "acao": "abencoa"
+   },
+   {
+    "quem": "homem",
+    "x": 660,
+    "y": 1270,
+    "dir": -1,
+    "acao": "ajoelha"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "agua",
+    "x": 600,
+    "y": 980,
+    "surge": 1
+   }
+  ],
+  "texto": "João também batizava em Enon, perto de Salim, porque ali havia muita água; e muitos vinham e eram batizados. João ainda não tinha sido posto na prisão.",
+  "fala": "João também batizava em Enon, perto de Salim, porque ali havia muita água; e muitos vinham e eram batizados. João ainda não tinha sido posto na prisão.",
+  "ref": "Jo 3,23-24"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "discipulo",
+    "x": 330,
+    "acao": "fala",
+    "cor": "#8a9a6a"
+   },
+   {
+    "quem": "fariseu",
+    "x": 700,
+    "dir": -1,
+    "acao": "fala"
+   }
+  ],
+  "texto": "Surgiu então uma discussão entre os discípulos de João e os judeus a respeito da purificação.",
+  "fala": "Surgiu então uma discussão entre os discípulos de João e os judeus a respeito da purificação.",
+  "ref": "Jo 3,25"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "dir": -1,
+    "acao": "fala",
+    "cor": "#8a9a6a"
+   },
+   {
+    "quem": "discipulo",
+    "x": 820,
+    "dir": -1,
+    "cor": "#9b6fb0"
+   }
+  ],
+  "texto": "Foram falar com João e lhe disseram: “Mestre, aquele que estava contigo do outro lado do Jordão, de quem tu deste testemunho, está batizando, e todos vão até ele.”",
+  "fala": "Foram falar com João e lhe disseram: “Mestre, aquele que estava contigo do outro lado do Jordão, de quem tu deste testemunho, está batizando, e todos vão até ele.”",
+  "ref": "Jo 3,26"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "dir": -1,
+    "cor": "#8a9a6a"
+   },
+   {
+    "quem": "discipulo",
+    "x": 820,
+    "dir": -1,
+    "cor": "#9b6fb0"
+   }
+  ],
+  "texto": "João respondeu: “O homem não pode receber coisa alguma, se não lhe for dada do céu.",
+  "fala": "João respondeu: “O homem não pode receber coisa alguma, se não lhe for dada do céu.",
+  "ref": "Jo 3,27"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "aponta"
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "dir": -1,
+    "cor": "#8a9a6a"
+   },
+   {
+    "quem": "discipulo",
+    "x": 820,
+    "dir": -1,
+    "cor": "#9b6fb0"
+   }
+  ],
+  "texto": "Vós mesmos sois testemunhas de que eu disse: ‘Eu não sou o Cristo, mas fui enviado à frente dele.’",
+  "fala": "Vós mesmos sois testemunhas de que eu disse: ‘Eu não sou o Cristo, mas fui enviado à frente dele.’",
+  "ref": "Jo 3,28"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 420,
+    "acao": "bracos"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "coracao",
+    "x": 420,
+    "y": 640,
+    "surge": 1.5,
+    "flutua": true
+   }
+  ],
+  "texto": "Quem tem a esposa é o esposo; mas o amigo do esposo, que está com ele e o ouve, enche-se de alegria com a voz do esposo. Esta é a minha alegria, e ela está completa.",
+  "fala": "Quem tem a esposa é o esposo; mas o amigo do esposo, que está com ele e o ouve, enche-se de alegria com a voz do esposo. Esta é a minha alegria, e ela está completa.",
+  "ref": "Jo 3,29"
+ },
+ {
+  "palco": "rio",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 260,
+    "acao": "aponta"
+   },
+   {
+    "quem": "jesus",
+    "x": 800,
+    "dir": -1,
+    "acao": "abencoa",
+    "esc": 1.15
+   }
+  ],
+  "texto": "É preciso que ele cresça e que eu diminua.”",
+  "fala": "É preciso que ele cresça e que eu diminua.” Palavra da Salvação.",
+  "ref": "Jo 3,30"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

@@ -1,0 +1,203 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "A fuga para o Egito",
+  "referencia": "Mt 2,13-18",
+  "fala": "Evangelho de Jesus Cristo segundo São Mateus.",
+  "min": 4.5
+ },
+ {
+  "palco": "casa",
+  "hora": "noite",
+  "efeito": "noite",
+  "atores": [
+   {
+    "quem": "jose",
+    "x": 600,
+    "acao": "dorme"
+   },
+   {
+    "quem": "anjo",
+    "x": 760,
+    "y": 1080,
+    "voa": true,
+    "surge": 1.2,
+    "dir": -1,
+    "acao": "fala"
+   }
+  ],
+  "texto": "Depois que eles partiram, um anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, toma o menino e sua mãe, foge para o Egito e fica lá até que eu te avise, porque Herodes vai procurar o menino para matá-lo.”",
+  "fala": "Depois que eles partiram, um anjo do Senhor apareceu em sonho a José e lhe disse: “Levanta-te, toma o menino e sua mãe, foge para o Egito e fica lá até que eu te avise, porque Herodes vai procurar o menino para matá-lo.”",
+  "ref": "Mt 2,13"
+ },
+ {
+  "palco": "deserto",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "jose",
+    "x": 620,
+    "mov": [
+     [
+      0,
+      260
+     ],
+     [
+      7,
+      880
+     ]
+    ]
+   },
+   {
+    "quem": "maria",
+    "x": 420,
+    "mov": [
+     [
+      0,
+      60
+     ],
+     [
+      7,
+      680
+     ]
+    ],
+    "acao": "carrega",
+    "bebeAureola": true
+   }
+  ],
+  "objetos": [
+   {
+    "o": "burro",
+    "x": 200,
+    "y": 1240,
+    "esc": 0.8,
+    "mov": [
+     [
+      0,
+      -150
+     ],
+     [
+      7,
+      470
+     ]
+    ]
+   },
+   {
+    "o": "lua",
+    "x": 820,
+    "y": 330
+   }
+  ],
+  "texto": "José se levantou, tomou de noite o menino e sua mãe e partiu para o Egito.",
+  "fala": "José se levantou, tomou de noite o menino e sua mãe e partiu para o Egito.",
+  "ref": "Mt 2,14"
+ },
+ {
+  "palco": "egito",
+  "atores": [
+   {
+    "quem": "maria",
+    "x": 520,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "jose",
+    "x": 720,
+    "dir": -1
+   }
+  ],
+  "efeito": "brilho",
+  "texto": "Ali ficou até a morte de Herodes, para se cumprir o que o Senhor tinha dito pelo profeta: “Do Egito chamei o meu filho.”",
+  "fala": "Ali ficou até a morte de Herodes, para se cumprir o que o Senhor tinha dito pelo profeta: “Do Egito chamei o meu filho.”",
+  "ref": "Mt 2,15"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 540,
+    "y": 1150,
+    "acao": [
+     [
+      0,
+      "senta"
+     ],
+     [
+      2.5,
+      "aponta"
+     ]
+    ]
+   },
+   {
+    "quem": "soldado",
+    "x": 820,
+    "dir": -1,
+    "mov": [
+     [
+      0,
+      820
+     ],
+     [
+      5,
+      1250
+     ]
+    ]
+   },
+   {
+    "quem": "soldado",
+    "x": 960,
+    "dir": -1,
+    "mov": [
+     [
+      0.5,
+      960
+     ],
+     [
+      5.5,
+      1350
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "trono",
+    "x": 540,
+    "y": 1150
+   }
+  ],
+  "texto": "Então Herodes, vendo que tinha sido enganado pelos magos, ficou muito irado e mandou matar todos os meninos de Belém e de todos os seus arredores, de dois anos para baixo, conforme o tempo que tinha averiguado exatamente com os magos.",
+  "fala": "Então Herodes, vendo que tinha sido enganado pelos magos, ficou muito irado e mandou matar todos os meninos de Belém e de todos os seus arredores, de dois anos para baixo, conforme o tempo que tinha averiguado exatamente com os magos.",
+  "ref": "Mt 2,16"
+ },
+ {
+  "palco": "cidade",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "mulher",
+    "x": 460,
+    "acao": "chora"
+   },
+   {
+    "quem": "idosa",
+    "x": 700,
+    "dir": -1,
+    "acao": "ora"
+   }
+  ],
+  "texto": "Cumpriu-se então o que tinha sido anunciado pelo profeta Jeremias: “Em Ramá se ouviu um clamor, um choro e um grande lamento: era Raquel chorando os seus filhos, sem aceitar consolo pela falta deles.”",
+  "fala": "Cumpriu-se então o que tinha sido anunciado pelo profeta Jeremias: “Em Ramá se ouviu um clamor, um choro e um grande lamento: era Raquel chorando os seus filhos, sem aceitar consolo pela falta deles.” Palavra da Salvação.",
+  "ref": "Mt 2,17-18"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

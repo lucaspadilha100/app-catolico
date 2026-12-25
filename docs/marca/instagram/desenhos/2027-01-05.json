@@ -1,0 +1,314 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Cinco pães e dois peixes",
+  "referencia": "Mc 6,34-44",
+  "fala": "Evangelho de Jesus Cristo segundo São Marcos.",
+  "min": 4.5
+ },
+ {
+  "palco": "praia",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      2.5,
+      "ensina"
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 700,
+    "y": 1100,
+    "n": 7,
+    "esc": 0.7
+   },
+   {
+    "o": "ovelha",
+    "x": 900,
+    "y": 1250,
+    "esc": 0.7
+   },
+   {
+    "o": "barco",
+    "x": 120,
+    "y": 1080,
+    "esc": 0.9
+   }
+  ],
+  "texto": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, porque eram como ovelhas sem pastor. E começou a ensinar-lhes muitas coisas.",
+  "fala": "Ao desembarcar, Jesus viu uma grande multidão e teve compaixão dela, porque eram como ovelhas sem pastor. E começou a ensinar-lhes muitas coisas.",
+  "ref": "Mc 6,34"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330
+   },
+   {
+    "quem": "pedro",
+    "x": 650,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "discipulo",
+    "x": 830,
+    "dir": -1
+   }
+  ],
+  "texto": "Quando já era muito tarde, os seus discípulos se aproximaram dele e disseram: “Este lugar é deserto, e já é tarde. Despede essa gente, para que vá aos sítios e aldeias da redondeza comprar alguma coisa para comer.”",
+  "fala": "Quando já era muito tarde, os seus discípulos se aproximaram dele e disseram: “Este lugar é deserto, e já é tarde. Despede essa gente, para que vá aos sítios e aldeias da redondeza comprar alguma coisa para comer.”",
+  "ref": "Mc 6,35-36"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "pedro",
+    "x": 650,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      2.5,
+      "bracos"
+     ]
+    ]
+   },
+   {
+    "quem": "discipulo",
+    "x": 830,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      2.5,
+      "fala"
+     ]
+    ]
+   }
+  ],
+  "texto": "Ele respondeu: “Dai-lhes vós mesmos de comer.” Eles lhe disseram: “Vamos ter de ir comprar pão com duzentos denários para lhes dar de comer?”",
+  "fala": "Ele respondeu: “Dai-lhes vós mesmos de comer.” Eles lhe disseram: “Vamos ter de ir comprar pão com duzentos denários para lhes dar de comer?”",
+  "ref": "Mc 6,37"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "discipulo",
+    "x": 650,
+    "dir": -1,
+    "acao": "oferece",
+    "de": 1200,
+    "dur": 2.5
+   }
+  ],
+  "objetos": [
+   {
+    "o": "cesto",
+    "x": 520,
+    "y": 1250,
+    "surge": 3
+   }
+  ],
+  "texto": "Jesus lhes perguntou: “Quantos pães tendes? Ide ver.” Depois de verificar, voltaram e disseram: “Temos cinco, e dois peixes.”",
+  "fala": "Jesus lhes perguntou: “Quantos pães tendes? Ide ver.” Depois de verificar, voltaram e disseram: “Temos cinco, e dois peixes.”",
+  "ref": "Mc 6,38"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 200,
+    "acao": "abencoa"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 560,
+    "y": 1110,
+    "n": 8,
+    "esc": 0.7
+   },
+   {
+    "o": "multidao",
+    "x": 640,
+    "y": 1230,
+    "n": 7,
+    "esc": 0.8
+   }
+  ],
+  "texto": "Então mandou que fizessem todos se recostar em grupos sobre a grama verde. E eles se recostaram em grupos de cem e de cinquenta.",
+  "fala": "Então mandou que fizessem todos se recostar em grupos sobre a grama verde. E eles se recostaram em grupos de cem e de cinquenta.",
+  "ref": "Mc 6,39-40"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 420,
+    "acao": [
+     [
+      0,
+      "abencoa"
+     ],
+     [
+      3,
+      "oferece"
+     ]
+    ]
+   },
+   {
+    "quem": "pedro",
+    "x": 760,
+    "dir": -1,
+    "acao": "bracos"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "cesto",
+    "x": 560,
+    "y": 1250
+   },
+   {
+    "o": "cesto",
+    "x": 300,
+    "y": 1260,
+    "peixe": true,
+    "surge": 2
+   }
+  ],
+  "texto": "Jesus tomou os cinco pães e os dois peixes, ergueu os olhos para o céu, abençoou, partiu os pães e os deu aos seus discípulos para que os servissem; e repartiu também os dois peixes entre todos.",
+  "fala": "Jesus tomou os cinco pães e os dois peixes, ergueu os olhos para o céu, abençoou, partiu os pães e os deu aos seus discípulos para que os servissem; e repartiu também os dois peixes entre todos.",
+  "ref": "Mc 6,41"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "homem",
+    "x": 300,
+    "acao": "bracos"
+   },
+   {
+    "quem": "mulher",
+    "x": 540,
+    "acao": "bracos"
+   },
+   {
+    "quem": "crianca",
+    "x": 720,
+    "acao": "bracos"
+   },
+   {
+    "quem": "idoso",
+    "x": 900,
+    "dir": -1,
+    "acao": "bracos"
+   }
+  ],
+  "texto": "Todos comeram e ficaram saciados.",
+  "fala": "Todos comeram e ficaram saciados.",
+  "ref": "Mc 6,42"
+ },
+ {
+  "palco": "campo",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "pedro",
+    "x": 250,
+    "acao": "bracos"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "cesto",
+    "x": 430,
+    "y": 1250,
+    "surge": 0.6
+   },
+   {
+    "o": "cesto",
+    "x": 600,
+    "y": 1250,
+    "surge": 1.0
+   },
+   {
+    "o": "cesto",
+    "x": 770,
+    "y": 1250,
+    "surge": 1.4
+   },
+   {
+    "o": "cesto",
+    "x": 940,
+    "y": 1250,
+    "surge": 1.8
+   },
+   {
+    "o": "cesto",
+    "x": 520,
+    "y": 1330,
+    "surge": 2.2
+   },
+   {
+    "o": "cesto",
+    "x": 690,
+    "y": 1330,
+    "surge": 2.6
+   }
+  ],
+  "texto": "E recolheram doze cestos cheios dos pedaços que sobraram dos pães e dos peixes. Os que comeram eram cinco mil homens.",
+  "fala": "E recolheram doze cestos cheios dos pedaços que sobraram dos pães e dos peixes. Os que comeram eram cinco mil homens. Palavra da Salvação.",
+  "ref": "Mc 6,43-44"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

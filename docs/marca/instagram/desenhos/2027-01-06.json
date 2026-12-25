@@ -1,0 +1,268 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Jesus anda sobre as águas",
+  "referencia": "Mc 6,45-52",
+  "fala": "Evangelho de Jesus Cristo segundo São Marcos.",
+  "min": 4.5
+ },
+ {
+  "palco": "praia",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 300,
+    "acao": "acena"
+   },
+   {
+    "quem": "pedro",
+    "x": 640,
+    "dir": -1,
+    "mov": [
+     [
+      0,
+      640
+     ],
+     [
+      5,
+      1300
+     ]
+    ]
+   },
+   {
+    "quem": "discipulo",
+    "x": 820,
+    "dir": -1,
+    "mov": [
+     [
+      0,
+      820
+     ],
+     [
+      5,
+      1450
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 500,
+    "y": 1100,
+    "n": 7,
+    "esc": 0.6
+   }
+  ],
+  "texto": "Logo em seguida, Jesus obrigou os seus discípulos a entrar no barco e ir antes dele para a outra margem, a Betsaida, enquanto ele despedia o povo.",
+  "fala": "Logo em seguida, Jesus obrigou os seus discípulos a entrar no barco e ir antes dele para a outra margem, a Betsaida, enquanto ele despedia o povo.",
+  "ref": "Mc 6,45"
+ },
+ {
+  "palco": "monte",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 540,
+    "acao": "ora"
+   }
+  ],
+  "texto": "Depois de despedi-los, retirou-se para um monte, para orar.",
+  "fala": "Depois de despedi-los, retirou-se para um monte, para orar.",
+  "ref": "Mc 6,46"
+ },
+ {
+  "palco": "mar",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "pedro",
+    "x": 330,
+    "y": 1120,
+    "acao": "rema"
+   },
+   {
+    "quem": "discipulo",
+    "x": 510,
+    "y": 1120,
+    "acao": "rema"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "barco",
+    "x": 440,
+    "y": 1170,
+    "esc": 1.5
+   }
+  ],
+  "texto": "Ao cair da tarde, o barco estava no meio do mar, e ele sozinho em terra.",
+  "fala": "Ao cair da tarde, o barco estava no meio do mar, e ele sozinho em terra.",
+  "ref": "Mc 6,47"
+ },
+ {
+  "palco": "mar",
+  "hora": "noite",
+  "tempestade": true,
+  "atores": [
+   {
+    "quem": "pedro",
+    "x": 330,
+    "y": 1120,
+    "acao": "rema"
+   },
+   {
+    "quem": "discipulo",
+    "x": 510,
+    "y": 1120,
+    "acao": "rema"
+   },
+   {
+    "quem": "jesus",
+    "x": 1000,
+    "y": 1060,
+    "dir": -1,
+    "mov": [
+     [
+      1.5,
+      1250,
+      1060
+     ],
+     [
+      7,
+      1000,
+      1060
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "barco",
+    "x": 440,
+    "y": 1170,
+    "esc": 1.5
+   }
+  ],
+  "texto": "Vendo o esforço que faziam para remar, pois o vento lhes era contrário, por volta da quarta vigília da noite foi até eles, andando sobre as águas, e queria passar adiante deles.",
+  "fala": "Vendo o esforço que faziam para remar, pois o vento lhes era contrário, por volta da quarta vigília da noite foi até eles, andando sobre as águas, e queria passar adiante deles.",
+  "ref": "Mc 6,48"
+ },
+ {
+  "palco": "mar",
+  "hora": "noite",
+  "tempestade": true,
+  "atores": [
+   {
+    "quem": "pedro",
+    "x": 330,
+    "y": 1120,
+    "acao": "bracos"
+   },
+   {
+    "quem": "discipulo",
+    "x": 510,
+    "y": 1120,
+    "acao": "bracos"
+   },
+   {
+    "quem": "jesus",
+    "x": 1000,
+    "y": 1060,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "barco",
+    "x": 440,
+    "y": 1170,
+    "esc": 1.5
+   }
+  ],
+  "texto": "Mas, quando o viram andando sobre as águas, pensaram que fosse um fantasma e começaram a gritar.",
+  "fala": "Mas, quando o viram andando sobre as águas, pensaram que fosse um fantasma e começaram a gritar.",
+  "ref": "Mc 6,49"
+ },
+ {
+  "palco": "mar",
+  "hora": "noite",
+  "tempestade": true,
+  "atores": [
+   {
+    "quem": "pedro",
+    "x": 330,
+    "y": 1120,
+    "acao": "bracos"
+   },
+   {
+    "quem": "discipulo",
+    "x": 510,
+    "y": 1120
+   },
+   {
+    "quem": "jesus",
+    "x": 1000,
+    "y": 1060,
+    "dir": -1,
+    "acao": "fala"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "barco",
+    "x": 440,
+    "y": 1170,
+    "esc": 1.5
+   }
+  ],
+  "texto": "Pois todos o viram e ficaram assustados. Mas ele logo lhes falou: “Tende ânimo, sou eu, não tenhais medo.”",
+  "fala": "Pois todos o viram e ficaram assustados. Mas ele logo lhes falou: “Tende ânimo, sou eu, não tenhais medo.”",
+  "ref": "Mc 6,50"
+ },
+ {
+  "palco": "mar",
+  "hora": "noite",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 300,
+    "y": 1120
+   },
+   {
+    "quem": "pedro",
+    "x": 470,
+    "y": 1120,
+    "dir": -1,
+    "acao": "ora"
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "y": 1120,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "barco",
+    "x": 540,
+    "y": 1170,
+    "esc": 1.5
+   }
+  ],
+  "texto": "E subiu para junto deles no barco, e o vento parou. Por dentro, eles ficaram ainda mais espantados com o que viam, pois ainda não tinham entendido o milagre dos pães: o seu coração estava cego.",
+  "fala": "E subiu para junto deles no barco, e o vento parou. Por dentro, eles ficaram ainda mais espantados com o que viam, pois ainda não tinham entendido o milagre dos pães: o seu coração estava cego. Palavra da Salvação.",
+  "ref": "Mc 6,51-52"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

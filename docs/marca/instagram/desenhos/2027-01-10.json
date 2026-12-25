@@ -1,0 +1,167 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "O Batismo do Senhor",
+  "referencia": "Mc 1,7-11",
+  "fala": "Evangelho de Jesus Cristo segundo São Marcos.",
+  "min": 4.5
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "homem",
+    "x": 700,
+    "dir": -1
+   },
+   {
+    "quem": "mulher",
+    "x": 880,
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 700,
+    "y": 1080,
+    "n": 8,
+    "esc": 0.6
+   }
+  ],
+  "texto": "“Depois de mim vem alguém mais forte do que eu. Não sou digno nem de me abaixar para desamarrar a correia dos seus sapatos. Eu vos batizei com água, mas ele vos batizará no Espírito Santo.”",
+  "fala": "“Depois de mim vem alguém mais forte do que eu. Não sou digno nem de me abaixar para desamarrar a correia dos seus sapatos. Eu vos batizei com água, mas ele vos batizará no Espírito Santo.”",
+  "ref": "Mc 1,7-8"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 620,
+    "y": 1270,
+    "de": 1250,
+    "dur": 3,
+    "dir": -1,
+    "acao": "ora"
+   },
+   {
+    "quem": "joao",
+    "x": 380,
+    "y": 1250,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      3.5,
+      "abencoa"
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "agua",
+    "x": 560,
+    "y": 950,
+    "surge": 3.6
+   }
+  ],
+  "texto": "Naqueles dias, Jesus veio de Nazaré, na Galileia, e foi batizado por João no Jordão.",
+  "fala": "Naqueles dias, Jesus veio de Nazaré, na Galileia, e foi batizado por João no Jordão.",
+  "ref": "Mc 1,9"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 600,
+    "y": 1250,
+    "acao": "ora"
+   },
+   {
+    "quem": "joao",
+    "x": 340,
+    "acao": "bracos"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "nuvemLuz",
+    "x": 600,
+    "y": 300,
+    "surge": 0.5
+   },
+   {
+    "o": "pomba",
+    "x": 600,
+    "y": 760,
+    "mov": [
+     [
+      0.5,
+      600,
+      300
+     ],
+     [
+      4,
+      600,
+      760
+     ]
+    ],
+    "flutua": true
+   }
+  ],
+  "texto": "Logo que saiu da água, Jesus viu os céus abertos e o Espírito Santo descendo sobre ele em forma de pomba.",
+  "fala": "Logo que saiu da água, Jesus viu os céus abertos e o Espírito Santo descendo sobre ele em forma de pomba.",
+  "ref": "Mc 1,10"
+ },
+ {
+  "palco": "rio",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 600,
+    "y": 1250,
+    "acao": "ora"
+   },
+   {
+    "quem": "joao",
+    "x": 340,
+    "acao": "ora"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "nuvemLuz",
+    "x": 600,
+    "y": 300
+   },
+   {
+    "o": "pomba",
+    "x": 600,
+    "y": 760,
+    "flutua": true
+   }
+  ],
+  "texto": "E dos céus veio uma voz: “Tu és o meu Filho muito amado; em ti tenho todo o meu agrado.”",
+  "fala": "E dos céus veio uma voz: “Tu és o meu Filho muito amado; em ti tenho todo o meu agrado.” Palavra da Salvação.",
+  "ref": "Mc 1,11"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

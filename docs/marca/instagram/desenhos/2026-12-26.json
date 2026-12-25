@@ -1,0 +1,222 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Quem perseverar até o fim",
+  "referencia": "Mt 10,17-22",
+  "fala": "Evangelho de Jesus Cristo segundo São Mateus.",
+  "min": 4.5
+ },
+ {
+  "palco": "monte",
+  "atores": [
+   {
+    "quem": "jesus",
+    "de": -150,
+    "x": 330,
+    "acao": "ensina"
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "acao": "senta",
+    "dir": -1
+   },
+   {
+    "quem": "pedro",
+    "x": 800,
+    "y": 1230,
+    "acao": "senta",
+    "dir": -1
+   },
+   {
+    "quem": "discipulo",
+    "cor": "#b5653f",
+    "manto": "#6d8fb3",
+    "x": 950,
+    "acao": "senta",
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 540,
+    "y": 1050,
+    "n": 9,
+    "esc": 0.6
+   }
+  ],
+  "texto": "“Guardai-vos dos homens, porque eles vos levarão aos seus tribunais e vos açoitarão nas suas sinagogas.",
+  "fala": "“Guardai-vos dos homens, porque eles vos levarão aos seus tribunais e vos açoitarão nas suas sinagogas.",
+  "ref": "Mt 10,17"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 760,
+    "y": 1150,
+    "acao": "senta",
+    "dir": -1
+   },
+   {
+    "quem": "soldado",
+    "x": 950,
+    "y": 1190,
+    "dir": -1
+   },
+   {
+    "quem": "discipulo",
+    "de": -150,
+    "x": 360,
+    "y": 1220,
+    "acao": "fala"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "trono",
+    "x": 760,
+    "y": 1150
+   }
+  ],
+  "texto": "Por minha causa sereis levados à presença de governadores e reis, para servirdes de testemunho a eles e aos gentios.",
+  "fala": "Por minha causa sereis levados à presença de governadores e reis, para servirdes de testemunho a eles e aos gentios.",
+  "ref": "Mt 10,18"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 760,
+    "y": 1150,
+    "acao": "senta",
+    "dir": -1
+   },
+   {
+    "quem": "soldado",
+    "x": 950,
+    "y": 1190,
+    "dir": -1
+   },
+   {
+    "quem": "discipulo",
+    "x": 360,
+    "y": 1220,
+    "acao": [
+     [
+      0,
+      "ora"
+     ],
+     [
+      2.5,
+      "fala"
+     ]
+    ]
+   }
+  ],
+  "objetos": [
+   {
+    "o": "trono",
+    "x": 760,
+    "y": 1150
+   },
+   {
+    "o": "pomba",
+    "x": 360,
+    "y": 640,
+    "surge": 1.2,
+    "flutua": true
+   }
+  ],
+  "texto": "Quando vos levarem, não vos preocupeis com o modo ou com o que haveis de falar, porque naquela hora vos será inspirado o que haveis de dizer. Pois não sois vós que falais, mas é o Espírito do vosso Pai que falará em vós.",
+  "fala": "Quando vos levarem, não vos preocupeis com o modo ou com o que haveis de falar, porque naquela hora vos será inspirado o que haveis de dizer. Pois não sois vós que falais, mas é o Espírito do vosso Pai que falará em vós.",
+  "ref": "Mt 10,19-20"
+ },
+ {
+  "palco": "cidade",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "homem",
+    "x": 220,
+    "acao": "aponta"
+   },
+   {
+    "quem": "mulher",
+    "x": 400,
+    "acao": "chora"
+   },
+   {
+    "quem": "discipulo",
+    "de": 1200,
+    "x": 760,
+    "dir": -1,
+    "acao": "ora"
+   },
+   {
+    "quem": "crianca",
+    "x": 560,
+    "y": 1210,
+    "acao": "chora"
+   }
+  ],
+  "texto": "O irmão entregará à morte o irmão, e o pai, o filho; os filhos se levantarão contra os pais e os matarão.",
+  "fala": "O irmão entregará à morte o irmão, e o pai, o filho; os filhos se levantarão contra os pais e os matarão.",
+  "ref": "Mt 10,21"
+ },
+ {
+  "palco": "monte",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "abencoa"
+   },
+   {
+    "quem": "discipulo",
+    "x": 640,
+    "acao": "bracos",
+    "dir": -1
+   },
+   {
+    "quem": "pedro",
+    "x": 800,
+    "y": 1230,
+    "acao": "bracos",
+    "dir": -1
+   },
+   {
+    "quem": "discipulo",
+    "cor": "#b5653f",
+    "manto": "#6d8fb3",
+    "x": 950,
+    "acao": "bracos",
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "coracao",
+    "x": 540,
+    "y": 700,
+    "surge": 1.5,
+    "flutua": true
+   }
+  ],
+  "texto": "Sereis odiados por todos por causa do meu nome. Mas aquele que perseverar até o fim, esse será salvo.”",
+  "fala": "Sereis odiados por todos por causa do meu nome. Mas aquele que perseverar até o fim, esse será salvo.” Palavra da Salvação.",
+  "ref": "Mt 10,22"
+ },
+ {
+  "cena": "fim",
+  "fala": "Santo Estêvão, primeiro mártir, rogai por nós.",
+  "linha1": "Santo Estêvão,",
+  "linha2": "rogai por nós.",
+  "min": 4
+ }
+]

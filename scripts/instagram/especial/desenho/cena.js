@@ -21,6 +21,7 @@ const defs = `<defs>
 <radialGradient id="quente"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></radialGradient>
 <radialGradient id="sombra"><stop offset="0" stop-color="#03040a" stop-opacity=".95"/><stop offset="1" stop-color="#03040a" stop-opacity="0"/></radialGradient>
 <linearGradient id="ceuNoite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1530"/><stop offset="1" stop-color="#2a3b6b"/></linearGradient>
+<linearGradient id="ceuTarde" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0a46a"/><stop offset="1" stop-color="#fde3b0"/></linearGradient>
 <linearGradient id="ceuDia" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f0"/><stop offset="1" stop-color="#fde3b0"/></linearGradient>
 <linearGradient id="rodape" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1c" stop-opacity="0"/><stop offset=".25" stop-color="#0b0f1c" stop-opacity=".82"/><stop offset="1" stop-color="#0b0f1c" stop-opacity=".95"/></linearGradient>
 </defs>`;
@@ -240,11 +241,11 @@ const chao = (cor = "#2c3a2e") => `<path d="M0 1150 Q270 1120 540 1150 T1080 114
 const POVO = [["#e07a5f", COR.pele, "#4a2c17"], ["#81b29a", COR.pele2, "#1f1309"], ["#3d5a80", COR.pele, "#c48a3f"], ["#f2cc8f", "#8d5a3b", "#1f1309"], ["#9b6fb0", COR.pele, "#6b3b1b"]];
 
 const CENAS = {
-  titulo(t) {
+  titulo(t, d, c = {}) {
     return ceuNoite(t) + cadente(t, 1.2, 100, 200) + cadente(t, 3.4, 420, 120) + luz(540, 620, 90 * pop(t, 0.2, 1.2), t) +
-      `<g opacity="${ease((t - 0.4) / 0.8).toFixed(2)}" transform="translate(0 ${(30 * (1 - ease((t - 0.4) / 0.8))).toFixed(1)})"><text x="540" y="980" text-anchor="middle" font-family="Inter" font-weight="700" font-size="40" letter-spacing="10" fill="${COR.ouro}">EVANGELHO DE NATAL</text>
-      <text x="540" y="1100" text-anchor="middle" font-family="Literata" font-weight="600" font-size="92" fill="#fff">O Verbo se fez carne</text>
-      <text x="540" y="1190" text-anchor="middle" font-family="Inter" font-weight="500" font-size="44" fill="rgba(255,255,255,.8)">Jo 1,1-18</text></g>`;
+      `<g opacity="${ease((t - 0.4) / 0.8).toFixed(2)}" transform="translate(0 ${(30 * (1 - ease((t - 0.4) / 0.8))).toFixed(1)})"><text x="540" y="980" text-anchor="middle" font-family="Inter" font-weight="700" font-size="40" letter-spacing="10" fill="${COR.ouro}">${c.rotulo ?? "EVANGELHO DE NATAL"}</text>
+      <text x="540" y="1100" text-anchor="middle" font-family="Literata" font-weight="600" fill="#fff" font-size="${c.tamanho ?? ((c.titulo ?? "").length > 20 ? 70 : 92)}">${c.titulo ?? "O Verbo se fez carne"}</text>
+      <text x="540" y="1190" text-anchor="middle" font-family="Inter" font-weight="500" font-size="44" fill="rgba(255,255,255,.8)">${c.referencia ?? "Jo 1,1-18"}</text></g>`;
   },
   principio(t, d) {
     const r = lerp(20, 130, ease(t / (d * 0.7)));
@@ -353,12 +354,12 @@ const CENAS = {
     }
     return s;
   },
-  fim(t) {
+  fim(t, d, c = {}) {
     return `<rect width="${W}" height="${H}" fill="${COR.creme}"/>
       ${g(540, 670, pop(t, 0.1, 0.7), `<image href="SIMBOLO" x="-110" y="-110" width="220" height="220"/>`)}
       <g opacity="${ease((t - 0.4) / 0.6).toFixed(2)}"><text x="540" y="960" text-anchor="middle" font-family="Literata" font-weight="600" font-size="84" fill="#341E0D">Minha Igrejinha</text>
-      <text x="540" y="1090" text-anchor="middle" font-family="Inter" font-weight="500" font-size="48" fill="rgba(52,30,13,.8)">Feliz e santo Natal.</text>
-      <text x="540" y="1160" text-anchor="middle" font-family="Inter" font-weight="500" font-size="48" fill="rgba(52,30,13,.8)">O Evangelho de cada dia no app.</text>
+      <text x="540" y="1090" text-anchor="middle" font-family="Inter" font-weight="500" font-size="48" fill="rgba(52,30,13,.8)">${c.linha1 ?? "Feliz e santo Natal."}</text>
+      <text x="540" y="1160" text-anchor="middle" font-family="Inter" font-weight="500" font-size="48" fill="rgba(52,30,13,.8)">${c.linha2 ?? "O Evangelho de cada dia no app."}</text>
       <text x="540" y="1320" text-anchor="middle" font-family="Inter" font-weight="600" font-size="46" fill="#A9792A">Link no perfil: @minhaigrejinhaapp</text></g>`;
   },
 };
@@ -377,7 +378,8 @@ window.montar = function (roteiro, simbolo) {
     const c = roteiro[i];
     const z = c.cena === "fim" ? 1 : 1 + 0.07 * ease(t / c.dur);
     const px = c.cena === "fim" ? 0 : Math.sin(i * 1.7) * 18 * ease(t / c.dur);
-    return `<g transform="translate(${(540 + px).toFixed(1)} 820) scale(${z.toFixed(4)}) translate(-540 -820)">${CENAS[c.cena](t, c.dur).replace("SIMBOLO", simbolo)}</g>`;
+    const arte = c.palco ? historiaCena(c, t, c.dur) : CENAS[c.cena](t, c.dur, c);
+    return `<g transform="translate(${(540 + px).toFixed(1)} 820) scale(${z.toFixed(4)}) translate(-540 -820)">${arte.replace("SIMBOLO", simbolo)}</g>`;
   };
   window.total = acc;
   window.quadro = function (T) {

@@ -1,0 +1,158 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Quero, fica limpo",
+  "referencia": "Lc 5,12-16",
+  "fala": "Evangelho de Jesus Cristo segundo São Lucas.",
+  "min": 4.5
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "de": -200,
+    "dur": 2.5
+   },
+   {
+    "quem": "doente",
+    "x": 700,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      2.5,
+      "ajoelha"
+     ]
+    ]
+   }
+  ],
+  "texto": "Estando Jesus numa daquelas cidades, apareceu um homem coberto de lepra. Ao ver Jesus, prostrou-se com o rosto em terra e lhe suplicou: “Senhor, se queres, tens poder para me limpar.”",
+  "fala": "Estando Jesus numa daquelas cidades, apareceu um homem coberto de lepra. Ao ver Jesus, prostrou-se com o rosto em terra e lhe suplicou: “Senhor, se queres, tens poder para me limpar.”",
+  "ref": "Lc 5,12"
+ },
+ {
+  "palco": "cidade",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "cura"
+   },
+   {
+    "quem": "doente",
+    "x": 660,
+    "dir": -1,
+    "acao": "ajoelha",
+    "ate": 3.2
+   },
+   {
+    "quem": "homem",
+    "x": 660,
+    "dir": -1,
+    "acao": "bracos",
+    "surge": 3.2,
+    "cor": "#a9a49a",
+    "manto": "#8a857c"
+   }
+  ],
+  "texto": "Jesus estendeu a mão, tocou nele e disse: “Quero, fica limpo.” No mesmo instante a lepra desapareceu dele.",
+  "fala": "Jesus estendeu a mão, tocou nele e disse: “Quero, fica limpo.” No mesmo instante a lepra desapareceu dele.",
+  "ref": "Lc 5,13"
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "homem",
+    "x": 660,
+    "dir": -1,
+    "cor": "#a9a49a",
+    "manto": "#8a857c",
+    "mov": [
+     [
+      3,
+      660
+     ],
+     [
+      8,
+      1300
+     ]
+    ],
+    "acao": "acena"
+   }
+  ],
+  "texto": "E Jesus lhe ordenou que não contasse a ninguém: “Mas vai, mostra-te ao sacerdote e oferece pela tua purificação o que Moisés mandou, para que lhes sirva de testemunho.”",
+  "fala": "E Jesus lhe ordenou que não contasse a ninguém: “Mas vai, mostra-te ao sacerdote e oferece pela tua purificação o que Moisés mandou, para que lhes sirva de testemunho.”",
+  "ref": "Lc 5,14"
+ },
+ {
+  "palco": "estrada",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 380,
+    "acao": "abencoa"
+   },
+   {
+    "quem": "doente",
+    "x": 700,
+    "dir": -1,
+    "de": 1250,
+    "dur": 3,
+    "acao": "ajoelha"
+   },
+   {
+    "quem": "idoso",
+    "x": 900,
+    "dir": -1,
+    "de": 1400,
+    "dur": 3
+   }
+  ],
+  "objetos": [
+   {
+    "o": "multidao",
+    "x": 700,
+    "y": 1080,
+    "n": 8,
+    "esc": 0.6
+   }
+  ],
+  "texto": "Entretanto, a sua fama se espalhava cada vez mais, e numerosas multidões acorriam para ouvi-lo e para serem curadas das suas enfermidades.",
+  "fala": "Entretanto, a sua fama se espalhava cada vez mais, e numerosas multidões acorriam para ouvi-lo e para serem curadas das suas enfermidades.",
+  "ref": "Lc 5,15"
+ },
+ {
+  "palco": "deserto",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "jesus",
+    "x": 540,
+    "acao": "ora"
+   }
+  ],
+  "texto": "Mas ele se retirava para o deserto e ali orava.",
+  "fala": "Mas ele se retirava para o deserto e ali orava. Palavra da Salvação.",
+  "ref": "Lc 5,16"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

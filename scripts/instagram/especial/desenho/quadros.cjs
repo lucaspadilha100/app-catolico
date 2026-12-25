@@ -17,7 +17,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 .leg { color: #fff; text-align: center; font-family: Literata; font-weight: 500; line-height: 1.32; }
 .leg p { font-size: 50px; } .leg b { display: block; margin-top: 18px; font: 600 36px Inter; color: #f4c95d; }
 </style></head><body><svg id="tela" xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920"></svg>
-<script>${fs.readFileSync(path.join(__dirname, "cena.js"), "utf8")}</script></body></html>`;
+<script>${fs.readFileSync(path.join(__dirname, "cena.js"), "utf8")}\n${fs.readFileSync(path.join(__dirname, "historia.js"), "utf8")}</script></body></html>`;
 const arq = path.join(saida, "_cena.html");
 fs.writeFileSync(arq, html);
 const simbolo = "data:image/png;base64," + fs.readFileSync(path.join(RAIZ, "public/simbolo.png")).toString("base64");

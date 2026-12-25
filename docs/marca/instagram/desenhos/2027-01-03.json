@@ -1,0 +1,392 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "Os magos e a estrela",
+  "referencia": "Mt 2,1-12",
+  "fala": "Evangelho de Jesus Cristo segundo São Mateus.",
+  "min": 4.5
+ },
+ {
+  "palco": "deserto",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "mago",
+    "x": 300,
+    "mov": [
+     [
+      0,
+      -100
+     ],
+     [
+      6,
+      400
+     ]
+    ]
+   },
+   {
+    "quem": "mago",
+    "x": 470,
+    "mov": [
+     [
+      0,
+      60
+     ],
+     [
+      6,
+      600
+     ]
+    ],
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a"
+   },
+   {
+    "quem": "mago",
+    "x": 640,
+    "mov": [
+     [
+      0,
+      220
+     ],
+     [
+      6,
+      790
+     ]
+    ],
+    "cor": "#3a4a8a",
+    "manto": "#c0874d"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "estrela",
+    "x": 880,
+    "y": 300
+   }
+  ],
+  "texto": "Jesus nasceu em Belém de Judá, no tempo do rei Herodes. Eis que uns magos vieram do Oriente a Jerusalém",
+  "fala": "Jesus nasceu em Belém de Judá, no tempo do rei Herodes. Eis que uns magos vieram do Oriente a Jerusalém",
+  "ref": "Mt 2,1"
+ },
+ {
+  "palco": "cidade",
+  "atores": [
+   {
+    "quem": "mago",
+    "x": 280,
+    "acao": "fala"
+   },
+   {
+    "quem": "mago",
+    "x": 450,
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a",
+    "acao": "aponta"
+   },
+   {
+    "quem": "mago",
+    "x": 620,
+    "cor": "#3a4a8a",
+    "manto": "#c0874d"
+   },
+   {
+    "quem": "homem",
+    "x": 880,
+    "dir": -1,
+    "acao": "bracos"
+   }
+  ],
+  "texto": "e perguntavam: “Onde está o rei dos judeus que acaba de nascer? Nós vimos a sua estrela no Oriente e viemos adorá-lo.”",
+  "fala": "e perguntavam: “Onde está o rei dos judeus que acaba de nascer? Nós vimos a sua estrela no Oriente e viemos adorá-lo.”",
+  "ref": "Mt 2,2"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 540,
+    "y": 1150,
+    "acao": "senta"
+   },
+   {
+    "quem": "fariseu",
+    "x": 830,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 980,
+    "dir": -1,
+    "cor": "#cfc0a0"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "trono",
+    "x": 540,
+    "y": 1150
+   }
+  ],
+  "texto": "Ao ouvir isso, o rei Herodes ficou perturbado, e toda Jerusalém com ele. Reuniu todos os chefes dos sacerdotes e os escribas do povo e lhes perguntava onde o Cristo havia de nascer.",
+  "fala": "Ao ouvir isso, o rei Herodes ficou perturbado, e toda Jerusalém com ele. Reuniu todos os chefes dos sacerdotes e os escribas do povo e lhes perguntava onde o Cristo havia de nascer.",
+  "ref": "Mt 2,3-4"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 540,
+    "y": 1150,
+    "acao": "senta"
+   },
+   {
+    "quem": "fariseu",
+    "x": 830,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 980,
+    "dir": -1,
+    "cor": "#cfc0a0",
+    "acao": "fala"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "trono",
+    "x": 540,
+    "y": 1150
+   },
+   {
+    "o": "rolo",
+    "x": 830,
+    "y": 820,
+    "surge": 1.2
+   }
+  ],
+  "texto": "Eles responderam: “Em Belém de Judá, porque assim está escrito pelo profeta: ‘E tu, Belém, terra de Judá, não és a menos importante entre as principais de Judá, porque de ti sairá o guia que há de governar o meu povo de Israel.’”",
+  "fala": "Eles responderam: “Em Belém de Judá, porque assim está escrito pelo profeta: ‘E tu, Belém, terra de Judá, não és a menos importante entre as principais de Judá, porque de ti sairá o guia que há de governar o meu povo de Israel.’”",
+  "ref": "Mt 2,5-6"
+ },
+ {
+  "palco": "palacio",
+  "atores": [
+   {
+    "quem": "rei",
+    "x": 700,
+    "acao": "fala",
+    "dir": -1
+   },
+   {
+    "quem": "mago",
+    "x": 200
+   },
+   {
+    "quem": "mago",
+    "x": 350,
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a"
+   },
+   {
+    "quem": "mago",
+    "x": 500,
+    "cor": "#3a4a8a",
+    "manto": "#c0874d"
+   }
+  ],
+  "texto": "Então Herodes chamou os magos em segredo e procurou saber deles, com todo o cuidado, quanto tempo fazia que a estrela lhes tinha aparecido. Depois os enviou a Belém, dizendo: “Ide e informai-vos bem sobre esse menino. Quando o tiverdes encontrado, vinde me dizer, para que eu também vá adorá-lo.”",
+  "fala": "Então Herodes chamou os magos em segredo e procurou saber deles, com todo o cuidado, quanto tempo fazia que a estrela lhes tinha aparecido. Depois os enviou a Belém, dizendo: “Ide e informai-vos bem sobre esse menino. Quando o tiverdes encontrado, vinde me dizer, para que eu também vá adorá-lo.”",
+  "ref": "Mt 2,7-8"
+ },
+ {
+  "palco": "deserto",
+  "hora": "noite",
+  "atores": [
+   {
+    "quem": "mago",
+    "x": 300,
+    "mov": [
+     [
+      0,
+      -100
+     ],
+     [
+      6,
+      420
+     ]
+    ],
+    "acao": "bracos"
+   },
+   {
+    "quem": "mago",
+    "x": 470,
+    "mov": [
+     [
+      0,
+      60
+     ],
+     [
+      6,
+      620
+     ]
+    ],
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a",
+    "acao": "bracos"
+   },
+   {
+    "quem": "mago",
+    "x": 640,
+    "mov": [
+     [
+      0,
+      220
+     ],
+     [
+      6,
+      810
+     ]
+    ],
+    "cor": "#3a4a8a",
+    "manto": "#c0874d",
+    "acao": "bracos"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "estrela",
+    "x": 880,
+    "y": 300,
+    "mov": [
+     [
+      0,
+      900,
+      280
+     ],
+     [
+      6,
+      860,
+      360
+     ]
+    ]
+   }
+  ],
+  "efeito": "brilho",
+  "texto": "Depois de ouvir as palavras do rei, eles partiram. E logo a estrela que tinham visto no Oriente lhes apareceu e ia adiante deles, até que chegou e parou sobre o lugar onde estava o menino. Quando viram a estrela, sentiram uma alegria imensa.",
+  "fala": "Depois de ouvir as palavras do rei, eles partiram. E logo a estrela que tinham visto no Oriente lhes apareceu e ia adiante deles, até que chegou e parou sobre o lugar onde estava o menino. Quando viram a estrela, sentiram uma alegria imensa.",
+  "ref": "Mt 2,9-10"
+ },
+ {
+  "palco": "casa",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "maria",
+    "x": 260,
+    "acao": "carrega",
+    "bebeAureola": true
+   },
+   {
+    "quem": "mago",
+    "x": 520,
+    "dir": -1,
+    "acao": "ajoelha"
+   },
+   {
+    "quem": "mago",
+    "x": 720,
+    "dir": -1,
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a",
+    "acao": "ajoelha"
+   },
+   {
+    "quem": "mago",
+    "x": 920,
+    "dir": -1,
+    "cor": "#3a4a8a",
+    "manto": "#c0874d",
+    "acao": "oferece"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "presentes",
+    "x": 450,
+    "y": 1250,
+    "surge": 2.5
+   }
+  ],
+  "texto": "Entrando na casa, encontraram o menino com Maria, sua mãe, e, prostrando-se, o adoraram. Depois abriram os seus cofres e lhe fizeram as suas ofertas de ouro, incenso e mirra.",
+  "fala": "Entrando na casa, encontraram o menino com Maria, sua mãe, e, prostrando-se, o adoraram. Depois abriram os seus cofres e lhe fizeram as suas ofertas de ouro, incenso e mirra.",
+  "ref": "Mt 2,11"
+ },
+ {
+  "palco": "estrada",
+  "hora": "tarde",
+  "atores": [
+   {
+    "quem": "mago",
+    "x": 560,
+    "mov": [
+     [
+      0,
+      560
+     ],
+     [
+      12,
+      1300
+     ]
+    ]
+   },
+   {
+    "quem": "mago",
+    "x": 400,
+    "mov": [
+     [
+      0,
+      400
+     ],
+     [
+      12,
+      1140
+     ]
+    ],
+    "cor": "#8a3a3a",
+    "manto": "#e8c46a"
+   },
+   {
+    "quem": "mago",
+    "x": 240,
+    "mov": [
+     [
+      0,
+      240
+     ],
+     [
+      12,
+      980
+     ]
+    ],
+    "cor": "#3a4a8a",
+    "manto": "#c0874d"
+   }
+  ],
+  "texto": "Tendo recebido em sonho a resposta de que não voltassem a Herodes, regressaram por outro caminho para a sua terra.",
+  "fala": "Tendo recebido em sonho a resposta de que não voltassem a Herodes, regressaram por outro caminho para a sua terra. Palavra da Salvação.",
+  "ref": "Mt 2,12"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]

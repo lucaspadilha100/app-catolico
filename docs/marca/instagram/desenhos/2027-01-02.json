@@ -1,0 +1,196 @@
+[
+ {
+  "cena": "titulo",
+  "rotulo": "EVANGELHO DO DIA",
+  "titulo": "A voz que clama no deserto",
+  "referencia": "Jo 1,19-28",
+  "fala": "Evangelho de Jesus Cristo segundo São João.",
+  "min": 4.5
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "parado"
+   },
+   {
+    "quem": "fariseu",
+    "x": 760,
+    "de": 1250,
+    "dur": 2.5,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 940,
+    "de": 1400,
+    "dur": 2.5,
+    "dir": -1,
+    "cor": "#cfc0a0"
+   }
+  ],
+  "texto": "Este é o testemunho que João deu, quando os judeus lhe enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem és tu?”",
+  "fala": "Este é o testemunho que João deu, quando os judeus lhe enviaram de Jerusalém sacerdotes e levitas para lhe perguntar: “Quem és tu?”",
+  "ref": "Jo 1,19"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 760,
+    "dir": -1,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      3,
+      "fala"
+     ]
+    ]
+   },
+   {
+    "quem": "fariseu",
+    "x": 940,
+    "dir": -1,
+    "cor": "#cfc0a0"
+   }
+  ],
+  "texto": "Ele confessou e não negou. Confessou: “Eu não sou o Cristo.” Perguntaram-lhe: “Então quem és? És tu Elias?” Ele respondeu: “Não sou.” “És tu profeta?” Respondeu: “Não.”",
+  "fala": "Ele confessou e não negou. Confessou: “Eu não sou o Cristo.” Perguntaram-lhe: “Então quem és? És tu Elias?” Ele respondeu: “Não sou.” “És tu profeta?” Respondeu: “Não.”",
+  "ref": "Jo 1,20-21"
+ },
+ {
+  "palco": "deserto",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 420,
+    "acao": [
+     [
+      0,
+      "parado"
+     ],
+     [
+      3,
+      "chama"
+     ]
+    ]
+   },
+   {
+    "quem": "fariseu",
+    "x": 820,
+    "dir": -1,
+    "acao": "fala"
+   }
+  ],
+  "texto": "Disseram-lhe então: “Quem és tu, afinal, para que possamos dar resposta aos que nos enviaram? Que dizes de ti mesmo?” Ele respondeu: “Eu sou a voz de quem clama no deserto: ‘Endireitai o caminho do Senhor’, como disse o profeta Isaías.”",
+  "fala": "Disseram-lhe então: “Quem és tu, afinal, para que possamos dar resposta aos que nos enviaram? Que dizes de ti mesmo?” Ele respondeu: “Eu sou a voz de quem clama no deserto: ‘Endireitai o caminho do Senhor’, como disse o profeta Isaías.”",
+  "ref": "Jo 1,22-23"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "parado"
+   },
+   {
+    "quem": "fariseu",
+    "x": 760,
+    "dir": -1,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 940,
+    "dir": -1,
+    "cor": "#cfc0a0",
+    "acao": "aponta"
+   }
+  ],
+  "texto": "Os que tinham sido enviados eram do grupo dos fariseus. Eles lhe fizeram esta pergunta: “Por que batizas, então, se não és o Cristo, nem Elias, nem profeta?”",
+  "fala": "Os que tinham sido enviados eram do grupo dos fariseus. Eles lhe fizeram esta pergunta: “Por que batizas, então, se não és o Cristo, nem Elias, nem profeta?”",
+  "ref": "Jo 1,24-25"
+ },
+ {
+  "palco": "rio",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 330,
+    "acao": "fala"
+   },
+   {
+    "quem": "fariseu",
+    "x": 760,
+    "dir": -1
+   },
+   {
+    "quem": "fariseu",
+    "x": 940,
+    "dir": -1,
+    "cor": "#cfc0a0"
+   }
+  ],
+  "objetos": [
+   {
+    "o": "agua",
+    "x": 420,
+    "y": 900,
+    "surge": 1.0
+   }
+  ],
+  "texto": "João lhes respondeu: “Eu batizo em água, mas no meio de vós esteve alguém que vós não conheceis. É ele o que há de vir depois de mim, que foi posto acima de mim, e eu não sou digno de desamarrar a correia dos seus sapatos.”",
+  "fala": "João lhes respondeu: “Eu batizo em água, mas no meio de vós esteve alguém que vós não conheceis. É ele o que há de vir depois de mim, que foi posto acima de mim, e eu não sou digno de desamarrar a correia dos seus sapatos.”",
+  "ref": "Jo 1,26-27"
+ },
+ {
+  "palco": "rio",
+  "efeito": "brilho",
+  "atores": [
+   {
+    "quem": "joao",
+    "x": 420,
+    "y": 1250,
+    "acao": "abencoa"
+   },
+   {
+    "quem": "homem",
+    "x": 640,
+    "y": 1270,
+    "acao": "ajoelha",
+    "dir": -1
+   }
+  ],
+  "objetos": [
+   {
+    "o": "agua",
+    "x": 600,
+    "y": 980,
+    "surge": 1.0
+   }
+  ],
+  "texto": "Isso aconteceu em Betânia, do outro lado do Jordão, onde João estava batizando.",
+  "fala": "Isso aconteceu em Betânia, do outro lado do Jordão, onde João estava batizando. Palavra da Salvação.",
+  "ref": "Jo 1,28"
+ },
+ {
+  "cena": "fim",
+  "fala": "O Evangelho de cada dia está no app Minha Igrejinha.",
+  "linha1": "O Evangelho de cada dia,",
+  "linha2": "lido e narrado no app.",
+  "min": 4
+ }
+]
