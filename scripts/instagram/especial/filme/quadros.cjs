@@ -33,7 +33,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><style>
 #legenda { position: absolute; left: 120px; width: 790px; top: 1262px; height: 300px; display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 0 20px; font: 700 66px/1.24 Literata; color: #fff; text-align: center; -webkit-text-stroke: 12px #140c06; paint-order: stroke fill; }
 #legenda span { display: inline-block; } #legenda .a { color: #ffd15c; transform: translateY(-5px); }
 #ref { position: absolute; left: 120px; width: 790px; top: 1576px; text-align: center; font: 700 34px Inter; color: #ffe2a0; -webkit-text-stroke: 7px #140c06; paint-order: stroke fill; }
-${DEITADO ? "#legenda { left: 200px; width: 1520px; top: 868px; height: 150px; font-size: 56px; -webkit-text-stroke-width: 10px; } #ref { left: 200px; width: 1520px; top: 1022px; font-size: 26px; -webkit-text-stroke-width: 6px; }" : ""}
+${DEITADO ? "#legenda { left: 80px; width: 1760px; top: 868px; height: 150px; font-size: 56px; -webkit-text-stroke-width: 10px; } #ref { left: 200px; width: 1520px; top: 1022px; font-size: 26px; -webkit-text-stroke-width: 6px; }" : ""}
 </style></head><body><svg id="tela" xmlns="http://www.w3.org/2000/svg" width="${TELA[0]}" height="${TELA[1]}" viewBox="${DEITADO ? "-484 168 2048 1152" : "0 0 1080 1920"}"></svg><div id="legenda"></div><div id="ref"></div>
 <script>window.FORMATO = "${DEITADO ? "deitado" : ""}";
 ${codigo.replaceAll("SIMBOLO", simbolo)}\nwindow.iniciar = (dados) => window.montar(dados, planos);</script></body></html>`;
