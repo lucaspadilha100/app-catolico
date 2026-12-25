@@ -41,20 +41,30 @@ Cerca de 1h40 no total. Cenas que faltam, contando os Evangelhos do dia já dese
 | 15 | 6 min | 143 | |
 | 16 | 3 min | 57 | |
 
-### Calendário proposto (falta o dono confirmar)
-2027 é o ano de Marcos na liturgia. A Paixão e a Ressurreição caem nos dias certos.
+## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não)
+O primeiro dia depende de o dono aprovar o Marcos 1. Começando em 10/1:
 
-| Dia | Capítulo |
-|---|---|
-| Domingos de 10/1 a 14/2 | 1 a 6 |
-| Quarta 17/2, domingo 21/2, quarta 24/2, domingo 28/2 | 7, 8, 9, 10 |
-| Quarta 3/3, domingo 7/3, quarta 10/3 | 11, 12, 13 |
-| Domingo de Ramos, 21/3 | 14 |
-| Sexta-feira Santa, 26/3 | 15 |
-| Domingo de Páscoa, 28/3 | 16 e, no YouTube, o filme completo |
+| Livro | Capítulos | De | Até |
+|---|---|---|---|
+| Marcos | 16 | 10/1 | 9/2 |
+| João | 21 | 11/2 | 23/3 (terça-feira santa) |
+| **Filme da Paixão** | 1 | 26/3 (Sexta-feira Santa) | |
+| Lucas | 24 | 30/3 | 15/5 |
+| Mateus | 28 | 17/5 | 10/7 |
 
-## Depois de Marcos
-Ordem sugerida: João, Lucas, Mateus, Atos, Gênesis, Êxodo, e o resto livro a livro.
+Marcos inteiro antes da Páscoa é o compromisso. João antes da Páscoa cabe no calendário, mas são cerca de 3.100 cenas em 40 dias: só entra se Marcos estiver pronto com folga. Se atrasar, continua depois da Páscoa. A ordem dos livros depois de Marcos é sugestão.
+
+No fim de cada livro, o filme completo no YouTube. Por ora, só os Evangelhos; os outros livros da Bíblia vêm depois.
+
+## O filme da Paixão (Páscoa de 2027)
+Pedido do dono: só a Paixão de Cristo, bem detalhada, juntando o que a Bíblia inteira traz.
+- **Texto:** só versículos da nossa Bíblia, com a referência na tela em cada cena. Nada de emenda nossa entre um e outro.
+- **Base:** Mt 26-28, Mc 14-16, Lc 22-24 e Jo 13 e 18-21, em ordem, com o que só um deles conta no lugar certo (o suor de sangue em Lucas, a túnica e o lado aberto em João, o sonho da mulher de Pilatos em Mateus, o bom ladrão em Lucas).
+- **O que foi anunciado antes e o que se disse depois:** Is 50 e 52-53, Sl 21(22), 30(31) e 68(69), Zc 9, 11, 12 e 13, Sb 2, Ex 12, At 2, 1Cor 11 e 15, Fl 2, Hb 5, 1Pd 2. Conferir cada um antes de escrever.
+- **Quando os Evangelhos contam de modo diferente** (a hora, a ordem das negações), não se força um acordo: fica a versão de um deles, com a referência.
+- **Cuidado:** o povo judeu não é culpado pela morte de Jesus (Concílio Vaticano II, Nostra Aetate 4; CIC 597-598). Sofrimento mostrado com respeito, sem sangue explícito, porque criança assiste.
+- Termina na Ressurreição.
+- Roteiro inteiro para o dono ler antes de desenhar. Meta: roteiro até o fim de fevereiro, filme até 20/3.
 
 ## A resolver antes de publicar
 - **YouTube:** criar o canal. Vídeo enviado por programa que o Google ainda não auditou fica privado, então no começo o dono sobe o arquivo; título, descrição e capa vão prontos.
