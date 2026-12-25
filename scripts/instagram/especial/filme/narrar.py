@@ -41,7 +41,10 @@ def da_guarda(texto, wav):
 def narrar(texto, wav):
     guardado = wav + ".json"
     if os.path.exists(wav) and os.path.exists(guardado):
-        return json.load(open(guardado))
+        marcas = json.load(open(guardado))
+        # o roteiro pode ter mudado: a fala de número igual só serve se disser as mesmas palavras
+        if limpa("".join(m[2] for m in marcas)) == limpa(texto):
+            return marcas
     marcas = da_guarda(texto, wav)
     if marcas is not None:
         json.dump(marcas, open(guardado, "w"), ensure_ascii=False)
