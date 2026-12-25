@@ -46,15 +46,15 @@ for i, f in enumerate(dados["falas"], 1):
     filtros.append(f"[{i}:a]aresample=48000,adelay={ms}|{ms},apad[f{i}]")
 n = len(dados["falas"])
 args += ["-i", os.path.join(pasta, "efeitos.wav"), "-stream_loop", "-1", "-i", trilha]
-filtros.append("".join(f"[f{i}]" for i in range(1, n + 1)) + f"amix=inputs={n}:normalize=0,atrim=0:{total}[voz]")
-filtros.append(f"[{n + 1}:a]volume=0.55[som]")
+filtros.append("".join(f"[f{i}]" for i in range(1, n + 1)) + f"amix=inputs={n}:normalize=0,atrim=0:{total}{',pan=stereo|c0=c0|c1=c0' if longo else ''}[voz]")
+filtros.append(f"[{n + 1}:a]volume=0.55{',pan=stereo|c0=c0|c1=c0' if longo else ''}[som]")
 filtros.append(f"[{n + 2}:a]aresample=48000,volume={0.4 if longo else 0.22},atrim=0:{total},afade=t=in:d=0.6,afade=t=out:st={total - 2}:d=2[{'baixa' if longo else 'fundo'}]")
 if longo:
     filtros.append("[voz]asplit[narra][chave]")
     filtros.append("[baixa][chave]sidechaincompress=threshold=0.03:ratio=4:attack=80:release=900[fundo]")
 filtros.append(f"[{'narra' if longo else 'voz'}][som][fundo]amix=inputs=3:normalize=0,alimiter=limit=0.95[a]")
 saida = os.path.join(pasta, nome + ".mp4")
-args += ["-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", *(["-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart"] if so_som else [*(ALTA if longo else [*(["-vf", "scale=720:1280"] if reduzir(total) else []), *compressao(total)])]), "-t", str(total), saida]
+args += ["-filter_complex", ";".join(filtros), "-map", "0:v", "-map", "[a]", *(["-c:v", "copy", "-c:a", "aac", "-b:a", "192k" if longo else "128k", "-movflags", "+faststart"] if so_som else [*(ALTA if longo else [*(["-vf", "scale=720:1280"] if reduzir(total) else []), *compressao(total)])]), "-t", str(total), saida]
 subprocess.run(args, check=True)
 shutil.rmtree(quadros, ignore_errors=True)
 print(saida, total)

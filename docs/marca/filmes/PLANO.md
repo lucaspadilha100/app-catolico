@@ -66,8 +66,18 @@ Pedido do dono: só a Paixão de Cristo, bem detalhada, juntando o que a Bíblia
 - Termina na Ressurreição.
 - Roteiro inteiro para o dono ler antes de desenhar. Meta: roteiro até o fim de fevereiro, filme até 20/3.
 
+## Tudo pronto e guardado antes (dono, 25/12/2026)
+Os vídeos são gravados com antecedência e ficam guardados com a data marcada. No dia, o robô do GitHub só envia o arquivo: não desenha, não narra e não depende do Claude.
+- **Onde ficam:** GitHub Releases do repositório, um por livro, em rascunho (o público não vê antes da hora). Sem limite de total nem de banda; cada arquivo até 2 GiB, 1.000 por release (documentação do GitHub, conferida em 25/12/2026). Uma cópia fica com o dono, no computador ou no Drive.
+- **O que acompanha cada capítulo:** vídeo em pé, vídeo deitado, as duas capas, a legenda do Instagram, título e descrição do YouTube, a data.
+- **Só entra na fila o que o dono assistiu e aprovou.**
+- **Instagram:** o robô manda os bytes (`upload_type=resumable`, `rupload.facebook.com`), sem precisar de endereço público. Limites: 15 minutos e 300 MB. A capa vai por `cover_url`, que precisa ser pública: o robô a põe no ramo `instagram` na hora. O envio por bytes exige aplicativo com login do Facebook para empresas: testar com o nosso token antes de contar com isso.
+- **YouTube:** o dono sobe vários de uma vez e deixa agendados no YouTube Studio.
+- **O que pode parar o robô:** o GitHub desliga tarefa agendada de repositório público depois de 60 dias sem atividade. Os registros diários no ramo `instagram` são atividade, mas falta confirmar que contam. O relógio (`instagram-relogio.yml`) se religa sozinho. O token da Meta é de usuário do sistema e não vence.
+- **O que acaba se ninguém fizer mais:** desenho do Evangelho do dia em 28/2 e curiosidades em 31/1. Evangelho narrado, santos, terço e stories são gerados sem data para acabar.
+
 ## A resolver antes de publicar
-- **YouTube:** criar o canal. Vídeo enviado por programa que o Google ainda não auditou fica privado, então no começo o dono sobe o arquivo; título, descrição e capa vão prontos.
-- **Instagram:** o capítulo passa dos 20 MB do endereço de hoje. Achar outro lugar para o arquivo e testar o envio antes do dia 10/1.
-- **Voz:** a atual vem de um acesso não oficial. Trocar por uma voz com licença antes de pedir monetização.
-- **Público do YouTube:** marcar "para crianças" desliga comentários e parte da renda. Decidir com a regra do YouTube na mão.
+- **Voz:** a atual vem de um acesso não oficial. A mesma voz (`pt-BR-AntonioNeural`) existe no serviço oficial da Microsoft (Azure Speech), com 500 mil caracteres por mês grátis; os quatro Evangelhos somam 404 mil. Falta o dono criar a conta, e conferir os termos de uso. A gravação final sai com ela; os desenhos não mudam, só se grava de novo.
+- **Envio ao Instagram:** montar a fila dos capítulos e testar antes de 10/1.
+- **YouTube:** o dono cria o canal. "Para crianças" desliga comentários e parte da renda: decidir com a regra do YouTube na mão.
+- **Facebook:** o dono cria a página.
