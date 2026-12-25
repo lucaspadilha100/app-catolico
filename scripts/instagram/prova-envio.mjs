@@ -30,3 +30,4 @@ for (const [nome, arq, cabecalhos] of [
     }
   } catch (e) { console.log(nome, limpo(e.message)); }
 }
+// segunda rodada
