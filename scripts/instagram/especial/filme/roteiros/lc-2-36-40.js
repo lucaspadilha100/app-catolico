@@ -1,0 +1,3 @@
+// inclui: lc-2-22-40.js
+const TITULO = "Ana, a profetisa";
+const planos = [{ ...planosBase[0], d: abertura("Ana,", "a profetisa", (t, d) => { const c = chaves(t, [[0, 540, 640, 1], [d, 540, 690, 1.14]]); return interior(c, t) + cam(c, clarao(540, 880, 560, 0.6) + P("idosa", lerp(260, 470, sai(t / 1.3)), 1230, 2.5, t, { anda: t < 1.3 ? "corre" : 0, pose: t < 1.3 ? undefined : "alegria", cara: "riso", olhar: 0.6 }) + P("maria", 850, 1230, 2.1, t, { dir: -1, pose: "carrega", colo: BEBE, cara: "riso", olhar: 0.6, k: 4 })) + poeira(t, 24); }) }, ...planosBase.slice(planosBase.findIndex((p) => p.f === 18))];
