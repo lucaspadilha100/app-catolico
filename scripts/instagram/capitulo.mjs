@@ -1,7 +1,7 @@
 import { execFileSync, execSync } from "node:child_process";
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
-import { publicarReelDoArquivo } from "./api.mjs";
+import { publicarReelDoArquivo, publicarReelDoEndereco } from "./api.mjs";
 
 const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
@@ -15,6 +15,23 @@ const registro = () => (existsSync(REGISTRO) ? JSON.parse(readFileSync(REGISTRO,
 const base = item && `${FILME}/livros/${item.capitulo}`;
 const capa = join(pasta, "capitulo-capa.jpg");
 const video = join(SAIDA, "filme.mp4");
+
+function hospedar() {
+  const leve = join(SAIDA, "instagram.mp4");
+  const dur = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video]).toString());
+  const taxa = Math.min(8000, Math.floor((85e6 * 8) / dur / 1000) - 136);
+  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "20", "-maxrate", `${taxa}k`, "-bufsize", `${taxa}k`, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", leve]);
+  const tamanho = statSync(leve).size;
+  if (tamanho > 99e6) throw new Error(`a cópia ficou com ${(tamanho / 1e6).toFixed(0)} MB`);
+  const git = (args, input) => execFileSync("git", args, { input }).toString().trim();
+  const blob = git(["hash-object", "-w", leve]);
+  const arvore = git(["mktree"], `100644 blob ${blob}\tcapitulo.mp4\n`);
+  const commit = git(["commit-tree", arvore, "-m", `Vídeo do capítulo ${item.capitulo}`]);
+  execFileSync("git", ["push", "-q", "--force", "origin", `${commit}:refs/capitulos/atual`], { stdio: "inherit" });
+  const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/capitulo.mp4`;
+  console.log(`Vídeo de ${(tamanho / 1e6).toFixed(0)} MB em ${url}`);
+  return url;
+}
 
 if (acao === "falta") {
   const motivo = !item ? "não há capítulo marcado para hoje" : !teste && !item.aprovado ? `${item.capitulo} ainda não foi aprovado` : !teste && registro().capitulo ? "já publicado" : null;
@@ -32,12 +49,18 @@ if (acao === "gravar") {
 
 if (acao === "publicar") {
   const mb = statSync(video).size / 1e6;
-  if (mb > 295) throw new Error(`o vídeo tem ${mb.toFixed(0)} MB e o Instagram aceita 300`);
   const commit = execSync("git rev-parse HEAD", { cwd: resolve(pasta) }).toString().trim();
   const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/${basename(resolve(pasta))}/capitulo-capa.jpg`;
   const legenda = readFileSync(`${base}.txt`, "utf8").trim();
   console.log(`${item.capitulo}: ${mb.toFixed(0)} MB\nCapa: ${url}\nLegenda:\n${legenda}`);
-  const reel = await publicarReelDoArquivo(video, legenda, url, teste);
+  let reel;
+  try {
+    reel = await publicarReelDoEndereco(hospedar(), legenda, url, teste);
+  } catch (e) {
+    if (/media_publish/.test(e.message)) throw e;
+    console.log(`::warning::Pelo endereço não foi (${e.message}). Enviando o arquivo.`);
+    reel = await publicarReelDoArquivo(video, legenda, url, teste);
+  }
   if (teste) console.log("Teste: o Instagram recebeu e aceitou o vídeo; nada foi publicado.");
   else {
     writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString() } }, null, 1));

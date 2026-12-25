@@ -77,6 +77,14 @@ export async function publicarReel(url, legenda) {
   return publicarContainer(c.id, 120);
 }
 
+export async function publicarReelDoEndereco(url, legenda, capa, soTeste = false) {
+  const { id } = credenciais();
+  const c = await chamar(`/${id}/media`, { media_type: "REELS", video_url: url, caption: legenda.slice(0, 2200), share_to_feed: "true", ...(capa ? { cover_url: capa } : {}) });
+  if (!soTeste) return publicarContainer(c.id, 400);
+  await aguardarPronto(c.id, 400);
+  return null;
+}
+
 export async function publicarReelDoArquivo(arquivo, legenda, capa, soTeste = false) {
   const { token, id } = credenciais();
   const bytes = readFileSync(arquivo);
