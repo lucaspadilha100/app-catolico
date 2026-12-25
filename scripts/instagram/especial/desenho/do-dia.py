@@ -148,6 +148,26 @@ def automatico(pasta):
     return cenas, ref
 
 
+def filme(pasta, trabalho):
+    dia = json.load(open(os.path.join(pasta, "dia.json")))
+    ref = next(i for i in dia["itens"] if i["slot"] == "evangelho")["nome"].replace("Evangelho ", "")
+    nome = re.sub(r"[^a-z0-9]+", "-", sem_acento(ref)).strip("-")
+    roteiro = os.path.join(AQUI, "../filme/roteiros", f"{nome}.js")
+    if not os.path.exists(roteiro):
+        return None
+    letras = lambda t: re.sub(r"[^a-z0-9]", "", sem_acento(t))
+    planos = os.path.join(trabalho, "conferir.json")
+    subprocess.run(["node", os.path.join(AQUI, "../filme/quadros.cjs"), "planos", roteiro, planos], check=True)
+    dito = letras(" ".join(p["t"] for p in json.load(open(planos))[1:-1]))
+    if dito != letras(" ".join(json.load(open(os.path.join(pasta, "reel-evangelho.json")))["falas"][1:-1])):
+        print(f"::warning::O texto do roteiro {nome} não bate com o Evangelho do dia; sai o desenho simples.")
+        return None
+    subprocess.run([sys.executable, os.path.join(AQUI, "../filme/filme.py"), roteiro, trabalho], check=True)
+    os.replace(os.path.join(trabalho, "filme.mp4"), os.path.join(trabalho, "desenho.mp4"))
+    titulo = re.search(r'const TITULO = "([^"]+)"', open(roteiro, encoding="utf-8").read())
+    return ref, titulo.group(1) if titulo else ""
+
+
 def main():
     data, pasta = sys.argv[1], os.path.abspath(sys.argv[2])
     esp = os.path.join(RAIZ, "docs/marca/instagram/especiais", data, "especial.json")
@@ -159,19 +179,26 @@ def main():
     if any(i.get("video") == VIDEO for i in dia["itens"]):
         print("O desenho do dia já está pronto.")
         return
-    proprio = os.path.join(RAIZ, "docs/marca/instagram/desenhos", f"{data}.json")
-    if os.path.exists(proprio):
-        cenas = json.load(open(proprio))
-        ref = cenas[0].get("referencia", "")
-        titulo = cenas[0].get("titulo", "")
-    else:
-        cenas, ref = automatico(pasta)
-        titulo = ""
     trabalho = os.path.join(pasta, ".desenho")
     os.makedirs(trabalho, exist_ok=True)
-    roteiro = os.path.join(trabalho, "roteiro.json")
-    json.dump(cenas, open(roteiro, "w"), ensure_ascii=False)
-    subprocess.run([sys.executable, os.path.join(AQUI, "desenho.py"), roteiro, trabalho], check=True)
+    try:
+        pronto = filme(pasta, trabalho)
+    except Exception as e:
+        print(f"::warning::O filme do Evangelho falhou ({e}); sai o desenho simples.")
+        pronto = None
+    if pronto:
+        ref, titulo = pronto
+    else:
+        proprio = os.path.join(RAIZ, "docs/marca/instagram/desenhos", f"{data}.json")
+        if os.path.exists(proprio):
+            cenas = json.load(open(proprio))
+            ref, titulo = cenas[0].get("referencia", ""), cenas[0].get("titulo", "")
+        else:
+            cenas, ref = automatico(pasta)
+            titulo = ""
+        roteiro = os.path.join(trabalho, "roteiro.json")
+        json.dump(cenas, open(roteiro, "w"), ensure_ascii=False)
+        subprocess.run([sys.executable, os.path.join(AQUI, "desenho.py"), roteiro, trabalho], check=True)
     shutil.move(os.path.join(trabalho, "desenho.mp4"), os.path.join(pasta, VIDEO))
     shutil.rmtree(trabalho, ignore_errors=True)
     legenda = "\n\n".join([

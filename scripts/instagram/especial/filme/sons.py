@@ -31,10 +31,6 @@ def soma(partes, d):
     return out
 
 
-def brilho():
-    return 0.32 * soma([(i * 0.055, nota(f, 0.9, 5)) for i, f in enumerate([1318, 1661, 1975, 2637, 3322])], 1.4)
-
-
 def vento():
     t = eixo(0.55)
     return 0.5 * ruido(0.55, 2200) * np.sin(np.pi * t / 0.55) ** 2
@@ -48,7 +44,7 @@ def estouro():
 def explosao():
     t = eixo(1.8)
     grave = np.sin(2 * np.pi * (75 - 18 * t) * t) * np.exp(-2.6 * t)
-    return 0.75 * grave + 0.22 * ruido(1.8, 1500) * np.exp(-4 * t) + soma([(0.05, 0.5 * brilho())], 1.8)
+    return 0.75 * grave + 0.22 * ruido(1.8, 1500) * np.exp(-4 * t)
 
 
 def batida():
@@ -103,7 +99,7 @@ def risada():
     return 0.25 * soma([(i * 0.13, um) for i in range(4)], 0.6)
 
 
-SONS = {f.__name__: f for f in (brilho, vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada)}
+SONS = {f.__name__: f for f in (vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada)}
 
 
 def faixa(eventos, total, arquivo):
