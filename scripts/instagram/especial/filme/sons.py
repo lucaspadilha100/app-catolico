@@ -99,12 +99,26 @@ def risada():
     return 0.25 * soma([(i * 0.13, um) for i in range(4)], 0.6)
 
 
-SONS = {f.__name__: f for f in (vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada)}
+def papel():
+    def folha(d):
+        t = eixo(d)
+        return ruido(d, 2400) * np.sin(np.pi * t / d) ** 2 * (0.7 + 0.3 * np.sin(2 * np.pi * 23 * t))
+    return 0.22 * soma([(0, folha(0.2)), (0.17, folha(0.3))], 0.55)
+
+
+SONS = {f.__name__: f for f in (vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada, papel)}
+
+
+def desconhecidos(planos):
+    return sorted({nome for p in planos for _, nome in p.get("som") or [] if nome not in SONS})
 
 
 def faixa(eventos, total, arquivo):
     out = np.zeros(int(SR * (total + 3)))
     for em, nome in eventos:
+        if nome not in SONS:
+            print(f"::warning::Som que não existe: {nome}")
+            continue
         x = SONS[nome]()
         a = max(0, int(SR * em))
         b = min(len(out), a + len(x))

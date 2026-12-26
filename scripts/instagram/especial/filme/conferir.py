@@ -12,6 +12,9 @@ os.makedirs(O, exist_ok=True)
 nome = lambda ref: re.sub(r"[^a-z0-9]+", "-", "".join(c for c in unicodedata.normalize("NFD", ref.lower()) if unicodedata.category(c) != "Mn")).strip("-")
 node = ["node", os.path.join(AQUI, "quadros.cjs")]
 subprocess.run([*node, "planos", R, O + "/planos.json"], check=True)
+from sons import desconhecidos
+if desconhecidos(json.load(open(O + "/planos.json"))):
+    raise SystemExit(f"SOM QUE NÃO EXISTE: {desconhecidos(json.load(open(O + '/planos.json')))}")
 subprocess.run([os.environ.get("PYTHON_VOZ", sys.executable), os.path.join(AQUI, "narrar.py"), O + "/planos.json", O], check=True)
 P = json.load(open(O + "/tempos.json"))["planos"]
 bom = True

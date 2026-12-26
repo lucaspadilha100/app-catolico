@@ -14,6 +14,10 @@ R = os.path.join(AQUI, livro, cap + ".js")
 node = ["node", os.path.join(FILME, "quadros.cjs")]
 subprocess.run([*node, "planos", R, O + "/planos.json"], check=True)
 P = json.load(open(O + "/planos.json"))
+sys.path.insert(0, FILME)
+from sons import desconhecidos
+if desconhecidos(P):
+    raise SystemExit(f"SOM QUE NÃO EXISTE: {desconhecidos(P)}")
 if livro == "ss":
     subprocess.run([sys.executable, os.path.join(AQUI, "ss", "conferir_textos.py")], check=True, stdout=subprocess.DEVNULL)
     dia = next(x for x in json.load(open(os.path.join(AQUI, "ss", "textos.json"))) if x["id"] == cap)

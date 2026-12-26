@@ -26,7 +26,7 @@ Padrão aprovado pelo dono em 25/12/2026. O que ele pediu: nada estático. Cada 
 - Gente: `P(tipo, x, yDosPés, escala, t, { pose, anda: "anda" | "corre", cara, olhar: -1..1, cima: -1..1, fala: 1 | 2, dir: 1 | -1, k, balanca, tomba, inclina, ajoelha, colo: { santo, acordado }, mao: svg, roupa: { ... }, voa })`. `pose, cara, fala, olhar, cima, ajoelha` aceitam `[[t, valor], ...]`. `k` diferente para cada um (senão piscam juntos). Tipos em `TIPOS`, poses em `POSES`, caras: feliz, riso, surpresa, triste, serio, bravo, dorme, reza. Personagem novo: `roupa` por cima de um tipo. Também `boneChega, multidao, nenem, deitado`.
 - Bichos e coisas: `ovelha, jumento, vaca, elefante, girafa, leao, baleia, ave, bando, borboleta, peixe, pao, cesto, rolo, mesa, cama, cocho, barco, pedra, trono, casa, arvore, palmeira, flor, coracao, lamparina, chama, palma, balao, cartela, letreiro`.
 - Luz: `clarao, raios, luzViva, feixe, faiscas, poeira, multiplica(cor, força)` (escurece ou tinge), `chuva, rajada`.
-- Sons (`som: [[quando, nome]]`): vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada. Suaves e com motivo, no máximo uns dois por plano. ⚠️ Nada de sino, "plim" ou brilho agudo: o dono mandou tirar.
+- Sons (`som: [[quando, nome]]`): vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada, papel. Só estes existem: a conferência recusa outro nome. Suaves e com motivo, no máximo uns dois por plano. ⚠️ Nada de sino, "plim" ou brilho agudo: o dono mandou tirar.
 
 ## Fé e respeito
 - Jesus sempre com `tipo: "jesus"` (ou `jesusMenino`, `nenem({ santo: 1 })`); Maria e José com auréola. Vestir só Jesus de túnica branca com manto vermelho.

@@ -18,7 +18,7 @@ O dono aprovou o Marcos 1 em 25/12/2026 ("excelente demais, fiquei bem entretido
 - Roteiro existente entra por `trecho("mc-3-1-6")`, que já tira o título e o fecho. Se dois roteiros repetem um versículo, use um só.
 - **Roteiro de `../roteiros/` não se altera**: é usado pelo robô todo dia. Precisou mudar uma cena, use `ajustes`, ou refaça a cena no arquivo do capítulo.
 - `musica` só onde o clima da história muda: `sereno`, `caminho`, `gloria`, `tenso`, `noite`. Oito a doze trocas por capítulo, no máximo, nunca duas em menos de 8 s.
-- Efeitos sonoros suaves. **Nunca sino, plim ou brilho agudo.**
+- Efeitos sonoros suaves. **Nunca sino, plim ou brilho agudo.** Só os nomes de `SONS` em `../sons.py` existem; a conferência recusa outro.
 - Capa: uma cena alegre e clara da história mais conhecida do capítulo, com Jesus em destaque e sem nada cobrindo rosto nem letras. Em pé, o título ocupa até y = 690, e os personagens ficam abaixo (veja `PE` em `mc/1.js`). Deitado, o título fica à esquerda, e a cena usa o `x` que recebe. O quadro da capa é o de 62% do primeiro plano: tudo já no lugar nessa hora.
 
 ## Os dois formatos

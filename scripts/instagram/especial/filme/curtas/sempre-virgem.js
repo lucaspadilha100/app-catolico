@@ -8,7 +8,7 @@ const planos = [
     const c = zu(t, d, 1, 1.07, 540, 960);
     return nazare("ouro")([c[0], c[1] - 260, c[2]], t) + cam(c, `<rect x="-900" y="1290" width="2900" height="1300" fill="#d9c08a"/>` + clarao(540, 1200, 520, 0.7) + mariaDe(320, 1640, 2.6, t, { cara: "feliz", olhar: 0.5, pose: "peito" }) + P("jesus", 770, 1650, 2.6, t, { dir: -1, cara: "feliz", olhar: 0.4, pose: "maos" }));
   }, MM) },
-  K(1, "O Evangelho fala dos “irmãos” dele.", sinagoga, (t) => clarao(540, 620, 460, 0.8) + g(540, 640, 1.3 * pop(t, 0, 0.4), livro(1, t)) + povo(t, [["homem", 260, 2.1], ["mulher", 820, 2.1]], () => ({ cara: "surpresa", olhar: 0.5, pose: "peito" })), { tr: "desliza", som: [[0.2, "pagina"]] }),
+  K(1, "O Evangelho fala dos “irmãos” dele.", sinagoga, (t) => clarao(540, 620, 460, 0.8) + g(540, 640, 1.3 * pop(t, 0, 0.4), livro(1, t)) + povo(t, [["homem", 260, 2.1], ["mulher", 820, 2.1]], () => ({ cara: "surpresa", olhar: 0.5, pose: "peito" })), { tr: "desliza" }),
   K(1, "Na Bíblia, irmão também é parente.", campo("ouro"), (t) => povo(t, [["idoso", 190, 2.1], ["homem2", 540, 2.3], ["homem", 890, 2.2]], () => ({ cara: "riso", olhar: 0.3, pose: "maos" })), { tr: "funde" }),
   K(2, "Abraão disse a Ló: “somos irmãos”.", (c, t) => colinas(c, t, "ouro"), (t) => abrao(320, 1250, 2.6, t, { olhar: 0.6, fala: 1, cara: "feliz", pose: "maos" }) + lo(770, 1250, 2.5, t, { dir: -1, olhar: 0.6, pose: "peito" }), { tr: "desliza" }),
   K(2, "E Ló era sobrinho dele!", (c, t) => colinas(c, t, "ouro"), (t) => lo(540, 1260, 2.8, t, { cara: "riso", pose: "acena" }) + abrao(180, 1230, 1.9, t, { olhar: 0.6, pose: "ergue", cara: "riso" }), { z: [1, 1.12, 540, 800], tr: "funde", som: [[0.2, "batida"]] }),
