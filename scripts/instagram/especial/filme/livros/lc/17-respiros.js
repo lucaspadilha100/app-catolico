@@ -1,0 +1,19 @@
+// inclui: 17-pecas.js
+const R17 = (d) => ({ f: "r", t: "", d });
+const planos = [
+  // capa: Jesus e o samaritano que voltou para agradecer
+  R17((t, d, x = 540, baixo = 0) => { const y = 1190 + baixo * 0.7, k = baixo ? 0.9 : 1; return colina17("dia")([540, 800 - baixo * 0.45, 1], t) + raios(x, y - 380, 900, t, 30, 0.4) + clarao(x + 60, y - 360, 720, 1)
+    + limpo17(2, x + 720, y - 30, 1.5, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.6 }) + limpo17(8, x + 900, y - 40, 1.5, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 })
+    + jesus13(x + 170 * k, y, 2.5 * k, t, { dir: -1, pose: "ombro17", cara: "feliz", olhar: 0.6, cima: -0.3 })
+    + sam17(x - 270 * k, y + 60 * k, 2.15 * k, t, { dir: 1, ajoelha: 1, pose: "ora", cara: "riso", olhar: 0.7, cima: 0.6 }) + petalas13(t, 22, ["#ff9fb8", "#fff", "#ffd95a"]); }),
+  // o broto de mostarda e o passarinho
+  R17((t, d) => { const c = [540, 900, 1.1 + t * 0.03], u = ease(t / 2); return ceu13(c, t, "ouro") + cam(c, monte(960, 60, 0.7, "#a9b86a"), 0.35) + cam(c, `<path d="M-1300 1130 Q540 1080 2400 1130 V2600 H-1300Z" fill="#9a6a42"/>` + clarao(520, 980, 380, 0.8) + g(520, 1130, 1.6, `<path d="M0 0 Q${n1(S(t * 2) * 8)} -80 0 ${n1(-60 - 100 * u)}" stroke="#6fa04a" stroke-width="13" fill="none" stroke-linecap="round"/><g transform="translate(0 ${n1(-50 - 100 * u)}) scale(${n1(0.5 + 0.6 * u)})"><path d="M0 0 Q-90 -70 -104 6 Q-50 40 0 0Z" fill="#7fbb55"/><path d="M0 0 Q90 -70 104 6 Q50 40 0 0Z" fill="#92cb66"/></g>`) + g(800, 1170, 1.6, passaro13(t, 0)) + vezes(7, (i) => g(-300 + i * 290, 1230, 0.9, flor(t, i, ["#ffd166", "#fff"][i % 2])))); }),
+  // a volta para a mesa: o servo e a casa ao anoitecer
+  R17((t, d) => { const c = [540, 840, 1.02 + t * 0.02]; return ceu13(c, t, "tarde") + cam(c, monte(960, 60, 0.7, "#9a7f8a"), 0.35) + cam(c, chao13("#c9a070", 1090) + g(860, 1110, 1.15, casa(320, 340, COR13[0], { luz: 1 })) + g(-200, 1110, 1.1, oliveira(t, 1)) + clarao(860, 1040, 260, 0.7) + servo17(230 + t * 60, 1240, 1.75, t, { dir: 1, anda: "anda", cara: "feliz", olhar: 0.6 }) + ovelhas17(t, [[70 + t * 60, 1250, 0.9], [-70 + t * 60, 1270, 0.9]])); }),
+  // um dos curados abraça os seus
+  R17((t, d) => { const c = [540, 840, 1.04 + t * 0.02], u = ease(t / 0.9); return vila13("ouro")(c, t) + cam(c, clarao(540, 860, 620, 0.9) + limpo17(1, lerp(250, 400, u), 1240, 2, t, { dir: 1, anda: u < 0.98 ? "corre" : undefined, pose: "abre13", cara: "riso", olhar: 0.7 }) + T13.mulher2(lerp(900, 740, u), 1240, 1.9, t, { dir: -1, anda: u < 0.98 ? "corre" : undefined, pose: "abre13", cara: "riso", olhar: 0.7 }) + T13.menina2(570, 1300, 1.5, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, cima: 0.6 }) + T13.idosa(-150, 1230, 1.6, t, { dir: 1, pose: "ora", cara: "feliz", olhar: 0.6 }) + petalas13(t, 14)); }),
+  // a noite estrelada sobre as casas
+  R17((t, d) => { const c = [540, 760, 1 + t * 0.03]; return ceu13(c, t, "noite") + cam(c, `<path d="M-1300 1120 Q540 1050 2400 1120 V2600 H-1300Z" fill="#33405e"/>` + vezes(7, (i) => g(-420 + i * 320, 1130, 0.85, casa(230, 240 + (i % 3) * 50, "#66709a", { luz: t > 0.3 + i * 0.25 ? 1 : 0 }))) + A13.pedro(330, 1270, 1.5, t, { dir: 1, pose: "ora", cara: "sereno", cima: 0.9 }) + A13.joao(560, 1270, 1.45, t, { pose: "ora", cara: "reza" }) + lampada13(760, 1280, 1.3, t, 0)); }),
+  // o dia que nasce
+  R17((t, d) => { const c = [540, 820, 1 + t * 0.03]; return ceu13(c, t, "ouro") + cam(c, raios(540, 880 - t * 24, 1000, t, 26, 0.45) + clarao(540, 880 - t * 24, 620, 1) + `<circle cx="540" cy="${n1(890 - t * 24)}" r="100" fill="#fff6cf"/><path d="M-1300 1010 Q-300 900 340 1000 T1300 980 T2400 1010 V2600 H-1300Z" fill="#a9b86a"/><path d="M-1300 1180 Q200 1080 900 1160 T2400 1140 V2600 H-1300Z" fill="#8fae58"/>` + g(180, 1160, 1, oliveira(t, 0)) + g(960, 1150, 1.05, oliveira(t, 2)) + vezes(5, (i) => g(150 + i * 170 + t * 60, 600 - (i % 2) * 90, 0.9, ave(t, "#fff", i)))); }),
+];
