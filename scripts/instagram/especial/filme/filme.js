@@ -29,7 +29,7 @@ const TIPOS = {
   evangelista: { tunica: "#5fa06a", manto: "#c8453c", pele: 0, cabelo: "#8a5527", longo: 1, aureola: 1, faixa: "#e8c46a" },
   maria: { tunica: "#f3e4d8", manto: "#3e72bd", pele: 0, cabelo: "#6b3f22", veu: "#3e72bd", aureola: 1, faixa: "#3e72bd" },
   jose: { tunica: "#8f5d36", manto: "#c98f4f", pele: 0, cabelo: "#54361d", barba: 1, aureola: 1, faixa: "#54361d" },
-  moises: { tunica: "#c9563f", manto: "#e8d9b8", pele: 1, cabelo: "#f1eee6", longo: 1, barba: 2, faixa: "#7d5230" },
+  moises: { tunica: "#e3cfa0", manto: "#4f7f74", pele: 1, cabelo: "#f1eee6", longo: 1, barba: 2, faixa: "#7d5230" },
   homem: { tunica: "#7da36c", manto: "#b5653f", pele: 1, cabelo: "#2e1d10", barba: 1, faixa: "#54361d" },
   homem2: { tunica: "#5d86b5", manto: "#d9a94a", pele: 2, cabelo: "#1d120a", faixa: "#33507a" },
   mulher: { tunica: "#e79f86", manto: "#8f62a8", pele: 0, cabelo: "#5c3a1f", veu: "#c46a4f", faixa: "#8f62a8" },

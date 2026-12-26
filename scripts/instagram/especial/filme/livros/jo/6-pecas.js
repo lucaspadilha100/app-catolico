@@ -72,7 +72,7 @@ const salaDaCeia = (c, t, o = 0.35) => ret("#5a3a34") + cam(c, `<rect x="-900" y
 const toalha = (y) => `<path d="M-900 ${y} H2000 V${y + 176} H-900Z" fill="#efe3c8"/>${vezes(20, (i) => `<path d="M${-860 + i * 150} ${y + 14} q${8 - (i % 3) * 8} 80 ${4 - (i % 2) * 14} 162" stroke="#d2c19c" stroke-width="8" fill="none"/>`)}<path d="M-900 ${y + 146} H2000" stroke="#b5454a" stroke-width="12"/><path d="M-900 ${y - 26} H2000 V${y + 14} H-900Z" fill="#fffaf0"/>`;
 
 // ---- o deserto do maná ----
-const MOISES = { tunica: "#c9563f", manto: "#e8d9b8" };
+const MOISES = { tunica: "#e3cfa0", manto: "#4f7f74" };
 const cajado = `<path d="M0 -120 V170" stroke="#7d5230" stroke-width="13" stroke-linecap="round"/><path d="M0 -120 q0 -34 24 -34 q22 0 20 24" stroke="#7d5230" stroke-width="13" fill="none" stroke-linecap="round"/>`;
 const moises = (x, y, s, t, o = {}) => P("moises", x, y, s, t, { k: 3, cara: "feliz", pose: "cajado", mao: cajado, ...o });
 const tenda = (x, y, s, cor = "#c9a27a", cor2 = "#a97f58") => g(x, y, s, `<path d="M-150 0 L-20 -170 L150 0Z" fill="${cor}"/><path d="M-20 -170 L-60 0 H30Z" fill="#5a3a2c"/><path d="M-20 -170 L-60 0 H-92Z" fill="${cor2}"/><path d="M-20 -170 V-196" stroke="#6b4426" stroke-width="9" stroke-linecap="round"/>`);
