@@ -1,0 +1,24 @@
+// inclui: ../lc/4-tentacoes.js
+const M4 = (f, v, t, d, o = {}) => ({ f, ref: `Mt 4,${v}`, t, d, ...o });
+const gato4 = (t, k = 0, o = {}) => { const L = o.cor ?? "#8d8894"; return `<ellipse rx="56" ry="8" fill="#000" opacity=".14"/><path d="M34 -10 Q92 -6 ${n1(84 + S(t * 3 + k) * 10)} ${n1(-56 + S(t * 3 + k) * 12)}" stroke="${L}" stroke-width="15" fill="none" stroke-linecap="round"/><path d="M-40 0 Q-50 -88 0 -96 Q50 -88 42 0Z" fill="${L}"/><path d="M-20 0 Q-22 -50 0 -54 Q22 -50 20 0Z" fill="#f3eee6"/>${g(0, -108, 1, `<path d="M-36 -12 L-36 -54 L-8 -34Z M36 -12 L36 -54 L8 -34Z" fill="${L}"/><ellipse rx="40" ry="34" fill="${L}"/><ellipse cy="12" rx="20" ry="14" fill="#f3eee6"/>${o.dorme ? `<path d="M-22 -2 q7 6 14 0 M8 -2 q7 6 14 0" stroke="${TINTA}" stroke-width="4" fill="none" stroke-linecap="round"/>` : `<circle cx="-15" cy="-4" r="6" fill="${TINTA}"/><circle cx="15" cy="-4" r="6" fill="${TINTA}"/><circle cx="-13" cy="-6" r="2" fill="#fff"/><circle cx="17" cy="-6" r="2" fill="#fff"/>`}<path d="M-4 7 h8 l-4 5Z" fill="#d9705a"/><path d="M-26 10 h-24 M-26 16 l-22 6 M26 10 h24 M26 16 l22 6" stroke="#fff" stroke-width="2.500" stroke-linecap="round"/>`, S(t * 1.7 + k) * 6)}`; };
+POSES.calma4 = (t) => ({ d: [16, -112 + S(t * 2) * 2], e: [-16, -100 + S(t * 2) * 2], frente: 1 });
+POSES.firme4 = (t) => ({ d: [140, -186], e: [-56, -80] });
+POSES.ombro4 = (t) => ({ d: [132, -96 + S(t * 2) * 2], e: [-132, -96 + S(t * 2) * 2] });
+POSES.ombroD4 = (t) => ({ d: [134, -100 + S(t * 2) * 2], e: [-58, -80] });
+POSES.puxa4 = (t) => ({ d: [62 + S(t * 6) * 14, -104], e: [22 + S(t * 6) * 14, -96], frente: 1 });
+POSES.reparte4 = (t) => ({ d: [78, -112 + S(t * 3) * 3], e: [30, -98], frente: 1 });
+POSES.serve4 = (t) => ({ d: [96, -120 + S(t * 3) * 3], e: [40, -108], frente: 1 });
+POSES.oferta4 = (t) => ({ d: [40, -100], e: [-40, -100], frente: 1 });
+const vira4 = (x) => `<g transform="scale(-1 1)">${x}</g>`;
+const gaivota4 = (x, y, s, t) => g(x, y, s, `<path d="M-52 ${n1(-8 - S(t * 7) * 26)} Q-24 -20 0 0 Q24 -20 52 ${n1(-8 - S(t * 7) * 26)} Q22 -6 0 12 Q-22 -6 -52 ${n1(-8 - S(t * 7) * 26)}Z" fill="#fff" stroke="#9fb4c4" stroke-width="4"/>`);
+const simbolos = (t, x, y, n, larg, alt) => vezes(n, (i) => { const v = (t * (0.35 + sem(i) * 0.2) + sem(i + 3)) % 1; return `<circle cx="${n1(x + (sem(i + 7) - 0.5) * larg * (0.4 + v * 0.6))}" cy="${n1(y + v * alt)}" r="${n1(6 + sem(i) * 7)}" fill="#fff1b0" opacity="${(S(v * PI) * 0.95).toFixed(2)}"/>`; });
+// o alto do templo é um terraço largo, com murada alta: ninguém chega perto da borda
+const terraco4 = (c, t, n = "ouro", quem = "") => cam(c, ceu(n), 0.08) + cam(c, nuvem(100 + t * 12, 480, 1) + nuvem(900 - t * 12, 380, 0.9), 0.25) + cam(c, monte(960, 50, 1, n === "noite" || n === "madrugada" ? "#5a5488" : "#a7b07a"), 0.35)
+  + cam(c, `<rect x="-1400" y="960" width="3900" height="230" fill="#ead3a0"/>${vezes(22, (i) => `<rect x="${-1400 + i * 178}" y="894" width="104" height="76" fill="#ead3a0"/><rect x="${-1408 + i * 178}" y="884" width="120" height="20" rx="6" fill="${OURO}"/>`)}${vezes(30, (i) => `<rect x="${-1380 + (i % 15) * 262 + (i > 14 ? 120 : 0)}" y="${984 + Math.floor(i / 15) * 92}" width="240" height="78" rx="8" fill="${i % 3 ? "#dfc48c" : "#f2dfb4"}"/>`)}<rect x="-1400" y="1150" width="3900" height="1300" fill="#d9bd84"/>${vezes(12, (i) => `<path d="M${-1300 + i * 330} 1150 L${-1700 + i * 420} 2300" stroke="#c4a468" stroke-width="7"/>`)}<path d="M-1400 1230 H2500 M-1400 1370 H2500" stroke="#c4a468" stroke-width="7"/>` + quem);
+const areiaPedra4 = (x, y, s = 1) => g(x, y, s, pedraPao());
+const luaFase = (x, y, r, f) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff6d8"/><circle cx="${n1(x + f * r * 2.1)}" cy="${y - 4}" r="${r}" fill="#1b2150"/>`;
+const mundo4 = (t, u = 1, op4 = 1) => [[-330, 960, 1.25, piramides], [80, 975, 1.15, zigurate], [540, 965, 1.2, romano], [1000, 975, 1.1, palacio4], [1420, 960, 1.25, piramides]].map(([x, y, s, q], i) => g(x, y, s * (typeof u === "function" ? u(i) : u), q)).join("");
+const trapo4 = (t, x, y) => panoDeRede(x - 210, y, x + 210, y, 70, t, 10, "#8a6436");
+const ouvir4 = (p, x, y, s, t, o = {}) => P(p, x, y, s, t, { pose: "maos", cara: "feliz", ...o });
+const costa4 = (c, t, n, quem) => praia(c, t, n) + cam(c, quem);
+const fundoDoMar = (t) => ret("#1f6f9c") + `<path d="M-900 0 H2100 V260 Q540 330 -900 260Z" fill="#4aa9d8"/>` + vezes(6, (i) => feixe(-200 + i * 300 + S(t + i) * 30, 150, -60 + i * 300, 1500, 30, 130, 0.35)) + `<path d="M-900 1290 Q0 1240 700 1290 T2100 1270 V2400 H-900Z" fill="#c9b27a"/>` + vezes(9, (i) => `<path d="M${-420 + i * 240} 1300 Q${n1(-440 + i * 240 + S(t * 2 + i) * 26)} 1200 ${n1(-420 + i * 240 + S(t * 2 + i + 1) * 34)} ${1110 + (i % 3) * 40}" stroke="${i % 2 ? "#3f8f6a" : "#58a878"}" stroke-width="22" fill="none" stroke-linecap="round"/>`);
