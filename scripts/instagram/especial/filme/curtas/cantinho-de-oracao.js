@@ -1,0 +1,23 @@
+// inclui: pecas-maio-2.js
+const TITULO = "Falta alguém no cantinho";
+const cantinhoCompleto = (t, x, y, s) => clarao(x, y - 300 * s, 360 * s, 0.9) + g(x, y - 170 * s, 0.74 * s, crucifixo(1, t)) + cantinho(x, y, s, t, { semImagem: 1, vela: 0, flor: 0 }) + g(x - 116 * s, y - 206 * s, 0.68 * s, imagemDela(t)) + g(x + 170 * s, y - 198 * s, 1 * s, vela(t)) + g(x + 84 * s, y - 186 * s, 0.26 * s, livro(1, t));
+const planos = [
+  { f: 0, t: "Falta alguém no cantinho de Maria!", limpo: 1, som: [[0.2, "passaros"]], d: abertura("Falta alguém", "no cantinho!", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return casaDe(0)([c[0], c[1] - 160, c[2]], t) + cam(c, clarao(540, 1100, 520, 0.8) + cantinho(540, 1640, 1.36, t) + P("menina", 190, 1700, 2.3, t, { cara: "surpresa", olhar: 0.6, cima: 0.3, pose: "aponta" }) + P("menino", 875, 1700, 2.2, t, { dir: -1, cara: "surpresa", olhar: 0.6, cima: 0.3, pose: "peito" }));
+  }, MM) },
+  K(1, "Muita família fez um cantinho em maio.", casaDe(0), (t) => cantinho(540, 1200, 1.45, t) + povo(t, [["mulher", 190, 1.8], ["menino", 880, 2]], () => ({ cara: "riso", olhar: 0.5, pose: "maos" }), 1265), { ...LARGO, tr: "funde" }),
+  K(1, "Tem a imagem, a flor e a vela.", casaDe(0), (t) => clarao(540, 820, 460, 0.8) + cantinho(540, 1220, 1.5, t), { z: [1.02, 1.16, 540, 900], tr: "funde" }),
+  K(1, "Mas olhe bem: e Jesus?", casaDe(0), (t) => P("menina", 540, 1300, 3.3, t, { cara: "surpresa", olhar: S(t * 4) * 0.7, pose: "procura" }), { tr: "desliza", som: [[0.1, "vento"]] }),
+  K(2, "Coloque um crucifixo bem no meio.", casaDe(0), (t) => clarao(540, 640, 420, ease(t / 0.8)) + g(540, 986 - (1 - ease(t / 0.8)) * 60, 1.02, crucifixo(1, t)) + cantinho(540, 1230, 1.45, t, { semImagem: 1, vela: 0, flor: 0 }) + g(345, 946, 0.9, imagemDela(t)) + g(775, 946, 1.4, vela(t)), { z: [1, 1.1, 540, 800], tr: "luz", som: [[0.2, "coro"]] }),
+  K(2, "E a Bíblia aberta: é Deus falando!", casaDe(0), (t) => clarao(540, 820, 480, 0.9) + g(540, 940, 1.65, livro(1, t)) + povo(t, [["menino2", 200, 2.1], ["menina2", 880, 2.1]], () => ({ cara: "riso", olhar: 0.6, cima: -0.1, pose: "maos" }), 1265), { ...LARGO, tr: "desliza" }),
+  K(3, "Maria não fica triste, não:", campo("ouro"), (t) => mariaDe(540, 1260, 3, t, { cara: "riso", olhar: S(t * 2) * 0.3, pose: "peito" }), { tr: "desliza", som: [[0.1, "risada"]] }),
+  K(3, "é disto que ela gosta, mostrar o Filho.", campo("ouro"), (t) => mariaDe(290, 1260, 2.5, t, { cara: "feliz", olhar: 0.6, pose: "maos" }) + P("jesus", 760, 1250, 2.7, t, { dir: -1, cara: "riso", olhar: 0.3, pose: "maos" }), { tr: "funde" }),
+  K(4, "O Catecismo até dá essa ideia:", casaDe(0), (t) => P("idoso", 330, 1260, 2.6, t, { cara: "riso", fala: 1, olhar: 0.5, pose: "maos" }) + g(770, 820, 1.4 * pop(t, 0.1, 0.5), `<rect x="-116" y="-150" width="232" height="300" rx="16" fill="#8f2f2f"/><rect x="-116" y="-150" width="30" height="300" fill="#6f2020"/><path d="M14 -86 V-6 M-16 -58 H44" stroke="${OURO}" stroke-width="13" stroke-linecap="round"/>` + txt(14, 62, 31, "Catecismo", "#f6dc9a")), { tr: "desliza" }),
+  K(4, "um cantinho para a família rezar unida.", casaDe(1), (t) => cantinhoCompleto(t, 540, 1130, 1.15) + povo(t, [["homem", 170, 1.9], ["menino", 350, 2], ["menina", 730, 2], ["mulher", 910, 1.9]], () => ({ cara: "reza", olhar: 0.4, pose: "ora" }), 1270), { ...LARGO, tr: "funde", som: [[0.1, "coro"]] }),
+  K(5, "Como usar? Desligue o celular,", casaDe(1), (t) => P("menino2", 330, 1300, 2.9, t, { cara: "feliz", olhar: 0.5, pose: "maos" }) + g(760, 860, 2, celular(1, op(cl((t - 0.8) / 0.4), `<rect x="-54" y="-98" width="108" height="190" rx="8" fill="#1c1826"/>`), -6)), { tr: "desliza" }),
+  K(5, "leia um pedacinho do Evangelho", casaDe(1), (t) => clarao(400, 900, 400, 0.7) + P("mulher", 360, 1260, 2.6, t, { cara: "feliz", fala: 1, olhar: 0.4, cima: -0.4, pose: "carrega", mao: g(20, 22, 0.29, livro(1, t)) }) + P("menina2", 770, 1300, 2.6, t, { dir: -1, cara: "feliz", olhar: 0.5, cima: 0.3, pose: "peito" }), { tr: "desliza" }),
+  K(5, "e rezem juntos uma Ave-Maria.", casaDe(1), (t) => clarao(540, 860, 480, 0.7) + povo(t, [["mulher2", 260, 2.2], ["menino", 540, 2.5], ["homem2", 820, 2.2]], () => ({ cara: "reza", pose: "ora" })), { ...LARGO, tr: "funde", som: [[0.1, "coro"]] }),
+  K(5, "Um minutinho já é um bom começo!", campo("dia"), (t) => P("menina", 540, 1300, 3.2, t, { cara: "riso", cima: 0.4, pose: "alegria" }), { tr: "luz", som: [[0.1, "risada"]] }),
+  { f: 6, ...fecho((t, d) => casaDe(1)([540, 820, 1.06], t) + cantinhoCompleto(t, 540, 1400, 1.7), "O Evangelho de cada dia no app."), t: "Jesus, ficai na nossa casa!" },
+];

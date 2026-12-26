@@ -1,0 +1,8 @@
+# Fontes: Maria e a Eucaristia (Reels de 27/05/2027)
+
+- São João Paulo II, encíclica Ecclesia de Eucharistia (2003), n. 53 (Maria presente nas celebrações dos primeiros cristãos), n. 54 (o conselho de Caná e o “fazei isto”) e n. 55 (Maria, primeiro sacrário da história; o sim ao anjo e o amém da comunhão). https://www.vatican.va/content/john-paul-ii/pt/encyclicals/documents/hf_jp-ii_enc_20030417_eccl-de-euch.html. Conferido em 26/12/2026.
+- Catecismo, n. 1374 (a presença real de Jesus na Eucaristia). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 26/12/2026. Catecismo, n. 2177 e 2180 (as festas de preceito). https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html. Conferido em 26/12/2026.
+- Lc 1,38; Jo 2,5; Lc 22,19; At 1,14 e 2,42 em `public/biblia/f1/LUK.c5f3304bc1.json` e `public/biblia/f1/JHN.da552c528f.json` e `public/biblia/f1/ACT.72b4c9f6b5.json`. As frases entre aspas estão com as palavras da Bíblia do app. Entre aspas: Jo 2,5 e o começo de “Fazei isto”, de Lc 22,19. Conferido em 26/12/2026.
+- Corpus Christi é dia de preceito no Brasil. Calendário do app (`src/liturgia`): 27/05/2027, quinta-feira, Santíssimo Corpo e Sangue de Cristo, branco. Conferido em 26/12/2026.
+- Imagem: Maria de manto azul e auréola. Na procissão, o ostensório vai nas mãos do padre, com o véu umeral. A hóstia só aparece nas mãos do padre, no ostensório ou elevada na luz, e não fica nada largado no altar. São Pedro parte o pão em Jerusalém; Maria está entre os fiéis, não no altar.
+- Roteiro: `scripts/instagram/especial/filme/curtas/maria-e-a-eucaristia.js`.

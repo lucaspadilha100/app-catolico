@@ -1,0 +1,25 @@
+// inclui: pecas-maio-2.js
+const TITULO = "Maria e a Eucaristia";
+const sacrarioAberto = (t) => clarao(0, -90, 190, 1) + `<rect x="-86" y="-180" width="172" height="180" rx="14" fill="${OURO}"/><path d="M-96 -178 L0 -232 L96 -178Z" fill="#e8b84a"/><path d="M0 -232 V-272 M-15 -256 H15" stroke="#b5822a" stroke-width="8" stroke-linecap="round"/><path d="M-56 -20 V-120 Q0 -168 56 -120 V-20Z" fill="#e8b84a" stroke="#b5822a" stroke-width="6"/><circle cx="34" cy="-74" r="7" fill="#b5822a"/><path d="M0 -118 V-48 M-22 -94 H22" stroke="#fff6d8" stroke-width="9" stroke-linecap="round"/>`;
+const planos = [
+  { f: 0, t: "O que Maria tem a ver com a hóstia?", limpo: 1, som: [[0.2, "coro"]], d: abertura("Maria e", "a Eucaristia", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return ceuLuz("ouro", 900, 900)([c[0], c[1] - 160, c[2]], t) + cam(c, custodiaDeLuz(t, 700, 1560, 1.7) + mariaDe(280, 1660, 2.5, t, { cara: "reza", olhar: 0.5, cima: 0.3, pose: "ora" }));
+  }, MM) },
+  K(1, "Hoje é Corpus Christi!", ruaDaFesta("dia"), (t) => comVeu(540, 1250, 2.4, t, { cima: 0.7 }) + povo(t, [["menino", 180, 2.1], ["idosa", 900, 1.9]], () => ({ cara: "reza", olhar: 0.4, cima: 0.4, pose: "ora" })), { ...LARGO, tr: "luz", som: [[0.1, "coro"]] }),
+  K(1, "A hóstia consagrada é Jesus vivo!", ceuLuz("ouro", 700, 900), (t) => clarao(540, 620, 520, 1) + raios(540, 620, 720, t, 28, 0.5) + g(540, 620, 1.5, hostia(64)) + povo(t, [["mulher2", 260, 1.9], ["menino2", 480, 2.1], ["menina", 660, 2.1], ["homem", 860, 1.9]], () => ({ cara: "reza", cima: 0.6, pose: "ora" }), 1190), { z: [1, 1.1, 540, 700], tr: "funde" }),
+  K(1, "Foi Maria quem deu a ele um corpo!", campo("ouro"), (t) => comBebe(540, 1260, 2.9, t, { cara: "riso" }), { tr: "desliza" }),
+  K(2, "Ela levou Jesus dentro de si,", serraDeJuda("ouro"), (t) => maezinha(480 + t * 40, 1260, 2.8, t, { olhar: 0.4, anda: "anda" }), { tr: "funde", som: [[0.1, "passaros"]] }),
+  K(2, "como o primeiro sacrário da história!", nave(ALVO), (t) => g(290, 1010, 1.5, sacrarioAberto(t)) + `<rect x="120" y="1008" width="340" height="190" fill="#fffaf0"/><path d="M120 1150 H460" stroke="${OURO}" stroke-width="10"/>` + maezinha(740, 1260, 2.6, t, { dir: -1, olhar: 0.4, pose: "peito" }), { tr: "desliza" }),
+  K(2, "Foi São João Paulo Segundo que disse.", pracaSaoPedro("dia"), (t) => jp2(540, 1255, 2.9, t, { fala: 1, pose: "maos" }), { tr: "desliza" }),
+  K(3, "Quando o anjo falou, Maria disse sim.", casaDe(0), (t) => gabriel(290, 1190, 2.3, t, { olhar: 0.6, pose: "maos" }) + mariaDe(770, 1260, 2.5, t, { dir: -1, cara: "feliz", fala: t > 1.2 ? 1 : 0, olhar: 0.5, cima: 0.3, pose: "peito" }), { ...LARGO, tr: "funde" }),
+  K(3, "Na comunhão, a gente diz: amém!", nave(ALVO), (t) => casula(ALVO, 810, 1255, 2.5, t, { ...COMUNHAO, dir: -1 }) + P("mulher", 260, 1265, 2.2, t, { cara: "feliz", fala: t > 1.4 ? 1 : 0, olhar: 0.4, cima: 0.2, pose: "ora" }), { tr: "desliza" }),
+  K(3, "É o nosso sim: Jesus está aqui!", ceuLuz("ouro", 700, 900), (t) => clarao(540, 820, 500, 0.9) + P("mulher", 540, 1265, 2.9, t, { cara: "reza", pose: "peito" }) + clarao(540, 1000, 170, 0.8), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(4, "Maria ficou com os primeiros cristãos,", cenaculo, (t) => [[3, 335, 1190], [1, 745, 1190], [0, 150, 1275], [2, 930, 1275]].map(([i, x, y]) => apostolo(i, x, y, 1.55, t, { dir: x > 540 ? -1 : 1, cara: "feliz", olhar: 0.5, pose: "ora" })).join("") + mariaDe(540, 1270, 1.9, t, { cara: "reza", pose: "ora" }), { ...LARGO, tr: "desliza" }),
+  K(4, "que se reuniam para partir o pão.", cenaculo, (t) => clarao(540, 700, 420, 0.8) + apostolo(0, 540, 1150, 2.1, t, { cara: "reza", cima: 0.5, pose: "ergue" }) + g(540, 440, 1.05, hostia(34)) + mesaDoAltar + mariaDe(170, 1270, 1.9, t, { cara: "reza", olhar: 0.5, cima: 0.3, pose: "ora" }) + P("mulher2", 910, 1270, 1.8, t, { dir: -1, cara: "reza", olhar: 0.5, cima: 0.3, pose: "ora" }), { ...LARGO, tr: "funde" }),
+  K(5, "E ela ainda nos diz, como em Caná:", campo("ouro"), (t) => mariaDe(540, 1260, 2.9, t, { cara: "feliz", fala: 1, pose: "maos" }), { tr: "desliza" }),
+  K(5, "“Fazei tudo o que ele vos disser.”", campo("ouro"), (t) => mariaDe(280, 1260, 2.4, t, { olhar: 0.6, pose: "maos" }) + P("jesus", 760, 1250, 2.7, t, { dir: -1, cara: "feliz", olhar: 0.3, pose: "maos" }), { tr: "funde" }),
+  K(5, "E Jesus disse: “Fazei isto”!", nave(ALVO), (t) => cruzDoAltar(895, 1215) + eleva(t) + g(300, 992, 0.9, vela(t)) + g(780, 992, 0.9, vela(t + 1)), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(6, "Então, hoje é dia de ir à Missa!", (c, t) => casario("ouro")(c, t) + cam(c, g(740, 1140, 0.95, igrejinha(t, 1, { luz: 1 }))), (t) => povo(t, [["homem2", 180, 1.9], ["mulher", 590, 1.9], ["menina2", 390, 1.9]], () => ({ dir: 1, cara: "riso", olhar: 0.6, anda: "anda" }), 1265), { ...LARGO, tr: "desliza", som: [[0.1, "passos"]] }),
+  { f: 7, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + custodiaDeLuz(t, 700, 1400, 1.5) + mariaDe(300, 1430, 2.3, t, { cara: "reza", olhar: 0.5, cima: 0.3, pose: "ora" }), "As leituras da Missa de hoje, no app."), t: "Jesus, eu creio que estais aqui!" },
+];
