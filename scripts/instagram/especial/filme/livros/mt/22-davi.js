@@ -1,0 +1,21 @@
+// inclui: 22-pecas.js
+const ME22 = "12-escribas", LD22 = "20-vivos";
+const planos = [
+  M22("a", 41, "Estando os fariseus reunidos,", C22(gal21("dia"), [1.03, 1.11], (t) => largo20(chefe(3, -40, 1262, 2, t, { pose: "maos", cara: "serio", olhar: 0.6 }) + chefe(4, 1130, 1262, 2, t, { dir: -1, pose: "queixo", cara: "serio", olhar: 0.6 })) + chefe(1, 250, 1290, 2.2, t, { pose: "peito", cara: "serio", olhar: 0.6 }) + chefe(2, 830, 1290, 2.2, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }) + chefe(0, 540, 1300, 2.3, t, { pose: "queixo", cara: "feliz", olhar: S(t * 2) * 0.7 })), { tr: "funde", som: [[0.4, "vento"]] }),
+  M22("a", 41, "Jesus lhes fez esta pergunta,", C22(templo21("ouro"), [1.04, 1.13], (t) => clarao(360, 740, 520, 0.7) + J(350, 1290, 2.5, t, { pose: "um", fala: 1, cara: "feliz", olhar: 0.7 }) + chefe(0, 740, 1300, 2.1, t, { dir: -1, pose: "ouvido11", cara: "serio", olhar: 0.6 }) + largo20(chefe(2, 1010, 1300, 2.05, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }))), {}),
+  M22("a", 42, "dizendo: “Que vos parece do Cristo?", C22(rostoF20("ouro", "#d8b878"), [1.04, 1.14], (t) => clarao(540, 720, 680, 1) + raios(540, 700, 760, t, 26, 0.3) + J(540, 1340, 2.8, t, { pose: "noPeito5", fala: 1, cara: "feliz", olhar: S(t * 1.5) * 0.4 })), { tr: "luz", som: [[0.3, "coro"]] }),
+  M22("a", 42, "De quem ele é filho?”", C22(gal21("dia"), [1.04, 1.12], (t) => chefe(1, 300, 1290, 2.35, t, { pose: "queixo", cara: "surpresa", olhar: 0.7 }) + chefe(3, 760, 1290, 2.35, t, { dir: -1, pose: "ombros15", cara: "surpresa", olhar: 0.7 }) + g(540, 640 + S(t * 3) * 10, 1.1, `<text text-anchor="middle" font-family="Literata" font-weight="700" font-size="190" fill="#f2b93a" stroke="#3a2413" stroke-width="10" paint-order="stroke">?</text>`)), { tr: "funde" }),
+  M22("a", 42, "Responderam-lhe: “De Davi.”", [ME22, "que o Cristo é filho de Davi?"], { tr: "luz", som: [[0.4, "coro"]] }),
+  M22("a", 43, "Jesus lhes replicou: “Então como é que Davi,", C22(templo21("dia"), [1.04, 1.13], (t) => J(400, 1300, 2.6, t, { pose: "abre", fala: 1, cara: "feliz", olhar: 0.6 }) + chefe(2, 820, 1300, 2.1, t, { dir: -1, pose: "queixo", cara: "serio", olhar: 0.6 })), { tr: "funde" }),
+  M22("a", 43, "falando em espírito,", [ME22, "falando pelo Espírito Santo, disse:"], { tr: "luz", som: [[0.3, "coro"]] }),
+  M22("a", 43, "o chama Senhor, dizendo:", [ME22, "Pois o próprio Davi,"], { som: [[0.4, "vento"]] }),
+  M22("a", 44, "‘Disse o Senhor ao meu Senhor:", [ME22, "‘O Senhor disse ao meu Senhor:"], { tr: "luz" }),
+  M22("a", 44, "Senta-te à minha direita,", [LD22, "‘Disse o Senhor ao meu Senhor: Senta-te à minha direita,"], { som: [[0.3, "coro"]] }),
+  M22("a", 44, "até que eu faça dos teus inimigos", [LD22, "até que eu ponha os teus inimigos"], {}),
+  M22("a", 44, "o escabelo dos teus pés’?", [LD22, "como escabelo dos teus pés.’"], { som: [[0.3, "coro"]] }),
+  M22("a", 45, "Se, pois, Davi o chama seu Senhor,", [ME22, "Se o próprio Davi o chama Senhor,"], { tr: "funde", som: [[0.4, "vento"]] }),
+  M22("a", 45, "como é ele seu filho?”", [LD22, "Como, então, ele é seu filho?”"], { tr: "luz", som: [[0.3, "coro"]] }),
+  M22("a", 46, "E ninguém foi capaz de lhe responder uma só palavra;", C22(gal21("tarde"), [1.04, 1.14], (t) => chefe(3, 260, 1290, 2.25, t, { pose: "maos", cara: "surpresa", olhar: 0.6 }) + chefe(1, 550, 1300, 2.3, t, { pose: "ombros15", cara: "surpresa", olhar: -0.4 }) + chefe(2, 840, 1290, 2.2, t, { dir: -1, pose: "tapa12", cara: "surpresa", olhar: 0.6 })), { tr: "funde", som: [[0.5, "vento"]] }),
+  M22("a", 46, "e desde aquele dia", (t, d) => { const c = zum(t, d, 1.02, 1.1); return templo21("tarde")(c, t) + cam(c, sol20(840, 520, 70)(t), 0.15) + cam(c, bando(220 + t * 60, 520, t, 5, "#6a4058") + g(420, DEITADO ? 1080 : 1210, 1.2, pomba(t, 1)) + g(610, DEITADO ? 1090 : 1230, 1.2, pomba(t + 1, 2))); }, { som: [[0.3, "passaros"]] }),
+  M22("a", 46, "ninguém mais se atreveu a fazer-lhe perguntas.", C22(templo21("ouro"), [1.03, 1.13], (t) => clarao(540, 700, 640, 0.9) + J(540, 1240, 2.5, t, { pose: "maos", cara: "feliz", olhar: S(t * 1.4) * 0.5 }) + quem("menino", 270, 1310, 1.75, t, { pose: "ora", cara: "riso", olhar: 0.6, cima: 0.3 }) + quem("idosa", 850, 1310, 2, t, { dir: -1, pose: "noPeito5", cara: "feliz", olhar: 0.6 })), { tr: "luz", som: [[0.4, "coro"]] }),
+];

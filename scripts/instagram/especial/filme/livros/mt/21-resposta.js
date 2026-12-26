@@ -1,0 +1,24 @@
+// inclui: 21-pecas.js
+const AU = "11-autoridade", LA = "20-autoridade";
+const planos = [
+  M21("a", 23, "Jesus foi ao templo e, enquanto ensinava,", C21(gal21("dia"), [1.03, 1.11], (t) => clarao(540, 760, 520, 0.6) + J(540, 1190, 2.35, t, { pose: "ombros", fala: 1, cara: "feliz", olhar: S(t * 1.6) * 0.6, cima: -0.2 }) + quem("mulher2", 220, 1300, 2, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.6, cima: 0.4 }) + quem("menino", 420, 1330, 1.9, t, { ajoelha: 1, pose: "peito", cara: "riso", olhar: 0.4, cima: 0.5 }) + quem("noe", 860, 1300, 2, t, { dir: -1, ajoelha: 1, pose: "queixo", cara: "feliz", olhar: 0.6, cima: 0.4 }) + largo20(quem("mara", -20, 1300, 2, t, { ajoelha: 1, pose: "ora", cara: "feliz", olhar: 0.6, cima: 0.4 }) + quem("idoso", 1100, 1300, 2, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.6, cima: 0.4 }))), { tr: "funde", som: [[0.3, "passaros"]] }),
+  M21("a", 23, "os chefes dos sacerdotes e os anciãos do povo", [LA, "reuniram-se os chefes dos sacerdotes"], { som: [[0.4, "passos"]] }),
+  M21("a", 23, "aproximaram-se dele e perguntaram:", (t, d) => { const c = vai(t, d, 600, 500, 1.03), x = lerp(120, 0, ease(t / (d * 0.7))), a = t < d * 0.65 ? "anda" : 0; return atrio(c, t, "dia") + cam(c, J(260, 1262, 2.4, t, { pose: "peito", cara: "feliz", olhar: 0.6 }) + chefe(3, 600 + x, 1255, 2.15, t, { dir: -1, anda: a, pose: a ? undefined : "aponta", fala: a ? 0 : 1, cara: "serio", olhar: 0.6 }) + chefe(1, 850 + x, 1262, 2.1, t, { dir: -1, anda: a, cara: "serio", olhar: 0.6 }) + largo20(chefe(2, 1080 + x, 1255, 2.1, t, { dir: -1, anda: a, cara: "serio", olhar: 0.6 }))); }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
+  M21("a", 23, "“Com que autoridade fazes estas coisas?", [LA, "com que autoridade fazes estas coisas."], { tr: "funde" }),
+  M21("a", 23, "E quem te deu esse poder?”", [LA, "Ou quem te deu esse poder?”"], { som: [[0.4, "batida"]] }),
+  M21("a", 24, "Jesus respondeu:", [LA, "Jesus lhes respondeu:"], { tr: "luz" }),
+  M21("a", 24, "“Também eu tenho uma pergunta para vos fazer.", C21(gal21("ouro"), [1.03, 1.11], (t) => J(300, 1280, 2.5, t, { pose: "um", fala: 1, cara: "feliz", olhar: 0.7 }) + chefe(2, 620, 1280, 2.15, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.6 }) + chefe(3, 860, 1280, 2.1, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 })), {}),
+  M21("a", 24, "Se me responderdes, eu vos direi", [AU, "Respondei-me, e então eu vos direi"], {}),
+  M21("a", 24, "com que autoridade faço estas coisas.", [AU, "com que autoridade faço essas coisas."], { tr: "luz", som: [[0.3, "coro"]] }),
+  M21("a", 25, "De onde era o batismo de João?", C21((c, t) => colinas(c, t, "dia") + cam(c, rio20(t)), [1.03, 1.12], (t) => clarao(420, 760, 480, 0.6) + batista20(380, 1290, 2.5, t, { pose: "impoe", cara: "feliz", olhar: 0.6 }) + quem("rute", 700, 1310, 2.1, t, { dir: -1, pose: "ora", cara: "reza", cima: -0.2 }) + vezes(7, (i) => { const u = (t * 1.1 + i / 7) % 1; return `<path d="M${n1(610 + i * 26)} ${n1(720 + u * 300)} q-11 22 0 30 q11 -8 0 -30Z" fill="#dff3fa" opacity="${(1 - u).toFixed(2)}"/>`; }) + largo20(quem("menino", 960, 1320, 2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6 }))), { tr: "funde", som: [[0.3, "agua"], [0.9, "agua"]] }),
+  M21("a", 25, "Do céu ou dos homens?”", [LA, "era do céu ou dos homens?”"], { som: [[0.4, "agua"]] }),
+  M21("a", 25, "Eles discutiam entre si, dizendo:", [AU, "Eles discutiam entre si:"], { tr: "funde", som: [[0.4, "vento"]] }),
+  M21("a", 26, "“Se dissermos: ‘Do céu’,", [LA, "“Se dissermos que era do céu,"], {}),
+  M21("a", 26, "ele nos dirá: ‘Então por que não crestes nele?’", [LA, "ele dirá: ‘Então por que não crestes nele?’"], {}),
+  M21("a", 26, "E se dissermos: ‘Dos homens’,", [LA, "E se dissermos que era dos homens,"], {}),
+  M21("a", 26, "temos medo do povo.”", [AU, "temos medo do povo.”"], { som: [[0.3, "sombra"]] }),
+  M21("a", 26, "Pois todos consideravam João um profeta.", [AU, "Pois todos consideravam João um profeta."], { tr: "luz", som: [[0.3, "coro"]] }),
+  M21("a", 27, "Então responderam a Jesus: “Não sabemos.”", C21(templo21("dia"), [1.03, 1.11], (t) => chefe(4, 200, 1262, 2.1, t, { pose: "ombros15", cara: "serio", olhar: 0.6 }) + chefe(0, 460, 1255, 2.15, t, { pose: "ombros15", fala: [[0, 0], [1.3, 1]], cara: "serio", olhar: 0.6 }) + J(800, 1262, 2.4, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.6 })), { tr: "funde", som: [[0.6, "batida"]] }),
+  M21("a", 27, "E ele lhes disse: “Pois eu também não vos digo", [AU, "“Pois eu também não vos digo"], { tr: "luz" }),
+  M21("a", 27, "com que poder faço estas coisas.", C21(gal21("ouro"), [1.04, 1.14], (t) => clarao(540, 700, 640, 0.9) + feixe(540, 100, 540, 1240, 200, 520, 0.6) + J(540, 1330, 2.8, t, { pose: "peito", fala: 1, cara: "serio", olhar: S(t * 1.4) * 0.4 })), { som: [[0.4, "coro"]] }),
+];
