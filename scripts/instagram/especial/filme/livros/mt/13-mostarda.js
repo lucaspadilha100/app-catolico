@@ -1,0 +1,25 @@
+// inclui: 13-pecas.js
+const SG13 = "13-reino", SR13 = "mc-4-26-34";
+const planos = [
+  M13("a", 31, "Propôs-lhes ainda outra parábola, dizendo:", C13(mar13("ouro"), [1.02, 1.12], (t) => clarao(420, 780, 560, 0.8) + J(400, 1310, 2.55, t, { pose: "umDedoM13", fala: 1, cara: "riso", olhar: 0.5 }) + quem("menino2", 760, 1310, 2.3, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 })), { tr: "luz", som: [[0.3, "risada"]] }),
+  M13("b", 31, "“O Reino dos Céus é semelhante a um grão de mostarda", [SG13, "É semelhante ao grão de mostarda"], { tr: "funde", som: [[0.4, "coro"]] }),
+  M13("b", 31, "que um homem tomou e semeou no seu campo.", [SG13, "que um homem tomou e semeou na sua horta."], { som: [[0.3, "passaros"]] }),
+  M13("a", 32, "Esse grão é, de fato, a menor de todas as sementes;", C13(campo13("ouro"), [1.02, 1.14, 600, 940], (t) => [[170, 2.7], [450, 2.1], [690, 1.5]].map(([x, z], i) => g(x, q13(1190), z, semente13(t, i, { cara: "feliz", olhar: 0.6 }))).join("") + clarao(880, q13(1170), 190 * ease(t / 0.8), 0.95) + g(880, q13(1190), 0.42 * pop(t, 0.3, 0.4), semente13(t, 3, { cara: "riso", bracos: "alto" }))), { som: [[0.4, "estouro"]] }),
+  M13("a", 32, "mas, depois de crescer,", [SG13, "Ele cresceu"], { tr: "funde", som: [[0.2, "vento"]] }),
+  M13("a", 32, "é a maior de todas as plantas", [SR13, "e fica mais alto que todas as hortaliças,"], {}),
+  M13("a", 32, "e se torna árvore,", [SG13, "até se tornar uma grande árvore,"], { som: [[0.4, "vento"]] }),
+  M13("a", 32, "de modo que as aves do céu", C13(F5.colinas("dia"), [1.02, 1.1, 540, 700], (t) => g(860, 1240, 1.9, mostardinha13(t)) + vezes(6, (i) => g(120 + i * 120 + t * 90, 480 + (i % 3) * 120 + S(t * 3 + i) * 18, 1 + (i % 2) * 0.25, ave(t + i * 0.4, ["#5b86c4", "#d9784a", "#e2b84a"][i % 3])))), { tr: "funde", som: [[0.1, "passaros"], [0.7, "passaros"]] }),
+  M13("a", 32, "vêm fazer ninhos nos seus ramos.”", [SG13, "e as aves do céu pousaram nos seus ramos.”"], { som: [[0.3, "passaros"]] }),
+  M13("a", 33, "Disse-lhes ainda outra parábola:", C13(sala13("ouro"), [1.02, 1.12], (t) => clarao(330, 800, 520, 0.8) + J(310, 1310, 2.45, t, { pose: "fala7", fala: 1, cara: "riso", olhar: 0.7 }) + quem("mulher2", 780, 1310, 2.2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 })), { tr: "luz", som: [[0.3, "vento"]] }),
+  M13("b", 33, "“O Reino dos Céus é semelhante ao fermento", [SG13, "É semelhante ao fermento"], { tr: "funde" }),
+  M13("b", 33, "que uma mulher toma", [SG13, "que uma mulher tomou"], {}),
+  M13("b", 33, "e esconde em três medidas de farinha,", [SG13, "e escondeu em três medidas de farinha,"], { som: [[1, "batida"]] }),
+  M13("b", 33, "até que tudo fique levedado.”", [SG13, "até que toda a massa ficasse fermentada.”"], { som: [[0.9, "risada"]] }),
+  M13("a", 34, "Jesus disse ao povo todas estas coisas em parábolas,", C13(mar13("tarde"), [1.02, 1.1], (t) => clarao(540, 780, 600, 0.8) + J(540, 1230, 2.3, t, { pose: "abre", fala: 1, cara: "riso", olhar: S(t * 1.4) * 0.6 }) + quem("eli", 200, 1310, 1.9, t, { ajoelha: 1, pose: "peito", cara: "feliz", olhar: 0.6, cima: 0.4 }) + quem("rute", 880, 1310, 1.9, t, { dir: -1, ajoelha: 1, pose: "ora", cara: "feliz", olhar: 0.6, cima: 0.4 }) + largo5(quem("menina", -80, 1300, 2, t, { pose: "queixo", cara: "riso", olhar: 0.6, cima: 0.4 }) + quem("noe", 1170, 1300, 1.9, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.6, cima: 0.4 }))), { tr: "luz", som: [[0.3, "agua"]] }),
+  M13("a", 34, "e não lhes falava sem parábolas,", C13(mar13("tarde"), [1.03, 1.12], (t) => J(320, 1320, 2.5, t, { pose: "mostraM13", fala: 1, cara: "riso", olhar: 0.7 }) + g(620, 900, 1.1, flor(t, 1, "#ff8fa6")) + quem("menina2", 820, 1320, 2.3, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 })), { som: [[0.3, "risada"]] }),
+  M13("a", 35, "para que se cumprisse", C13(sala13("noite"), [1.04, 1.16, 540, 900], (t) => clarao(540, 900, 520, 0.9, "#ffd58a") + g(540, 960, 2.7, rolo13) + g(200, 1130, 1.6, vela(t)) + g(880, 1130, 1.6, vela(t + 2))), { tr: "funde", som: [[0.3, "vento"]] }),
+  M13("a", 35, "o que tinha sido anunciado pelo profeta:", C13((c, t) => serra(c, t, "madrugada"), [1.02, 1.12], (t) => clarao(540, 760, 560, 0.8) + profeta5(1)(540, 1300, 2.5, t, { pose: "abre", fala: 1, cara: "feliz", cima: 0.6 })), {}),
+  M13("b", 35, "“Abrirei a minha boca em parábolas,", C13(mar13("ouro"), [1.06, 1.2], (t) => clarao(540, 740, 640, 0.9) + J(540, 1400, 3, t, { pose: "abre", fala: 1, cara: "riso", olhar: 0.2 })), { tr: "luz", som: [[0.3, "coro"]] }),
+  M13("b", 35, "farei jorrar dela coisas escondidas", C13(F5.colinas("ouro"), [1.02, 1.1], (t) => fonte13(t) + [["#ff8fa6", 180], ["#fff1a0", 300], ["#b9a2ff", 800], ["#ff8fa6", 920]].map(([k, x], i) => g(x, 1270, 1.3 * pop(t, 0.4 + i * 0.25, 0.4), flor(t, i, k))).join("")), { som: [[0.1, "agua"]] }),
+  M13("b", 35, "desde a criação do mundo.”", C13((c, t) => cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 120, 1300), 0.12), [1.02, 1.16, 540, 800], (t) => clarao(540, 820, 720, 0.9) + raios(540, 820, 900, t, 26, 0.3) + mundo13(540, 860, 1.5, t)), { tr: "luz", som: [[0.3, "coro"]] }),
+];
