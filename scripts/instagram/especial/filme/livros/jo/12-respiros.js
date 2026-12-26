@@ -1,0 +1,17 @@
+// inclui: 12-pecas.js
+const planos = [
+  // capa: Jesus no jumentinho, à porta de Jerusalém, e as crianças com ramos
+  { d: (t, d, x = 540, pe = 0) => { const PEC = pe ? 400 : 0, z = 1.05, c = [540, 790 - PEC / z, z]; return porta(c, t, "ouro", { luzPorta: 0.8 }) + (pe ? "" : clarao(x, 780, 640, 0.8)) + cam(c, plateia(t, 1050, 1080, 2, 0.75, 0.9, { pula: 12 }) + montadoC(x, 1215, 1.95, t, { cara: "riso", olhar: 0.2, anda: 1, pose: "bencao" }) + comRamo("menino", x - 330, 1250, 2.1, t) + comRamo("menina", x + 350, 1255, 2.1, t, { dir: -1, k: 4 }) + (pe ? "" : comRamo("mulher2", x + 580, 1240, 2, t, { dir: -1, k: 2 }))) + (pe ? "" : bando(200 + t * 90, 420, t, 5, "#fff")); } },
+  // a noite em Betânia, a casa acesa e o perfume que ainda sai pela janela
+  { d: (t, d) => { const c = zum(t, d, 1, 1.1); return vila(c, t, "noite", { casas: [-520, -160, 1300, 1640] }) + cam(c, g(560, 1130, 1.9, casa(320, 300, "#8f86b8", { luz: 1 })) + clarao(560, 940, 420, 0.7) + aromaN(560, 720, t) + aromaN(700, 800, t + 1.3) + g(200, 1250, 1.3, ovelha(t)) + g(880, 1260, 1.1, vira(ovelha(t, 2)))); } },
+  // os ramos ficaram no chão, e o jumentinho volta com a mãe
+  { d: (t, d) => { const c = chaves(t, [[0, 420, 800, 1.12], [d, 620, 800, 1.04]]); return porta(c, t, "tarde") + cam(c, vezes(9, (i) => palmaNoChao(-60 + i * 150, 1235 + (i % 3) * 36, 0.95, 50 + i * 17)) + capaNoChao(230, 1300, 0.9, CAPAS[1]) + g(560 + t * 34, 1200, 1.7, burrico(t, { anda: 1, k: 1 })) + g(330 + t * 34, 1220, 1.2, burrico(t, { anda: 1, k: 3 }))); } },
+  // o trigo ao vento
+  { d: (t, d) => { const c = zum(t, d, 1.02, 1.12, 540, 860); return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(780, 620, 760, 1) + `<circle cx="780" cy="640" r="90" fill="#fff3cf"/>`, 0.3) + cam(c, monte(980, 40, 1.4, "#d9a54a"), 0.4) + cam(c, `<path d="M-1200 1040 H2300 V2600 H-1200Z" fill="#d99f3a"/>` + vezes(5, (r) => vezes(24, (i) => g(-640 + i * 100 + (r % 2) * 50, 1090 + r * 70, 1 + r * 0.16, espiga(t, i * 0.6 + r)))) + g(420, 1000, 1.1, ave(t, "#7a4a2a", 1))) + bando(300 + t * 120, 430, t, 5, "#7a4a2a"); } },
+  // o pátio vazio, uma lamparina acesa no chão
+  { d: (t, d) => { const c = zum(t, d, 1, 1.14, 540, 900); return atrio(c, t, "noite") + cam(c, luzVela(540, 1180, 420, t) + g(540, 1220, 2, lamparina(t))) + folhas3(t, 5) + poeira(t, 14); } },
+  // anoitece em Jerusalém, e uma janela alta se acende: é lá a ceia do capítulo 13
+  { d: (t, d) => { const c = zum(t, d, 1, 1.12, 540, 820); return vila(c, t, "noite", { casas: [-560, -240, 1420, 1720] }) + cam(c, `<rect x="250" y="520" width="600" height="640" fill="#6f6894"/><rect x="226" y="496" width="648" height="40" rx="10" fill="#8f88b4"/><path d="M850 1160 V800 H960 V880 H1050 V960 H1140 V1060 H1230 V1160Z" fill="#5f5886"/>${vezes(3, (i) => `<path d="M${330 + i * 160} 780 V670 Q${385 + i * 160} 600 ${440 + i * 160} 670 V780Z" fill="#ffd98a"/>`)}<path d="M470 1160 V960 Q550 880 630 960 V1160Z" fill="#3f3a63"/>` + clarao(550, 720, 520 * ease(t / 1.4), 0.9) + g(180, 1235, 1.2, ovelha(t)) + g(900, 1240, 1.3, lamparina(t))) + estrelas(t, 30, 420); } },
+];
+const montadoC = (x, y, s, t, o) => clarao(x, y - 260 * s, 280 * s, 0.7) + montado(x, y, s, t, o);
+const aromaN = (x, y, t) => vezes(3, (i) => { const v = (t * 0.3 + i / 3) % 1; return `<path d="M${n1(x + i * 34 - 34)} ${n1(y - 180 * v)} q26 -34 0 -68 t0 -68" stroke="#ffe9c0" stroke-width="9" fill="none" stroke-linecap="round" opacity="${(0.6 * S(v * PI)).toFixed(2)}"/>`; });
