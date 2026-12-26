@@ -1,0 +1,7 @@
+# Fontes: Por que hoje não há Missa (Reels de 26/03/2027)
+
+- Paschalis sollemnitatis, carta da Congregação para o Culto Divino (16/01/1988), n. 58-59 (por tradição antiquíssima, a Igreja não celebra a Eucaristia neste dia; a comunhão é dada só na celebração da Paixão, e aos doentes a qualquer hora), n. 60 (jejum e abstinência), n. 63 (por volta das três da tarde), n. 65 (a entrada em silêncio e a prostração), n. 66 (a Paixão segundo São João), n. 67 (a oração universal), n. 68-69 (a apresentação e a adoração da cruz) e n. 57 (o altar despojado). https://www.catholicculture.org/culture/library/view.cfm?id=3515. Conferido em 26/12/2026.
+- Coleta para os Lugares Santos, pedida por São Paulo VI para toda Sexta-feira Santa: carta do Dicastério para as Igrejas Orientais. https://arquimoc.org/wp-content/uploads/2025/03/Lettera-Portoghese.pdf. Conferido em 26/12/2026.
+- Padre de vermelho: Instrução Geral do Missal Romano, n. 346. https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_it.html. Conferido em 26/12/2026.
+- Imagem: altar de pedra sem toalha, sem velas e sem flores. A cruz é descoberta aos poucos e traz o corpo de Jesus, sem sangue. A hóstia aparece só na mão do padre, na Comunhão. Ninguém é apontado como culpado. Os sons são contidos: vento, coro e um som grave.
+- Roteiro: `scripts/instagram/especial/filme/curtas/sexta-sem-missa.js`.
