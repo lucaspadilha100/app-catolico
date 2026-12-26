@@ -1,0 +1,16 @@
+// inclui: 4-pecas.js
+const juntoAoPoco4 = (t, d, x) => {
+  const pe = DEITADO ? 0 : 375, c = [540, 760, lerp(1, 1.05, t / d)];
+  return samaria(c, t, "ouro", { semVila: DEITADO ? 1 : 0 }) + cam(c, clarao(x, 820 + pe, 760, 0.95) + raios(x - 40, 760 + pe, 1000, t, 26, 0.45)
+    + (DEITADO ? "" : `<path d="M-1300 1300 H2400 V2400 H-1300Z" fill="#e9bf74"/><path d="M-1300 1470 Q300 1430 1000 1456 T2400 1440 V1600 Q1500 1610 800 1616 T-1300 1640Z" fill="#f9dfa0"/>`)
+    + poco4(x + 70, 1170 + pe, 1.12, t) + sentou(x - 170, 1240 + pe, 2.75, t, { pose: "oferece", cara: "riso", olhar: [[0, 0.8], [1.6, 0.8], [2.4, 0], [3.8, 0.8]] })
+    + sam(x + 330, 1245 + pe, 2.55, t, { dir: -1, pose: [[0, "maos"], [1.2, "peito"]], cara: "riso", olhar: 0.7 })
+    + g(x + 130, 1262 + pe, 1.05, cantaro4()));
+};
+const planos = [
+  { d: juntoAoPoco4 },
+  { d: (t, d) => { const u = t / d, c = [600, 820, lerp(1.1, 1.24, u)], x = lerp(380, 720, ease(u)); return samaria(c, t, "dia", { poco: 560, pe: 1.3 }) + cam(c, g(x, 1092 - (Math.abs(S(t * 8)) * 3), 1.5, vira(lagarto4(t)))) + folhasSoltas(t, 7) + [0, 1].map((i) => g(500 + i * 200 + S(t * 1.4 + i * 2) * 160, 640 + C(t * 1.9 + i) * 90, 1, borboleta(t + i, i ? "#ffe08a" : "#ff9b54"))).join(""); } },
+  { d: (t, d) => { const c = [560, 850, lerp(1.24, 1.34, t / d)], s = t > d * 0.55; return samaria(c, t, "ouro", { poco: 420 }) + cam(c, g(640, 1240, 1.5, cantaro4()) + g(915 + (s ? Math.min(60, (t - d * 0.55) * 300) : 0), 1255 - (s ? Math.abs(S((t - d * 0.55) * 8)) * 60 * (1 - t / d) * 2 : 0), [-1.6, 1.6], cabra4(t, 0, s ? { susto: 1 } : { baixa: 10, come: 1 })) + respinga4(640, 985, t, d * 0.52, 12, 150)); } },
+  { d: (t, d) => { const u = t / d, c = [540, 780, lerp(1, 1.08, u)]; return aldeia(c, t, "noite", 1) + `<circle cx="820" cy="${n1(420 - 40 * u)}" r="80" fill="#fdf3cf"/>` + clarao(820, 420 - 40 * u, 420, 0.4) + cam(c, clarao(540, 1130, 420, 0.75) + g(540, 1215, 1.2, fogo4(t)) + ap("pedro", 230, 1220, 2, t, { ajoelha: 1, pose: "maos", cara: "dorme", tomba: -7 + S(t * 1.6) * 4 }) + ap("andre", 40, 1215, 2, t, { ajoelha: 1, pose: "maos", cara: "dorme", tomba: 9 }) + mor(7, 830, 1230, 2, t, { dir: -1, pose: "barriga", cara: "dorme", tomba: 6 }) + mor(6, 1010, 1220, 2, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.7, cima: -0.4 }) + g(690, 1262, 1, cabra4(t, 0, { baixa: 14 }))) + vezes(3, (i) => { const v = (t * 0.6 + i / 3) % 1; return g(330 + v * 90, 740 - v * 190, 0.45 + v * 0.7, `<text font-family="Literata" font-weight="700" font-size="90" fill="#fff" stroke="#2a1608" stroke-width="8" paint-order="stroke" opacity="${(1 - v).toFixed(2)}">z</text>`); }); } },
+  { d: (t, d) => { const u = t / d, c = [540, 770, lerp(1, 1.06, u)], x = lerp(280, 700, u); return colinas(c, t, "noite") + cam(c, estrelas(t, 80, 700), 0.1) + `<circle cx="240" cy="400" r="74" fill="#fdf3cf"/>` + clarao(240, 400, 400, 0.4) + cam(c, `<path d="M-1300 1180 H2400 V1290 H-1300Z" fill="#6f6f9a"/>` + clarao(x + 170, 1000, 420, 0.8) + oficial(x, 1225, 2.3, t, { anda: "anda", pose: "estende", cara: "feliz", olhar: 0.7, cima: 0.4 }) + g(x + 262, 880, 1.3, lamparina(t)) + criado4(0, x - 230, 1215, 2, t, { anda: "anda", cara: "feliz", olhar: 0.7 })); } },
+];
