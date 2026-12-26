@@ -1,4 +1,4 @@
-# python conferir.py <roteiro> <evangelhos.json> <pasta> [--ids 1,2] [--fr .35,.85]: narra, compara o texto com o da Bíblia, acusa plano longo ou parado e grava <pasta>/<roteiro>.jpg
+# python conferir.py <roteiro> <evangelhos.json | -> <pasta> [--ids 1,2] [--fr .35,.85]: narra, compara o texto com o da Bíblia, acusa plano longo ou parado e grava <pasta>/<roteiro>.jpg
 import argparse, json, os, re, shutil, subprocess, sys, unicodedata
 from PIL import Image, ImageChops, ImageDraw, ImageStat
 
@@ -6,7 +6,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 a = argparse.ArgumentParser()
 a.add_argument("roteiro"); a.add_argument("evangelhos"); a.add_argument("pasta"); a.add_argument("--ids"); a.add_argument("--fr", default=".35,.85")
 a = a.parse_args()
-R = os.path.join(AQUI, "roteiros", a.roteiro + ".js")
+R = os.path.join(AQUI, "curtas" if a.evangelhos == "-" else "roteiros", a.roteiro + ".js")
 O = os.path.join(os.path.abspath(a.pasta), a.roteiro)
 os.makedirs(O, exist_ok=True)
 nome = lambda ref: re.sub(r"[^a-z0-9]+", "-", "".join(c for c in unicodedata.normalize("NFD", ref.lower()) if unicodedata.category(c) != "Mn")).strip("-")
@@ -15,10 +15,14 @@ subprocess.run([*node, "planos", R, O + "/planos.json"], check=True)
 subprocess.run([os.environ.get("PYTHON_VOZ", sys.executable), os.path.join(AQUI, "narrar.py"), O + "/planos.json", O], check=True)
 P = json.load(open(O + "/tempos.json"))["planos"]
 bom = True
-ev = next((x for x in json.load(open(a.evangelhos)) if nome(x["ref"]) == a.roteiro), None)
-if not ev:
-    raise SystemExit("não achei essa passagem na lista de Evangelhos")
-certo, dito = " ".join(v["t"] for v in ev["vs"]), " ".join(p["t"] for p in P[1:-1])
+dito = " ".join(p["t"] for p in P[1:-1])
+if a.evangelhos == "-":
+    certo = dito
+else:
+    ev = next((x for x in json.load(open(a.evangelhos)) if nome(x["ref"]) == a.roteiro), None)
+    if not ev:
+        raise SystemExit("não achei essa passagem na lista de Evangelhos")
+    certo = " ".join(v["t"] for v in ev["vs"])
 if certo != dito:
     k = next((i for i, (x, y) in enumerate(zip(certo, dito)) if x != y), min(len(certo), len(dito)))
     print(f"TEXTO DIFERENTE\n  bíblia:  …{certo[max(0, k - 30):k + 50]}\n  roteiro: …{dito[max(0, k - 30):k + 50]}")
