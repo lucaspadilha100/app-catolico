@@ -28,3 +28,7 @@ const pombaVoa = (x, y, s, t, dir = 1) => g(x, y, [dir * s, s], `<path d="M-66 1
 const riscos = (n, k = 0) => vezes(n, (i) => { const f = Math.floor(i / 5), r = i % 5, x = 150 + (f % 4) * 210, y = 330 + Math.floor(f / 4) * 180; return r < 4 ? `<path d="M${x + r * 34} ${y + S(i * 3) * 5} L${x + r * 34 + S(i * 5) * 6} ${y + 120}" stroke="#fff3da" stroke-width="13" stroke-linecap="round"/>` : `<path d="M${x - 24} ${y + 96} L${x + 128} ${y + 22}" stroke="${OURO}" stroke-width="13" stroke-linecap="round"/>`; });
 // o tentador: só sombra e fumaça, sem rosto
 const vulto = (x, y, s, t, o = 0.75) => op(o, g(x, y, s, vezes(12, (i) => { const a = i * 0.7 + t * 0.9, l = 60 + 50 * S(t * 1.4 + i * 2); return `<circle cx="${n1(C(a) * l)}" cy="${n1(-170 - (i % 4) * 60 + S(a) * l)}" r="${n1(88 + 20 * S(t * 2 + i))}" fill="${i % 2 ? "#17142c" : "#231f40"}" opacity=".55"/>`; })));
+// número da lista num disco roxo
+const numero = (n, t, x = 150, y = 330, s = 1) => g(x, y, 1.05 * s * pop(t, 0.05, 0.4), `<circle r="78" fill="${ROXO}"/><circle r="78" fill="none" stroke="${OURO}" stroke-width="10"/>` + txt(0, 4, String(n).length > 1 ? 84 : 104, n, "#fff"));
+// padre fora da missa: alva e estola
+const alva = (x, y, s, t, o = {}) => P("padre", x, y, s, t, { k: 3, ...o, roupa: { tunica: "#ffffff", manto: "#ffffff", faixa: "#e4ddd0", estola: ROXO, pele: 2, cabelo: "#2a1a10", ...(o.roupa ?? {}) } });
