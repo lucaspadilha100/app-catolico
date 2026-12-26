@@ -1,0 +1,27 @@
+// inclui: pecas-abril-2.js
+const TITULO = "Quem celebra o casamento";
+const esposa = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 2, ...o, roupa: { veu: undefined, longo: 1, coque: 0, tunica: "#e79f86", manto: "#c96a5a", faixa: "#a84f45", cabelo: "#4a2a16", pele: 1 } });
+const esposo = (x, y, s, t, o = {}) => P("homem2", x, y, s, t, { k: 4, ...o, roupa: { tunica: "#7da36c", manto: "#7da36c", faixa: "#4f7348" } });
+const planos = [
+  { f: 0, t: "Quem celebra o casamento na igreja?", limpo: 1, som: [[0.2, "coro"]], d: abertura("Quem celebra", "o casamento?", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return nave(ALVO)([c[0], c[1] - 160, c[2]], t) + cam(c, casula(ALVO, 540, 1540, 2, t, { cara: "feliz", pose: "maos" }) + noiva(270, 1600, 2.2, t, { olhar: 0.5, pose: "maos", mao: g(-40, 0, 1, buque) }) + noivo(810, 1600, 2.2, t, { dir: -1, olhar: 0.5, pose: "peito" }));
+  }, AB) },
+  K(1, "Muita gente responde: o padre!", nave(ALVO), (t) => casula(ALVO, 540, 1250, 2.7, t, { cara: "riso", olhar: [[0, -0.4], [1.2, 0.4]], pose: "abre" }), { tr: "funde" }),
+  K(1, "Na nossa tradição, são os próprios noivos!", nave(ALVO), (t) => clarao(540, 740, 520, 0.8) + noiva(330, 1245, 2.5, t, { cara: "riso", olhar: 0.6, pose: "maos", mao: g(-40, 0, 1, buque) }) + noivo(750, 1245, 2.5, t, { dir: -1, cara: "riso", olhar: 0.6, pose: "peito" }), { tr: "luz", som: [[0, "coro"]] }),
+  K(2, "O casamento é um dos sete sacramentos.", ceuLuz("ouro", 740, 900), (t) => raios(540, 740, 1100, t, 22, 0.4) + g(450, 760, 2.4, alianca()) + g(640, 760, 2.4, alianca(1, "#ffd97a")), { z: [1, 1.14, 540, 760], tr: "sobe" }),
+  K(2, "E um dá o sacramento ao outro.", nave(ALVO), (t) => clarao(555, 800, 420, 0.8) + noiva(320, 1245, 2.4, t, { cara: "feliz", olhar: 0.6, cima: -0.1, pose: "estende" }) + noivo(780, 1245, 2.4, t, { dir: -1, cara: "feliz", olhar: 0.6, cima: -0.1, pose: "maos" }) + g(515, 800, 0.62, alianca()) + g(595, 800, 0.62, alianca(1, "#ffd97a")), { tr: "desliza" }),
+  K(3, "Como? Dizendo sim!", nave(ALVO), (t) => noiva(540, 1250, 2.8, t, { cara: "riso", olhar: 0.3, fala: 1, pose: "maos", mao: g(-44, 0, 1, buque) }), { tr: "corte", som: [[0.1, "coro"]] }),
+  K(3, "Um sim livre, de coração.", nave(ALVO), (t) => noivo(540, 1250, 2.8, t, { cara: "feliz", olhar: -0.3, fala: 1, pose: "peito" }) + coracao(540, 940, 1.2, t), { tr: "corte" }),
+  K(3, "Sem esse sim, não há casamento.", nave(ALVO), (t) => clarao(540, 760, 460, 0.8) + txt(540, 760, 350 * pop(t, 0.1, 0.5), "Sim!", "#b8862e"), { z: [1, 1.12, 540, 760], tr: "funde" }),
+  K(4, "O padre recebe esse sim em nome da Igreja", nave(ALVO, { semAltar: 0 }), (t) => casula(ALVO, 540, 1140, 1.95, t, { cara: "feliz", fala: 1, pose: "maos" }) + noiva(230, 1290, 1.9, t, { olhar: 0.6, cima: 0.3, pose: "ora" }) + noivo(830, 1290, 1.9, t, { dir: -1, olhar: 0.6, cima: 0.3, pose: "ora" }), { tr: "funde" }),
+  K(4, "e dá a bênção.", nave(ALVO), (t) => feixe(540, -100, 540, 1050, 90, 330, 0.6) + casula(ALVO, 540, 1140, 1.95, t, { dir: -1, cara: "reza", pose: "alto" }) + noiva(270, 1290, 1.9, t, { cara: "reza", cima: -0.3, pose: "ora" }) + noivo(810, 1290, 1.9, t, { dir: -1, cara: "reza", cima: -0.3, pose: "ora" }), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(5, "Jesus foi a um casamento, em Caná.", (c, t) => cenaculo(c, t, {}), (t) => P("jesus", 420, 1240, 2.1, t, { cara: "feliz", olhar: 0.6, pose: "maos" }) + P("maria", 180, 1250, 1.8, t, { cara: "feliz", olhar: 0.6, pose: "ora" }) + povo(t, [["mulher", 685, 1.8], ["homem", 880, 1.8]], () => ({ dir: -1, cara: "riso", olhar: 0.5, pose: "peito" })), { z: [1, 1.04, 540, 900], tr: "desliza" }),
+  K(5, "E ensinou: “já não são dois,", campo("ouro"), (t) => P("jesus", 540, 1240, 2.6, t, { cara: "feliz", fala: 1, pose: "abre" }), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(5, "mas uma só carne.”", campo("ouro"), (t) => clarao(540, 760, 460, 0.8) + noiva(345, 1245, 2.4, t, { cara: "riso", olhar: 0.6, pose: "maos", mao: g(-40, 0, 1, buque) }) + noivo(735, 1245, 2.4, t, { dir: -1, cara: "riso", olhar: 0.6, pose: "peito" }) + coracao(540, 480, 1.7, t), { tr: "funde" }),
+  K(6, "Ele vai com os dois para casa", casaDe(0), (t) => P("jesus", 540, 1220, 2.3, t, { cara: "feliz", pose: "maos" }) + esposa(200, 1260, 1.75, t, { cara: "riso", olhar: 0.5, cima: 0.3, pose: "peito" }) + esposo(870, 1260, 1.75, t, { dir: -1, cara: "riso", olhar: 0.5, cima: 0.3, pose: "peito" }), { z: [1, 1.04, 540, 900], tr: "luz", som: [[0.1, "coro"]] }),
+  K(6, "e dá força para perdoar e recomeçar.", casaDe(0), (t) => esposa(340, 1250, 2.4, t, { cara: "riso", olhar: 0.6, pose: "abraca" }) + esposo(740, 1250, 2.4, t, { dir: -1, cara: "riso", olhar: 0.6, pose: "abraca" }) + coracao(540, 470, 1.6, t), { tr: "funde" }),
+  K(7, "Casal, hoje digam sim outra vez!", campo("tarde"), (t) => P("idosa", 340, 1250, 2.4, t, { cara: "riso", olhar: 0.6, pose: "maos", mao: g(-40, 0, 1, buque) }) + P("idoso", 750, 1250, 2.4, t, { dir: -1, cara: "riso", olhar: 0.6, fala: 1, pose: "peito" }), { tr: "sobe", som: [[0.1, "passaros"]] }),
+  K(7, "E reze por um casal que você conhece.", nave(ALVO), (t) => povo(t, [["menina2", 330, 3], ["menino", 760, 3]], () => ({ cara: "reza", cima: 0.2, pose: "ora" })), { tr: "desliza" }),
+  { f: 8, ...fecho((t, d) => ceuLuz("ouro", 420, 1000)([540, 820, 1.06], t) + esposa(330, 1420, 2.5, t, { cara: "reza", cima: 0.3, pose: "ora" }) + esposo(750, 1420, 2.5, t, { dir: -1, cara: "reza", cima: 0.3, pose: "ora" }), "O Evangelho de cada dia no app."), t: "Senhor, abençoai os casais!" },
+];

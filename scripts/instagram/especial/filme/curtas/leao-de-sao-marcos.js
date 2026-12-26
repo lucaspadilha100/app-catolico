@@ -1,0 +1,28 @@
+// inclui: pecas-abril-2.js
+const TITULO = "O leão de São Marcos";
+const LIVRINHO = g(34, 0, 0.9, `<rect x="-46" y="-56" width="92" height="112" rx="8" fill="#7a2f2a"/><rect x="-38" y="-48" width="76" height="96" fill="none" stroke="${OURO}" stroke-width="5"/><path d="M0 -30 V30 M-18 -8 H18" stroke="${OURO}" stroke-width="9" stroke-linecap="round"/>`);
+const MARCOS = (x, y, s, t, o = {}) => P("homem", x, y, s, t, { k: 3, cara: "feliz", ...o, roupa: { tunica: "#4f8a7a", manto: "#c98a4a", faixa: "#6b4a2a", cabelo: "#3a2413", barba: 1, pele: 1, aureola: 1 } });
+const QUATRO = (t) => g(340, 740, 1.12, leaoAlado(t)) + g(810, 740, 1.05, touroAlado(t + 1)) + homemAlado(285, 1270, 1.35, t) + g(790, 1240, 0.88, aguia(t));
+const VITRAL = (x, y, t, c, cor) => clarao(x, y, 360, 0.7) + `<clipPath id="vitral${x}"><path d="M${x - 180} ${y + 260} V${y - 120} Q${x} ${y - 420} ${x + 180} ${y - 120} V${y + 260}Z"/></clipPath><g clip-path="url(#vitral${x})"><rect x="${x - 190}" y="${y - 440}" width="380" height="720" fill="${cor}"/>` + raios(x, y - 20, 420, t, 16, 0.5) + g(x, y, 1, c) + `</g><path d="M${x - 180} ${y + 260} V${y - 120} Q${x} ${y - 420} ${x + 180} ${y - 120} V${y + 260}Z" fill="none" stroke="#6b4426" stroke-width="20"/>`;
+const planos = [
+  { f: 0, t: "Por que São Marcos aparece com um leão?", limpo: 1, som: [[0.2, "coro"]], d: abertura("O leão", "de São Marcos", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return cam([c[0], c[1] - 160, c[2]], ceu("ouro"), 0.1) + colinas([c[0], c[1] - 160, c[2]], t, "ouro") + cam(c, MARCOS(235, 1590, 2.05, t, { olhar: 0.4, pose: "carrega", mao: LIVRINHO }) + g(770, 1600, 1.4, leaoAlado(t)));
+  }, AB) },
+  K(1, "Conta a tradição que ele ouvia São Pedro", (c, t) => cenaculo(c, t, { noite: 1 }), (t) => P("pedro", 330, 1245, 2.4, t, { cara: "feliz", olhar: 0.6, fala: 1, pose: "maos", roupa: { aureola: 1 } }) + MARCOS(780, 1245, 2.3, t, { dir: -1, cara: "feliz", olhar: 0.6, cima: 0.1, pose: "escreve" }) + g(540, 1130, 1.4, vela(t)), { tr: "desliza" }),
+  K(1, "e guardou tudo por escrito.", campo("ouro"), (t) => clarao(540, 860, 520, 0.9) + g(540, 870, 1.85, livro(1, t)), { z: [1, 1.16, 540, 870], tr: "luz", som: [[0.1, "coro"]] }),
+  K(2, "E o leão? Marcos começa assim:", campo("dia"), (t) => P("menino", 540, 1290, 3.1, t, { cara: "surpresa", cima: -0.4, pose: "maos" }) + g(540, 1160, 1.2, livro(1, t)), { tr: "sobe" }),
+  K(2, "“Voz de quem clama no deserto:", (c, t) => duna(c, t, "dia"), (t) => P("joao", 540, 1245, 2.7, t, { cara: "feliz", fala: 2, pose: "prega" }), { tr: "funde", som: [[0.1, "vento"]] }),
+  K(2, "Preparai o caminho do Senhor.”", (c, t) => duna(c, t, "dia"), (t) => P("joao", 330, 1245, 2.4, t, { cara: "feliz", olhar: 0.4, fala: 2, pose: "apontaAlto" }) + povo(t, [["mulher", 700, 1.9], ["homem2", 875, 1.8]], () => ({ dir: -1, cara: "surpresa", olhar: 0.6, cima: 0.3, pose: "peito" })), { tr: "desliza" }),
+  K(3, "Parece um leão no deserto!", (c, t) => duna(c, t, "tarde"), (t) => g(480, 1230, 2.5, leao(t)) + vezes(3, (i) => { const u = (t * 0.9 + i / 3) % 1; return `<path d="M${n1(870 + 90 * u)} ${n1(760 - 60 * u)} Q${n1(920 + 110 * u)} 850 ${n1(870 + 90 * u)} ${n1(940 + 60 * u)}" stroke="#fff3cf" stroke-width="14" fill="none" stroke-linecap="round" opacity="${(1 - u).toFixed(2)}"/>`; }), { z: [1, 1.16, 540, 900], tr: "luz", som: [[0.1, "vento"]] }),
+  K(3, "Por isso o leão é o sinal de Marcos.", ceuLuz("ouro", 760, 900), (t) => g(610, 1210, 2.1, leaoAlado(t)), { z: [1, 1.1, 540, 800], tr: "luz", som: [[0.1, "coro"]] }),
+  K(4, "São João viu no Céu quatro seres:", (c, t) => cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 90, 1100), 0.12) + cam(c, monte(1180, 30, 1, "#26305a")), (t) => lampadaDoPai(540, 330, t, 0.9) + P("evangelista", 540, 1250, 2.4, t, { cara: "surpresa", cima: 0.8, pose: "abre" }), { tr: "funde" }),
+  K(4, "leão, touro, homem e águia.", ceuLuz("ouro", 740, 900), (t) => QUATRO(t), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(5, "São sinais dos quatro evangelistas.", nave(ALVO), (t) => clarao(540, 800, 560, 0.8) + g(540, 850, 1.5, livro(1, t, { cruz: 1 })) + homemAlado(220, 600, 0.8, t) + g(850, 590, 0.8, leaoAlado(t)) + g(260, 1270, 0.85, touroAlado(t)) + g(830, 1260, 0.75, aguia(t)), { tr: "funde" }),
+  K(5, "Mateus é o homem; Lucas, o touro;", ceuLuz("dia", 740, 900), (t) => homemAlado(300, 760, 1.45, t) + g(700, 1230, 1.65, touroAlado(t)), { tr: "desliza" }),
+  K(5, "João é a águia, e Marcos, o leão!", ceuLuz("dia", 740, 900), (t) => g(330, 720, 1.2, aguia(t)) + g(700, 1230, 1.65, leaoAlado(t)), { tr: "desliza" }),
+  K(6, "Procure esses sinais na sua igreja:", nave(ALVO), (t) => g(540, 1240, 1.9, ambao()) + clarao(540, 1000, 200, 0.6) + g(555, 1090, 0.85, leaoAlado(t)) + povo(t, [["menina2", 205, 2.3], ["mulher2", 870, 1.9]], () => ({ cara: "surpresa", olhar: 0.6, cima: 0.2, pose: "peito" })), { tr: "funde" }),
+  K(6, "nas paredes, no teto, nos vitrais.", nave(ALVO), (t) => VITRAL(300, 700, t, g(0, 90, 0.95, leaoAlado(t)), "#3f7fb8") + VITRAL(780, 700, t, g(0, 90, 0.85, aguia(t)), "#a8323f") + P("menino", 540, 1330, 2.5, t, { cara: "surpresa", olhar: [[0, -0.5], [1.4, 0.5]], cima: 0.7, pose: "peito" }), { tr: "sobe" }),
+  K(7, "E leia hoje o começo de Marcos.", casaDe(0), (t) => P("mulher", 320, 1240, 2.2, t, { cara: "feliz", olhar: 0.4, cima: -0.3, pose: "maos" }) + P("menino2", 780, 1290, 2.6, t, { dir: -1, cara: "feliz", olhar: 0.4, cima: -0.3, pose: "maos" }) + g(550, 1130, 1.15, livro(1, t)), { tr: "luz", som: [[0.1, "coro"]] }),
+  { f: 8, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + MARCOS(540, 1420, 2.7, t, { cima: 0.2, pose: "carrega", mao: LIVRINHO }), "A Bíblia inteira está no app."), t: "São Marcos, rogai por nós!" },
+];
