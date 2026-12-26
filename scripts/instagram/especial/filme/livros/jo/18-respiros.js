@@ -1,0 +1,14 @@
+// inclui: ../ss/sexta1-noite.js
+const folha18 = (t, n) => vezes(n, (i) => { const x = (1200 - ((t * (40 + sem(i) * 50) + sem(i + 2) * 1700) % 1700)); return g(x, 300 + sem(i + 5) * 760 + S(t * 1.3 + i) * 24, 1, `<ellipse rx="13" ry="5" fill="#6f8a90"/>`, 40 * S(t + i)); });
+const planos = [
+  { d: (t, d, x = 540, pe = 0) => {
+    const c = [540, 780, lerp(1, 1.06, t / d)], X = x + (pe ? 150 : 170), Y = 1190 + pe;
+    return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 100, 900), 0.1) + cam(c, lua(x - 200, 520 + pe * 0.9, 70), 0.12) + cam(c, monte(980 + pe, 50, 1, "#26335f") + g(x - 170, 985 + pe, 0.7, temploLonge(1, 1)), 0.35) + cam(c, `<path d="M-1200 ${1080 + pe} Q540 ${1040 + pe} 2300 ${1080 + pe} V2700 H-1200Z" fill="#33446a"/>` + g(X + 330, 1120 + pe, 2.2, oliveira(t, 1, 1)) + g(x - 420, 1130 + pe, 2, oliveira(t, 2, 1)) + `<path d="M-1200 ${1200 + pe} Q540 ${1160 + pe} 2300 ${1200 + pe} V2700 H-1200Z" fill="#46567a"/>` + halo(X, Y, 2.1, 1) + JC(X, Y, 2.05, t, { pose: "peito", olhar: -0.4, cima: 0.3 })) + multiplica("#7f8fd8", 0.22);
+  } },
+  { d: (t, d) => { const c = [540, lerp(820, 740, ease(t / d)), 1.05]; return getsemani(c, t, { lua: [540, 400, 90] }) + luar(0.3) + folha18(t, 12); } },
+  { d: (t, d) => { const u = ease(t / d), c = [540, 780, lerp(1.02, 1.1, u)]; return getsemani(c, t, { lua: [240, 360, 66], semArvore: 1 }) + luar(0.42) + cam(c, [-420, -120, 210, 640, 960, 1330].map((x, i) => g(x + (i % 2) * 40, 1190 + (i % 3) * 26, 1, `<path d="M-60 0 L60 -14" stroke="#5a3a22" stroke-width="14" stroke-linecap="round"/><path d="M58 -28 L92 -18 L62 -2Z" fill="#8a5a34"/><circle cx="96" cy="${n1(-24 - 22 * ((t * 0.6 + i * 0.2) % 1))}" r="${n1(12 + 16 * ((t * 0.6 + i * 0.2) % 1))}" fill="#c9cbe0" opacity="${(0.4 * (1 - ((t * 0.6 + i * 0.2) % 1))).toFixed(2)}"/>`, i * 23)).join("")) + folha18(t, 9); } },
+  { d: (t, d) => { const c = [540, 780, lerp(1.1, 1.02, ease(t / d))]; return casarao(c, t) + cam(c, clarao(540, 960, 380, 0.35 + 0.1 * S(t * 3))); } },
+  { d: (t, d) => { const c = [540, 800, lerp(1.02, 1.12, t / d)]; return patio1(c, t, { claro: 0.2, dentro: vultoAlto(t, 720, 0.6) }) + cam(c, brasa(t, 400, 1080, 0.6) + g(400, 1160, 0.9, fogueira(t))); } },
+  { d: (t, d) => { const u = ease(t / d), c = [540, lerp(800, 760, u), lerp(1.08, 1, u)]; return muro(c, t, { claro: 0.6 }) + cam(c, clarao(880, 900, 760, 0.9) + `<path d="M-900 1130 H2100 V2400 H-900Z" fill="#746a96"/>` + pedro(420, 1235, 2.15, t, { ajoelha: 1, pose: "tapaChoro", lagrima: 1, olhar: 0.2, cima: -0.8, inclina: 6 + S(t * 4) * 1.4 })); } },
+  { d: (t, d) => { const c = [540, 780, lerp(1.02, 1.09, t / d)]; return conselho([540, 740, 1.2], t, { semLuz: 1 }) + contra(0.35) + cam(c, feixe(540, -200, 540, 1240, 90, 340, 0.5) + halo(540, 1240, 2.3, 1) + PR(540, 1240, 2.3, t, { olhar: 0, cara: "reza", cima: 0.2 })) + poeira(t, 16); } },
+];
