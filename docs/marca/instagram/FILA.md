@@ -60,3 +60,6 @@ Fora da fila: `post2-novena-apresentacao/` (o dono achou fora de hora).
 
 Depois: os posts 5, 8 e 9 de `plano-lancamento.md` (falecidos, instalar o app, Advento) e o Reels, que espera o motivo do dono.
 Padrão: capa com pintura do acervo + telas reais do app (Playwright, 390 px, modo claro) + lâmina de fechamento.
+
+## Horários extras (`extra1` 09:25, `extra2` 13:40, `extra3` 16:10, `extra4` 19:20)
+Só existem no dia em que `docs/marca/instagram/especiais/<data>/especial.json` tem um item com esse `slot`; nos outros dias o relógio nem passa por eles. Servem para posts ALÉM da grade (frases da Semana Santa, vídeos das datas grandes) sem tirar nada do ar. Atrasou, recupera em até 4 horas.

@@ -22,7 +22,7 @@ on:
       slot:
         description: "O que publicar"
         type: choice
-        options: [evangelho, data, santos, novena, reflexao, angelus, conheca, misericordia, curiosidade, capitulo, terco, noite]
+        options: [evangelho, data, santos, novena, reflexao, angelus, conheca, misericordia, curiosidade, capitulo, terco, noite, extra1, extra2, extra3, extra4]
         required: true
       data:
         description: "AAAA-MM-DD (vazio = hoje em Brasília)"

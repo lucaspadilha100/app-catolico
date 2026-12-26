@@ -1,0 +1,89 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: Literata; src: url(../../../src/assets/fontes/literata-latin-wght-normal.woff2); font-weight: 200 900 }
+@font-face { font-family: Inter; src: url(../../../src/assets/fontes/inter-latin-wght-normal.woff2); font-weight: 100 900 }
+* { margin: 0; box-sizing: border-box }
+#arte { width: 1080px; position: relative; overflow: hidden; font-family: Literata }
+#quadro { position: absolute }
+#sombra, #alto { position: absolute; inset: 0 }
+#texto { position: absolute; left: 84px; right: 84px }
+#frase { font-weight: 600; text-wrap: balance; line-height: 1.24 }
+#frase span { white-space: nowrap }
+#autor { font: 700 30px/1.3 Inter; letter-spacing: .08em; text-transform: uppercase; margin-top: 32px; text-wrap: balance }
+#obra { font: 500 27px/1.35 Inter; margin-top: 10px; text-wrap: balance }
+#marca { position: absolute; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 30px; font-weight: 600 }
+#marca img { height: 44px }
+#moldura, #cruz { display: none; position: absolute }
+.pintura { color: #fff }
+.pintura #autor { color: #f3cb77 }
+.pintura #obra { color: #f1ece4 }
+.pintura #marca img { filter: brightness(0) invert(1) }
+.papel { background: #fbf0dd; color: #341e0d }
+.papel #quadro, .papel #sombra, .papel #alto { display: none }
+.papel #moldura { display: block; inset: 40px; border: 3px solid #341e0d33; border-radius: 36px }
+.papel #cruz { display: block; width: 132px; left: 474px }
+.papel #texto { left: 116px; right: 116px; text-align: center }
+.papel #frase { line-height: 1.2 }
+.papel #autor { color: var(--cor); margin-top: 52px }
+.papel #obra { color: #5b4027 }
+</style>
+<div id="arte">
+  <img id="quadro" alt=""><div id="alto"></div><div id="sombra"></div>
+  <div id="moldura"></div>
+  <svg id="cruz" viewBox="0 0 80 130"><path d="M34 0h12v34h34v12H46v84H34V46H0V34h34z" fill="var(--cor)"/></svg>
+  <div id="texto"><div id="frase"></div><div id="autor"></div><div id="obra"></div></div>
+  <div id="marca"><img src="../../../public/simbolo.png" alt="">Minha Igrejinha</div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const rgba = (hex, a) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(",")},${a})`;
+
+window.montar = async (p) => {
+  const stories = p.formato === "stories", papel = p.tipo === "papel";
+  const altura = stories ? 1920 : 1350;
+  const arte = $("arte");
+  arte.className = p.tipo;
+  arte.style.height = altura + "px";
+  arte.style.setProperty("--cor", p.cor ?? "#9c2b24");
+  arte.style.background = papel ? "" : p.fundo;
+  $("frase").replaceChildren(...p.frase.split(" ").flatMap((t, i) => {
+    const palavra = Object.assign(document.createElement("span"), { textContent: t });
+    return i ? [" ", palavra] : [palavra];
+  }));
+  $("autor").textContent = p.autor;
+  $("obra").textContent = p.obra;
+  await document.fonts.ready;
+
+  const base = stories ? 1590 : altura - (papel ? 90 : 44);
+  $("marca").style.top = base - 44 + "px";
+  const texto = $("texto");
+  const espaco = papel ? (stories ? 860 : 700) : stories ? 560 : 460;
+  let corpo = papel ? 82 : 66;
+  do $("frase").style.fontSize = corpo + "px"; while (texto.offsetHeight > espaco && --corpo > 40);
+
+  if (papel) {
+    const topo = stories ? 270 : 130, bloco = 172 + 70 + texto.offsetHeight;
+    const y = topo + Math.max(0, (base - 100 - topo - bloco) / 2);
+    $("cruz").style.top = y + "px";
+    texto.style.top = y + 242 + "px";
+    return { corpo, topo: y, fim: y + bloco };
+  }
+  const y = base - 88 - texto.offsetHeight;
+  texto.style.top = y + "px";
+  const { de, ate, topo } = p.enquadre;
+  const largura = 1080 / (ate - de);
+  const q = $("quadro");
+  q.src = p.pintura;
+  await q.decode();
+  Object.assign(q.style, { width: largura + "px", left: -de * largura + "px", top: topo + "px", filter: p.luz ? `brightness(${p.luz})` : "", clipPath: "", maskImage: de < 0 ? "linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent)" : "", ...p.contorno });
+  const pe = topo + q.offsetHeight;
+  $("alto").style.background = topo > 0
+    ? `linear-gradient(${p.fundo} ${topo}px, transparent ${topo + 130}px)`
+    : `linear-gradient(${rgba(p.fundo, 0.35)} 0, transparent 150px)`;
+  const inicio = Math.min(y - 170, pe - 280), fim = Math.min(y + 130, pe - 2);
+  const em = (t) => Math.round(inicio + (fim - inicio) * t);
+  $("sombra").style.background = `linear-gradient(transparent ${inicio}px, ${rgba(p.fundo, 0.45)} ${em(0.28)}px, ${rgba(p.fundo, 0.85)} ${em(0.55)}px, ${rgba(p.fundo, 0.96)} ${em(0.8)}px, ${p.fundo} ${fim}px)`;
+  return { corpo, topo: y, pe: Math.round(pe), escala: +(largura / q.naturalWidth).toFixed(2) };
+};
+</script>

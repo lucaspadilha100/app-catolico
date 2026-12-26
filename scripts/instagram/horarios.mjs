@@ -11,6 +11,10 @@ export const HORARIOS = [
   { slot: "capitulo", brasilia: "17:50", cron: "50 20 * * *", recuperar: false },
   { slot: "terco", brasilia: "20:10", cron: "10 23 * * *", recuperar: true },
   { slot: "noite", brasilia: "21:40", cron: "40 0 * * *", recuperar: false },
+  { slot: "extra1", brasilia: "09:25", cron: null, recuperar: true, extra: true },
+  { slot: "extra2", brasilia: "13:40", cron: null, recuperar: true, extra: true },
+  { slot: "extra3", brasilia: "16:10", cron: null, recuperar: true, extra: true },
+  { slot: "extra4", brasilia: "19:20", cron: null, recuperar: true, extra: true },
 ];
 
 export const RECUPERAR_ATE_HORAS = 4;
