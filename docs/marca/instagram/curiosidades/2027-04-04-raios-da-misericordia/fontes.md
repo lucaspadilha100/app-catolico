@@ -1,0 +1,10 @@
+# Fontes: Os dois raios de Jesus (Reels de 04/04/2027)
+
+- São João Paulo II, homilia na canonização de Santa Faustina (30/04/2000), n. 1-2: os dois raios representam o sangue e a água; o sangue evoca a cruz e a Eucaristia, a água lembra o Batismo e o dom do Espírito Santo; Jesus mostra as mãos e o lado. https://www.vatican.va/content/john-paul-ii/pt/homilies/2000/documents/hf_jp-ii_hom_20000430_faustina.html. Conferido em 26/12/2026.
+- Jo 19,33-34 em `public/biblia/f1/JHN.da552c528f.json`. As frases entre aspas estão com as palavras da Bíblia do app. “Do seu lado”, no vídeo, está fora das aspas. Conferido em 26/12/2026.
+- Catecismo, n. 1225 (o sangue e a água do lado de Jesus são sinais do Batismo e da Eucaristia). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 26/12/2026.
+- Catecismo, n. 67: as revelações particulares reconhecidas ajudam a viver a fé, mas não fazem parte do que é obrigatório crer. Por isso o vídeo diz “contou que viu”. https://www.vatican.va/archive/cathechism_po/index_new/p1s1c2_50-141_po.html. Conferido em 26/12/2026.
+- Diretório sobre a piedade popular e a liturgia, n. 154 (a devoção à Divina Misericórdia e a imagem). https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html. Conferido em 26/12/2026.
+- Biografia de Santa Faustina no site do Vaticano: irmã polonesa, a imagem com a frase de confiança, a festa no primeiro domingo depois da Páscoa. https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_en.html. Conferido em 26/12/2026.
+- Imagem: aqui Jesus veste só a túnica branca, sem o manto vermelho, porque é assim na imagem da Divina Misericórdia; a mão direita abençoa e a esquerda aponta o peito. O raio claro sai à esquerda de quem olha e o vermelho à direita, como na pintura conhecida. As chagas são sinais de luz. Santa Faustina de hábito escuro, com auréola. Batismo com água sobre a cabeça, padre de alva e estola. Hóstia só nas mãos do padre.
+- Roteiro: `scripts/instagram/especial/filme/curtas/raios-da-misericordia.js`.

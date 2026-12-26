@@ -1,0 +1,27 @@
+// inclui: pecas-abril.js
+const TITULO = "Quem é o anjo Gabriel?";
+const altarDoIncenso = (t) => `<ellipse cy="2" rx="110" ry="14" fill="#000" opacity=".16"/><rect x="-80" y="-190" width="160" height="190" fill="${OURO}"/><rect x="30" y="-190" width="50" height="190" fill="#000" opacity=".1"/><path d="M-94 -190 H94 L80 -216 L94 -240 H-94 L-80 -216Z" fill="#e0ab3e"/>` + g(0, -238, 1.1, chama(t)) + vezes(6, (i) => { const v = (t * 0.35 + i / 6) % 1; return `<circle cx="${n1(S(v * 6 + i) * 34)}" cy="${n1(-270 - v * 420)}" r="${n1(20 + v * 50)}" fill="#fff" opacity="${(0.4 * (1 - v)).toFixed(2)}"/>`; });
+const DANIEL = { tunica: "#c9a05a", manto: "#8a4f3a", faixa: "#5a3222", pele: 1, cabelo: "#54361d", barba: 1 };
+const ZACARIAS = { tunica: "#f3ead4", manto: "#d8c79a", faixa: "#7a5a8a", pele: 1, cabelo: "#eee9df", barba: 2, calvo: 0, turbante: "#fffaf0" };
+const planos = [
+  { f: 0, t: "Este anjo já tinha aparecido antes!", limpo: 1, som: [[0.2, "coro"]], d: abertura("Quem é o anjo", "Gabriel?", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return ceuLuz("ouro", 1100, 900)([c[0], c[1] - 160, c[2]], t) + cam(c, gabriel(400, 1580, 2.6, t, { olhar: 0.4, pose: "abre" }) + P("menina2", 860, 1620, 2.7, t, { dir: -1, cara: "surpresa", olhar: 0.6, cima: 0.5, pose: "peito" }));
+  }, AB) },
+  K(1, "Hoje a Igreja celebra a Anunciação.", (c, t) => casaDentro(c, t), (t) => gabriel(290, 1190, 2.3, t, { olhar: 0.5, pose: "estende" }) + P("maria", 790, 1250, 2.4, t, { dir: -1, cara: "feliz", olhar: 0.5, cima: 0.2, pose: "peito" }) + g(545, 1240, 1, lirios(t)), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(2, "Anjo quer dizer mensageiro.", ceuLuz("dia", 640, 900), (t) => gabriel(540 + S(t * 1.5) * 24, 1160, 2.8, t, { pose: "leva", mao: pergaminho(t) }), { tr: "sobe", som: [[0.2, "vento"]] }),
+  K(3, "Muito tempo antes, Gabriel ajudou Daniel", campo("tarde"), (t) => gabriel(300, 1170, 2.3, t, { olhar: 0.5, pose: "estende" }) + P("homem", 800, 1250, 2.4, t, { dir: -1, cara: "surpresa", olhar: 0.5, cima: 0.4, pose: "peito", roupa: DANIEL }), { tr: "desliza" }),
+  K(3, "a entender uma visão.", ceuLuz("tarde", 560, 800), (t) => monte(1150, 20, 1, "#a8744a") + feixe(540, 200, 540, 1150, 40, 360, 0.6) + P("homem", 540, 1250, 2.9, t, { cara: "feliz", olhar: 0.3, cima: 0.7, pose: "abre", roupa: DANIEL }), { tr: "funde", som: [[0.2, "coro"]] }),
+  K(4, "Depois, no templo, avisou Zacarias:", (c, t) => templo(c, t), (t) => g(540, 1230, 1.1, altarDoIncenso(t)) + gabriel(830, 1190, 2, t, { dir: -1, olhar: 0.5, pose: "estende" }) + P("idoso", 240, 1250, 2.1, t, { cara: "surpresa", olhar: 0.6, cima: 0.2, pose: "peito", roupa: ZACARIAS }), { tr: "desliza", som: [[0.3, "vento"]] }),
+  K(4, "ele ia ser pai de João Batista!", casaDe(0), (t) => P("idoso", 320, 1250, 2.3, t, { cara: "riso", olhar: 0.6, cima: -0.2, pose: "maos", roupa: ZACARIAS }) + P("idosa", 730, 1250, 2.3, t, { dir: -1, cara: "feliz", olhar: 0.3, colo: { acordado: 1 }, k: 4 }) + clarao(690, 960, 220, 0.7), { tr: "luz" }),
+  K(5, "E disse quem ele era:", (c, t) => templo(c, t), (t) => gabriel(540, 1200, 2.7, t, { fala: 1, pose: "peito" }), { tr: "funde" }),
+  K(5, "“Eu sou Gabriel, que assisto diante de Deus.”", ceuLuz("ouro", 420, 1000), (t) => lampadaDoPai(540, 300, t, 1) + gabriel(540, 1210, 2.6, t, { cara: "reza", cima: 0.7, pose: "ora" }), { z: [1, 1.15, 540, 700], tr: "luz", som: [[0.1, "coro"]] }),
+  K(6, "Seis meses mais tarde, foi a Nazaré", campo("dia"), (t, d) => [[180, 1130, 0.5], [420, 1100, 0.42], [900, 1130, 0.5]].map(([x, y, s]) => g(x, y, s, casa(260, 220, "#f3e3c3"))).join("") + gabriel(lerp(330, 640, t / d), 900, 1.7, t, { olhar: 0.5, pose: "leva" }), { tr: "sobe", som: [[0.2, "vento"]] }),
+  K(6, "e saudou Maria: “o Senhor é contigo”.", (c, t) => casaDentro(c, t), (t) => gabriel(270, 1200, 2.2, t, { olhar: 0.5, fala: 1, pose: "estende" }) + P("maria", 780, 1250, 2.5, t, { dir: -1, cara: "surpresa", olhar: 0.5, cima: 0.2, pose: "peito" }), { tr: "luz", som: [[0.2, "coro"]] }),
+  K(7, "O anjo trouxe a mensagem.", (c, t) => casaDentro(c, t), (t) => gabriel(540, 1210, 2.7, t, { olhar: 0.5, cara: "feliz", pose: "peito" }), { tr: "funde" }),
+  K(7, "O sim foi dela!", (c, t) => casaDentro(c, t), (t) => clarao(540, 760, 620, 0.9) + raios(540, 760, 760, t, 24, 0.35) + g(540, 330, 1.1, espirito(t)) + P("maria", 540, 1250, 2.8, t, { cara: "feliz", cima: 0.4, pose: "peito" }), { z: [1.02, 1.2, 540, 820], tr: "luz", som: [[0, "coro"]] }),
+  K(8, "E o Filho de Deus se fez homem no seio dela.", ceuLuz("ouro", 760, 900), (t) => P("maria", 540, 1250, 2.9, t, { cara: "reza", cima: -0.2, pose: "maos" }) + clarao(540, 960, 260 + 26 * S(t * 3), 1), { z: [1, 1.16, 540, 900], tr: "funde", som: [[0.2, "coro"]] }),
+  K(9, "Hoje, leia essa página com a sua família:", casaDe(1), (t) => clarao(540, 900, 480, 0.7) + povo(t, [["homem2", 190, 2.1], ["mulher", 890, 2.1]], () => ({ cara: "feliz", olhar: 0.6, cima: -0.2, pose: "maos" })) + P("menina", 540, 1230, 2.4, t, { cara: "feliz", fala: 1, cima: -0.5, pose: "maos" }) + g(540, 1100, 0.85, livro(1, t, {})), { tr: "desliza" }),
+  K(9, "Evangelho de Lucas, capítulo um.", casaDe(1), (t) => clarao(540, 820, 560, 0.8) + g(540, 840, 1.6, livro(1, t, { cruz: 1 })) + g(540, 520, pop(t, 0.3, 0.4), txt(0, 0, 110, "Lucas 1", "#fff3da")), { tr: "funde" }),
+  { f: 10, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + P("maria", 540, 1430, 3, t, { cara: "reza", pose: "ora" }), "O Evangelho de cada dia no app."), t: "Maria, ensinai-me a dizer sim!" },
+];
