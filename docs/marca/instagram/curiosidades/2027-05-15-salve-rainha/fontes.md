@@ -1,0 +1,8 @@
+# Fontes: Entendendo a Salve-Rainha (Reels de 15/05/2027)
+
+- Texto da oração: o do app, tradicional, em `src/oracao/oracoes.ts` ("Salve, Rainha"). As palavras entre aspas são dele. Conferido em 26/12/2026. O Vatican News traz a mesma oração, com pequenas diferenças. https://www.vaticannews.va/pt/oracoes/salve-rainha.html. Conferido em 26/12/2026.
+- São João Paulo II, carta apostólica Rosarium Virginis Mariae, n. 37: no fim do terço, a "oração esplêndida da Salve Rainha". https://www.vatican.va/content/john-paul-ii/pt/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html. Conferido em 26/12/2026.
+- Catecismo, 2677 (pecadores, recorremos à Mãe de misericórdia). https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html. Conferido em 26/12/2026. 969 e 970 (Maria é chamada advogada; a ajuda dela vem toda da mediação única de Cristo). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html. Conferido em 26/12/2026. 2795 e 2802 (o pecado nos exilou, e a casa do Pai é a nossa pátria). https://www.vatican.va/archive/cathechism_po/index_new/p4s2_2759-2865_po.html. Conferido em 26/12/2026.
+- Não achei catequese de papa que explique a oração frase por frase. A explicação de "salve", "degredados" e "vale de lágrimas" é o sentido das palavras, à luz do Catecismo.
+- Imagem: Maria de manto azul e véu azul, com auréola. O manto azul é só dela; alguns homens têm azul na túnica, como nos curtos já aprovados. Com coroa na capa e no fim, por ser a Rainha. Quando se fala de "advogada", Maria está ao lado de Jesus e pede a ele.
+- Roteiro: `scripts/instagram/especial/filme/curtas/salve-rainha.js` (peças em `curtas/pecas-maio-1.js`).

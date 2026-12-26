@@ -1,0 +1,22 @@
+// inclui: 18-pecas.js
+const planos = [
+  M18("f", 6, "Mas quem escandalizar", null, { usa: ["../mc/9-sal", "E quem escandalizar"], tr: "funde", musica: "noite", som: [[0.6, "passos"]] }),
+  M18("f", 6, "um destes pequeninos que creem em mim,", null, { usa: ["../mc/9-sal", "um destes pequeninos que creem em mim,"], tr: "luz", som: [[0.4, "risada"]] }),
+  M18("f", 6, "melhor lhe seria que lhe pendurassem ao pescoço", null, { usa: ["../mc/9-sal", "melhor seria que lhe amarrassem ao pescoço"], tr: "funde", som: [[0.5, "batida"]] }),
+  M18("f", 6, "uma pedra de moinho", null, { usa: ["../mc/9-sal", "uma pedra de moinho"], som: [[0.2, "batida"], [0.8, "batida"]] }),
+  M18("f", 6, "e o lançassem no fundo do mar.", null, { usa: ["../mc/9-sal", "e o lançassem no mar."], tr: "funde", som: [[0.7, "agua"]] }),
+  M18("g", 7, "Ai do mundo por causa dos escândalos!", (t, d) => { const c = vai(t, d, 470, 600, 1.04); return mirante19("noite", { cidade: [760, 900, 1.2], luz: 0.6 })(c, t) + cam(c, luz18(270, 860, 420, 0.7) + J(270, 1250, 2.2, t, { dir: 1, pose: "peito", cara: "triste", olhar: 0.7 }) + crianca18(480, 1280, 1.8, t, { dir: 1, pose: "maos", cara: "triste", olhar: 0.5 })); }, { tr: "funde", som: [[0.3, "vento"]] }),
+  M18("g", 7, "É necessário que venham escândalos,", null, { usa: ["../lc/17-perdao", "“É impossível que não haja escândalos,"], tr: "funde", som: [[0.3, "passos"]] }),
+  M18("g", 7, "mas ai do homem por meio de quem vem o escândalo!", null, { usa: ["../lc/17-perdao", "mas ai daquele por quem eles vêm!"], tr: "funde", som: [[0.3, "sombra"]] }),
+  M18("h", 8, "Se a tua mão", null, { usa: ["../mc/9-sal", "Se a tua mão te escandalizar, corta-a."], tr: "funde" }),
+  M18("h", 8, "ou o teu pé te escandaliza,", null, { usa: ["../mc/9-sal", "Se o teu pé te escandaliza, corta-o."], som: [[0.2, "passos"]] }),
+  M18("h", 8, "corta-o e lança-o para longe de ti.", (t, d) => { const h = 0.7, u = cl((t - h) / 0.9), v = t > h, c = [540, 790, lerp(1.03, 1.1, t / d)]; return serra(c, t, "ouro") + cam(c, luz18(300, 820, 640 * ease((t - h) / 0.6), 0.9) + (v ? (u < 1 ? g(lerp(560, 1500, u), lerp(860, 1250, u * u) - 360 * S(u * PI), 1 - 0.5 * u, bolsa12(1.1, { cor: "#5a4a5c" }), 520 * u) : "") : "") + caiu18(330, 1250, 2.4, t, { dir: 1, pose: [[0, "carrega"], [h - 0.3, "alto18"], [h, "aponta"]], mao: v ? "" : g(0, 10, 0.7, bolsa12(1.1, { cor: "#5a4a5c" })), cara: [[0, "serio"], [h + 0.5, "riso"]], olhar: 0.7, tomba: v ? 8 * Math.exp(-(t - h) * 3) : -4 })); }, { tr: "luz", som: [[0.7, "vento"]] }),
+  M18("i", 8, "É melhor para ti entrar na vida manco ou aleijado", null, { usa: ["../mc/9-sal", "É melhor para ti entrar na vida eterna coxo"], tr: "luz", som: [[0.3, "coro"]] }),
+  M18("i", 8, "do que, tendo as duas mãos ou os dois pés,", null, { usa: ["../mc/9-sal", "do que, tendo as duas mãos, ir para o inferno,"], tr: "funde", som: [[0.2, "vento"], [0.8, "passos"]] }),
+  M18("i", 8, "ser lançado no fogo eterno.", null, { usa: ["../mc/9-sal", "para o fogo que nunca se apaga,"], som: [[0.3, "sombra"]] }),
+  M18("j", 9, "E se o teu olho te escandaliza,", null, { usa: ["../mc/9-sal", "Se o teu olho te escandaliza, arranca-o."], tr: "funde" }),
+  M18("j", 9, "arranca-o e lança-o para longe de ti.", (t, d) => { const h = 0.6, u = ease((t - h) / 0.8), c = zum(t, d, 1.04, 1.12); return F11.casa()(c, t) + multiplica("#6a5f8a", 0.4 * (1 - u)) + cam(c, luz18(120, 700, 800 * u, 0.9) + g(840, 1180, 1.35, mesinha15(170, "")) + `<g opacity="${n1(1 - 0.55 * u)}">${g(840, 1130, 1.2, bolsa12(0.9, { cor: "#7a4a6a" }))}</g>` + caiu18(430, 1250, 2.4, t, { dir: t > h ? -1 : 1, anda: t > h + 0.5 ? "anda" : 0, pose: t > h + 0.5 ? undefined : [[0, "maos"], [h, "peito"]], cara: [[0, "serio"], [h + 0.3, "riso"]], olhar: 0.7, cima: t > h ? 0.4 : -0.2 })); }, { tr: "funde", som: [[0.8, "passos"]] }),
+  M18("j2", 9, "É melhor para ti entrar na vida com um olho só", null, { usa: ["../mc/9-sal", "É melhor para ti entrar no Reino de Deus"], tr: "luz", som: [[0.3, "coro"]] }),
+  M18("j2", 9, "do que, tendo os dois,", null, { usa: ["../mc/9-sal", "com um olho só do que, tendo os dois,"], tr: "funde" }),
+  M18("j2", 9, "ser lançado no fogo do inferno.", null, { usa: ["../mc/9-sal", "ser lançado no fogo do inferno,"], som: [[0.3, "sombra"]] }),
+];

@@ -1,0 +1,24 @@
+// inclui: pecas-maio-1.js
+const TITULO = "Maria no céu de corpo e alma";
+const levada = (x, y, s, t, o = {}) => clarao(x, y - 200 * s, 380 * s, 0.9) + nuvens(x, y, 0.42 * s) + mariaDe(x, y, s, t, { cara: "riso", cima: 0.8, pose: "abre", ...o });
+const anjinhos = (t, y, s = 1.2) => P("anjo", 170, y, s, t, { cara: "riso", olhar: 0.6, cima: 0.4, pose: "ergue" }) + P("anjo", 910, y + 30, s, t, { k: 2, dir: -1, cara: "riso", olhar: 0.6, cima: 0.4, pose: "ergue" });
+const planos = [
+  { f: 0, t: "Maria está no céu por inteiro!", limpo: 1, som: [[0.2, "coro"]], d: abertura("Maria no céu,", "de corpo e alma", (t, d) => {
+    const c = zu(t, d, 1, 1.07, 540, 960);
+    return ceuLuz("ouro", 1000, 900)([c[0], c[1] - 160, c[2]], t) + cam(c, anjinhos(t, 1500, 1.7) + levada(540, 1640 - t * 14, 2.6, t, { pose: "maos" }));
+  }, MM) },
+  K(1, "Na morte, a alma vai ao encontro de Deus", campo("tarde"), (t) => `<path d="M400 1190 q0 -120 140 -120 t140 120Z" fill="#7a6a4a"/>` + g(540, 1110, 1, `<path d="M0 0 V-150 M-46 -104 H46" stroke="#6b4426" stroke-width="22" stroke-linecap="round"/>`) + pontoDeLuz(540, lerp(960, 300, ease(t / 2.2)), 26, t) + P("mulher", 230, 1260, 2, t, { cara: "reza", pose: "ora", olhar: 0.5 }) + P("menino", 850, 1290, 2, t, { dir: -1, cara: "reza", pose: "ora", olhar: 0.5 }), { tr: "funde", som: [[0.2, "coro"]] }),
+  K(1, "e o corpo espera a ressurreição.", campo("ouro"), (t) => `<path d="M400 1190 q0 -120 140 -120 t140 120Z" fill="#6f9a4e"/>` + g(540, 1110, 1, `<path d="M0 0 V-150 M-46 -104 H46" stroke="#6b4426" stroke-width="22" stroke-linecap="round"/>`) + vezes(6, (i) => g(300 + i * 96, 1210 + (i % 2) * 24, 1.4 * pop(t, 0.2 + i * 0.15, 0.5), flor(t, i, ["#fff", "#f6c95c", "#f2a0b0"][i % 3]))) + clarao(540, 1000, 460 * pop(t, 0, 1.6), 0.8), { z: [1, 1.18, 540, 1000], tr: "funde" }),
+  K(2, "Com Maria, Deus não quis esperar!", ceuLuz("dia", 500, 900), (t) => lampadaDoPai(540, 210, t, 0.9) + mariaDe(540, 1250, 2.7, t, { cara: "riso", cima: 0.8, pose: "ora" }), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(2, "No fim da vida dela na terra,", casaDe(0), (t) => clarao(540, 900, 520, 0.8) + mariaDe(540, 1240, 2.4, t, { cara: "feliz", pose: "ora", cima: 0.3 }) + fila(t, [1, 0], 190, 890, 1260, 1.9, (i) => ({ cara: "feliz", olhar: i ? -0.5 : 0.5, pose: "peito" })), { tr: "desliza" }),
+  K(2, "Deus a levou ao céu, de corpo e alma.", (c, t) => cam(c, ceu("dia"), 0.08) + cam([c[0] - t * 60, c[1], c[2]], nuvem(200, 420, 0.9) + nuvem(860, 640, 0.8) + nuvem(520, 1500, 1.1), 0.3), (t) => anjinhos(t, 1010) + levada(540, 1330 - ease(t / 2.6) * 260, 2.4, t, { pose: "maos" }), { tr: "sobe", som: [[0.1, "coro"]] }),
+  K(3, "É isso a Assunção de Nossa Senhora.", ceuLuz("ouro", 700, 1000), (t) => rainhaMae(540, 1230, 2.7, t, { cara: "riso", cima: 0.4, pose: "abre" }) + nuvens(540, 1230, 1.1), { z: [1, 1.12, 540, 780], tr: "luz" }),
+  K(3, "Jesus subiu, e Maria foi levada.", ceuLuz("ouro", 500, 1000), (t) => vivo(740, 1010, 2.2, t, { dir: -1, olhar: 0.5, cima: -0.3, pose: "estende" }) + nuvens(740, 1010, 0.9) + levada(290, 1260 - ease(t / 2) * 110, 2.1, t, { olhar: 0.6, pose: "maos" }), { tr: "desliza" }),
+  K(4, "Ela viveu sempre unida ao Filho", casaDe(0), (t) => clarao(540, 900, 520, 0.8) + comBebe(540, 1270, 2.8, t, { cara: "riso" }), { z: [1, 1.14, 540, 860], tr: "funde" }),
+  K(4, "que venceu o pecado e a morte.", (c, t) => jardim(c, t, "ouro", { tumulo: [250, 1130, 0.8, 1], cruz: 1500 }), (t) => vivo(640, 1245, 2.5, t) + faiscas(640, 700, t, 0.2, 18, 360), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(5, "O povo já festejava isso havia séculos,", campo("ouro"), (t) => g(540, 760, 1.5, imagemDela(t)) + povo(t, [["mulher", 160, 1.9], ["homem", 400, 1.9], ["idosa", 680, 1.9], ["menino2", 920, 2.2]], () => ({ cara: "riso", cima: 0.6, pose: "alegria" }), 1280), { tr: "desliza", som: [[0.2, "coro"]] }),
+  K(5, "e o Papa Pio Doze disse: é de fé!", pracaSaoPedro("dia"), (t) => papa(540, 1260, 2.7, t, { k: 1, cara: "feliz", fala: 1, pose: "prega" }), { tr: "funde" }),
+  K(6, "É o que Deus quer fazer em nós!", ceuLuz("ouro", 600, 1000), (t) => rainhaMae(540, 900, 1.9, t, { cara: "riso", pose: "abre" }) + nuvens(540, 900, 0.9) + povo(t, [["menina", 170, 2.1], ["homem2", 400, 1.8], ["mulher2", 690, 1.8], ["menino", 920, 2.1]], () => ({ cara: "riso", cima: 0.7, pose: "ergue" }), 1290), { tr: "luz", som: [[0.1, "coro"]] }),
+  K(7, "Hoje, reze por alguém que já partiu.", casaDe(1), (t) => clarao(740, 780, 480, 0.8) + cantinho(750, 1230, 1.3, t) + P("idosa", 280, 1270, 2.4, t, { cara: "reza", olhar: 0.5, pose: "ora" }), { tr: "funde" }),
+  { f: 8, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + nuvens(540, 1430, 1.1) + rainhaMae(540, 1420, 2.9, t, { cara: "feliz", pose: "ora" }), "O mês de Maria, dia a dia, no app."), t: "Nossa Senhora, elevada ao céu, rogai por nós!" },
+];
