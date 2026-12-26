@@ -32,7 +32,7 @@ const planos = [
   }, { tr: "luz", som: [[0, "vento"], [0.6, "coro"]] }),
   Q(3, "e dos mártires, que deram a vida por Jesus.", (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.12], [d, 540, 820, 1]]);
-    return nave(c, t, RUBRO, { semAltar: 1 }) + cam(c, feixe(540, -200, 540, 1300, 120, 520, 0.6) + [["estevao", 250, 2.3], ["mulher", 540, 2.4], ["homem2", 830, 2.3]].map(([p, x, s], i) => P(p, x, 1235, s, t, { k: i * 2 + 1, cara: "feliz", cima: [[0, 0], [0.8, 0.5]], pose: "peito", roupa: { aureola: 1, ...(i === 1 ? { tunica: "#f3dccf", manto: "#c23a34", veu: "#fdf3e4" } : i === 2 ? { tunica: "#f6efe0", manto: "#a8323f" } : {}) } }) + g(x - 70 * s, 1235 - 70 * s, 0.75 * s / 2.3, palma(1, -14 + S(t * 2 + i) * 4))).join(""));
+    return nave(c, t, RUBRO, { semAltar: 1 }) + cam(c, feixe(540, -200, 540, 1300, 120, 520, 0.6) + [["estevao", 250, 2.3], ["mulher", 540, 2.4], ["homem2", 830, 2.3]].map(([p, x, s], i) => P(p, x, 1235, s, t, { k: i * 2 + 1, cara: "feliz", cima: [[0, 0], [0.8, 0.5]], pose: "peito", roupa: { aureola: 1, ...(i === 1 ? { tunica: "#f3dccf", manto: "#d9a94a", veu: "#fdf3e4" } : i === 2 ? { tunica: "#e7c9a0", manto: "#6b4a8a" } : {}) } }) + g(x - 70 * s, 1235 - 70 * s, 0.75 * s / 2.3, palma(1, -14 + S(t * 2 + i) * 4))).join(""));
   }, { tr: "funde", som: [[0.2, "coro"]] }),
   Q(4, "Verde é do Tempo Comum,", (t, d) => {
     const x = lerp(260, 700, t / d), c = [x + 40, 820, 1.05];

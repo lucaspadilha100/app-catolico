@@ -1,8 +1,8 @@
 // inclui: pecas.js
 const TITULO = "A bênção da garganta";
 const Q = (f, t, d, o = {}) => ({ f, t, d, ...o });
-const BRAS = { tunica: "#fff6e4", manto: "#b5332f", pele: 1, cabelo: "#5b4634", barba: 2, aureola: 1, faixa: "#d9a94a" };
-const bras = (x, y, s, t, o = {}) => { const e = o.dir ?? 1; return P("homem", x, y, s, t, { k: 2, ...o, roupa: BRAS }) + g(x, y + (-218 + S(t * 2.6 + (o.k ?? 2)) + (o.sobe ?? 0)) * s, [e * s, s], mitra(), S(t * 1.9 + (o.k ?? 2)) * 2 + (o.pende ?? 0)); };
+const BRAS = { tunica: RUBRO, manto: RUBRO, estola: "#f3d98a", faixa: RUBRO, pele: 1, cabelo: "#5b4634", barba: 2, aureola: 1 };
+const bras = (x, y, s, t, o = {}) => { const e = o.dir ?? 1; return P("padre", x, y, s, t, { k: 2, ...o, roupa: BRAS }) + g(x, y + (-218 + S(t * 2.6 + (o.k ?? 2)) + (o.sobe ?? 0)) * s, [e * s, s], mitra(), S(t * 1.9 + (o.k ?? 2)) * 2 + (o.pende ?? 0)); };
 const MAE = { tunica: "#e8c9a0", manto: "#3f8f98", veu: "#3f8f98", pele: 1, cabelo: "#3b2412", faixa: "#2c6a72" };
 const mae = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 4, ...o, roupa: MAE });
 const filho = (x, y, s, t, o = {}) => P("menino", x, y, s, t, { k: 1.3, ...o, roupa: { tunica: "#e5744f", manto: "#e5744f", pele: 1, ...(o.roupa ?? {}) } });

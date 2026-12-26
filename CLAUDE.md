@@ -298,6 +298,7 @@ Nada de licença paga por ora. Então:
   e devolve o problema de direitos.
 
 ## Fidelidade católica
+- **Imagem também é doutrina** (pedido do dono, 26/12/2026): todo desenho, vídeo, pintura e arte passa pela lista de `docs/imagens-conforme-a-igreja.md` antes de sair.
 - **Nada inventado.** Exame de consciência, guias e reflexões seguem a
   doutrina da Igreja; cada ponto do exame traz o nº do Catecismo de onde vem.
 - Texto escrito com IA é revisado pelo dono antes de ir ao ar, e o app diz com

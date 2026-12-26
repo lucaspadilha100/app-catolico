@@ -1,5 +1,7 @@
 # Reels curtos em desenho (17:40)
 
+Antes de gravar, passar a lista de `docs/imagens-conforme-a-igreja.md` cena por cena.
+
 Um assunto por vídeo, de 35 a 55 segundos, de 14 a 20 planos. Modelo: `sao-bras.js`.
 
 - Primeira linha `// inclui: pecas.js` (igreja, altar, velas, mitra). Peça que serve a mais de um vídeo entra em `pecas.js`.

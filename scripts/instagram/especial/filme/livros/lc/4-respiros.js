@@ -1,6 +1,6 @@
 // inclui: ../../roteiros/lc-4-14-22.js
 POSES.maos4 = (t) => ({ d: [62, -118 + S(t * 3) * 4], e: [-62, -118 - S(t * 3) * 4], frente: 1 });
-const NAAMAN4 = { tunica: "#e8efe6", manto: "#c8583c", faixa: "#e8b84a", turbante: "", cabelo: "#2a1c14", barba: 1, pele: 2 };
+const NAAMAN4 = { tunica: "#dfe6c8", manto: "#5d8a5a", faixa: "#e8b84a", turbante: "", cabelo: "#2a1c14", barba: 1, pele: 2 };
 const galinha4 = (t, pao4 = 0) => { const f = t * 16; return `<path d="M-14 -4 L${n1(-14 + S(f) * 16)} 22 M14 -4 L${n1(14 - S(f) * 16)} 22" stroke="#e8a33a" stroke-width="7" stroke-linecap="round"/><path d="M-70 -40 Q-130 -110 -96 -150 Q-60 -130 -44 -80Z" fill="#8a4a3a"/><path d="M-70 -30 Q-70 -92 0 -84 Q24 -140 50 -134 Q82 -120 60 -60 Q40 0 -10 0 Q-60 0 -70 -30Z" fill="#fff"/><path d="M32 -140 q4 -30 16 -14 q8 -24 18 -4 q18 -14 12 14Z" fill="#d8483e"/><path d="M72 -118 L98 -108 L70 -100Z" fill="#e8a33a"/><circle cx="54" cy="-116" r="5" fill="${TINTA}"/>${pao4 ? g(120, -100, 0.9, pao(1)) : ""}`; };
 const planos = [
   // capa: Jesus abre o livro de Isaías na sinagoga de Nazaré

@@ -79,3 +79,32 @@ Decisão do dono (26/12/2026): nada sai do ar, porque as pessoas ficam mais aber
 5. Lucas; Páscoa e abril.
 6. Maio com Maria, Dia das Mães, Fátima, Pentecostes, Corpus Christi.
 7. Mateus.
+
+## Quaresma em desenho: os 25 assuntos (17:40)
+| Data | Assunto |
+|---|---|
+| 10/2 | Cinzas: o que o padre diz ao impor as cinzas |
+| 11/2 | Por que a Quaresma tem 40 dias |
+| 12/2 | Por que não se come carne na sexta |
+| 13/2 | O que é jejuar |
+| 14/2 | Jesus no deserto (1º domingo) |
+| 15/2 | Esmola, sem tocar a trombeta (Mt 6) |
+| 16/2 | Rezar no quarto, em segredo (Mt 6) |
+| 17/2 | Cadê o Aleluia? |
+| 18/2 | Por que o altar fica sem flores |
+| 19/2 | O que é a Via-Sacra |
+| 20/2 | Exame de consciência |
+| 21/2 | A Transfiguração (2º domingo) |
+| 22/2 | Como se confessar, passo a passo |
+| 23/2 | O padre pode contar o que ouviu? |
+| 24/2 | O ato de contrição |
+| 25/2 | Por que o padre dá uma penitência |
+| 26/2 | Por que beijamos a cruz |
+| 27/2 | As obras de misericórdia do corpo |
+| 28/2 | Jesus no templo (3º domingo, Jo 2) |
+| 1/3 | As obras de misericórdia da alma |
+| 2/3 | O pai que esperava o filho (Lc 15) |
+| 3/3 | Perdoar setenta vezes sete |
+| 4/3 | Os dez mandamentos |
+| 5/3 | O crucifixo em casa |
+| 6/3 | Amanhã a missa pode ser rosa (domingo Laetare) |

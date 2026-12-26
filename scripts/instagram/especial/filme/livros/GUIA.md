@@ -1,5 +1,7 @@
 # Como se faz um capítulo
 
+**Antes de gravar:** passar a lista de `docs/imagens-conforme-a-igreja.md` cena por cena.
+
 O dono aprovou o Marcos 1 em 25/12/2026 ("excelente demais, fiquei bem entretido"). Ele é o padrão: leia `mc/1.js`, `mc/1-inicio.js` e `mc/1-respiros.js`, e assista às folhas dele. Leia antes o `../GUIA.md` inteiro (regras de fé, respeito, movimento e som); tudo o que está lá vale aqui.
 
 ## Arquivos de um capítulo
