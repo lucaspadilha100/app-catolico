@@ -1,0 +1,15 @@
+// inclui: 14-pecas.js
+const planos = [
+  // capa: Jesus na estrada de luz, com a casa do Pai ao fundo
+  { d: (t, d, x = 540, pe = 0) => { const y = 1235 + pe * 0.75, u = ease(t / 1.2), s = pe ? 2.35 : 2.45; return casaDoPai([540, pe ? 560 : 780, 1.02], t, { f: 0.9 }) + `<g transform="translate(${n1(x - 540)} ${n1(pe * 0.62)})">${nuvens(t, 1120, 10, "#fffaf0")}<rect x="-1500" y="1160" width="4200" height="1800" fill="#fbe9bd"/>${viaDeLuz(540, 1090, 0.3 + 0.7 * u, 0.95)}</g>` + clarao(x, y - 400, 620, 0.95) + J(x, y, s, t, { pose: "acolhe", cara: "feliz", olhar: 0 }) + petalas(t, 14, "#fff"); } },
+  // o caminho sob as estrelas
+  { d: (t, d) => { const c = zum(t, d, 1, 1.14, 560, LARGO ? 900 : 880); return campo(c, t, "madrugada", { luz: 0.8, x: 560 }) + cam(c, viaDeLuz(560, 1106, 1, 0.8)) + flores14(t, ["#c9b8e8", "#fff", "#f3c9d8"]) + bando(200 + t * 120, 460, t, 5, "#fff"); } },
+  // a mesa posta na casa do Pai
+  { d: (t, d) => { const c = chaves(t, [[0, 380, LARGO ? 850 : 880, 1.14], [d, 700, LARGO ? 850 : 880, 1.14]]); return casaDoPai(c, t, { f: 0.5 }) + cam(c, chaoDeNuvem(t, 1200) + `<path d="M-700 1060 H1800 V1250 H-700Z" fill="#fff"/><path d="M-700 1214 H1800" stroke="#f0c45a" stroke-width="12"/><path d="M-700 1036 H1800 V1076 H-700Z" fill="#fffdf2" stroke="#f3e0aa" stroke-width="4"/>` + [-240, -90, 80, 400, 690, 1000, 1160, 1320].map((x, i) => g(x, 1050, 1.05, i % 2 ? copo() : prato(0.85))).join("") + g(230, 1046, 1.1, cesto(vezes(3, (i) => g(-46 + i * 46, -44, 0.42, pao())), 0.8)) + g(545, 1046, 1.15, calice()) + g(850, 1048, 1.15, lamparina(t))) + poeira(t, 26, "#fff3c8"); } },
+  // o vento passa pelo trigal, e a pomba voa
+  { d: (t, d) => { const c = zum(t, d, 1, 1.08, 540, LARGO ? 850 : 860); return campo(c, t, "ouro", { luz: 1, semFlor: 1 }) + sopro(t, 0.7) + pombaDeLuz(t, lerp(180, 860, t / d), 560 + S(t * 2) * 40, 0.85, { r: 110 }) + cam(c, vezes(46, (i) => { const x = -560 + i * 50, y = 1190 + (i % 4) * 70, a = S(t * 2.4 - x / 180) * 12 + 8; return g(x, y + 160, 1.1 + (i % 4) * 0.12, `<path d="M0 0 Q0 -90 6 -170" stroke="#d99f3a" stroke-width="8" fill="none"/><path d="M6 -170 Q-14 -200 6 -250 Q26 -200 6 -170Z" fill="#f2c25a"/><path d="M6 -190 l-20 -22 M6 -190 l22 -22 M6 -210 l-18 -22 M6 -210 l20 -22" stroke="#c98a2e" stroke-width="5" stroke-linecap="round"/>`, a); })); } },
+  // a casa acesa na noite
+  { d: (t, d) => { const c = zum(t, d, 1, 1.16, 600, LARGO ? 900 : 900), u = 0.85 + 0.1 * S(t * 3); return campo(c, t, "noite") + cam(c, casinha(600, 1210, 1.15, u, u) + g(130, 1210, 1.4, oliveira(t, 1, 1)) + `<path d="M620 1222 Q560 1300 720 1420 T600 2000 H980 Q960 1500 860 1400 T800 1222Z" fill="#8a7fae" opacity=".7"/>` + clarao(690, 1250, 300, 0.6)) + flores14(t, ["#c9b8e8", "#e8e0f8", "#b0a0d8"]); } },
+  // o mar depois da tempestade
+  { d: (t, d) => { const c = zum(t, d, 1.08, 1, 540, LARGO ? 850 : 860); return mar(c, t, { ceu: "madrugada", barco: 1.1, x: 560 + t * 14, atras: clarao(540, 980, 900, 1) + raios(540, 980, 1200, t, 28, 0.35) }) + bando(300 + t * 110, 470, t, 6, "#fff"); } },
+];

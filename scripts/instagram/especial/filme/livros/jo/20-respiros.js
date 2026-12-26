@@ -1,0 +1,12 @@
+// inclui: 20-pecas.js
+const planos = [
+  { d: (t, d, x = 540) => {
+    const pe = DEITADO ? 0 : 330;
+    return cam([540, 780, 1], ceu("ouro"), 0.06) + clarao(x, 640 + pe, 1100, 1) + raios(x, 640 + pe, 1900, t, 36, 0.5) + monte(1050 + pe * 0.8, 50, 1.6, "#c9a68c") + `<path d="M-900 ${1130 + pe} Q540 ${1080 + pe} 2300 ${1130 + pe} V2500 H-900Z" fill="#84b862"/>` + sepulcro(x - (DEITADO ? 420 : 340), 1140 + pe, 0.95, 1, t, 0.5)
+      + g(0, pe, 1, florido(t, 1330, 13, 1.7)) + jesus(x + 130, 1265 + pe, 2.75, t, { dir: -1, pose: [[0, "noPeito"], [0.6, "acolhe"]], cara: "riso", olhar: 0.5, cima: -0.2, luz: 0.8 }) + dama(0, x - 260, 1310 + pe, 2.3, t, { ajoelha: 1, pose: "ora", cara: "riso", lagrima: 1, olhar: 0.7, cima: 0.6 }) + [x + 370, x + 440].map((q, i) => lirio(q, 1330 + pe + i * 20, 1.6)).join("");
+  } },
+  { d: (t, d) => { const u = t / d, c = [540, 780, lerp(1.06, 1, ease(u))]; return horto(c, t, "ouro", { tumulo: [600, 1150, 1.35, 1, 0.6], semCruz: 1 }) + cam(c, florido(t, 1330, 12, 1.6) + g(lerp(120, 330, u), 1270 - Math.abs(S(t * 5)) * 40, 1.3, ovelha(t * 2)) + g(1010, 1240, 1.2, pomba15(t))) + borboletas(t, 3, 200, 640); } },
+  { d: (t, d) => { const u = t / d, c = vai(t, d, 490, 590, 1.03); return vila(c, t, "ouro") + cam(c, P("menina", lerp(250, 520, u), 1250, 2.1, t, { anda: "corre", cara: "riso", olhar: 0.6 }) + P("menino", lerp(40, 310, u), 1255, 2.1, t, { anda: "corre", cara: "riso", olhar: 0.6 }) + P("idoso", 940, 1235, 2, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.6 }) + g(lerp(650, 760, u), 1255, 0.9, galinha(t, 0, { corre: 1 }))) + bando(200 + 400 * u, 390, t, 5, "#fff"); } },
+  { d: (t, d) => { const c = zum(t, d, 1.02, 1.12, 540, 900); return sala20(c, t) + cam(c, clarao(540, 1040, 640, 0.9) + g(540, 1170, 1.35, mesaDePao(430, g(-260, -20, 1.2, copo) + g(260, -20, 1.2, copo) + g(0, -46, 1.7, pao()) + g(-130, -24, 1.1, vela15(t)) + g(140, -24, 1.1, vela15(t + 1))))) + poeira(t, 18); } },
+  { d: (t, d) => { const u = ease(t / d), c = [540, 780, lerp(1, 1.07, u)]; return vila(c, t, "madrugada", 0.5 * (1 - u)) + op(u * 0.7, clarao(860, 1000, 700, 1)) + cam(c, g(300, 1250, 1.1, galinha(t, 0, { bica: 14 })) + vezes(3, (i) => g(420 + i * 70, 1262 + (i % 2) * 12, 0.5, galinha(t, i * 2 + 1, { bica: 12 }))) + P("mulher2", lerp(1000, 820, u), 1235, 2, t, { dir: -1, anda: "anda", pose: "jarro", mao: comJarro(1), cara: "feliz", olhar: 0.5 })) + bando(180 + 420 * u, 420, t, 5, "#fff"); } },
+];
