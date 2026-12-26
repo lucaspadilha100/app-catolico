@@ -193,7 +193,7 @@ const planos = [
   }, { tr: "desliza", som: [[0.2, "batida"], [1, "batida"], [1.8, "risada"]] }),
   V10(18, 29, "por amor de mim", (t, d) => {
     const c = [540, 800, lerp(1.05, 1.16, t / d)];
-    return estrada(c, t, "ouro") + cam(c, clarao(540, 800, 720, 0.95) + raios(540, 760, 950, t, 24, 0.4) + P("jesus", 700, 1200, 2.5, t, { dir: -1, pose: "abraca", cara: "riso", olhar: 0.6, cima: -0.2 }) + P("homem2", lerp(120, 350, ease(t / 0.6)), 1215, 2.25, t, { pose: "abraca", cara: "riso", olhar: 0.7, cima: 0.3 }) + g(530, 540 - 20 * t, 0.9 * pop(t, 0.5, 0.4), coracao(0, 0, 1, t)));
+    return estrada(c, t, "ouro") + cam(c, clarao(540, 800, 720, 0.95) + raios(540, 760, 950, t, 24, 0.4) + P("jesus", 700, 1200, 2.5, t, { dir: -1, pose: "abraca", cara: "riso", olhar: 0.6, cima: -0.2 }) + P("homem2", lerp(120, 350, ease(t / 0.6)), 1215, 2.25, t, { pose: "abraca", cara: "riso", olhar: 0.7, cima: 0.3 }));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
   V10(18, 29, "e por amor do Evangelho", (t, d) => {
     const x = 420 + 90 * t, c = [x + 120, 790, 1.03];

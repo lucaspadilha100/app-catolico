@@ -51,7 +51,7 @@ POSES.guarda = (t) => ({ d: [14, -112 + S(t * 2) * 2], e: [-14, -124 + S(t * 2) 
 
 const zum = (t, d, a, b, x = 540, y = 790) => [x, y, lerp(a, b, ease(t / d))];
 const J = (x, y, s, t, o = {}) => P("jesus", x, y, s, t, { cara: "feliz", ...o });
-const perdoada = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 2.4, ...o, roupa: { tunica: "#ebe0cf", manto: "#7c93ad", veu: "#8ea6c0", pele: 1, faixa: "#6a8099", cabelo: "#3b2412" } });
+const perdoada = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 2.4, ...o, roupa: { tunica: "#ebe0cf", manto: "#a07a5e", veu: "#b8947a", pele: 1, faixa: "#7a5a44", cabelo: "#3b2412" } });
 const ABRAAO = { tunica: "#d8c29a", manto: "#3f6f7a", faixa: "#54361d", cabelo: "#ece7dc", barba: 2, longo: 1, turbante: "#efe3c8", pele: 1 };
 const abraao = (x, y, s, t, o = {}) => P("moises", x, y, s, t, { k: 4.2, ...o, roupa: ABRAAO });
 const ch = (i, x, y, s, t, o = {}) => chefe(i, x, y, s, t, { cara: "serio", ...o });

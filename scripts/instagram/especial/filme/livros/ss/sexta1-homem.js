@@ -1,5 +1,5 @@
 // inclui: sexta1-dia.js
-const lavando = (t) => `<path d="M-900 420 Q-420 260 -150 120" stroke="#fbf6ea" stroke-width="180" stroke-linecap="round" fill="none"/><path d="M900 420 Q420 260 150 120" stroke="#a5303a" stroke-width="180" stroke-linecap="round" fill="none"/>` + [-1, 1].map((l) => g(l * (54 + S(t * 4) * 16), 70 + S(t * 4 + l) * 8, [l, 1], `<path d="M130 70 Q70 60 10 20" stroke="${PELE[0]}" stroke-width="92" stroke-linecap="round" fill="none"/><path d="M12 0 L-44 -14 M0 24 L-56 22 M6 48 L-42 56" stroke="${PELE[0]}" stroke-width="28" stroke-linecap="round"/>`)).join("");
+const lavando = (t) => `<path d="M-900 420 Q-420 260 -150 120" stroke="#fbf6ea" stroke-width="180" stroke-linecap="round" fill="none"/><path d="M900 420 Q420 260 150 120" stroke="#4f6478" stroke-width="180" stroke-linecap="round" fill="none"/>` + [-1, 1].map((l) => g(l * (54 + S(t * 4) * 16), 70 + S(t * 4 + l) * 8, [l, 1], `<path d="M130 70 Q70 60 10 20" stroke="${PELE[0]}" stroke-width="92" stroke-linecap="round" fill="none"/><path d="M12 0 L-44 -14 M0 24 L-56 22 M6 48 L-42 56" stroke="${PELE[0]}" stroke-width="28" stroke-linecap="round"/>`)).join("");
 const servo1 = (x, y, s, t, o = {}) => P("homem2", x, y, s, t, { k: 2, cara: "serio", ...o, roupa: { tunica: "#d8c9a0", manto: "#7a8a9a", pele: 1, cabelo: "#5a3a22" } });
 
 const planos = [

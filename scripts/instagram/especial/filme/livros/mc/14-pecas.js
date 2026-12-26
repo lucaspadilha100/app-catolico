@@ -53,7 +53,7 @@ const CHEFES = [
 const chefe = (i, x, y, s, t, o = {}) => P(CHEFES[i % 7][0], x, y, s, t, { k: i * 1.9 + 2, cara: "serio", ...o, roupa: { ...CHEFES[i % 7][1], ...(o.roupa ?? {}) } });
 const GUARDAS = [{ pele: 1, cabelo: "#2a1a0c" }, { pele: 3, cabelo: "#17100a", barba: 0 }, { pele: 0, cabelo: "#54361d" }, { pele: 2, cabelo: "#17100a", barba: 0 }, { pele: 1, cabelo: "#8a5527" }];
 const guarda = (i, x, y, s, t, o = {}) => P("homem", x, y, s, t, { k: i * 2.1 + 3, cara: "serio", ...o, roupa: { tunica: i % 2 ? "#7a5f4a" : "#6a6f5a", manto: "#3f4658", faixa: "#c9a062", turbante: "#9a9484", ...GUARDAS[i % 5], ...(o.roupa ?? {}) } });
-const MULHER = { tunica: "#d8e6ea", manto: "#3f7f9a", veu: "#3f7f9a", faixa: "#e0b84a", pele: 3, cabelo: "#3a2413" };
+const MULHER = { tunica: "#f0e2bd", manto: "#7c8644", veu: "#7c8644", faixa: "#e0b84a", pele: 3, cabelo: "#3a2413" };
 const ela = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 2.7, ...o, roupa: MULHER });
 const CRIADA = { tunica: "#d9a07a", manto: "#8a5a6a", veu: "#efe0c0", faixa: "#8a5a6a", pele: 1, cabelo: "#2a1a10" };
 const criada = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 4.4, ...o, roupa: CRIADA });

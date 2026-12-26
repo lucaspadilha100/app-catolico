@@ -48,7 +48,7 @@ const planos = [
   }, { tr: "luz", som: [[0.2, "trovao"], [0.7, "coro"]] }),
   cena("Jo 12,28", "jo28b", "“Não só já o glorifiquei, como ainda o glorificarei.”", (t, d) => {
     const c = [540, 740, lerp(1.1, 1, ease(t / d))], h = d * 0.5, u = ease((t - h) / 0.8);
-    return cam(c, ceu("ouro"), 0.08) + clarao(540, 640, 1300, 1) + raios(540, 620, 1700, t, 40, 0.55) + vezes(6, (i) => { const v = (t * 0.5 + i / 6) % 1; return `<circle cx="540" cy="620" r="${n1(120 + 820 * v)}" fill="none" stroke="#fff" stroke-width="${n1(14 * (1 - v) + 2)}" opacity="${(0.6 * S(v * PI)).toFixed(2)}"/>`; }) + nuvens(t, 1010, 9, "#fff6dc") + `<circle cx="540" cy="620" r="${n1(150 + S(t * 3) * 8 + 70 * u)}" fill="#fffdf0"/>` + g(540, 740, 0.62 * u, `<rect x="-17" y="-330" width="34" height="334" rx="6" fill="${OURO}"/><rect x="-104" y="-262" width="208" height="33" rx="6" fill="${OURO}"/>`) + bando(200 + t * 90, 900, t, 5, "#fff");
+    return cam(c, ceu("ouro"), 0.08) + clarao(540, 640, 1300, 1) + raios(540, 620, 1700, t, 40, 0.55) + vezes(6, (i) => { const v = (t * 0.5 + i / 6) % 1; return `<circle cx="540" cy="620" r="${n1(120 + 820 * v)}" fill="none" stroke="#fff" stroke-width="${n1(14 * (1 - v) + 2)}" opacity="${(0.6 * S(v * PI)).toFixed(2)}"/>`; }) + nuvens(t, 1010, 9, "#fff6dc") + `<circle cx="540" cy="620" r="${n1(150 + S(t * 3) * 8 + 70 * u)}" fill="#fffdf0"/>` + bando(200 + t * 90, 900, t, 5, "#fff");
   }, { som: [[0.1, "coro"], [1.8, "trovao"]] }),
   cena("Jo 12,32", "jo32", "“E eu, quando for levantado da terra,", (t, d) => {
     const u = ease(t / d), c = [540, lerp(880, 740, u), 1.05];

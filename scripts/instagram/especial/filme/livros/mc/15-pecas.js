@@ -21,7 +21,7 @@ const J = (x, y, s, t, o = {}) => calmo(P("jesus", x, y, s, t, { cara: "sereno",
 const preso = (x, y, s, t, o = {}) => J(x, y, s, t, { pose: "amarrado", mao: CORDA, ...o });
 
 // gente
-const PIL = { tunica: "#fbf6ea", manto: "#a5303a", faixa: "#d9a94a", pele: 0, cabelo: "#7a6a58" };
+const PIL = { tunica: "#fbf6ea", manto: "#4f6478", faixa: "#d9a94a", pele: 0, cabelo: "#7a6a58" };
 const pilatos = (x, y, s, t, o = {}) => calmo(P("homem2", x, y, s, t, { k: 4.4, cara: "sereno", ...o, roupa: PIL }));
 const pilatosSentado = (x, y, s, t, o = {}) => cadeira(x, y + 66 * s, s) + sentado(pilatos(x, y, s, t, { ...o, ajoelha: 1 }), x, y, s, "#fbf6ea", "#d9a94a");
 const cadeira = (x, y, s) => g(x, y, s, `<path d="M-74 0 Q0 -70 74 0 M-74 -120 V-60 M74 -120 V-60" stroke="#6b4426" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M-84 -190 H-64 V-60 H-84Z M64 -190 H84 V-60 H64Z" fill="#8a5a2e"/><rect x="-86" y="-84" width="172" height="30" rx="12" fill="#a5303a"/><rect x="-92" y="-60" width="184" height="16" rx="6" fill="${OURO}"/>`);

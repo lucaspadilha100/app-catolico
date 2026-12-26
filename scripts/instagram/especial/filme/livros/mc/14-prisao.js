@@ -49,8 +49,8 @@ const planos = [
     return jardimPerto(t, 640) + luar(0.35) + cam(c, halo(760, 1360, 2.7, 0.8) + J(770, 1360, 2.7, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7, cima: -0.2 }) + ap("judas", 310, 1360, 2.5, t, { pose: [[0, "maos"], [0.5, "oferece"]], fala: [[0, 0], [0.5, 1]], cara: "triste", olhar: [[0, 0.6], [1.4, 0.2]], cima: [[0, 0.1], [1.4, -0.6]] }));
   }),
   V(3, 45, "E o beijou.", (t, d) => {
-    const u = ease((t - 0.2) / 0.9), c = zum(t, d, 1, 1.06);
-    return cam(c, ceu("noite"), 0.08) + estrelas(t, 60, 1000) + cam(c, clarao(540, 720, 760, 0.6) + `<circle cx="540" cy="720" r="360" fill="#fdf3d0"/>`) + cam(c, `<path d="M-900 1220 Q540 1170 2300 1220 V2400 H-900Z" fill="#141a38"/>` + recorte(ap("judas", lerp(300, 372, u), 1300, 2.25, t, { pose: "maos", tomba: 9 * u, cara: "triste" }) + P("jesus", 660, 1300, 2.4, t, { pose: "maos", roupa: { aureola: 0 } }), "#141a38") + `<circle cx="660" cy="${n1(1300 - 226 * 2.4)}" r="196" fill="none" stroke="${OURO}" stroke-width="11" opacity=".95"/>`) + chuvaDeFolhas(t);
+    const c = zum(t, d, 1.02, 1.1), u = ease((t - 0.2) / 0.8);
+    return jardimPerto(t, 640) + luar(0.42) + cam(c, halo(705, 1360, 2.75, 0.85) + ap("judas", lerp(250, 405, u), 1385, 2.35, t, { pose: "maos", cara: [[0, "triste"], [0.7, "reza"]], olhar: 0.7, cima: 0.4, tomba: 7 * u }) + J(705, 1360, 2.75, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.3, cima: -0.3 })) + chuvaDeFolhas(t);
   }, { tr: "funde", som: [[0.3, "vento"]] }),
   V(4, 46, "Então eles lançaram as mãos sobre Jesus", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = ease((t - 0.3) / 0.9);

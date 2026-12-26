@@ -22,5 +22,8 @@ Pedido do dono (26/12/2026): "sempre garantir que esteja com imagens etc de acor
 10. **Sinal não é mágica:** água benta, vela, medalha e cinza aparecem como sinal da fé, nunca como amuleto.
 11. **Mulher pecadora de Lc 7** não é Madalena, nem Maria de Betânia: o texto não dá o nome.
 12. Roupas modestas, corpo coberto, nada que ridicularize pessoa, povo ou outra confissão.
+13. **Crucifixo de igreja:** a peça `cristoNaCruz` do `filme.js` (sem sangue). Cruz lisa atrás do altar, não.
+14. **Maria de Betânia** de verde, sem auréola, para não ser confundida com Nossa Senhora. **Pilatos** de manto azul-acinzentado. **Beijo de Judas** de rosto à mostra, na face, com Jesus sério; nunca duas silhuetas.
+15. **Depois da consagração**, nada de pão, migalha ou cálice cheio largado na mesa.
 
 Dúvida que a fonte não resolve: a cena sai e entra outra mais simples.

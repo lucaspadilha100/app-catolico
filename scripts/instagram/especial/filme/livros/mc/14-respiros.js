@@ -19,7 +19,7 @@ const planos = [
   }),
   calmo((t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 880);
-    return cenaculo(c, t, { semLampada: 1 }) + cam(c, clarao(540, 900, 520, 0.85) + toalha(1050, "") + clarao(540, 960, 300, 0.6) + g(540, 1046, 1.5, calice()) + g(300, 1046, 1.25, vela(t, 1, 1)) + g(760, 1050, 1.1, prato(1, "")) + g(740, 1010, 0.75, meio(1)) + vezes(6, (i) => `<circle cx="${620 + i * 22}" cy="${1064 + (i % 2) * 10}" r="${4 + (i % 3)}" fill="#c98a4a"/>`)) + poeira(t, 20);
+    return cenaculo(c, t, { semLampada: 1 }) + cam(c, clarao(540, 900, 520, 0.85) + toalha(1050, "") + clarao(540, 960, 300, 0.6) + g(540, 1046, 1.45, vela(t, 1, 1))) + poeira(t, 20);
   }),
   calmo((t, d) => {
     const c = [540, lerp(800, 740, t / d), 1.04];
