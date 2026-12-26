@@ -1,6 +1,6 @@
 # Plano do Instagram até 01/06/2027
 
-Proposta de 25/12/2026, à espera da aprovação do dono. Pedido dele: parar depois de Marcos e da Semana Santa, ver até onde há posts e organizar o primeiro semestre, com prioridade para Reels em 2D, que alcançam mais que o carrossel. Datas conferidas no motor litúrgico do app.
+Aprovado pelo dono em 26/12/2026. Pedido dele: parar depois de Marcos e da Semana Santa, ver até onde há posts e organizar o primeiro semestre, com prioridade para Reels em 2D, que alcançam mais que o carrossel. Datas conferidas no motor litúrgico do app.
 
 ## Até onde já há posts
 | O quê | Pronto até | Falta |
@@ -9,7 +9,7 @@ Proposta de 25/12/2026, à espera da aprovação do dono. Pedido dele: parar dep
 | Evangelho do dia em desenho (10:10) | 28/2 | 93 dias, 90 Evangelhos diferentes: 59 são de João. Sem roteiro, sai o desenho simples |
 | Post das 17:40 (carrossel) | 31/1 | de 1/2 em diante |
 | Bíblia em desenho (18:40) | Marcos, 27/1 | João, 21 capítulos, a partir de 29/1 |
-| Semana Santa | desenhada, 21 a 28/3 | aprovação do dono |
+| Semana Santa | desenhada e aprovada, 21 a 28/3 | os posts de frases |
 | Datas grandes | 1/1 | as da lista abaixo |
 
 **Um trabalho serve a dois:** os 59 Evangelhos do dia que são de João saem dos capítulos de João, e os de Marcos já estão desenhados. Por isso João vem primeiro.
@@ -22,7 +22,7 @@ O carrossel sai no dia 31/1. De 1/2 em diante, um Reels curto em 2D (30 a 60 seg
 | 1 a 9/2 | "Você sabia?": as melhores curiosidades já publicadas, em desenho | 9 |
 | 10/2 a 6/3 | "Quaresma em desenho": cinzas, 40 dias, jejum, esmola, oração, abstinência, confissão, roxo | 25 |
 | 7 a 20/3 | "Via-Sacra em desenho": uma estação por dia, 14 dias, terminando na véspera de Ramos | 14 |
-| 21 a 28/3 | Semana Santa: só a série dela | 0 |
+| 21 a 28/3 | Semana Santa: um Reels curto por dia sobre o que a Igreja vive naquele dia | 8 |
 | 29/3 a 3/4 | "Oitava da Páscoa": os encontros com Jesus ressuscitado | 6 |
 | 4 a 30/4 | "Você sabia?": Páscoa, missa, sacramentos e santos do mês | 27 |
 | 1 a 31/5 | "Maio com Maria": um título ou uma passagem de Nossa Senhora por dia | 31 |
@@ -61,13 +61,20 @@ Novenas que começam no período já entram sozinhas pela grade.
 
 Duração pela medida de Marcos: 97 minutos para 12.958 palavras.
 
-## Semana Santa: o que sai do ar
-O dono pediu a semana toda dedicada. Proposta: ficam o Evangelho narrado das 05:40, o terço, os stories de oração e a série; saem santos, santo do dia, desenho do Evangelho e o post das 17:40. Falta programar. A Paixão, na Sexta-feira, sairia às 15h, a hora da morte de Jesus, em vez das 18:40.
+## Semana Santa: a semana mais cheia do ano
+Decisão do dono (26/12/2026): nada sai do ar, porque as pessoas ficam mais abertas nesses dias; e entram MAIS posts, todos condizentes com a Semana Santa.
+- A grade normal continua (Evangelho, santos, desenho do Evangelho, terço, orações).
+- A série em desenho às 18:40. A Paixão sai às **15h** da Sexta-feira, a hora da morte de Jesus (`"hora": "15:00"` na `fila.json`; o robô começa a montar às 14:00).
+- **Frases para compartilhar**, de 21 a 28/3, três ou quatro por dia, em imagem para o feed e para os stories: santos, Padres da Igreja, papas e padres conhecidos. O dono deu como exemplo páginas católicas de frases: vale a ideia, nunca copiar a arte nem a seleção delas.
+  - Cada frase com autor, obra e lugar conferidos na fonte. Frase que só existe em site de frases não entra: muita frase atribuída a santo é falsa.
+  - Padre recente (e texto ainda com dono): só frase curta, com o nome e a obra, dentro do que a Igreja ensina, nada polêmico. Tradução nossa quando o original for em outra língua.
+  - Santos e papas primeiro; o tom acompanha o dia (Ramos, traição, Eucaristia, Cruz, silêncio, alegria).
+  - O dono aprova o modelo da arte antes de fazer todas.
 
 ## Ordem do trabalho
 1. João, capítulos 1 a 21 (o primeiro vai ao ar em 29/1).
 2. Reels das 17:40 de fevereiro e a Quaresma; Cinzas, Candeias e Lourdes.
-3. Via-Sacra e São José.
+3. Via-Sacra, São José e as frases da Semana Santa.
 4. Roteiros do Evangelho do dia de 1/3 em diante que não vierem de João e de Marcos.
 5. Lucas; Páscoa e abril.
 6. Maio com Maria, Dia das Mães, Fátima, Pentecostes, Corpus Christi.

@@ -2,15 +2,16 @@ import { execFileSync, execSync } from "node:child_process";
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import { publicarReelDoEndereco } from "./api.mjs";
+import { HORA_DO_CAPITULO, inicioDoCapitulo } from "./horarios.mjs";
 
 const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
 const SAIDA = "/tmp/capitulo";
-const SAI_AS = "18:40";
 const [acao, pasta, data] = process.argv.slice(2);
 const teste = process.env.TESTE === "true";
 const pedido = process.env.CAPITULO?.trim();
 const item = teste && pedido ? { capitulo: pedido } : JSON.parse(readFileSync(FILA, "utf8")).find((x) => x.data === data);
+const SAI_AS = item?.hora ?? HORA_DO_CAPITULO;
 const REGISTRO = join(pasta, "publicados.json");
 const registro = () => (existsSync(REGISTRO) ? JSON.parse(readFileSync(REGISTRO, "utf8")) : {});
 const base = item && `${FILME}/livros/${item.capitulo}`;
@@ -41,8 +42,10 @@ function hospedar() {
   return url;
 }
 
+const antesDaHora = () => Date.now() < Date.parse(`${data}T00:00:00-03:00`) + (inicioDoCapitulo(item) - 5) * 60000;
+
 if (acao === "falta") {
-  const motivo = !item ? "não há capítulo marcado para hoje" : !teste && !item.aprovado ? `${item.capitulo} ainda não foi aprovado` : !teste && registro().capitulo ? "já publicado" : null;
+  const motivo = !item ? "não há capítulo marcado para hoje" : !teste && !item.aprovado ? `${item.capitulo} ainda não foi aprovado` : !teste && registro().capitulo ? "já publicado" : !teste && antesDaHora() ? `ainda é cedo, sai às ${SAI_AS}` : null;
   if (motivo) console.log(`${data}/capitulo: ${motivo}.`);
   process.exit(motivo ? 1 : 0);
 }

@@ -20,7 +20,7 @@ Tudo em `scripts/instagram/especial/filme/livros/`.
 Ajustes por cena em `trecho(..., { ajustes: { 24: { larga: [x, y, zoom] } } })`: `larga` muda o enquadramento só na versão deitada (balão ou nome cortado no topo). `musica` troca o clima: `sereno`, `caminho`, `gloria`, `tenso`, `noite`.
 
 ## Marcos: o primeiro livro
-Os 16 capítulos estão desenhados, com 1h37 no total, e o dono aprovou todos (25/12/2026). Saem de 28/12/2026 a 27/01/2027. A série da Semana Santa também está desenhada e foi enviada a ele no mesmo dia; falta a aprovação. O plano geral até junho está em `../instagram/PLANO-ATE-JUNHO-2027.md`.
+Os 16 capítulos estão desenhados, com 1h37 no total, e o dono aprovou todos (25/12/2026). Saem de 28/12/2026 a 27/01/2027. A série da Semana Santa também está desenhada e aprovada (26/12/2026); a Paixão sai às 15h da Sexta-feira. O plano geral até junho está em `../instagram/PLANO-ATE-JUNHO-2027.md`.
 
 ## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não, começando já)
 A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 18:40 (o robô começa a montar às 17:50 e espera a hora).

@@ -183,7 +183,7 @@ jobs:
           TESTE: ${{ steps.h.outputs.teste }}
           CAPITULO: ${{ steps.h.outputs.capitulo }}
         run: |
-          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|terco|noite|"50 20 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|misericordia|terco|noite|"50 17 * * *"|"50 20 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
           [ -f ".ig/$D/dia.json" ] || exit 0
           node scripts/instagram/capitulo.mjs falta ".ig/$D" "$D" || exit 0
           [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }

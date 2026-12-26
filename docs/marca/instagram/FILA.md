@@ -1,3 +1,5 @@
+> Plano de fevereiro a junho de 2027, aprovado pelo dono: `PLANO-ATE-JUNHO-2027.md`.
+
 # Fila de posts do feed (aprovada pelo dono em 13/11/2026)
 
 O dono pede um por vez, na hora de postar. Cada pasta tem as lâminas (01.png...) e a `legenda.txt`.

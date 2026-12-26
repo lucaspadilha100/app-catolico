@@ -21,3 +21,7 @@ export const minutosDe = (hhmm) => {
   const [h, m] = hhmm.split(":").map(Number);
   return h * 60 + m;
 };
+
+export const HORA_DO_CAPITULO = "18:40";
+
+export const inicioDoCapitulo = (item) => minutosDe(item?.hora ?? HORA_DO_CAPITULO) - (item?.hora ? 60 : 50);
