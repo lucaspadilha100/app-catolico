@@ -104,8 +104,9 @@ function braco(lado, mao, cor, pele) {
   const dx = hx - sx, dy = hy - sy, q = Math.hypot(dx, dy) || 1;
   const dobra = Math.max(8, 62 - q * 0.32) * (hy < -150 ? -lado : lado) * (dy > 0 ? -1 : 1);
   const ex = (sx + hx) / 2 - (dy / q) * dobra, ey = (sy + hy) / 2 + (dx / q) * dobra;
-  const px = lerp(ex, hx, 0.72), py = lerp(ey, hy, 0.72);
-  return `<path d="M${n1(px)} ${n1(py)} L${n1(hx)} ${n1(hy)}" stroke="${pele}" stroke-width="21" stroke-linecap="round"/><circle cx="${n1(hx)}" cy="${n1(hy)}" r="15" fill="${pele}"/><path d="M${sx} ${sy} Q${n1(ex)} ${n1(ey)} ${n1(px)} ${n1(py)}" stroke="${cor}" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M${sx} ${sy} Q${n1(ex)} ${n1(ey)} ${n1(px)} ${n1(py)}" stroke="#000" stroke-opacity=".07" stroke-width="34" stroke-linecap="round" fill="none"/>`;
+  const punho = Math.hypot(hx - ex, hy - ey) || 1, u = Math.min(0.72, Math.max(0, 1 - 17 / punho));
+  const px = lerp(ex, hx, u), py = lerp(ey, hy, u);
+  return `<path d="M${n1(px)} ${n1(py)} L${n1(hx)} ${n1(hy)}" stroke="${pele}" stroke-width="21" stroke-linecap="round"/><path d="M${sx} ${sy} Q${n1(ex)} ${n1(ey)} ${n1(px)} ${n1(py)}" stroke="${cor}" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M${sx} ${sy} Q${n1(ex)} ${n1(ey)} ${n1(px)} ${n1(py)}" stroke="#000" stroke-opacity=".07" stroke-width="34" stroke-linecap="round" fill="none"/><circle cx="${n1(hx)}" cy="${n1(hy)}" r="15" fill="${pele}"/>`;
 }
 
 // o: tipo, pose, anda ("anda"|"corre"), cara, olhar (-1..1), cima (-1..1), fala, k, balanca (vento), tomba, colo
