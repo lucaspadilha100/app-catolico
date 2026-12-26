@@ -162,7 +162,7 @@ def recorte(ref, texto, trabalho):
         print(f"::notice::O recorte de {ref} teria {r['segundos'] / 60:.0f} minutos; sai o desenho simples.")
         return None
     print(f"Recorte de {' + '.join(r['fontes'])}: {r['planos']} planos, {r['segundos']} s.")
-    return r["roteiro"]
+    return r
 
 
 def filme(pasta, trabalho):
@@ -171,21 +171,24 @@ def filme(pasta, trabalho):
     nome = re.sub(r"[^a-z0-9]+", "-", sem_acento(ref)).strip("-")
     roteiro = os.path.join(AQUI, "../filme/roteiros", f"{nome}.js")
     falas = json.load(open(os.path.join(pasta, "reel-evangelho.json")))["falas"][1:-1]
+    texto, trecho = " ".join(falas), None
     if not os.path.exists(roteiro):
-        roteiro = recorte(ref, " ".join(falas), os.path.join(trabalho, "recorte"))
-        if not roteiro:
+        r = recorte(ref, texto, os.path.join(trabalho, "recorte"))
+        if not r:
             return None
+        roteiro, trecho = r["roteiro"], r["trecho"]
+        texto = r["texto"] if trecho else texto
     letras = lambda t: re.sub(r"[^a-z0-9]", "", sem_acento(t))
     planos = os.path.join(trabalho, "conferir.json")
     subprocess.run(["node", os.path.join(AQUI, "../filme/quadros.cjs"), "planos", roteiro, planos], check=True)
     dito = letras(" ".join(p["t"] for p in json.load(open(planos))[1:-1]))
-    if dito != letras(" ".join(falas)):
+    if dito != letras(texto):
         print(f"::warning::O texto do roteiro {nome} não bate com o Evangelho do dia; sai o desenho simples.")
         return None
     subprocess.run([sys.executable, os.path.join(AQUI, "../filme/filme.py"), roteiro, trabalho], check=True)
     os.replace(os.path.join(trabalho, "filme.mp4"), os.path.join(trabalho, "desenho.mp4"))
     titulo = re.search(r'const TITULO = "([^"]+)"', open(roteiro, encoding="utf-8").read())
-    return ref, titulo.group(1) if titulo else ""
+    return trecho or ref, titulo.group(1) if titulo else "", bool(trecho)
 
 
 def main():
@@ -206,8 +209,9 @@ def main():
     except Exception as e:
         print(f"::warning::O filme do Evangelho falhou ({e}); sai o desenho simples.")
         pronto = None
+    trecho = False
     if pronto:
-        ref, titulo = pronto
+        ref, titulo, trecho = pronto
     else:
         proprio = os.path.join(RAIZ, "docs/marca/instagram/desenhos", f"{data}.json")
         if os.path.exists(proprio):
@@ -228,6 +232,14 @@ def main():
         "O link está no perfil.",
         "#evangelhododia #evangelho #catequese #criancas #igrejacatolica",
     ])
+    if trecho:
+        legenda = "\n\n".join([
+            f"{titulo}, {ref}, em desenho.",
+            "É um trecho da leitura de hoje. A leitura inteira está no app.",
+            "O texto é o da Bíblia, palavra por palavra. Para rezar em silêncio, ou com a família.",
+            "O link está no perfil.",
+            "#evangelhododia #evangelho #semanasanta #paixaodecristo #igrejacatolica",
+        ])
     dia["itens"].append({"slot": SLOT, "nome": "Evangelho em desenho", "feed": [], "stories": [], "video": VIDEO, "legenda": legenda})
     json.dump(dia, open(dia_json, "w"), ensure_ascii=False, indent=1)
     print(f"Desenho do dia: {VIDEO}")

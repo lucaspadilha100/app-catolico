@@ -78,10 +78,10 @@ def recortar(ref, texto, pasta):
     with open(planos, encoding="utf-8") as f:
         planos = json.load(f)
     with open(os.path.join(pasta, "recorte.json"), encoding="utf-8") as f:
-        fontes = json.load(f)["fontes"]
+        feito = json.load(f)
     voz = os.path.join(pasta, "voz", "recorte.zip")
-    faltam = juntar_voz(planos, fontes, voz)
-    return {"roteiro": roteiro, "fontes": fontes, "planos": len(planos), "segundos": duracao_prevista(planos, voz), "falas_novas": len(faltam)}
+    faltam = juntar_voz(planos, feito["fontes"], voz)
+    return {"roteiro": roteiro, "fontes": feito["fontes"], "trecho": feito.get("trecho"), "texto": feito["texto"], "planos": len(planos), "segundos": duracao_prevista(planos, voz), "falas_novas": len(faltam)}
 
 
 if __name__ == "__main__":

@@ -9,12 +9,15 @@ import { deIso, paraIso, somaDias } from "./datas";
 import { carregarLecionario, leiturasDoDia } from "./lecionario";
 
 interface Recorte {
+  ref: string;
+  trecho?: string;
   fontes: string[];
   planos: { t: string }[];
 }
 const ESPECIAL = "scripts/instagram/especial/filme";
-const { recortar, lerReferencia, nomeDoRoteiro } = createRequire(import.meta.url)(join(process.cwd(), ESPECIAL, "recorte.cjs")) as {
+const { recortar, escrever, lerReferencia, nomeDoRoteiro } = createRequire(import.meta.url)(join(process.cwd(), ESPECIAL, "recorte.cjs")) as {
   recortar: (ref: string, texto: string) => Recorte;
+  escrever: (r: Recorte) => string;
   lerReferencia: (ref: string) => { livro: string; pedacos: [[number, number], [number, number]][] };
   nomeDoRoteiro: (ref: string) => string;
 };
@@ -28,11 +31,14 @@ const temPlaywright = (() => {
   }
 })();
 
+const CODIGOS: Record<string, string> = { Mt: "MAT", Mc: "MRK", Lc: "LUK", Jo: "JHN" };
+const textoDe = async (canonica: string) => (await textoDaReferencia(canonica)).flatMap((t) => t.versiculos.map((v) => v.texto)).join(" ");
+const canonicaDe = (ref: string) => ref.replace(/^\w+/, (l) => CODIGOS[l]!).replaceAll(",", ":");
+
 const evangelhoDe = async (iso: string) => {
   const missa = leiturasDoDia(diaLiturgico(deIso(iso)!), await carregarLecionario())[0]!;
   const leitura = missa.leituras.find((x) => x.tipo === "evangelho" && !x.ou && x.forma !== "breve")!;
-  const trechos = await textoDaReferencia(leitura.canonica!);
-  return { ref: leitura.referencia, texto: trechos.flatMap((t) => t.versiculos.map((v) => v.texto)).join(" ") };
+  return { ref: leitura.referencia, texto: await textoDe(leitura.canonica!) };
 };
 const dito = (r: Recorte) => r.planos.map((p) => p.t).filter(Boolean).join(" ");
 
@@ -61,7 +67,8 @@ describe.skipIf(!temPlaywright)("Evangelho do dia recortado do capítulo desenha
       const { ref, texto } = await evangelhoDe(paraIso(d));
       if (existsSync(join(ESPECIAL, "roteiros", `${nomeDoRoteiro(ref)}.js`))) continue;
       try {
-        expect(dito(recortar(ref, texto)), ref).toBe(texto);
+        const r = recortar(ref, texto);
+        expect(dito(r), ref).toBe(r.trecho ? await textoDe(canonicaDe(r.trecho)) : texto);
         expect(titulos, ref).toHaveProperty(nomeDoRoteiro(ref));
       } catch (e) {
         if (!ref.startsWith("Mt ")) throw e;
@@ -70,6 +77,23 @@ describe.skipIf(!temPlaywright)("Evangelho do dia recortado do capítulo desenha
     }
     expect(faltam.length).toBeLessThanOrEqual(5);
   }, 300_000);
+
+  it.each([
+    ["2027-03-21", "Mc 15,1-39", "São Marcos", "Logo de manhã,", "era Filho de Deus.”"],
+    ["2027-03-26", "Jo 19,17-30", "São João", "Carregando a sua cruz,", "entregou o espírito."],
+  ])("%s: da Paixão sai o trecho %s, e a capa e o fim dizem que é trecho", async (iso, trecho, evangelista, comeca, termina) => {
+    const { ref, texto } = await evangelhoDe(iso);
+    const r = recortar(ref, texto);
+    expect(r.trecho).toBe(trecho);
+    expect(dito(r)).toBe(await textoDe(canonicaDe(trecho)));
+    expect(texto).toContain(dito(r));
+    expect(dito(r).startsWith(comeca) && dito(r).endsWith(termina)).toBe(true);
+    const roteiro = escrever(r), planos = roteiro.slice(roteiro.indexOf("const PLANOS = "));
+    expect(planos).toContain(`Da Paixão de nosso Senhor Jesus Cristo segundo ${evangelista}.`);
+    expect(planos).toContain(`Um trecho da leitura: ${trecho}`);
+    expect(planos).toContain("A leitura inteira está no app.");
+    expect(planos).not.toMatch(/"musica":"(gloria|caminho)"/);
+  }, 60_000);
 
   it("recusa quando o texto não é o do app", async () => {
     const { ref, texto } = await evangelhoDe("2027-05-19");

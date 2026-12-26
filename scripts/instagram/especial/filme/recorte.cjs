@@ -1,10 +1,13 @@
 // node recorte.cjs "<Jo 5,1-3a.5-16>" <texto.txt> <pasta>: monta <pasta>/recorte.js, o Evangelho do dia com os planos do capítulo que já está desenhado em livros/
+// Leitura longa demais: "trecho" em recortes.json troca por uma parte dela, que a capa, o fim e a legenda dizem que é trecho
 // Só sai se o texto dos planos for igual ao que o app mostra na liturgia do dia. Título e cena da capa: recortes.json
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const { execFileSync } = require("child_process");
 
+const RAIZ = path.resolve(__dirname, "../../../..");
+const CODIGOS = { Mt: "MAT", Mc: "MRK", Lc: "LUK", Jo: "JHN" };
 const LIVROS = { Mt: ["mt", "Mateus"], Mc: ["mc", "Marcos"], Lc: ["lc", "Lucas"], Jo: ["jo", "João"] };
 const PADRAO = { titulo: ["O Evangelho", "de hoje"] };
 const nomeDoRoteiro = (ref) => ref.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -27,6 +30,15 @@ function lerReferencia(ref) {
       pedacos.push([ini, ate ? ponto(ate) : ini]);
     }
   return { livro: m[1], pedacos };
+}
+
+const jeitoDe = (ref) => ({ ...PADRAO, ...(JSON.parse(fs.readFileSync(path.join(__dirname, "recortes.json"), "utf8"))[nomeDoRoteiro(ref)] ?? {}) });
+
+function textoDoApp({ livro, pedacos }) {
+  const { arquivo } = JSON.parse(fs.readFileSync(path.join(RAIZ, "src/biblia/dados/estado.json"), "utf8"))[CODIGOS[livro]];
+  const { capitulos } = JSON.parse(fs.readFileSync(path.join(RAIZ, "public/biblia/f1", arquivo), "utf8"));
+  const versos = capitulos.flatMap((c, i) => c.map((t, j) => ({ onde: [i + 1, j + 1], t })));
+  return pedacos.flatMap(([ini, fim]) => versos.filter((v) => v.t && antes(v.onde, ini) >= 0 && antes(v.onde, fim) <= 0)).map((v) => v.t).join(" ");
 }
 
 const guardados = new Map();
@@ -94,12 +106,14 @@ function candidatas({ livro, pedacos }) {
 const fecharParentese = (t) => (t.split("(").length > t.split(")").length ? `${t})` : t);
 
 function recortar(ref, texto) {
-  const leitura = lerReferencia(ref), certo = fecharParentese(texto.replace(/\s+/g, " ").trim()), motivos = [];
+  const { trecho } = jeitoDe(ref), doDia = lerReferencia(ref), leitura = trecho ? lerReferencia(trecho) : doDia, motivos = [];
+  if (trecho && !(leitura.livro === doDia.livro && leitura.pedacos.every(([a, b]) => doDia.pedacos.some(([ini, fim]) => antes(a, ini) >= 0 && antes(b, fim) <= 0)))) throw new Error(`${trecho} não é um trecho de ${ref}`);
+  const certo = fecharParentese((trecho ? textoDoApp(leitura) : texto).replace(/\s+/g, " ").trim());
   for (const nomes of candidatas(leitura)) {
     try {
       const lista = escolher(leitura, nomes.map(abrir));
       if (lista.some((l) => !l.length)) throw new Error("não tem todos os versículos");
-      return { ref, livro: leitura.livro, fontes: nomes, planos: casar(lista.flat(), certo) };
+      return { ref, trecho, texto: certo, livro: leitura.livro, fontes: nomes, planos: casar(lista.flat(), certo) };
     } catch (e) {
       motivos.push(`${nomes.join(" + ")}: ${e.message}`);
     }
@@ -115,7 +129,7 @@ const cenaDe = (r, frase, padrao) => {
 };
 
 function escrever(r) {
-  const jeito = { ...PADRAO, ...(JSON.parse(fs.readFileSync(path.join(__dirname, "recortes.json"), "utf8"))[nomeDoRoteiro(r.ref)] ?? {}) };
+  const jeito = jeitoDe(r.ref), tom = (m) => jeito.musica?.[m] ?? m;
   const falados = r.planos.map((x, k) => (x.t ? k : -1)).filter((k) => k >= 0);
   const capa = cenaDe(r, jeito.capa, falados[0]), fim = cenaDe(r, jeito.fim, falados.at(-1));
   const primeira = r.planos[falados[0]];
@@ -123,10 +137,13 @@ function escrever(r) {
   const planos = r.planos.map((x, k) => {
     const vizinho = r.planos[k - 1], segue = vizinho && vizinho.fonte === x.fonte && vizinho.i === x.i - 1;
     if (!segue || x.plano.f !== vizinho.plano.f) grupo++;
-    const novo = !segue && vizinho ? clima(x.fonte, x.i) : undefined;
-    return { fonte: x.fonte, i: x.i, muda: { t: x.t, f: grupo, ...(segue || !vizinho ? {} : { tr: "funde" }), ...(novo ? { musica: novo } : {}) } };
+    const novo = !segue && vizinho ? clima(x.fonte, x.i) : x.plano.musica;
+    const pausa = jeito.silencio && k === falados.at(-1) ? { pausa: jeito.silencio } : {};
+    return { fonte: x.fonte, i: x.i, muda: { t: x.t, f: grupo, ...(segue || !vizinho ? {} : { tr: "funde" }), ...(novo ? { musica: tom(novo) } : {}), ...pausa } };
   });
   const [l1, l2] = jeito.titulo, js = JSON.stringify;
+  const inicio = jeito.inicio ?? `Evangelho de Jesus Cristo segundo São ${LIVROS[r.livro][1]}.`;
+  const naCapa = r.trecho ? `, ${js(`Um trecho da leitura: ${r.trecho}`)}` : "", noFim = r.trecho ? `, "A leitura inteira está no app."` : "";
   const codigo = `const TITULO = ${js(`${l1} ${l2}`)};
 const FONTES = {}, LIMPO = { POSES: { ...POSES }, TIPOS: { ...TIPOS } };
 const trocar = (alvo, por) => { for (const k of Object.keys(alvo)) delete alvo[k]; Object.assign(alvo, por); };
@@ -142,9 +159,9 @@ const cenaDaCapa = (cena, desce) => (t, d) => {
   return desce ? \`<clipPath id="faixaDaCapa"><rect width="1080" height="\${desce + 2}"/></clipPath><g clip-path="url(#faixaDaCapa)"><g transform="matrix(1 0 0 -1 0 \${2 * desce})">\${s}</g></g><g transform="translate(0 \${desce})">\${s}</g>\` : s;
 };
 const planos = [
-  { f: 0, t: ${js(`Evangelho de Jesus Cristo segundo São ${LIVROS[r.livro][1]}.`)}, dia: 1, limpo: 1, musica: ${js(clima(primeira.fonte, primeira.i) ?? "sereno")}, som: [[0.2, "vento"]], d: abertura(${js(l1)}, ${js(l2)}, cenaDaCapa(PLANOS[${capa}].d, ${jeito.desce ?? 330})) },
+  { f: 0, t: ${js(inicio)}, dia: 1, limpo: 1, musica: ${js(tom(clima(primeira.fonte, primeira.i) ?? "sereno"))}, som: [[0.2, "vento"]], d: abertura(${js(l1)}, ${js(l2)}, cenaDaCapa(PLANOS[${capa}].d, ${jeito.desce ?? 330})${naCapa}) },
   ...PLANOS,
-  { f: ${grupo + 1}, ...fecho((t, d) => PLANOS[${fim}].d(t + 0.8, 4.4)) },
+  { f: ${grupo + 1}, ...fecho((t, d) => PLANOS[${fim}].d(t + 0.8, 4.4)${noFim})${jeito.somDoFim ? `, som: ${js(jeito.somDoFim)}` : ""} },
 ];
 `;
   return codigo;
@@ -158,7 +175,7 @@ if (require.main === module) {
     const r = recortar(ref, fs.readFileSync(texto, "utf8"));
     fs.mkdirSync(pasta, { recursive: true });
     fs.writeFileSync(path.join(pasta, "recorte.js"), escrever(r));
-    fs.writeFileSync(path.join(pasta, "recorte.json"), JSON.stringify({ ref, fontes: r.fontes, planos: r.planos.length }));
+    fs.writeFileSync(path.join(pasta, "recorte.json"), JSON.stringify({ ref, trecho: r.trecho, texto: r.texto, fontes: r.fontes, planos: r.planos.length }));
     console.log(`${ref}: ${r.planos.length} planos de ${r.fontes.join(" + ")}`);
   } catch (e) {
     console.error(`${ref}: sem recorte (${e.message})`);
