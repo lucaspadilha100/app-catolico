@@ -23,7 +23,7 @@ const apagado = (dentro, f = 0) => `<g style="filter:brightness(${f})">${dentro}
 const coroaNaAlmofada = `<rect x="-90" y="-20" width="180" height="52" rx="24" fill="#c23a44"/><path d="M-50 -18 L-56 -78 L-28 -50 L0 -88 L28 -50 L56 -78 L50 -18Z" fill="${OURO}" stroke="#b5822a" stroke-width="4"/>`;
 const profeta = (tipo, t, o) => ret("#241a38") + cam(o.c, `<rect x="-400" y="-400" width="1900" height="1550" fill="#3a2a4e"/>${vezes(20, (i) => `<rect x="${-380 + (i % 5) * 340 + (Math.floor(i / 5) % 2) * 150}" y="${120 + Math.floor(i / 5) * 240}" width="280" height="110" rx="18" fill="#fff" opacity=".035"/>`)}<rect x="-400" y="1130" width="1900" height="1300" fill="#2a1e3c"/>` + clarao(540, 700, 900, 0.6) + P(tipo, 480, 1290, 2.5, t, { ...o.ele }) + `<path d="M-200 1130 H1300 V1900 H-200Z" fill="#7d4f2c"/><rect x="-200" y="1112" width="1500" height="32" rx="10" fill="#a56d3f"/>` + g(520, 1090, [1.25, 0.42], rolo(t, 1, 1, 6)) + g(900, 1112, 1.7, lamparina(t)));
 const chuvinha = (t) => chuva(t * 0.55, 46, 0.35);
-const RAQUEL = { tunica: "#8a9ac0", manto: "#53628f", veu: "#6a7bb0", pele: 1, faixa: "#3d4a75" };
+const RAQUEL = { tunica: "#a8795a", manto: "#6e3f4a", veu: "#8a5560", pele: 1, faixa: "#4a2830" };
 const casinhasNoMorro = (t, luz) => vezes(9, (i) => { const x = 200 + (i % 5) * 170 + (i > 4 ? 90 : 0), y = i > 4 ? 860 : 1000; return g(x, y, i > 4 ? 0.62 : 0.8, casa(180, 200 + (i % 3) * 40, ["#7c7198", "#857aa2", "#746a90"][i % 3], { luz: luz(i) })); });
 const inocente = (tipo, x, y, s, t, o = {}) => P(tipo, x, y, s, t, { cara: "riso", ...o, roupa: { tunica: "#fffdf6", manto: "#f6e2ae", aureola: 1, faixa: "#d9a94a", ...(o.roupa ?? {}) } });
 

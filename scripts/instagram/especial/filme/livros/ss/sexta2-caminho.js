@@ -1,5 +1,5 @@
 // inclui: sexta2-pecas.js
-const FILHAS = [["mulher", { tunica: "#e8c9a4", manto: "#8f5f7a", veu: "#8f5f7a", faixa: "#6b4258" }], ["mulher2", {}], ["idosa", {}], ["mulher", { tunica: "#d8dcc0", manto: "#5f7a9a", veu: "#5f7a9a", faixa: "#40566f", pele: 3, cabelo: "#2a1a10" }]];
+const FILHAS = [["mulher", { tunica: "#e8c9a4", manto: "#8f5f7a", veu: "#8f5f7a", faixa: "#6b4258" }], ["mulher2", {}], ["idosa", {}], ["mulher", { tunica: "#d8dcc0", manto: "#7f9a78", veu: "#7f9a78", faixa: "#566b50", pele: 3, cabelo: "#2a1a10" }]];
 const filha = (i, x, y, s, t, o = {}) => P(FILHAS[i][0], x, y, s, t, { k: i * 1.9 + 1, cara: "triste", ...o, roupa: FILHAS[i][1] });
 const cireneu2 = (x, y, s, t, o = {}) => simao(x, y, s, t, { mao: g(6, 0, 0.9, enxada2(1, 12)), pose: "leva", ...o });
 // um fardo cinzento, o peso que cada um carrega
