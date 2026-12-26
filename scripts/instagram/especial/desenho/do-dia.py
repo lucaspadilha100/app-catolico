@@ -1,4 +1,4 @@
-# python do-dia.py <AAAA-MM-DD> <pasta-do-dia>: desenha o Evangelho do dia (roteiro de docs/marca/instagram/desenhos/<data>.json ou, sem ele, o automático) e põe o Reels no dia.json
+# python do-dia.py <AAAA-MM-DD> <pasta-do-dia>: desenha o Evangelho do dia (roteiro próprio ou recorte de um capítulo já desenhado, em ../filme; roteiro de docs/marca/instagram/desenhos/<data>.json ou, sem ele, o automático) e põe o Reels no dia.json
 import json, os, re, shutil, subprocess, sys, unicodedata
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -148,18 +148,38 @@ def automatico(pasta):
     return cenas, ref
 
 
+def recorte(ref, texto, trabalho):
+    """O Evangelho do dia dentro de um capítulo já desenhado, ou None."""
+    sys.path.insert(0, os.path.join(AQUI, "../filme"))
+    try:
+        from recorte import MAXIMO, recortar
+
+        r = recortar(ref, texto, trabalho)
+    except Exception as e:
+        print(f"::notice::Sem recorte de capítulo ({e}); sai o desenho simples.")
+        return None
+    if r["segundos"] > MAXIMO:
+        print(f"::notice::O recorte de {ref} teria {r['segundos'] / 60:.0f} minutos; sai o desenho simples.")
+        return None
+    print(f"Recorte de {' + '.join(r['fontes'])}: {r['planos']} planos, {r['segundos']} s.")
+    return r["roteiro"]
+
+
 def filme(pasta, trabalho):
     dia = json.load(open(os.path.join(pasta, "dia.json")))
     ref = next(i for i in dia["itens"] if i["slot"] == "evangelho")["nome"].replace("Evangelho ", "")
     nome = re.sub(r"[^a-z0-9]+", "-", sem_acento(ref)).strip("-")
     roteiro = os.path.join(AQUI, "../filme/roteiros", f"{nome}.js")
+    falas = json.load(open(os.path.join(pasta, "reel-evangelho.json")))["falas"][1:-1]
     if not os.path.exists(roteiro):
-        return None
+        roteiro = recorte(ref, " ".join(falas), os.path.join(trabalho, "recorte"))
+        if not roteiro:
+            return None
     letras = lambda t: re.sub(r"[^a-z0-9]", "", sem_acento(t))
     planos = os.path.join(trabalho, "conferir.json")
     subprocess.run(["node", os.path.join(AQUI, "../filme/quadros.cjs"), "planos", roteiro, planos], check=True)
     dito = letras(" ".join(p["t"] for p in json.load(open(planos))[1:-1]))
-    if dito != letras(" ".join(json.load(open(os.path.join(pasta, "reel-evangelho.json")))["falas"][1:-1])):
+    if dito != letras(" ".join(falas)):
         print(f"::warning::O texto do roteiro {nome} não bate com o Evangelho do dia; sai o desenho simples.")
         return None
     subprocess.run([sys.executable, os.path.join(AQUI, "../filme/filme.py"), roteiro, trabalho], check=True)

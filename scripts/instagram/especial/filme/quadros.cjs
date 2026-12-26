@@ -1,4 +1,4 @@
-// node quadros.cjs planos <roteiro.js> <planos.json> | quadros <roteiro.js> <tempos.json> <pasta> <parte> <partes> [segundos...]
+// node quadros.cjs planos <roteiro.js> <planos.json> | codigo <roteiro.js> <codigo.js> | quadros <roteiro.js> <tempos.json> <pasta> <parte> <partes> [segundos...]
 const fs = require("fs");
 const path = require("path");
 const { chromium } = require("playwright");
@@ -19,6 +19,10 @@ const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" 
 if (modo === "planos") {
   const planos = new Function("window", codigo + "\nreturn planos;")({ FORMATO: process.env.FORMATO });
   fs.writeFileSync(resto[0], JSON.stringify(planos.map(({ d, ...p }) => p), null, 1));
+  process.exit();
+}
+if (modo === "codigo") {
+  fs.writeFileSync(resto[0], codigo);
   process.exit();
 }
 const [tempos, pasta, parte, partes, ...amostra] = resto;
