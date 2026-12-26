@@ -75,7 +75,7 @@ describe.skipIf(!temPlaywright)("Evangelho do dia recortado do capítulo desenha
         faltam.push(ref);
       }
     }
-    expect(faltam.length).toBeLessThanOrEqual(5);
+    expect(faltam).toEqual([]);
   }, 300_000);
 
   it.each([

@@ -226,7 +226,7 @@ def main():
     shutil.move(os.path.join(trabalho, "desenho.mp4"), os.path.join(pasta, VIDEO))
     shutil.rmtree(trabalho, ignore_errors=True)
     legenda = "\n\n".join([
-        f"O Evangelho do dia em desenho animado ({ref}){': ' + titulo if titulo and titulo != 'Em desenho' else ''}.",
+        f"O Evangelho do dia em desenho animado ({ref}){': ' + titulo if titulo and titulo != 'Em desenho' else ''}{'' if titulo.endswith(('?', '!')) else '.'}",
         "O texto é o da Bíblia, palavra por palavra, narrado do começo ao fim. Para ver com a família e com as crianças.",
         "Mande para quem tem crianças em casa.",
         "O link está no perfil.",
