@@ -1,0 +1,14 @@
+// inclui: 25-pecas.js
+const planos = [
+  // capa: Paulo de pé diante de Festo, no tribunal à beira do mar
+  { d: (t, d, x = 540, b = 0) => { const y = b * 0.62, c = [540, 760 - y * 0.6, lerp(1, 1.04, t / d)]; return tribunal25({ n: "ouro" })(c, t) + cam(c, juiz25(t, { x: x + 260, y: 1045 + y, s: 1.7, dir: -1, pose: "queixo", cara: "sereno", olhar: 0.7 }) + gente9(t, [preso24, x - 170, 1265 + y, 2.2, "umDedoCapa25", "sereno", { dir: 1, fala: 1, olhar: 0.5 }]) + g(x - 440, 1285 + y, 1.2, gaivota9(t, 2))); } },
+  // a coruja e os vagalumes no caminho vazio: a cilada não acontece
+  { d: (t, d) => { const c = [lerp(500, 580, t / d), 790, 1.03]; return jardim25({ n: "noite", lua: 760, fx: 340 })(c, t) + cam(c, g(840, 1290, 1.4, gato9(t, 1, { dorme: 1 })) + vezes(9, (i) => clarao(120 + sem(i) * 840 + S(t * 1.3 + i) * 40, 760 + sem(i + 5) * 380 + C(t * 1.1 + i) * 26, 46, 0.5 + 0.4 * S(t * 3 + i * 2)))); } },
+  // um navio sai para o mar, as gaivotas em roda
+  { d: (t, d) => { const c = [lerp(460, 600, t / d), 785, 1.02]; return cesareia24("tarde", { sol: 460, navio: 220 })(c, t) + cam(c, gente9(t, [pajem24, 380, 1285, 2.05, "acena", "riso", { dir: -1 }]) + g(700, 1300, 1.3, gaivota9(t, 1)) + g(860, 1320, 1.2, gaivota9(t, 4))) + bando(640 - t * 80, 420, t, 5, "#fff"); } },
+  // a véspera: os meninos enfeitam a sala e o pavão experimenta o tapete
+  { d: (t, d) => { const c = zum(t, d, 1.02, 1.08, 540, 830); return audiencia25({ n: "noite", semGuirlanda: 1 })(c, t) + cam(c, estrado24(540, 400, "#a8323a") + g(400, 1056, 1.6, trono) + g(680, 1056, 1.62, cadeiraB25) + `<path d="M150 ${n1(1010 + S(t * 2) * 6)} Q540 ${n1(1210 + S(t * 1.6) * 14)} 930 ${n1(1010 + S(t * 2 + 1) * 6)}" stroke="#6f9a58" stroke-width="28" fill="none" stroke-linecap="round"/>${vezes(9, (i) => { const u = (i + 0.5) / 9; return `<circle cx="${n1(150 + 780 * u)}" cy="${n1(1010 + 400 * u * (1 - u))}" r="15" fill="${["#f3cf6a", "#f2b0c0", "#fff6e4"][i % 3]}"/>`; })}` + pajem24(110, 1285, 2.05, t, { dir: 1, pose: "alegria", cara: "riso" }) + AMARELO25(970, 1285, 2.05, t, { dir: -1, pose: "alegria", cara: "riso" }) + g(540, 1330, 1.35, pavao24(t, 2, { abre: ease((t - 0.8) / 0.7) }))); } },
+  // a sala em silêncio: a luz entra e o gato ocupa a cadeira
+  { d: (t, d) => { const c = [540, lerp(760, 820, t / d), lerp(1.04, 1.12, t / d)]; return audiencia25({ n: "tarde" })(c, t) + feixe(540, -260, 540, 1300, 90, 420, 0.45) + cam(c, estrado24(540, 400, "#a8323a") + g(400, 1056, 1.6, trono) + g(680, 1056, 1.62, cadeiraB25) + g(400, 1040, 1, `<rect x="-120" y="-70" width="240" height="70" rx="30" fill="#7a2430"/><rect x="-120" y="-78" width="240" height="40" rx="20" fill="#c9525c"/>`) + g(400, 976, 1.35, gato9(t, 1, { dorme: 1 })) + vezes(16, (i) => `<circle cx="${n1(330 + sem(i) * 420)}" cy="${n1(400 + ((sem(i + 4) * 800 + t * 24) % 800))}" r="4" fill="#fff3cc" opacity=".7"/>`)); } },
+];
+POSES.umDedoCapa25 = (t) => ({ d: [100, -170 + S(t * 3) * 6], e: [-60, -120] });
