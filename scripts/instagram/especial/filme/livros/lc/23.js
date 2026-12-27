@@ -6,6 +6,10 @@ for (const n of ["23-pilatos", "23-herodes", "23-sentenca", "23-caminho", "23-cr
 // a Paixão guarda as pausas marcadas em cada parte e respira entre os versículos
 const calmo = (n, de, ate, o = {}) => PARTES[n].filter((p) => { const v = +p.ref.match(/,(\d+)/)[1]; return v >= de && v <= ate; }).map((p, i, l) => ({ ...p, ...(i ? {} : o), ...(p.mudo ? {} : { pausa: p.pausa ?? (l[i + 1] && l[i + 1].f === p.f ? undefined : 0.45) }) }));
 const R = PARTES["23-respiros"], S2 = PARTES["sexta2-respiros"], M15 = PARTES["15-respiros"];
+const SEPULCRO_FECHADO = (t, d) => {
+  const c = [560, 790, lerp(1.02, 1.08, t / d)];
+  return jardim(c, t, "madrugada", { tumulo: [560, 1160, 1.4, 0, 0], semCruz: 1, flor: 0.8 }) + multiplica("#4a4f96", 0.45) + cam(c, clarao(560, 980, 480, 0.35 + 0.08 * S(t * 1.6)) + clarao(860, 350, 240, 0.9) + estrelinha(860, 350, 2.2 + 0.2 * S(t * 3), t * 6));
+};
 const planos = [
   { f: 0, t: "Evangelho de Jesus Cristo segundo São Lucas. Capítulo 23.", limpo: 1, musica: "noite", pausa: 1, som: [[0.2, "vento"], [1.2, "coro"]], d: capa("LUCAS", 23, R[0].d) },
   ...trecho("23-pilatos", 1, 6),
@@ -24,5 +28,5 @@ const planos = [
   ...calmo("23-sepultura", 50, 53),
   respiro(3.2, M15[6].d, { k: 7, som: [[0.4, "vento"]] }),
   ...calmo("23-sepultura", 54, 56),
-  fimDoCapitulo(S2[3].d, "Continua no capítulo 24"),
+  fimDoCapitulo(SEPULCRO_FECHADO, "Continua no capítulo 24"),
 ];
