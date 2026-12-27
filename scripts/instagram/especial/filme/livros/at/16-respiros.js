@@ -1,0 +1,15 @@
+// inclui: 16-pecas.js
+const planos = [
+  // capa: Paulo e Silas cantam na prisão, com a luz que entra
+  { d: (t, d, x = 540, b = 0) => { const y = b * 0.62, c = [540, 760 - y * 0.6, lerp(1, 1.04, t / d)]; return prisao16({ portas: [-240, x, 1320 + (x - 540)], abre: 0.9 })(c, t) + clarao(x, 760 + y, 900, 0.7) + raios(x, 640 + y, 1200, t, 30, 0.25) + cam(c, gente9(t, [PRESO16[1], x - 440, 1230 + y, 1.75, "peito", "surpresa", { dir: 1 }], [carcereiro16, x + 440, 1240 + y, 1.8, "ora", "surpresa", { dir: -1 }], [silas16, x - 165, 1250 + y, 2.05, "ora", "riso", { cima: 0.5, dir: 1 }], [paulo16, x + 165, 1255 + y, 2.1, "abre", "riso", { cima: 0.5, dir: -1 }])); } },
+  // Trôade à noite: o porto, a lua e o gato do cais
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 785, 1.02]; return beiraMar9("noite", { barcos: 0 })(c, t) + cam(c, clarao(820, 330, 360, 0.6) + `<circle cx="820" cy="330" r="62" fill="#fdf3cf"/>`, 0.1) + cam(c, g(740, 1130 + S(t * 1.5) * 8, 1.1, navio9(t), S(t * 1.4) * 2) + g(250, 1300, 1.7, gato9(t, 1)) + g(420, 1320, 1.1, peixe(1))); } },
+  // a tecelã e a púrpura ao vento
+  { d: (t, d) => { const c = zum(t, d, 1.02, 1.1, 540, 800); return ceu9(c, t, "dia") + cam(c, monte(960, 60, 1, "#a9c39a"), 0.4) + cam(c, `<path d="M-1300 1130 H2400 V2500 H-1300Z" fill="#cfc08a"/>` + pedrinhas9() + `<path d="M-900 1140 V420 M40 1140 V420 M1040 1140 V420 M1900 1140 V420" stroke="#7a5230" stroke-width="24"/><path d="M-1000 430 H2000" stroke="#7a5230" stroke-width="14"/>` + [[-700, 0], [-460, 3], [-220, 2], [100, 1], [340, 0], [600, 3], [830, 2], [1120, 1], [1380, 0]].map(([x, i]) => tecido16(t * 1.6, x, 438, 200, 420 + (i % 2) * 60, ROXOS16[i])).join("") + CASAL16[3](330, 1290, 1.9, t, { dir: 1, pose: "aponta", cara: "riso", cima: 0.5 }) + g(760, 1300, 1.4, gato9(t, 3))); } },
+  // a galinha atravessa a praça vazia ao amanhecer
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 785, 1.02]; return filipos16("madrugada", { tribuna: 760 })(c, t) + cam(c, g(lerp(120, 420, t / d), 1300, 1.5, galinha(t, 1, { bica: S(t * 2) > 0 ? 1 : 0 })) + g(900, 1086, 1.3, galo9(t, 1, 1))); } },
+  // a oração da família depois do batismo: a mesa, o menino que cochila
+  { d: (t, d) => { const c = zum(t, d, 1.03, 1.1, 540, 840); return quarto9({ noite: 1, parede: "#d9b48a", luz: [960, 940], j: 200, sem: 1 })(c, t) + cam(c, gente9(t, [mulherC16, 300, 1240, 2, "acolhe", "feliz", { colo: {} }], [carcereiro16, 560, 1245, 2.1, "peito", "riso", { olhar: -0.4 }], [filhaC16, 770, 1290, 1.85, "ora", "dorme", { inclina: 8 + S(t * 2) * 4 }], [filhoC16, 420, 1320, 1.8, "alegria", "riso"]) + roncos(800, 850, t, 3)); } },
+  // a estrada da Macedônia, o burrinho e as borboletas
+  { d: (t, d) => { const c = [lerp(470, 600, t / d), 785, 1.02], x = lerp(200, 430, t / d); return estrada9("dia")(c, t) + cam(c, gente9(t, [silas16, x + 250, 1240, 1.95, "anda", "riso", { dir: 1, roupa: { manto: "#e0b45a" } }], ["timoteo", x + 30, 1235, 1.9, "anda", "riso", { dir: 1 }], [paulo, x + 470, 1245, 1.95, "anda", "riso", { dir: 1 }]) + g(x - 260, 1270, 1.45, jumento(t, 1))) + borboletas(t); } },
+];
