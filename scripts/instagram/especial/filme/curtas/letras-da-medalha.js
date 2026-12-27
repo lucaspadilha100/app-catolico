@@ -1,0 +1,20 @@
+// inclui: pecas-julho-1.js
+const TITULO = "As letras da medalha de São Bento";
+const med = (t, r, s = 1.3, y = 850) => g(540, y, s, versoDaMedalha(t, r), S(t * 1.4) * 1.5);
+const planos = [
+  { f: 0, t: "O que dizem as letras da medalha de São Bento?", limpo: 1, som: [[0.2, "coro"]], d: inicio("As letras da medalha", "de São Bento", ceuLuz("ouro", 1000, 1000), (t) => clarao(540, 1010, 560, 0.9) + g(540, 1210, 1.02 * pop(t, 0, 0.5), versoDaMedalha(t), S(t * 2) * 3) + P("menino", 230, 1890, 2.1, t, { cara: "surpresa", olhar: 0.5, cima: 0.8, pose: "peito" }) + P("menina2", 850, 1890, 2.1, t, { dir: -1, cara: "surpresa", olhar: 0.5, cima: 0.8, pose: "maos" })) },
+  K(1, "Cada letra começa uma palavra em latim.", ceuLuz("dia", 820, 900), (t) => med(t, ["luz", "guia", "bento"][Math.floor(t / 0.9) % 3]), { z: [1, 1.1, 540, 850], tr: "funde", som: [[0.05, "papel"]] }),
+  K(2, "De cima para baixo, na cruz, está escrito:", ceuLuz("ouro", 820, 900), (t) => med(t, "luz"), { z: [1.06, 1.2, 540, 850], tr: "corte" }),
+  K(2, "“A cruz sagrada seja a minha luz.”", colinaDaCruz("tarde"), (t) => clarao(540, 700, 640, 1) + raios(540, 700, 840, t, 26, 0.5) + g(540, 1190, 1.5, cristoNaCruz(1, t)), { ...LARGO, z: [1, 1.12, 540, 800], tr: "luz", som: [[0.1, "coro"]] }),
+  K(3, "De um lado ao outro:", ceuLuz("ouro", 820, 900), (t) => med(t, "guia"), { z: [1.06, 1.18, 540, 850], tr: "funde" }),
+  K(3, "“Não seja o dragão o meu guia.”", casaDe(1), (t) => naParede(540, 350, 0.9, t) + P("homem2", 540, 1330, 2.7, t, { cara: "sereno", cima: 0.6, pose: "peito" }) + g(-60 - t * 60, 700, 1.6, nuvemDeBriga(t, 0, 0, 0.7)) + g(1140 + t * 60, 700, 1.6, nuvemDeBriga(t + 1, 0, 0, 0.7)), { z: [1, 1.08, 540, 840], tr: "desliza", som: [[0.1, "vento"]] }),
+  K(3, "Na Bíblia, o dragão é sinal do mal.", casaDe(1), (t) => clarao(540, 900, 460, 0.8) + P("mulher2", 540, 1540, 3.9, t, { cara: "sereno", olhar: S(t * 4) * 0.4, cima: -0.5, pose: "maos", mao: g(-44, 40, 0.33, livro(1, t)) }), { z: [1, 1.1, 540, 780], tr: "corte", som: [[0.05, "papel"]] }),
+  K(4, "Nos cantos: “Cruz do santo pai Bento.”", ceuLuz("ouro", 820, 900), (t) => med(t, "bento"), { z: [1, 1.14, 540, 850], tr: "funde" }),
+  K(4, "E, no alto, a palavra paz.", ceuLuz("dia", 820, 900), (t) => med(t, "paz") + op(cl(t * 2), pontoDeLuz(540, 480, 26, t)), { z: [1.04, 1.2, 540, 760], tr: "corte", som: [[0.05, "coro"]] }),
+  K(5, "A medalha não faz nada sozinha.", casaDe(0), (t) => P("menino2", 540, 1540, 4, t, { cara: "sereno", olhar: S(t * 3) * 0.3, pose: "parado" }) + g(540, 1200, 1.7, medalhaNoPeito(1)), { z: [1, 1.1, 540, 780], tr: "desliza" }),
+  K(5, "Quem usa quer viver o que ela diz:", (c, t) => adro(c, t, "dia", 540, 0.72), (t, d) => P("menino2", lerp(260, 330, t / d), 1310, 2.5, t, { anda: "anda", cara: "riso", olhar: 0.4 }) + P("mulher2", lerp(700, 770, t / d), 1300, 2.2, t, { k: 3, anda: "anda", cara: "riso", olhar: -0.4 }), { z: [1, 1.08, 540, 860], tr: "funde", som: [[0.05, "passos"]] }),
+  K(5, "perto de Jesus e longe do pecado.", ceuLuz("ouro", 720, 1000), (t) => clarao(540, 760, 620, 1) + P("jesus", 540, 1290, 2.8, t, { cara: "riso", pose: "abre" }) + P("menino2", 200, 1330, 1.9, t, { cara: "riso", olhar: 0.5, cima: 0.6 }) + P("mulher2", 900, 1320, 1.75, t, { dir: -1, cara: "riso", olhar: 0.5, cima: 0.4 }), { z: [1, 1.12, 540, 800], tr: "luz", som: [[0.1, "coro"]] }),
+  K(6, "Tem uma em casa? Peça ao padre para benzer", nave(VERDE), (t) => casula(VERDE, 310, 1300, 2.4, t, { dir: -1, cara: "feliz", olhar: -0.5, cima: -0.2, pose: "abencoa" }) + P("menina2", 800, 1330, 2.4, t, { dir: -1, cara: "riso", olhar: 0.5, cima: 0.4, pose: "maos", mao: g(-44, 24, 0.14, versoDaMedalha(t)) }), { z: [1, 1.1, 540, 880], tr: "desliza" }),
+  K(6, "e reze hoje o que está escrito nela:", casaDe(1), (t) => clarao(540, 900, 460, 0.8) + P("menina2", 540, 1540, 4, t, { cara: "reza", cima: 0.3, pose: "ora" }) + g(540, 1330, 1.3, ""), { z: [1, 1.1, 540, 780], tr: "funde" }),
+  { f: 7, ...fecho((t) => ceuLuz("ouro", 820, 900)([540, 820, 1.06], t) + med(t, "luz", 1.1), "Orações para cada dia, no app."), t: "A cruz sagrada seja a minha luz!" },
+];
