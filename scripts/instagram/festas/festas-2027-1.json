@@ -1,10 +1,361 @@
 {
  "obras": {
-  "magos-stomer": { "obra": "Adoração dos Magos", "autor": "Matthias Stomer", "data": "década de 1630", "url": "https://artvee.com/dl/the-adoration-of-the-magi-114/" },
-  "magos-luz": { "obra": "Adoração dos Magos", "autor": "Segundo Johann Evangelist Holzer", "data": "1733", "url": "https://artvee.com/dl/the-adoration-of-the-magi-2/" },
-  "magos-azul": { "obra": "Adoração dos Magos", "autor": "Lorenzo Sabatini", "data": "século XVI", "url": "https://artvee.com/dl/the-adoration-of-the-magi-69/" },
-  "batismo-murillo": { "obra": "O Batismo de Cristo", "autor": "Bartolomé Esteban Murillo", "data": "1655", "url": "https://artvee.com/dl/the-baptism-of-christ-5/" },
-  "sebastiao": { "obra": "São Sebastião", "autor": "Guercino", "data": "século XVII", "url": "https://artvee.com/dl/saint-sebastian/" }
+  "magos-stomer": {
+   "obra": "Adoração dos Magos",
+   "autor": "Matthias Stomer",
+   "data": "década de 1630",
+   "url": "https://artvee.com/dl/the-adoration-of-the-magi-114/"
+  },
+  "magos-luz": {
+   "obra": "Adoração dos Magos",
+   "autor": "Segundo Johann Evangelist Holzer",
+   "data": "1733",
+   "url": "https://artvee.com/dl/the-adoration-of-the-magi-2/"
+  },
+  "magos-azul": {
+   "obra": "Adoração dos Magos",
+   "autor": "Lorenzo Sabatini",
+   "data": "século XVI",
+   "url": "https://artvee.com/dl/the-adoration-of-the-magi-69/"
+  },
+  "batismo-murillo": {
+   "obra": "O Batismo de Cristo",
+   "autor": "Bartolomé Esteban Murillo",
+   "data": "1655",
+   "url": "https://artvee.com/dl/the-baptism-of-christ-5/"
+  },
+  "sebastiao": {
+   "obra": "São Sebastião",
+   "autor": "Guercino",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/saint-sebastian/"
+  },
+  "apresentacao": {
+   "obra": "A Apresentação de Jesus no Templo",
+   "autor": "Charles Le Brun",
+   "data": "1645",
+   "url": "https://artvee.com/dl/the-presentation-of-christ-in-the-temple/"
+  },
+  "bras": {
+   "obra": "Uma mãe apresenta o filho a São Brás",
+   "autor": "Artemisia Gentileschi",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/a-woman-presenting-her-child-to-saint-blaise/"
+  },
+  "cinzas": {
+   "obra": "Cristo rezando no deserto",
+   "autor": "Marie Eugénie Gomier",
+   "data": "1848",
+   "url": "https://artvee.com/dl/christ-praying-in-the-desert/"
+  },
+  "cinzas2": {
+   "obra": "Cristo no deserto",
+   "autor": "Moretto da Brescia",
+   "data": "c. 1515-1520",
+   "url": "https://artvee.com/dl/christ-in-the-wilderness/"
+  },
+  "nossa-senhora-de-lourdes-gruta": {
+   "tipo": "Foto",
+   "obra": "Imagem de Nossa Senhora na gruta de Lourdes",
+   "autor": "Dennis G. Jarvis",
+   "licenca": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:France-002009_-_Our_Lady_of_Lourdes_(15774765182).jpg"
+  },
+  "maria-templo": {
+   "obra": "A Apresentação da Virgem Maria no Templo",
+   "autor": "Andrea di Bartolo",
+   "data": "c. 1400-1405",
+   "url": "https://artvee.com/dl/the-presentation-of-the-virgin-in-the-temple/"
+  },
+  "jose": {
+   "obra": "São José com o Menino Jesus",
+   "autor": "Guido Reni",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/saint-joseph-and-the-christ-child/"
+  },
+  "jose2": {
+   "obra": "São José com o Menino Jesus",
+   "autor": "Giovanni Battista Tiepolo",
+   "data": "1767-1769",
+   "url": "https://artvee.com/dl/saint-joseph-and-the-christ-child-2/"
+  },
+  "ramos": {
+   "obra": "A entrada de Jesus em Jerusalém",
+   "autor": "Hans Holbein, o Velho",
+   "data": "1501",
+   "url": "https://artvee.com/dl/the-entry-into-jerusalem-2/"
+  },
+  "ramos3": {
+   "obra": "A entrada de Jesus em Jerusalém",
+   "autor": "Antoon van Dyck",
+   "data": "1617",
+   "url": "https://artvee.com/dl/the-entry-of-christ-into-jerusalem/"
+  },
+  "betania": {
+   "obra": "Jesus na casa de Marta e Maria",
+   "autor": "Giovanni Bernardino Azzolino",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/christ-in-the-house-of-mary-and-martha/"
+  },
+  "betania2": {
+   "obra": "Jesus na casa de Marta e Maria",
+   "autor": "Giorgio Vasari e oficina",
+   "data": "século XVI",
+   "url": "https://artvee.com/dl/christ-in-the-house-of-martha-and-mary/"
+  },
+  "pedro-chora": {
+   "obra": "O arrependimento de São Pedro",
+   "autor": "Hendrick ter Brugghen",
+   "data": "1616",
+   "url": "https://artvee.com/dl/the-repentant-peter/"
+  },
+  "negacao": {
+   "obra": "A negação de São Pedro",
+   "autor": "Antiveduto Gramatica",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/the-denial-of-saint-peter-3/"
+  },
+  "judas-ceia": {
+   "obra": "A Última Ceia",
+   "autor": "Benjamin West",
+   "data": "1786",
+   "url": "https://artvee.com/dl/the-last-supper-2/"
+  },
+  "judas-beijo": {
+   "obra": "O beijo de Judas",
+   "autor": "Giuseppe Diotti",
+   "data": "1840",
+   "url": "https://artvee.com/dl/the-judas-kiss/"
+  },
+  "ceia": {
+   "obra": "A Última Ceia",
+   "autor": "Juan de Juanes",
+   "data": "século XVI",
+   "url": "https://artvee.com/dl/vicente-juan-macip-the-last-supper/"
+  },
+  "ceia2": {
+   "obra": "A Última Ceia",
+   "autor": "Ambrosius Francken I",
+   "data": "1589-1596",
+   "url": "https://artvee.com/dl/the-last-supper-26/"
+  },
+  "cruz": {
+   "obra": "A Crucifixão",
+   "autor": "Annibale Carracci",
+   "data": "fim do século XVI",
+   "url": "https://artvee.com/dl/the-crucifixion-32/"
+  },
+  "cruz3": {
+   "obra": "A Crucifixão",
+   "autor": "Autor desconhecido",
+   "url": "https://artvee.com/dl/crucifixion-23/"
+  },
+  "lamentacao": {
+   "obra": "A lamentação sobre Cristo morto",
+   "autor": "Círculo de Frans Francken",
+   "data": "c. 1600",
+   "url": "https://artvee.com/dl/lamentation-of-christ-3/"
+  },
+  "soledade": {
+   "obra": "Maria com a coroa de espinhos",
+   "autor": "Círculo de Leopold Kupelwieser",
+   "data": "século XIX",
+   "url": "https://artvee.com/dl/mary-with-crown-of-thorns-before-a-landscape-background/"
+  },
+  "pascoa": {
+   "obra": "A Ressurreição de Cristo",
+   "autor": "Robert Wilhelm Ekman",
+   "data": "século XIX",
+   "url": "https://artvee.com/dl/resurrection-of-christ-sketch-of-the-altarpiece-of-the-present-day-central-pori-church/"
+  },
+  "pascoa3": {
+   "obra": "A Ressurreição de Cristo",
+   "autor": "Alonso López de Herrera",
+   "data": "c. 1625",
+   "url": "https://artvee.com/dl/the-resurrection-of-christ-3/"
+  },
+  "tome2": {
+   "obra": "A incredulidade de São Tomé",
+   "autor": "Giuseppe Bottani",
+   "data": "século XVIII",
+   "url": "https://artvee.com/dl/the-incredulity-of-saint-thomas-2/"
+  },
+  "kazimirowski": {
+   "obra": "Jesus Misericordioso",
+   "autor": "Eugeniusz Kazimirowski",
+   "data": "1934",
+   "url": "https://commons.wikimedia.org/wiki/File:Kazimirowski_Eugeniusz,_Divine_Mercy,_1934.jpg"
+  },
+  "anunciacao": {
+   "obra": "A Anunciação",
+   "autor": "Philippe de Champaigne",
+   "data": "c. 1644",
+   "url": "https://artvee.com/dl/the-annunciation-53/"
+  },
+  "jorge": {
+   "obra": "São Jorge e o dragão",
+   "autor": "Rafael",
+   "data": "c. 1506",
+   "url": "https://artvee.com/dl/saint-george-and-the-dragon/"
+  },
+  "oficina": {
+   "obra": "A Sagrada Família",
+   "autor": "Rafael Flores",
+   "data": "1857",
+   "url": "https://artvee.com/dl/the-holy-family-75/"
+  },
+  "ascensao": {
+   "obra": "A Ascensão",
+   "autor": "Francisco Camilo",
+   "data": "1651",
+   "url": "https://artvee.com/dl/ascension-2/"
+  },
+  "fatima-imagem": {
+   "tipo": "Imagem",
+   "obra": "Imagem de Nossa Senhora de Fátima",
+   "autor": "Santuário de Fátima",
+   "url": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Fatima_Statue.jpg"
+  },
+  "pentecostes": {
+   "obra": "Pentecostes",
+   "autor": "Antonio González Velázquez",
+   "data": "século XVIII",
+   "url": "https://artvee.com/dl/the-pentecost-3/"
+  },
+  "pentecostes3": {
+   "obra": "Pentecostes",
+   "autor": "Otto van Veen",
+   "data": "c. 1600",
+   "url": "https://artvee.com/dl/the-pentecost-2/"
+  },
+  "santa-rita-antonio-de-torres": {
+   "obra": "Santa Rita de Cássia",
+   "autor": "Antonio de Torres",
+   "data": "c. 1720",
+   "url": "https://commons.wikimedia.org/wiki/File:%27Saint_Rita_of_Cascia%27_by_Antonio_de_Torres,_c._1720.JPG"
+  },
+  "batismo3": {
+   "obra": "O Batismo de Cristo",
+   "autor": "James Fuller Queen",
+   "data": "1873",
+   "url": "https://artvee.com/dl/the-baptism-of-christ-54/"
+  },
+  "auxiliadora-lorenzone": {
+   "obra": "Nossa Senhora Auxiliadora",
+   "autor": "Tommaso Lorenzone",
+   "data": "século XIX",
+   "url": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Auxiliadora_Entera.jpg"
+  },
+  "eucaristia": {
+   "obra": "Jesus abençoa o pão e o vinho",
+   "autor": "Jan Ladislav Sýkora",
+   "data": "1899",
+   "url": "https://artvee.com/dl/christ-blessing-the-bread-and-wine/"
+  },
+  "ostensorio": {
+   "obra": "Alegoria da Eucaristia",
+   "autor": "Autor desconhecido",
+   "data": "c. 1676-1725",
+   "url": "https://artvee.com/dl/allegory-of-the-eucharist/"
+  },
+  "visitacao": {
+   "obra": "A Visitação",
+   "autor": "Philippe de Champaigne",
+   "data": "1643-1648",
+   "url": "https://artvee.com/dl/the-visitation-19/"
+  },
+  "frei-damiao": {
+   "tipo": "Foto",
+   "obra": "Frei Damião de Bozzano",
+   "autor": "Autor desconhecido",
+   "licenca": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/w/index.php?curid=2796175"
+  },
+  "coracao": {
+   "obra": "O Sagrado Coração de Jesus",
+   "autor": "Autor desconhecido",
+   "data": "1875-1890",
+   "url": "https://artvee.com/dl/portrait-of-jesus-with-wounds-in-hands-and-halo/"
+  },
+  "coracao2": {
+   "obra": "O Sagrado Coração de Jesus",
+   "autor": "William Bruns",
+   "data": "1880",
+   "url": "https://artvee.com/dl/s-s-heart-of-jesus/"
+  },
+  "imaculado": {
+   "obra": "O Coração de Maria",
+   "autor": "William Bruns",
+   "data": "1878",
+   "url": "https://artvee.com/dl/s-s-heart-of-mary/"
+  },
+  "antonio": {
+   "obra": "Santo Antônio com o Menino Jesus",
+   "autor": "Gioacchino Assereto",
+   "data": "século XVII",
+   "url": "https://artvee.com/dl/saint-anthony-of-padua-with-the-christ-child/"
+  },
+  "antonio3": {
+   "obra": "Santo Antônio de Pádua",
+   "autor": "Bolesław Rusiecki",
+   "data": "século XIX",
+   "url": "https://artvee.com/dl/saint-anthony-of-padua-6/"
+  },
+  "joao-nome2": {
+   "obra": "O nascimento de São João Batista",
+   "autor": "Juan de Flandes",
+   "data": "1496-1499",
+   "url": "https://artvee.com/dl/the-birth-and-naming-of-john-the-baptist/"
+  },
+  "joao-prega": {
+   "obra": "São João Batista prega no deserto",
+   "autor": "Anton Raphael Mengs",
+   "data": "década de 1760",
+   "url": "https://artvee.com/dl/saint-john-the-baptist-preaching-in-the-wilderness-4/"
+  },
+  "perpetuo-socorro-icone": {
+   "tipo": "Ícone",
+   "obra": "Nossa Senhora do Perpétuo Socorro",
+   "autor": "Foto de RufflesDeQueijo",
+   "licenca": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Nossa_Senhora_do_Perpetuo_Socorro_HD.jpg"
+  },
+  "pp": {
+   "obra": "São Pedro e São Paulo",
+   "autor": "El Greco",
+   "data": "1590-1600",
+   "url": "https://artvee.com/dl/saint-peter-and-saint-paul/"
+  },
+  "bento": {
+   "obra": "São Bento",
+   "autor": "Francisco de Zurbarán",
+   "data": "c. 1640-1645",
+   "url": "https://artvee.com/dl/saint-benedict/"
+  },
+  "carmo": {
+   "obra": "Nossa Senhora do Carmo",
+   "autor": "Juan Rodríguez Juárez",
+   "data": "século XVIII",
+   "url": "https://artvee.com/dl/the-virgin-of-the-carmen-with-saint-theresa-and-saint-john-of-the-cross/"
+  },
+  "martires-de-cunhau-monumento": {
+   "tipo": "Foto",
+   "obra": "Monumento aos Mártires, São Gonçalo do Amarante (RN)",
+   "autor": "Carla Salgueiro",
+   "licenca": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Monumento_aos_M%C3%A1rtires,_S%C3%A3o_Gon%C3%A7alo_do_Amarante_(RN).jpg"
+  },
+  "ana": {
+   "obra": "Sant'Ana ensina Maria a ler",
+   "autor": "Johan Ludvig Lund",
+   "data": "1818",
+   "url": "https://artvee.com/dl/st-anne-teaching-the-virgin-to-read/"
+  },
+  "ana2": {
+   "obra": "A Sagrada Família com São Joaquim e Sant'Ana",
+   "autor": "Escola napolitana",
+   "url": "https://artvee.com/dl/the-holy-family-with-saint-joachim-and-saint-anne/"
+  }
  },
  "festas": [
   {
@@ -15,14 +366,34 @@
     "titulo": "Epifania do Senhor",
     "sub": "“Encontraram o menino com Maria, sua mãe, e, prostrando-se, o adoraram.”",
     "ref": "Mateus 2,11",
-    "feed": { "foco": [0.4, 0.33], "altura": 0.4, "parte": 0.8 },
-    "story": { "foco": [0.4, 0.33], "altura": 0.42, "parte": 0.72 }
+    "feed": {
+     "foco": [
+      0.4,
+      0.33
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    },
+    "story": {
+     "foco": [
+      0.4,
+      0.33
+     ],
+     "altura": 0.42,
+     "parte": 0.72
+    }
    },
    "oracao": {
     "titulo": "Diante do Menino, com os Magos",
     "nome": "oração da Epifania",
     "obra": "magos-azul",
-    "enquadre": { "foco": [0.45, 0.32], "altura": 0.45 },
+    "enquadre": {
+     "foco": [
+      0.45,
+      0.32
+     ],
+     "altura": 0.45
+    },
     "reza": [
      "Senhor Jesus, os Magos vieram de longe, guiados pela estrela, e se prostraram diante de vós. Com eles, hoje nós vos adoramos: sois o nosso Deus e Salvador.",
      "Recebei o que temos para oferecer: a nossa vida, o nosso trabalho e a nossa família. Guiai com a vossa luz os que ainda vos procuram.",
@@ -51,14 +422,35 @@
    "dia": {
     "titulo": "Santos Reis",
     "sub": "Seguiram a estrela e adoraram o Menino. São os copadroeiros da cidade de Natal.",
-    "feed": { "foco": [0.5, 0.4], "altura": 0.43, "parte": 0.86 },
-    "story": { "foco": [0.58, 0.4], "altura": 0.46, "parte": 0.74 }
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.43,
+     "parte": 0.86
+    },
+    "story": {
+     "foco": [
+      0.58,
+      0.4
+     ],
+     "altura": 0.46,
+     "parte": 0.74
+    }
    },
    "oracao": {
     "titulo": "Aos Santos Reis",
     "nome": "oração aos Santos Reis",
     "obra": "magos-luz",
-    "enquadre": { "foco": [0.6, 0.42], "altura": 0.5, "zoom": 1.05 },
+    "enquadre": {
+     "foco": [
+      0.6,
+      0.42
+     ],
+     "altura": 0.5,
+     "zoom": 1.05
+    },
     "reza": [
      "Santos Reis, que seguistes a estrela e encontrastes o Menino com Maria, sua mãe, rogai por nós.",
      "Alcançai-nos de Deus a perseverança de quem procura e a humildade de quem se ajoelha. Intercedei pela cidade de Natal, que vos tem por copadroeiros, pelas nossas famílias e por todos os que estão a caminho.",
@@ -89,8 +481,22 @@
     "titulo": "Batismo do Senhor",
     "sub": "“Tu és o meu Filho muito amado; em ti tenho todo o meu agrado.”",
     "ref": "Marcos 1,11",
-    "feed": { "foco": [0.5, 0.34], "altura": 0.44, "parte": 0.92 },
-    "story": { "foco": [0.5, 0.3], "altura": 0.42, "parte": 0.82 }
+    "feed": {
+     "foco": [
+      0.5,
+      0.34
+     ],
+     "altura": 0.44,
+     "parte": 0.92
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.42,
+     "parte": 0.82
+    }
    },
    "legenda": [
     "Bom dia! Hoje a Igreja celebra o Batismo do Senhor, a festa que encerra o tempo do Natal.",
@@ -113,13 +519,28 @@
    "dia": {
     "titulo": "São Sebastião",
     "sub": "Mártir em Roma. Preferiu perder a vida a negar Jesus Cristo.",
-    "feed": { "foco": [0.5, 0.28], "altura": 0.38, "parte": 0.9 },
-    "story": { "foco": [0.52, 0.28], "altura": 0.4, "parte": 0.8 }
+    "feed": {
+     "foco": [
+      0.5,
+      0.28
+     ],
+     "altura": 0.38,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.52,
+      0.28
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
    },
    "legenda": [
     "Bom dia! Hoje a Igreja lembra São Sebastião, mártir.",
     "Ele morreu por Cristo em Roma, e já no século IV o seu nome estava na lista dos mártires que a Igreja de Roma celebrava. Segundo a tradição, era soldado e usava o posto que tinha para animar os cristãos presos. Descoberto, foi atingido por flechas, sobreviveu e voltou a dar testemunho da fé, até a morte.",
     "Jesus prometeu: “Todo aquele, pois, que me confessar diante dos homens, também eu o confessarei diante do meu Pai, que está nos céus” (Mt 10,32).",
+    "No Rio Grande do Norte, há festa no bairro do Alecrim, em Natal, em Nova Cruz e em Caiçara do Rio do Vento, de que ele é o padroeiro.",
     "O povo o invoca nas doenças e epidemias. Peça hoje a intercessão dele por alguém que está doente e pela coragem de viver a fé também onde ela é difícil.",
     "São Sebastião, rogai por nós."
    ],
@@ -127,7 +548,1906 @@
    "fontes": [
     "Ficha do santo no app (`fontes/santos/fichas/sao-sebastiao.json`) e fontes do post das 17:40 (`curiosidades/2027-01-20-sao-sebastiao/fontes.md`): lista dos mártires de Roma do ano 354; o relato do soldado e das flechas é tradição.",
     "Mt 10,32, texto da Bíblia do app.",
-    "Memória facultativa em 20 de janeiro (Calendário Romano Geral). O post fala em “lembra”."
+    "Memória facultativa em 20 de janeiro (Calendário Romano Geral). O post fala em “lembra”.",
+    "Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/alecrim-celebra-festa-de-são-sebastião , https://www.arquidiocesedenatal.org.br/post/nova-cruz-celebra-festa-de-são-sebastião e https://www.arquidiocesedenatal.org.br/post/caiçara-do-rio-do-vento-festeja-são-sebastião"
+   ]
+  },
+  {
+   "data": "2027-02-02",
+   "nome": "Bom dia com a Apresentação do Senhor",
+   "obra": "apresentacao",
+   "dia": {
+    "titulo": "Apresentação do Senhor",
+    "sub": "“Os meus olhos já viram o Salvador que nos deste.”",
+    "ref": "Lucas 2,30",
+    "feed": {
+     "foco": [
+      0.52,
+      0.56
+     ],
+     "altura": 0.42,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje, quarenta dias depois do Natal, a Igreja celebra a Apresentação do Senhor.",
+    "Jesus entra no templo no colo de Maria. Simeão e Ana tinham passado a vida à espera desse encontro e o reconheceram num Menino pequeno. Neles está todo o povo que esperava o Salvador, a “luz para ser revelada aos gentios” (Lc 2,32).",
+    "O povo também chama este dia de Nossa Senhora das Candeias, da Candelária ou dos Navegantes. No Rio Grande do Norte há festa na Candelária, em Natal, e em Boa Saúde.",
+    "Muitas igrejas benzem velas hoje. Veja o horário da sua e leve a família. E dê um telefonema a um idoso que, como Simeão e Ana, ensinou você a esperar em Deus."
+   ],
+   "hashtags": "#apresentacaodosenhor #nossasenhoradascandeias #candelaria #catolicos #minhaigrejinha",
+   "fontes": [
+    "Lc 2,22-38, texto da Bíblia do app. A frase da arte é parte do versículo 30.",
+    "Catecismo da Igreja Católica, 529 (Simeão e Ana, a espera de Israel, “luz das nações”). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026.",
+    "Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/festa-de-nossa-senhora-da-candelária-começa-dia-28 e https://www.arquidiocesedenatal.org.br/post/boa-saúde-celebra-festa-da-padroeira"
+   ]
+  },
+  {
+   "data": "2027-02-03",
+   "nome": "Bom dia com São Brás",
+   "obra": "bras",
+   "dia": {
+    "titulo": "São Brás",
+    "sub": "Bispo e mártir. O povo pede a sua intercessão pelos doentes da garganta.",
+    "feed": {
+     "foco": [
+      0.52,
+      0.3
+     ],
+     "altura": 0.36,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.55,
+      0.3
+     ],
+     "altura": 0.38,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje a Igreja lembra São Brás, bispo e mártir.",
+    "Ele foi bispo em Sebaste, na Armênia antiga, e deu a vida por Cristo no começo do século IV. Segundo a tradição, era médico e cuidava do corpo e da alma do seu povo.",
+    "Na pintura, uma mãe leva o filho até ele. É o que o povo faz até hoje: em muitas igrejas o padre benze as gargantas com duas velas cruzadas. É uma bênção, um pedido a Deus pela intercessão do santo. Não dispensa o médico nem o tratamento.",
+    "Reze hoje por alguém que está doente. E cuide do que sai da sua garganta: uma palavra boa também faz bem.",
+    "São Brás, rogai por nós."
+   ],
+   "hashtags": "#saobras #bencaodasgargantas #santododia #catolicos #minhaigrejinha",
+   "fontes": [
+    "Ficha do santo no app (`fontes/santos/fichas/sao-bras.json`): bispo de Sebaste, morto por volta de 316; o relato do médico e da espinha de peixe é tradição.",
+    "A bênção é sacramental: Catecismo, 1667-1671. O post não promete cura."
+   ]
+  },
+  {
+   "data": "2027-02-10",
+   "nome": "Quarta-feira de Cinzas",
+   "obra": "cinzas",
+   "substitui": true,
+   "dia": {
+    "titulo": "Quarta-feira de Cinzas",
+    "sub": "“Convertei-vos a mim de todo o vosso coração.”",
+    "ref": "Joel 2,12",
+    "feed": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.36,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.38,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Para começar a Quaresma",
+    "nome": "oração para começar a Quaresma",
+    "obra": "cinzas2",
+    "enquadre": {
+     "foco": [
+      0.76,
+      0.4
+     ],
+     "altura": 0.5
+    },
+    "reza": [
+     "Senhor Jesus, passastes quarenta dias no deserto, em jejum, com o Pai. Hoje eu quero caminhar convosco.",
+     "Ensinai-me a rezar em segredo, a jejuar com alegria e a repartir o que tenho com quem precisa. Mostrai-me o que preciso mudar.",
+     "“Cria em mim, ó Deus, um coração puro, e renova dentro de mim um espírito reto.” Amém."
+    ]
+   },
+   "legenda": [
+    "Hoje começa a Quaresma: quarenta dias de caminho até a Páscoa.",
+    "Deus não pede só um gesto por fora. “Rasgai os vossos corações, e não as vossas vestes”, diz o profeta (Jl 2,13). Converter-se é voltar para ele, e ele é “benigno e compassivo”.",
+    "A Igreja nos dá três ajudas: a oração, o jejum e a esmola. Escolha uma coisa concreta para cada uma e comece hoje, sem precisar contar a ninguém.",
+    "Hoje é dia de jejum e de abstinência de carne. O jejum é para quem tem de 18 a 59 anos, e a abstinência, para quem já fez 14. Quem está doente não precisa se prejudicar.",
+    "Veja o horário da Missa com as cinzas na sua paróquia e chame alguém para ir com você."
+   ],
+   "hashtags": "#quartafeiradecinzas #quaresma #conversao #catolicos #minhaigrejinha",
+   "fontes": [
+    "Jl 2,12-13 e Sl 50(51),12, texto da Bíblia do app. As três práticas: Mt 6,1-18.",
+    "Catecismo da Igreja Católica, 540 (os quarenta dias de Jesus no deserto e a Quaresma), 1430-1434 (a conversão do coração; jejum, oração e esmola) e 1438. Conferido em 27/12/2026.",
+    "Jejum e abstinência: Código de Direito Canônico, cân. 1251 e 1252 (conferidos na lista de revisão `docs/cursos/a-revisar-o-ano-liturgico.md`)."
+   ]
+  },
+  {
+   "data": "2027-02-11",
+   "nome": "Bom dia com Nossa Senhora de Lourdes",
+   "obra": "nossa-senhora-de-lourdes-gruta",
+   "dia": {
+    "titulo": "Nossa Senhora de Lourdes",
+    "sub": "“Estava doente, e me visitastes.”",
+    "ref": "Mateus 25,36",
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 48,
+      "largura": 540,
+      "altura": 670
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 190,
+      "largura": 720,
+      "altura": 930
+     }
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Nossa Senhora de Lourdes e também o Dia Mundial do Doente.",
+    "Em 1858, na França, a jovem Bernadete contou que via uma Senhora numa gruta. Ela rezava o terço com a menina e pedia oração e penitência. Em 1862, o bispo do lugar reconheceu as aparições.",
+    "Jesus sempre teve um carinho especial pelos doentes, e a Igreja cuida deles com a oração, com a visita e com a Unção dos Enfermos. O doente nunca está sozinho.",
+    "No Rio Grande do Norte, ela é a padroeira de Ipanguaçu e do bairro de Petrópolis, em Natal.",
+    "Escreva nos comentários só o primeiro nome de uma pessoa doente, e rezemos uma Ave-Maria uns pelos outros. Depois, se puder, faça uma visita.",
+    "Nossa Senhora de Lourdes, rogai por nós."
+   ],
+   "hashtags": "#nossasenhoradelourdes #diamundialdodoente #lourdes #catolicos #minhaigrejinha",
+   "fontes": [
+    "Mt 25,36, texto da Bíblia do app.",
+    "Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-de-lourdes.json`): as aparições de 1858, o reconhecimento do bispo de Tarbes em 1862 e o Dia Mundial do Doente, instituído por São João Paulo II.",
+    "Catecismo da Igreja Católica, 1503-1505 e 1509. Conferido em 27/12/2026.",
+    "Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/paróquias-celebram-festa-de-nossa-senhora-de-lourdes"
+   ]
+  },
+  {
+   "data": "2027-02-16",
+   "nome": "75 anos da Arquidiocese de Natal",
+   "obra": "maria-templo",
+   "dia": {
+    "titulo": "75 anos da Arquidiocese de Natal",
+    "sub": "Nossa Senhora da Apresentação, padroeira de Natal, rogai por nós.",
+    "rotulo": "16 de fevereiro de 1952",
+    "feed": {
+     "foco": [
+      0.45,
+      0.62
+     ],
+     "altura": 0.42,
+     "parte": 0.84
+    },
+    "story": {
+     "foco": [
+      0.45,
+      0.58
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje a Arquidiocese de Natal faz 75 anos.",
+    "Em 16 de fevereiro de 1952, o Papa Pio XII elevou a Diocese de Natal, criada em 1909, a arquidiocese. Dom Marcolino Dantas, que já era o bispo, tornou-se o primeiro arcebispo. As dioceses de Mossoró e de Caicó passaram a formar com ela uma só província, em todo o Rio Grande do Norte.",
+    "Uma diocese é uma família de fé: o povo de Deus reunido em torno do bispo, para ouvir a Palavra e celebrar a Eucaristia. São gerações de padres, religiosas, catequistas e famílias que passaram adiante o que receberam.",
+    "A padroeira é Nossa Senhora da Apresentação. A pintura mostra Maria ainda menina, levada ao templo pelos pais, como conta a tradição.",
+    "Reze hoje um Pai-Nosso e uma Ave-Maria pelo arcebispo, pelos padres e pela sua paróquia. E conte nos comentários: onde você foi batizado?"
+   ],
+   "hashtags": "#arquidiocesedenatal #natalrn #riograndedonorte #nossasenhoradaapresentacao #minhaigrejinha",
+   "fontes": [
+    "Constituição apostólica “Arduum onus”, de Pio XII, assinada em 16 de fevereiro de 1952: Acta Apostolicae Sedis 44 (1952), p. 601-603 (Natal separada da província da Paraíba e elevada a sede metropolitana; Mossoró e Caicó, sufragâneas; Dom Marcolino elevado a arcebispo). https://www.vatican.va/archive/aas/documents/AAS-44-1952-ocr.pdf",
+    "Dom Jaime Vieira Rocha, “Uma semana bem fecunda”, Tribuna do Norte, 18/2/2022 (os 70 anos, celebrados em 16 de fevereiro). https://tribunadonorte.com.br/?p=205232",
+    "Diocese criada em 1909: https://www.arquidiocesedenatal.org.br/post/uma-nova-diocese-para-o-rn",
+    "O que é a diocese: Catecismo da Igreja Católica, 833.",
+    "A apresentação de Maria no templo é tradição (Protoevangelho de Tiago), e o post diz isso."
+   ]
+  },
+  {
+   "data": "2027-03-19",
+   "nome": "Bom dia com São José",
+   "obra": "jose",
+   "dia": {
+    "titulo": "São José",
+    "sub": "“José fez como o anjo do Senhor lhe tinha mandado.”",
+    "ref": "Mateus 1,24",
+    "feed": {
+     "foco": [
+      0.45,
+      0.33
+     ],
+     "altura": 0.38,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.42,
+      0.33
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Lembrai-vos de São José",
+    "nome": "oração a São José",
+    "obra": "jose2",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.33
+     ],
+     "altura": 0.5
+    },
+    "reza": [
+     "Lembrai-vos, ó castíssimo esposo da Virgem Maria, São José, meu amável protetor, que jamais se ouviu dizer que alguém tenha recorrido à vossa proteção e implorado o vosso auxílio sem ter sido consolado.",
+     "Animado com esta confiança, venho à vossa presença e a vós fervorosamente me recomendo. Não desprezeis as minhas súplicas, ó pai adotivo do Redentor, mas acolhei-as com bondade. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é a solenidade de São José, esposo da Virgem Maria e padroeiro de toda a Igreja.",
+    "Deus confiou a ele o que tinha de mais precioso: o seu Filho e a Mãe dele. José não fez discurso. Ouviu a Deus, levantou-se e cuidou da família, dia após dia. Jesus o chamou de pai e lhe obedecia.",
+    "No Rio Grande do Norte há festa em Angicos, no Santuário de São José, e em São José do Campestre. No sertão, o povo olha para o céu: diz a tradição que chuva hoje é sinal de bom inverno. A fé está em confiar a Deus a plantação e o pão de cada casa.",
+    "Hoje, reze com a sua família e entregue a São José o trabalho de cada um.",
+    "São José, rogai por nós."
+   ],
+   "hashtags": "#saojose #padroeirodaigreja #familia #nordeste #minhaigrejinha",
+   "fontes": [
+    "Mt 1,24, texto da Bíblia do app. A frase da arte é parte do versículo.",
+    "Catecismo da Igreja Católica, 437 e 532 (a obediência de Jesus a José e a Maria: Lc 2,51). Conferido em 27/12/2026.",
+    "Padroeiro da Igreja: Pio IX, 1870 (ficha do santo no app).",
+    "Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/angicos-celebra-festa-de-são-josé-1 e https://www.arquidiocesedenatal.org.br/post/campestre-celebra-festa-de-são-josé-1",
+    "A chuva no dia de São José é crença popular, contada como tradição e sem promessa: https://www.arquidiocesedenatal.org.br/post/são-josé-o-santo-das-chuvas",
+    "Oração tradicional (Memorare a São José), tradução da equipe do app (`src/oracao/devocionario/sao-jose.ts`)."
+   ]
+  },
+  {
+   "data": "2027-03-21",
+   "nome": "Domingo de Ramos",
+   "obra": "ramos",
+   "substitui": true,
+   "dia": {
+    "titulo": "Domingo de Ramos",
+    "sub": "“Bendito o que vem em nome do Senhor!”",
+    "ref": "Mateus 21,9",
+    "feed": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.36,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.38,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Com os ramos na mão",
+    "nome": "oração do Domingo de Ramos",
+    "obra": "ramos3",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Senhor Jesus, hoje eu vos recebo com alegria, como o povo de Jerusalém: “Hosana ao filho de Davi!”",
+     "Sois Rei, e viestes montado num jumentinho, manso e humilde. Entrai também na minha casa e no meu coração.",
+     "Não me deixeis aclamar-vos hoje e esquecer-vos na hora da cruz. Quero ficar convosco até a manhã da Páscoa. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Com o Domingo de Ramos começa a Semana Santa.",
+    "Jesus entra em Jerusalém montado num jumentinho. Não chega com exército nem com força. O povo estende os mantos no caminho, corta ramos das árvores e o aclama como o Messias esperado.",
+    "Na Missa, a festa dos ramos se junta à leitura da Paixão. O Rei que hoje aclamamos é o mesmo que vai dar a vida na cruz por nós. Por isso seguimos com ele a semana inteira, e não só hoje.",
+    "Vá à Missa com a sua família e guarde os horários da quinta, da sexta e do sábado. O ramo bento pode ficar perto de uma cruz em casa, para lembrar que Jesus reina ali."
+   ],
+   "hashtags": "#domingoderamos #semanasanta #hosana #catolicos #minhaigrejinha",
+   "fontes": [
+    "Mt 21,1-11, texto da Bíblia do app. As frases são parte do versículo 9.",
+    "Catecismo da Igreja Católica, 559-560 (a entrada em Jerusalém; os Ramos abrem a Semana Santa). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-03-22",
+   "nome": "Segunda-feira Santa",
+   "obra": "betania2",
+   "dia": {
+    "titulo": "Segunda-feira Santa",
+    "sub": "“E a casa inteira se encheu do perfume do bálsamo.”",
+    "ref": "João 12,3",
+    "feed": {
+     "foco": [
+      0.44,
+      0.35
+     ],
+     "altura": 0.4,
+     "parte": 0.86
+    },
+    "story": {
+     "foco": [
+      0.45,
+      0.35
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Aos pés de Jesus",
+    "nome": "oração da Segunda-feira Santa",
+    "obra": "betania",
+    "enquadre": {
+     "foco": [
+      0.45,
+      0.35
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Senhor Jesus, em Betânia uma casa de amigos vos acolheu antes da vossa Paixão. Acolhei-me hoje aos vossos pés.",
+     "Maria vos ofereceu o que tinha de melhor, sem fazer contas. Ensinai-me a dar-vos o melhor do meu tempo, e não só o que sobra.",
+     "E que o meu amor por vós chegue também aos pobres e a quem está sozinho. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é Segunda-feira Santa, e o Evangelho nos leva a Betânia, à casa dos amigos de Jesus.",
+    "Faltam seis dias para a Páscoa. Marta serve, Lázaro está à mesa, e Maria derrama um perfume precioso nos pés do Senhor. Judas reclama do preço. Jesus a defende: “Deixai-a. Que ela guarde isto para o dia da minha sepultura” (Jo 12,7).",
+    "Ela entendeu que aquela hora era única. Esta semana também é.",
+    "Escolha hoje quinze minutos só para Jesus. Desligue o telefone, abra o Evangelho e fique com ele."
+   ],
+   "hashtags": "#semanasanta #segundafeirasanta #evangelho #betania #minhaigrejinha",
+   "fontes": [
+    "Jo 12,1-11, texto da Bíblia do app (Evangelho da Segunda-feira Santa no lecionário do app).",
+    "A Maria deste dia é a irmã de Marta e de Lázaro, como diz João. O post não a confunde com Maria Madalena nem com a pecadora de Lc 7.",
+    "As pinturas mostram Jesus na mesma casa, na visita contada em Lc 10,38-42."
+   ]
+  },
+  {
+   "data": "2027-03-23",
+   "nome": "Terça-feira Santa",
+   "obra": "pedro-chora",
+   "dia": {
+    "titulo": "Terça-feira Santa",
+    "sub": "Pedro negou Jesus, chorou e foi perdoado.",
+    "feed": {
+     "foco": [
+      0.42,
+      0.33
+     ],
+     "altura": 0.38,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.42,
+      0.33
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Quando eu fraquejo",
+    "nome": "oração da Terça-feira Santa",
+    "obra": "negacao",
+    "enquadre": {
+     "foco": [
+      0.34,
+      0.25
+     ],
+     "altura": 0.42,
+     "zoom": 1.45
+    },
+    "reza": [
+     "Senhor Jesus, Pedro prometeu dar a vida por vós e, na mesma noite, teve medo e disse que não vos conhecia.",
+     "Eu também prometo e falho. Conheceis a minha fraqueza e, mesmo assim, não deixais de me amar.",
+     "Dai-me chorar os meus pecados sem perder a esperança, e levantar-me depressa para voltar a vós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Terça-feira Santa. À mesa, Jesus conta aos amigos o que vai acontecer.",
+    "Pedro responde sem pensar: “Eu darei a minha vida por ti” (Jo 13,37). Jesus sabe que, antes de o galo cantar, ele vai negar três vezes. E, mesmo sabendo, não o manda embora.",
+    "Pedro caiu, chorou e voltou. Foi perdoado e, muitos anos depois, deu mesmo a vida por Cristo. A última palavra não foi a queda.",
+    "Se você está há muito tempo sem se confessar, veja hoje os horários da sua paróquia. Muitas têm confissões nesta semana, antes da Páscoa."
+   ],
+   "hashtags": "#semanasanta #tercafeirasanta #confissao #saopedro #minhaigrejinha",
+   "fontes": [
+    "Jo 13,21-33.36-38, texto da Bíblia do app (Evangelho da Terça-feira Santa no lecionário do app). O choro de Pedro: Lc 22,61-62; o perdão e a missão: Jo 21,15-19.",
+    "Catecismo da Igreja Católica, 1428-1429 (a conversão de Pedro depois da negação). Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-03-24",
+   "nome": "Quarta-feira Santa",
+   "obra": "judas-ceia",
+   "dia": {
+    "titulo": "Quarta-feira Santa",
+    "sub": "“Porventura sou eu, Senhor?”",
+    "ref": "Mateus 26,22",
+    "feed": {
+     "foco": [
+      0.5,
+      0.38
+     ],
+     "altura": 0.42,
+     "parte": 0.86
+    },
+    "story": {
+     "foco": [
+      0.34,
+      0.38
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Guardai-me perto de vós",
+    "nome": "oração da Quarta-feira Santa",
+    "obra": "judas-beijo",
+    "enquadre": {
+     "foco": [
+      0.52,
+      0.4
+     ],
+     "altura": 0.48
+    },
+    "reza": [
+     "Senhor Jesus, fostes entregue por um amigo e, ainda assim, não deixastes de amar.",
+     "Olhai para o meu coração. Se eu vos troco por coisas pequenas, mostrai-me com bondade e ajudai-me a voltar.",
+     "Consolai quem foi traído e quem carrega uma mágoa. Guardai-me fiel, hoje e sempre, perto de vós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Quarta-feira Santa. O Evangelho conta que Judas combinou entregar Jesus por trinta moedas de prata.",
+    "Na ceia, Jesus diz: “um de vós me há de entregar” (Mt 26,21). Os discípulos ficam tristes, e nenhum aponta para o outro. Cada um pergunta de si mesmo: “Porventura sou eu, Senhor?”",
+    "É uma boa pergunta para hoje. Antes de olhar para o erro dos outros, olhar para o próprio coração. A Igreja ensina que os nossos pecados levaram Jesus à cruz, e que ele morreu por amor a todos nós.",
+    "À noite, faça um exame de consciência simples: onde fui fiel, onde falhei, o que quero mudar. E termine com um ato de contrição."
+   ],
+   "hashtags": "#semanasanta #quartafeirasanta #examedeconsciencia #catolicos #minhaigrejinha",
+   "fontes": [
+    "Mt 26,14-25, texto da Bíblia do app (Evangelho da Quarta-feira Santa no lecionário do app).",
+    "Catecismo da Igreja Católica, 597-598 (a morte de Jesus não se atribui aos judeus em conjunto; os pecadores foram os autores da Paixão) e 605 (morreu por todos). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-03-25",
+   "nome": "Quinta-feira Santa",
+   "obra": "ceia",
+   "dia": {
+    "titulo": "Quinta-feira Santa",
+    "sub": "“Este é o meu corpo, que é dado por vós.”",
+    "ref": "Lucas 22,19",
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.36,
+     "parte": 0.86,
+     "zoom": 1.1
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.36,
+     "parte": 0.78,
+     "zoom": 1.1
+    }
+   },
+   "oracao": {
+    "titulo": "Na noite da Ceia",
+    "nome": "oração da Quinta-feira Santa",
+    "obra": "ceia2",
+    "enquadre": {
+     "foco": [
+      0.49,
+      0.3
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Senhor Jesus, nesta noite nos destes o vosso Corpo e o vosso Sangue. Eu creio que estais presente na Eucaristia, e vos adoro.",
+     "Obrigado pelos padres que vos trazem até nós. Guardai-os no vosso amor.",
+     "Lavastes os pés dos discípulos: ensinai-me a servir a quem está perto de mim. E ajudai-me a ficar um pouco convosco, em oração, nesta noite. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é Quinta-feira Santa. À noite, a Missa da Ceia do Senhor abre os três dias mais santos do ano.",
+    "Jesus “amou-os até o fim” (Jo 13,1). Na última ceia, deu-nos a Eucaristia, o seu Corpo e o seu Sangue. Ao dizer “Fazei isto em memória de mim” (Lc 22,19), fez dos apóstolos sacerdotes da nova Aliança. E lavou os pés dos discípulos, para nos ensinar a servir.",
+    "Em cada Missa, é este mesmo dom que recebemos.",
+    "Vá à Missa hoje à noite, se puder. Depois dela, fique um tempo em silêncio diante de Jesus. E procure um gesto de serviço para alguém da sua casa."
+   ],
+   "hashtags": "#quintafeirasanta #ceiadosenhor #eucaristia #triduopascal #minhaigrejinha",
+   "fontes": [
+    "Jo 13,1-15 e Lc 22,19-20, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 610-611 (a oblação de si na Ceia; a instituição dos apóstolos como sacerdotes da Nova Aliança), 1337 e 1339-1340. Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-03-26",
+   "nome": "Sexta-feira da Paixão",
+   "obra": "cruz",
+   "dia": {
+    "titulo": "Sexta-feira da Paixão",
+    "sub": "“Tudo está cumprido.”",
+    "ref": "João 19,30",
+    "feed": {
+     "foco": [
+      0.48,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.82
+    }
+   },
+   "oracao": {
+    "titulo": "Diante de Jesus na cruz",
+    "nome": "oração da Sexta-feira Santa",
+    "obra": "cruz3",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.22
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "Eis-me aqui, ó bom e dulcíssimo Jesus, de joelhos em vossa presença. Com todo o fervor da minha alma, eu vos peço e suplico que vos digneis gravar no meu coração os mais vivos sentimentos de fé, esperança e caridade, verdadeiro arrependimento dos meus pecados e firmíssimo propósito de emenda.",
+     "Nós vos adoramos, Senhor Jesus Cristo, e vos bendizemos, porque pela vossa santa cruz remistes o mundo."
+    ]
+   },
+   "legenda": [
+    "Hoje a Igreja faz silêncio diante da cruz.",
+    "Jesus morreu por nós. Ninguém lhe tirou a vida à força: ele a entregou, por amor ao Pai e a cada um de nós. Do alto da cruz, ainda nos deu a sua Mãe: “Eis aí a tua mãe” (Jo 19,27).",
+    "É dia de jejum e de abstinência de carne. Hoje não se celebra a Missa. À tarde, reunimo-nos para ouvir a Paixão, rezar por todos e beijar a cruz.",
+    "Às três horas, pare o que estiver fazendo. Ajoelhe-se, se puder, e diga a Jesus, com as suas palavras, um simples obrigado."
+   ],
+   "hashtags": "#sextafeirasanta #paixaodecristo #santacruz #triduopascal #minhaigrejinha",
+   "fontes": [
+    "Jo 18,1-19,42, texto da Bíblia do app. “Ninguém lhe tirou a vida à força”: Jo 10,18, sem aspas.",
+    "Catecismo da Igreja Católica, 609 (aceitou livremente a Paixão) e 598 (os pecadores, autores da Paixão). Conferido em 27/12/2026.",
+    "Jejum e abstinência: Código de Direito Canônico, cân. 1251 e 1252.",
+    "Oração tradicional diante do Crucifixo (`src/oracao/devocionario/senhor.ts`, “A Jesus Crucificado”, primeira parte) e a aclamação tradicional da via-sacra."
+   ]
+  },
+  {
+   "data": "2027-03-27",
+   "nome": "Sábado Santo",
+   "obra": "lamentacao",
+   "dia": {
+    "titulo": "Sábado Santo",
+    "sub": "Jesus está no sepulcro. A Igreja espera em silêncio, junto com Maria.",
+    "feed": {
+     "foco": [
+      0.45,
+      0.35
+     ],
+     "altura": 0.38,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.42,
+      0.35
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Com Maria, à espera",
+    "nome": "oração do Sábado Santo",
+    "obra": "soledade",
+    "enquadre": {
+     "foco": [
+      0.53,
+      0.25
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "Virgem Maria, hoje o vosso Filho está no sepulcro, e nós queremos ficar convosco.",
+     "Guardastes a fé na hora mais escura. Ficai com quem perdeu alguém que ama, com quem espera uma resposta e com quem já não consegue esperar.",
+     "Senhor Jesus, que descestes à morte para nos dar a vida, levai-nos convosco até a manhã da Páscoa. Amém."
+    ]
+   },
+   "legenda": [
+    "Hoje o altar está sem toalha, e a igreja, em silêncio.",
+    "O corpo de Jesus repousa no sepulcro. Mas ele não ficou preso à morte. No Credo rezamos que “desceu à mansão dos mortos”: foi como Salvador, para abrir as portas do céu aos justos que o esperavam.",
+    "Maria perdeu o Filho e continuou a confiar em Deus. Neste sábado, a Igreja aprende com ela a esperar.",
+    "Faça um dia mais quieto, com menos barulho e menos telefone. E, à noite, vá à Vigília Pascal, a mais importante celebração do ano. Leve a sua família."
+   ],
+   "hashtags": "#sabadosanto #vigiliapascal #triduopascal #nossasenhora #minhaigrejinha",
+   "fontes": [
+    "Jo 19,38-42 e Mt 27,57-61, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 624, 627, 632-633, 635 e 637 (Cristo no sepulcro; desceu à mansão dos mortos como Salvador e abriu aos justos as portas do céu). Conferido em 27/12/2026.",
+    "A espera junto com Maria: Diretório sobre a piedade popular e a liturgia, 147. https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html"
+   ]
+  },
+  {
+   "data": "2027-03-28",
+   "nome": "Páscoa da Ressurreição",
+   "obra": "pascoa",
+   "substitui": true,
+   "dia": {
+    "titulo": "Jesus ressuscitou!",
+    "sub": "“Ele não está aqui, porque ressuscitou, como tinha dito.”",
+    "ref": "Mateus 28,6",
+    "rotulo": "Domingo de Páscoa",
+    "feed": {
+     "foco": [
+      0.5,
+      0.32
+     ],
+     "altura": 0.42,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Rainha do Céu",
+    "nome": "Rainha do Céu, a oração do Tempo Pascal",
+    "obra": "pascoa3",
+    "enquadre": {
+     "foco": [
+      0.47,
+      0.24
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Rainha do céu, alegrai-vos, aleluia! Porque aquele que merecestes trazer em vosso seio, aleluia!",
+     "Ressuscitou como disse, aleluia! Rogai a Deus por nós, aleluia!",
+     "Exultai e alegrai-vos, ó Virgem Maria, aleluia! Porque o Senhor ressuscitou verdadeiramente, aleluia!"
+    ]
+   },
+   "legenda": [
+    "Feliz e santa Páscoa! Jesus ressuscitou, aleluia!",
+    "De manhã cedo, as mulheres foram ao sepulcro e ouviram do anjo a notícia que mudou o mundo: “Ele não está aqui, porque ressuscitou, como tinha dito” (Mt 28,6). Depois encontraram o próprio Jesus e o adoraram.",
+    "Pela sua morte, ele nos livra do pecado. Pela sua Ressurreição, abre para nós uma vida nova. A morte não tem a última palavra sobre ninguém que está com Cristo.",
+    "Hoje, vá à Missa com alegria. Em casa, antes do almoço, deem as mãos e rezem juntos a oração que está nos nossos stories. Ela se reza até o domingo de Pentecostes, no lugar do Ângelus.",
+    "A quem você quer desejar uma santa Páscoa? Marque aqui."
+   ],
+   "hashtags": "#pascoa #jesusressuscitou #aleluia #felizpascoa #minhaigrejinha",
+   "fontes": [
+    "Mt 28,1-10, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 638 e 654 (pela morte nos livra do pecado, pela Ressurreição nos abre a uma vida nova). Conferido em 27/12/2026.",
+    "Rainha do Céu (Regina Caeli), oração tradicional (`src/oracao/oracoes.ts`)."
+   ]
+  },
+  {
+   "data": "2027-04-04",
+   "nome": "Bom dia com o Domingo da Divina Misericórdia",
+   "obra": "tome2",
+   "dia": {
+    "titulo": "Domingo da Divina Misericórdia",
+    "sub": "“Senhor meu e Deus meu!”",
+    "ref": "João 20,28",
+    "feed": {
+     "foco": [
+      0.52,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.86
+    },
+    "story": {
+     "foco": [
+      0.55,
+      0.3
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Jesus, eu confio em vós",
+    "nome": "oração da Divina Misericórdia",
+    "obra": "kazimirowski",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.22
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "Senhor Jesus, vós viestes ao encontro dos discípulos com medo e lhes destes a paz. Vinde também hoje à minha casa.",
+     "Entrego-vos os meus pecados, as minhas preocupações e as pessoas que amo. A vossa misericórdia é maior do que tudo isso.",
+     "Ensinai-me a perdoar como sou perdoado. Jesus, eu confio em vós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Oito dias depois da Páscoa, a Igreja celebra o Domingo da Divina Misericórdia.",
+    "Tomé duvidou. Jesus não o repreendeu na frente de todos nem o mandou embora. Voltou por causa dele, mostrou as mãos e o lado e o chamou à fé. Dali saiu uma das mais belas orações do Evangelho: “Senhor meu e Deus meu!”",
+    "Assim é a misericórdia de Deus: ela vem buscar cada um, com paciência.",
+    "Hoje, na Missa, quando o padre elevar a hóstia, diga em silêncio as palavras de Tomé. E procure alguém a quem você ainda não conseguiu perdoar: comece rezando por essa pessoa."
+   ],
+   "hashtags": "#divinamisericordia #jesuseuconfioemvos #saotome #pascoa #minhaigrejinha",
+   "fontes": [
+    "Jo 20,19-31, texto da Bíblia do app (Evangelho do dia).",
+    "O domingo foi dado a toda a Igreja por São João Paulo II no ano 2000 (fontes no bloco do vídeo deste dia).",
+    "A oração é texto da equipe. “Jesus, eu confio em vós” é a invocação ligada à devoção."
+   ]
+  },
+  {
+   "data": "2027-04-05",
+   "nome": "Bom dia com a Anunciação do Senhor",
+   "obra": "anunciacao",
+   "dia": {
+    "titulo": "Anunciação do Senhor",
+    "sub": "“Faça-se em mim segundo a tua palavra.”",
+    "ref": "Lucas 1,38",
+    "feed": {
+     "foco": [
+      0.47,
+      0.32
+     ],
+     "altura": 0.38,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.44,
+      0.32
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje a Igreja celebra a Anunciação do Senhor.",
+    "O dia de sempre é 25 de março. Este ano caiu na Quinta-feira Santa, e por isso a festa passou para hoje.",
+    "O anjo Gabriel leva a Maria o convite de Deus. Ela pergunta, escuta e responde: “faça-se em mim segundo a tua palavra”. Naquele momento, o Filho de Deus se fez homem no seio dela, por obra do Espírito Santo. O sim de Maria foi dado em nome de toda a humanidade.",
+    "Em Goianinha, no Rio Grande do Norte, há festa nestes dias para Nossa Senhora dos Prazeres.",
+    "Hoje, reze uma Ave-Maria bem devagar, prestando atenção em cada palavra. As primeiras são as do anjo. E peça por todas as mulheres que esperam um filho."
+   ],
+   "hashtags": "#anunciacaodosenhor #avemaria #nossasenhora #catolicos #minhaigrejinha",
+   "fontes": [
+    "Lc 1,26-38, texto da Bíblia do app. A frase da arte é parte do versículo 38.",
+    "Catecismo da Igreja Católica, 494 (o sim de Maria) e 484-486. https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026.",
+    "Data: em 2027, 25 de março é Quinta-feira Santa; a solenidade passa para a segunda-feira depois da oitava da Páscoa, 5 de abril (`src/liturgia`).",
+    "Festa em Goianinha: https://www.arquidiocesedenatal.org.br/post/goianinha-festeja-nossa-senhora-dos-prazeres"
+   ]
+  },
+  {
+   "data": "2027-04-23",
+   "nome": "Bom dia com São Jorge",
+   "obra": "jorge",
+   "dia": {
+    "titulo": "São Jorge",
+    "sub": "Mártir. Foi fiel a Jesus Cristo até dar a vida.",
+    "feed": {
+     "foco": [
+      0.45,
+      0.42
+     ],
+     "altura": 0.42,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.6,
+      0.42
+     ],
+     "altura": 0.44,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje a Igreja lembra São Jorge, mártir.",
+    "Ele deu a vida por Cristo no começo do século IV, na Terra Santa. O seu túmulo, em Lida, logo atraiu os cristãos, e a devoção se espalhou pelo mundo inteiro.",
+    "O dragão das pinturas vem de uma lenda. A arte cristã viu nele uma figura do mal, que se vence com a força de Deus. A maior batalha de Jorge foi outra: não negar Jesus quando isso custava a vida.",
+    "Qual é a sua luta hoje? Coloque-a nas mãos de Deus e peça a intercessão de São Jorge para ser fiel.",
+    "São Jorge, rogai por nós."
+   ],
+   "hashtags": "#saojorge #martir #santododia #catolicos #minhaigrejinha",
+   "fontes": [
+    "Ficha do santo no app (`fontes/santos/fichas/sao-jorge.json`): mártir do início do século IV, túmulo em Lida; o dragão é lenda.",
+    "Catecismo da Igreja Católica, 2473 (o martírio). Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-05-01",
+   "nome": "Bom dia com São José Operário",
+   "obra": "oficina",
+   "dia": {
+    "titulo": "São José Operário",
+    "sub": "“Não é este o filho do carpinteiro?”",
+    "ref": "Mateus 13,55",
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.42
+     ],
+     "altura": 0.44,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! No Dia do Trabalho, a Igreja celebra São José Operário.",
+    "O Filho de Deus quis crescer numa oficina. Aprendeu com José a medir, cortar e lixar a madeira, e trabalhou com as próprias mãos. Por isso nenhum trabalho honesto é pequeno: com ele cuidamos da família e servimos aos outros.",
+    "Em 1955, o Papa Pio XII deu esta festa aos trabalhadores. No Rio Grande do Norte, São José Operário é o padroeiro de Jandaíra.",
+    "Hoje rezamos por quem trabalha muito e ganha pouco, por quem trabalha longe de casa e por quem está procurando emprego. Escreva nos comentários o primeiro nome de alguém que precisa de trabalho.",
+    "São José Operário, rogai por nós."
+   ],
+   "hashtags": "#saojoseoperario #diadotrabalho #trabalhador #catolicos #minhaigrejinha",
+   "fontes": [
+    "Mt 13,55 e Mc 6,3, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 533 (Nazaré) e 2427-2428 (o trabalho). Conferido em 27/12/2026.",
+    "Festa instituída por Pio XII em 1955: ficha do santo no app.",
+    "Jandaíra: https://www.arquidiocesedenatal.org.br/post/jandaíra-celebra-festa-de-são-josé-operário"
+   ]
+  },
+  {
+   "data": "2027-05-09",
+   "nome": "Bom dia com a Ascensão do Senhor e o Dia das Mães",
+   "obra": "ascensao",
+   "dia": {
+    "titulo": "Ascensão do Senhor",
+    "sub": "“Eu estou convosco todos os dias, até o fim do mundo.”",
+    "ref": "Mateus 28,20",
+    "feed": {
+     "foco": [
+      0.48,
+      0.25
+     ],
+     "altura": 0.36,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.28
+     ],
+     "altura": 0.36,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! Neste domingo a Igreja celebra a Ascensão do Senhor. E é Dia das Mães.",
+    "Quarenta dias depois da Páscoa, Jesus sobe ao céu diante dos discípulos. Ele não foi embora e nos deixou sozinhos. Junto do Pai, reza por nós sem parar e nos prepara um lugar. E prometeu: “eu estou convosco todos os dias, até o fim do mundo” (Mt 28,20).",
+    "Muitas mães também ensinam assim: soltam a mão, mas nunca deixam de rezar pelo filho.",
+    "Na Missa de hoje, agradeça a Deus pela sua mãe. Se ela já partiu, reze por ela com esperança: o céu para onde Jesus subiu é a casa que ele abriu para nós.",
+    "Escreva aqui o primeiro nome da sua mãe, e rezemos uma Ave-Maria por todas elas."
+   ],
+   "hashtags": "#ascensaodosenhor #diadasmaes #maes #catolicos #minhaigrejinha",
+   "fontes": [
+    "At 1,1-11 e Mt 28,16-20, texto da Bíblia do app. A frase da arte é parte do versículo 20.",
+    "Catecismo da Igreja Católica, 659, 661-662 e 667 (Cristo nos precede no Reino do Pai e intercede sem cessar por nós). Conferido em 27/12/2026.",
+    "No Brasil a Ascensão é celebrada no domingo (`src/liturgia`). O Dia das Mães é o segundo domingo de maio."
+   ]
+  },
+  {
+   "data": "2027-05-13",
+   "nome": "Bom dia com Nossa Senhora de Fátima",
+   "obra": "fatima-imagem",
+   "dia": {
+    "titulo": "Nossa Senhora de Fátima",
+    "sub": "Em 1917, ela pediu a três crianças: rezem o terço todos os dias.",
+    "feed": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.36,
+     "janela": {
+      "topo": 48,
+      "largura": 440,
+      "altura": 670
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.32
+     ],
+     "altura": 0.36,
+     "janela": {
+      "topo": 170,
+      "largura": 580,
+      "altura": 950
+     }
+    }
+   },
+   "oracao": {
+    "titulo": "A Nossa Senhora de Fátima",
+    "nome": "oração a Nossa Senhora de Fátima",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.18
+     ],
+     "altura": 0.3,
+     "janela": {
+      "topo": 60,
+      "largura": 440,
+      "altura": 600
+     }
+    },
+    "reza": [
+     "Nossa Senhora de Fátima, que pedistes a três crianças a oração, a penitência e o terço pela paz, olhai com bondade para nós.",
+     "Ajudai-nos a deixar o pecado e a rezar o terço com fé. Alcançai a paz para o mundo e para a nossa família.",
+     "Apresentai ao vosso Filho o pedido que hoje trazemos no coração. Nossa Senhora de Fátima, rogai por nós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Nossa Senhora de Fátima.",
+    "O pedido dela, em 1917, foi simples: rezar o terço todos os dias pela paz, fazer penitência e voltar para Deus. Não pediu nada difícil nem escondido. É o Evangelho, lembrado por uma Mãe a três crianças do campo.",
+    "No Rio Grande do Norte, ela é a padroeira de Parnamirim, que faz festa hoje, com Missa e procissão.",
+    "Reze um terço hoje, inteiro ou só uma dezena, pela paz no mundo e na sua casa. Se puder, chame uma criança para rezar com você.",
+    "Nossa Senhora de Fátima, rogai por nós."
+   ],
+   "hashtags": "#nossasenhoradefatima #fatima #terco #parnamirim #minhaigrejinha",
+   "fontes": [
+    "Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-de-fatima.json`) e fontes do vídeo deste dia: as aparições de 1917, o pedido do terço, o reconhecimento do bispo de Leiria em 1930.",
+    "Catecismo da Igreja Católica, 67 (as revelações privadas ajudam a viver o Evangelho).",
+    "Padroeira de Parnamirim: https://www.arquidiocesedenatal.org.br/post/parnamirim-celebra-festa-de-nossa-senhora-de-fátima",
+    "A oração é a do devocionário do app (texto da equipe), resumida."
+   ]
+  },
+  {
+   "data": "2027-05-16",
+   "nome": "Domingo de Pentecostes",
+   "obra": "pentecostes",
+   "substitui": true,
+   "dia": {
+    "titulo": "Pentecostes",
+    "sub": "“Todos ficaram cheios do Espírito Santo.”",
+    "ref": "Atos 2,4",
+    "feed": {
+     "foco": [
+      0.48,
+      0.2
+     ],
+     "altura": 0.3,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.25
+     ],
+     "altura": 0.36,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Vinde, Espírito Santo",
+    "nome": "Vinde, Espírito Santo",
+    "obra": "pentecostes3",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.32
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Vinde, Espírito Santo, enchei os corações dos vossos fiéis e acendei neles o fogo do vosso amor.",
+     "Enviai o vosso Espírito, e tudo será criado. E renovareis a face da terra.",
+     "Ó Deus, que instruístes os corações dos vossos fiéis com a luz do Espírito Santo, concedei-nos que, no mesmo Espírito, saibamos o que é reto e gozemos sempre da sua consolação. Por Cristo, Senhor nosso. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é Pentecostes. Cinquenta dias depois da Páscoa, o Espírito Santo desce sobre os apóstolos.",
+    "Eles estavam reunidos em oração, com Maria. Veio um som como de vento forte e línguas como de fogo. Os que tinham medo saíram para anunciar Jesus, e gente de todo lugar entendeu.",
+    "O mesmo Espírito foi dado a você no Batismo e na Crisma. É ele quem nos ensina a rezar, dá coragem e faz da Igreja uma só família, com tantas línguas e povos.",
+    "Hoje termina o Tempo Pascal. Vá à Missa e peça um dom do Espírito Santo de que você está precisando: sabedoria, entendimento, conselho, fortaleza, ciência, piedade ou temor de Deus.",
+    "Qual deles você vai pedir?"
+   ],
+   "hashtags": "#pentecostes #espiritosanto #vindeespiritosanto #catolicos #minhaigrejinha",
+   "fontes": [
+    "At 1,14 e 2,1-11, texto da Bíblia do app. A frase da arte é parte do versículo 4.",
+    "Catecismo da Igreja Católica, 731-732 (Pentecostes), 696 (o fogo), 2671 (“Vinde, Espírito Santo”) e 1831 (os sete dons). Conferido em 27/12/2026.",
+    "Oração tradicional (`src/oracao/oracoes.ts`)."
+   ]
+  },
+  {
+   "data": "2027-05-22",
+   "nome": "Bom dia com Santa Rita de Cássia",
+   "obra": "santa-rita-antonio-de-torres",
+   "dia": {
+    "titulo": "Santa Rita de Cássia",
+    "sub": "Esposa, mãe, viúva e religiosa. Uma vida inteira de paz e de perdão.",
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 48,
+      "largura": 560,
+      "altura": 730
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 170,
+      "largura": 700,
+      "altura": 990
+     }
+    }
+   },
+   "oracao": {
+    "titulo": "A Santa Rita de Cássia",
+    "nome": "oração a Santa Rita de Cássia",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.38,
+     "janela": {
+      "topo": 60,
+      "largura": 470,
+      "altura": 600
+     }
+    },
+    "reza": [
+     "Santa Rita de Cássia, esposa, mãe, viúva e religiosa, em todos esses caminhos destes exemplo de paciência e de perdão.",
+     "Alcançai-nos a graça de perdoar de coração e de levar a paz onde há divisão. Amparai as famílias feridas e quem vive situações que parecem não ter saída.",
+     "Apresentai a Deus o meu pedido, se for para o bem da minha alma. Santa Rita, rogai por nós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Santa Rita de Cássia.",
+    "O povo a chama de santa das causas impossíveis. Ela não é dona de milagres: quem faz tudo é Deus. Mas a vida dela mostra que, com ele, até uma família dividida pelo ódio pode voltar à paz.",
+    "No Rio Grande do Norte, ela é a padroeira de Santa Cruz. Todos os anos, neste dia, romeiros de muitos lugares sobem até o Santuário e participam da Missa e da procissão. Também há festa em Ponta Negra, em Natal.",
+    "Se hoje existe alguma coisa que parece sem saída na sua vida, conte a Deus e peça a Santa Rita que reze com você. E dê um passo de paz com alguém da família.",
+    "Santa Rita de Cássia, rogai por nós."
+   ],
+   "hashtags": "#santaritadecassia #santarita #santacruzrn #causasimpossiveis #minhaigrejinha",
+   "fontes": [
+    "Ficha da santa no app (`fontes/santos/fichas/santa-rita-de-cassia.json`) e fontes do vídeo deste dia.",
+    "A intercessão dos santos: Catecismo da Igreja Católica, 956 e 2683. Conferido em 27/12/2026.",
+    "Padroeira de Santa Cruz, a Matriz e o Santuário: https://www.arquidiocesedenatal.org.br/post/santa-cruz-celebra-festa-de-santa-rita-de-cássia . Ponta Negra: https://www.arquidiocesedenatal.org.br/post/ponta-negra-festeja-santa-rita-de-cássia-dos-impossíveis",
+    "A oração é a do devocionário do app (texto da equipe), resumida."
+   ]
+  },
+  {
+   "data": "2027-05-23",
+   "nome": "Bom dia com a Santíssima Trindade",
+   "obra": "batismo3",
+   "dia": {
+    "titulo": "Santíssima Trindade",
+    "sub": "Glória ao Pai, e ao Filho, e ao Espírito Santo.",
+    "feed": {
+     "foco": [
+      0.48,
+      0.33
+     ],
+     "altura": 0.42,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.33
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "legenda": [
+    "Bom dia! No domingo depois de Pentecostes, a Igreja celebra a Santíssima Trindade.",
+    "Um só Deus em três pessoas: Pai, Filho e Espírito Santo. Não são três deuses. É o maior mistério da nossa fé, e nunca o teríamos descoberto sozinhos: foi Deus quem nos contou.",
+    "A pintura lembra o Batismo de Jesus. O Filho está na água, o Espírito desce como pomba, e a voz do Pai diz: “Este é o meu Filho amado, em quem tenho todo o meu agrado” (Mt 3,17).",
+    "Nós também fomos batizados em nome do Pai, e do Filho, e do Espírito Santo. Você se lembra disso cada vez que faz o sinal da cruz.",
+    "Hoje, faça o sinal da cruz bem devagar: ao acordar, antes de comer e antes de dormir."
+   ],
+   "hashtags": "#santissimatrindade #sinaldacruz #gloriaaopai #catolicos #minhaigrejinha",
+   "fontes": [
+    "Mt 3,13-17 e 28,19, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 232, 234, 253-254, 261 e 265. https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html. Conferido em 27/12/2026.",
+    "A pintura mostra Jesus e a pomba, com raios de luz, sem figura humana para o Pai (`docs/imagens-conforme-a-igreja.md`)."
+   ]
+  },
+  {
+   "data": "2027-05-24",
+   "nome": "Bom dia com Nossa Senhora Auxiliadora",
+   "obra": "auxiliadora-lorenzone",
+   "dia": {
+    "titulo": "Nossa Senhora Auxiliadora",
+    "sub": "“Fazei tudo o que ele vos disser.”",
+    "ref": "João 2,5",
+    "feed": {
+     "foco": [
+      0.5,
+      0.35
+     ],
+     "altura": 0.4,
+     "janela": {
+      "topo": 48,
+      "largura": 540,
+      "altura": 670
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.38
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 190,
+      "largura": 720,
+      "altura": 930
+     }
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Nossa Senhora Auxiliadora, o auxílio dos cristãos.",
+    "São João Bosco amava esse título. Ele dizia aos seus meninos que confiassem na Mãe de Jesus, e mandou construir para ela uma basílica em Turim, na Itália. A pintura é a que está no altar de lá.",
+    "Maria ajuda como Mãe: reza por nós e nos leva a Jesus. Nas bodas de Caná, percebeu que faltava o vinho, falou com o Filho e disse aos que serviam: “Fazei tudo o que ele vos disser” (Jo 2,5).",
+    "Em Natal, há festa hoje na paróquia dela, em Felipe Camarão.",
+    "Entregue a Nossa Senhora os jovens da sua família e quem cuida deles: pais, catequistas e professores.",
+    "Nossa Senhora Auxiliadora, rogai por nós."
+   ],
+   "hashtags": "#nossasenhoraauxiliadora #auxiliodoscristaos #dombosco #catolicos #minhaigrejinha",
+   "fontes": [
+    "Jo 2,1-11, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 969-970 (Maria, auxiliadora; a sua missão não tira nada à única mediação de Cristo). Conferido em 27/12/2026.",
+    "Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-auxiliadora.json`): a festa de Pio VII, Dom Bosco e a basílica de Turim, consagrada em 1868.",
+    "Felipe Camarão: https://www.arquidiocesedenatal.org.br/post/paróquia-nossa-senhora-auxiliadora-promove-festa-da-padroeira"
+   ]
+  },
+  {
+   "data": "2027-05-27",
+   "nome": "Corpus Christi",
+   "obra": "eucaristia",
+   "substitui": true,
+   "dia": {
+    "titulo": "Corpus Christi",
+    "sub": "“Eu sou o pão vivo que desceu do céu.”",
+    "ref": "João 6,51",
+    "feed": {
+     "foco": [
+      0.46,
+      0.44
+     ],
+     "altura": 0.42,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.46,
+      0.42
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Diante do Santíssimo",
+    "nome": "oração diante do Santíssimo Sacramento",
+    "obra": "ostensorio",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.25
+     ],
+     "altura": 0.45
+    },
+    "reza": [
+     "Graças e louvores se deem a todo momento ao santíssimo e diviníssimo Sacramento.",
+     "Senhor Jesus, eu creio que estais aqui, vivo e verdadeiro, na Eucaristia. Eu vos adoro e vos agradeço por ficar conosco.",
+     "Passai hoje pelas nossas ruas e entrai nas nossas casas. Visitai os doentes, os que têm fome e os que se afastaram. Dai-nos fome de vós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é a solenidade do Santíssimo Corpo e Sangue de Cristo, Corpus Christi.",
+    "O pão e o vinho que o padre consagra se tornam o Corpo e o Sangue de Jesus. Não é um símbolo nem uma lembrança: é ele mesmo, que quis ficar conosco e ser o nosso alimento.",
+    "Por isso o adoramos e, hoje, saímos com ele pelas ruas da cidade.",
+    "É dia santo de guarda. Vá à Missa e, se puder, acompanhe a procissão. Quando ele passar, um gesto basta: ajoelhar-se e dizer com o coração “Senhor meu e Deus meu!”.",
+    "A que horas é a procissão na sua cidade? Conte aqui, para que outros também possam ir."
+   ],
+   "hashtags": "#corpuschristi #eucaristia #santissimosacramento #adoracao #minhaigrejinha",
+   "fontes": [
+    "Jo 6,51-58 e 20,28, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 1374, 1376-1378 e 1381-1382 (presença real, transubstanciação, adoração e procissões). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 27/12/2026.",
+    "Dia santo de guarda: Código de Direito Canônico, cân. 1246.",
+    "“Graças e louvores” é aclamação tradicional; o resto da oração é texto da equipe."
+   ]
+  },
+  {
+   "data": "2027-05-31",
+   "nome": "Bom dia com a Visitação de Nossa Senhora",
+   "obra": "visitacao",
+   "dia": {
+    "titulo": "Visitação de Nossa Senhora",
+    "sub": "“Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre!”",
+    "ref": "Lucas 1,42",
+    "feed": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.38,
+     "parte": 0.88
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.78
+    }
+   },
+   "legenda": [
+    "Bom dia! No último dia de maio, a Igreja celebra a Visitação de Nossa Senhora.",
+    "Maria acaba de saber que será a Mãe do Salvador. Em vez de ficar em casa, vai ajudar Isabel, sua parenta, que já é idosa e também espera um filho.",
+    "O Catecismo diz que essa visita foi uma “visita de Deus ao seu povo” (n. 717). Onde Maria chega, chega Jesus. João Batista, ainda no ventre da mãe, já se alegra.",
+    "Muitas comunidades encerram hoje o mês de Maria. Leve uma flor a Nossa Senhora e, no caminho de volta, faça uma visita a quem está precisando de companhia."
+   ],
+   "hashtags": "#visitacao #mesdemaria #nossasenhora #catolicos #minhaigrejinha",
+   "fontes": [
+    "Lc 1,39-56, texto da Bíblia do app. “Parenta”: Lc 1,36.",
+    "Catecismo da Igreja Católica, 717. Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-05-31",
+   "sufixo": "-2",
+   "slot": "extra1",
+   "nome": "30 anos da morte do Venerável Frei Damião",
+   "obra": "frei-damiao",
+   "dia": {
+    "titulo": "Venerável Frei Damião",
+    "sub": "Há 30 anos partia o missionário que percorreu o Nordeste chamando o povo a voltar para Deus.",
+    "rotulo": "1898 · 1997",
+    "feed": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 48,
+      "largura": 540,
+      "altura": 640
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.4
+     ],
+     "altura": 0.42,
+     "janela": {
+      "topo": 190,
+      "largura": 720,
+      "altura": 860
+     }
+    }
+   },
+   "legenda": [
+    "Hoje faz 30 anos da morte de Frei Damião de Bozzano, o missionário do Nordeste.",
+    "Ele nasceu na Itália, em 1898, entrou para os capuchinhos e chegou ao Brasil em 1931. Passou mais de sessenta anos de cidade em cidade, por estradas difíceis. Pregava, rezava com o povo e ficava horas e horas ouvindo confissões.",
+    "No Rio Grande do Norte, a lembrança dele continua viva em Ceará-Mirim, onde há um largo com o seu nome, e em Lajes Pintadas.",
+    "Em 2019, a Igreja reconheceu que ele viveu as virtudes de modo heroico e lhe deu o título de Venerável. Rezemos para que um dia ele seja declarado beato, se for da vontade de Deus.",
+    "A melhor homenagem é fazer o que ele pedia: uma boa confissão. Você ou alguém da sua família chegou a conhecer Frei Damião? Conte aqui."
+   ],
+   "hashtags": "#freidamiao #veneravel #nordeste #missoespopulares #minhaigrejinha",
+   "fontes": [
+    "Arquidiocese de Natal, artigo sobre Frei Damião (31/5/2026): vinda ao Brasil em 1931, as missões populares, as confissões, o Largo Frei Damião em Ceará-Mirim (12/9/1983) e a estátua em Lajes Pintadas. https://www.arquidiocesedenatal.org.br/post/artigo-frei-damião-o-missionário-que-marcou-o-coração-do-povo-nordestino",
+    "Nascimento em Bozzano (5/11/1898), morte no Recife (31/5/1997) e virtudes heroicas reconhecidas em 6/4/2019: ficha no acervo do app.",
+    "Venerável não tem culto público: o post não o invoca nem diz “rogai por nós”."
+   ]
+  },
+  {
+   "data": "2027-06-04",
+   "nome": "Bom dia com o Sagrado Coração de Jesus",
+   "obra": "coracao",
+   "dia": {
+    "titulo": "Sagrado Coração de Jesus",
+    "sub": "“Sou manso e humilde de coração.”",
+    "ref": "Mateus 11,29",
+    "feed": {
+     "foco": [
+      0.48,
+      0.5
+     ],
+     "altura": 0.5,
+     "janela": {
+      "topo": 48,
+      "largura": 560,
+      "altura": 690
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.45
+     ],
+     "altura": 0.42,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "Ao Sagrado Coração de Jesus",
+    "nome": "oração ao Sagrado Coração de Jesus",
+    "obra": "coracao2",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.42,
+     "zoom": 1.1
+    },
+    "reza": [
+     "Coração de Jesus, ardendo em amor por nós, inflamai o nosso coração no vosso amor.",
+     "Senhor Jesus, eu vos entrego este dia: o que me alegra, o que me cansa e as pessoas que amo. Perdoai as vezes em que esqueci o vosso amor.",
+     "Jesus, manso e humilde de coração, fazei o nosso coração semelhante ao vosso. Sagrado Coração de Jesus, eu confio em vós. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é a solenidade do Sagrado Coração de Jesus.",
+    "Jesus nos amou com um coração humano como o nosso, e nesse coração está todo o amor de Deus. Ele o ofereceu na cruz por todos, e por você, pelo nome.",
+    "E faz um convite a quem chegou cansado a esta sexta-feira: “Vinde a mim, todos os que andais cansados de trabalho e carregados, e eu vos aliviarei” (Mt 11,28).",
+    "Muitas famílias têm em casa uma imagem do Sagrado Coração. Se a sua tem, reúna todos hoje diante dela por um minuto e rezem juntos: Sagrado Coração de Jesus, eu confio em vós."
+   ],
+   "hashtags": "#sagradocoracaodejesus #coracaodejesus #catolicos #familia #minhaigrejinha",
+   "fontes": [
+    "Mt 11,25-30, texto da Bíblia do app. A frase da arte é parte do versículo 29.",
+    "Catecismo da Igreja Católica, 478 (Jesus nos amou a todos e a cada um com um coração humano) e 2669. Conferido em 27/12/2026.",
+    "As invocações são jaculatórias tradicionais (`src/oracao/devocionario/senhor.ts`); o parágrafo do meio é texto da equipe."
+   ]
+  },
+  {
+   "data": "2027-06-05",
+   "nome": "Bom dia com o Imaculado Coração de Maria",
+   "obra": "imaculado",
+   "dia": {
+    "titulo": "Imaculado Coração de Maria",
+    "sub": "“Sua mãe guardava todas estas palavras no coração.”",
+    "ref": "Lucas 2,51",
+    "feed": {
+     "foco": [
+      0.48,
+      0.45
+     ],
+     "altura": 0.46,
+     "zoom": 1.06,
+     "janela": {
+      "topo": 48,
+      "largura": 540,
+      "altura": 640
+     }
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.4
+     ],
+     "altura": 0.42,
+     "parte": 0.8,
+     "zoom": 1.06
+    }
+   },
+   "legenda": [
+    "Bom dia! No dia seguinte ao Sagrado Coração de Jesus, a Igreja lembra o Imaculado Coração de Maria.",
+    "O Evangelho abre para nós uma janela nesse coração. Quando não entendia tudo, Maria não desistia nem reclamava: guardava, pensava e rezava. Foi assim em Belém, no templo e aos pés da cruz.",
+    "Nós também temos coisas que não entendemos. Podemos guardá-las com ela, diante de Deus, em vez de carregá-las sozinhos.",
+    "Hoje, antes de dormir, conte a Nossa Senhora uma preocupação e reze uma Ave-Maria.",
+    "Imaculado Coração de Maria, rogai por nós."
+   ],
+   "hashtags": "#imaculadocoracaodemaria #nossasenhora #avemaria #catolicos #minhaigrejinha",
+   "fontes": [
+    "Lc 2,19 e 2,41-51, e Jo 19,25-27, texto da Bíblia do app.",
+    "Memória no sábado depois do Sagrado Coração de Jesus (`src/liturgia`).",
+    "Maria e a oração: Catecismo da Igreja Católica, 2599 e 2677. Conferido em 27/12/2026."
+   ]
+  },
+  {
+   "data": "2027-06-13",
+   "nome": "Bom dia com Santo Antônio",
+   "obra": "antonio",
+   "dia": {
+    "titulo": "Santo Antônio",
+    "sub": "Anunciou o Evangelho e amou os pobres. Doutor da Igreja.",
+    "feed": {
+     "foco": [
+      0.5,
+      0.33
+     ],
+     "altura": 0.38,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.33
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "A Santo Antônio",
+    "nome": "oração a Santo Antônio",
+    "obra": "antonio3",
+    "enquadre": {
+     "foco": [
+      0.48,
+      0.33
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "Glorioso Santo Antônio, grande pregador da palavra de Deus e amigo dos pobres, rogai por nós.",
+     "Alcançai-nos o zelo de anunciar Jesus com a vida. Ajudai-nos a encontrar o que perdemos e, sobretudo, a não perder a graça de Deus e a fé.",
+     "Socorrei quem passa fome, quem busca trabalho e quem deseja formar uma família. Apresentai ao Senhor o meu pedido, se for para o bem da minha alma. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje, domingo, é também o dia de Santo Antônio.",
+    "O povo o procura para achar o que perdeu e para pedir um bom casamento. É um carinho antigo. Mas o que ele mais queria era ajudar as pessoas a encontrar Jesus. Por isso a pintura o mostra com o Menino.",
+    "Santo Antônio falava do Evangelho com palavras que todos entendiam e cuidava de quem não tinha pão.",
+    "No Rio Grande do Norte há festa no Convento de Santo Antônio, a Igreja do Galo, em Natal, em São Gonçalo do Amarante e em Tibau do Sul.",
+    "Vá à Missa hoje e leve um alimento para quem precisa. Quem na sua família se chama Antônio ou Antônia? Marque aqui.",
+    "Santo Antônio, rogai por nós."
+   ],
+   "hashtags": "#santoantonio #13dejunho #igrejadogalo #natalrn #minhaigrejinha",
+   "fontes": [
+    "Ficha do santo no app (`fontes/santos/fichas/santo-antonio-de-padua.json`): franciscano, pregador, doutor da Igreja (Pio XII, 1946).",
+    "Em 2027, 13 de junho é domingo, e o domingo tem precedência: o post fala do dia do santo e convida para a Missa.",
+    "Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/igreja-do-galo-celebra-festa-de-santo-antônio , https://www.arquidiocesedenatal.org.br/post/paróquias-e-comunidades-festejam-santo-antônio e https://www.arquidiocesedenatal.org.br/post/tibau-do-sul-celebrará-festa-do-padroeiro",
+    "A oração é a do devocionário do app (texto da equipe), resumida."
+   ]
+  },
+  {
+   "data": "2027-06-24",
+   "nome": "Bom dia com São João Batista",
+   "obra": "joao-nome2",
+   "dia": {
+    "titulo": "São João Batista",
+    "sub": "“João é o seu nome.”",
+    "ref": "Lucas 1,63",
+    "feed": {
+     "foco": [
+      0.5,
+      0.6
+     ],
+     "altura": 0.46,
+     "parte": 0.86
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.52
+     ],
+     "altura": 0.44,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "A São João Batista",
+    "nome": "oração a São João Batista",
+    "obra": "joao-prega",
+    "enquadre": {
+     "foco": [
+      0.53,
+      0.32
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "São João Batista, que ainda no seio de vossa mãe exultastes na presença de Jesus e depois preparastes o seu caminho, rogai por nós.",
+     "Alcançai-nos um coração humilde, que diminua para que Cristo cresça, e a coragem de dizer a verdade mesmo quando custa.",
+     "Abençoai as crianças que nascem e as famílias que as acolhem. Apresentai a Jesus o pedido que hoje vos faço. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje a Igreja celebra o nascimento de São João Batista.",
+    "Isabel e Zacarias já eram idosos e não tinham filhos. Quando o menino nasceu, todos queriam dar a ele o nome do pai. Zacarias pediu uma tabuinha e escreveu: “João é o seu nome” (Lc 1,63). Era o nome que o anjo tinha dito. O menino cresceu e preparou o povo para receber Jesus.",
+    "A fogueira, a comida de milho e a música da nossa festa nasceram dessa alegria. São João é festa de igreja e de família.",
+    "No Rio Grande do Norte, ele é o padroeiro de Assu, cuja paróquia foi criada em 1726, a segunda do estado. Há festa também em Lagoa Seca, em Natal, em Pendências, em Cerro Corá e em muitas outras cidades.",
+    "Antes da fogueira, passe na igreja. E conte aqui: como é o São João da sua cidade?",
+    "São João Batista, rogai por nós."
+   ],
+   "hashtags": "#saojoao #saojoaobatista #assurn #nordeste #minhaigrejinha",
+   "fontes": [
+    "Lc 1,5-25.57-80, texto da Bíblia do app.",
+    "Catecismo da Igreja Católica, 523 e 717-720 (João, o precursor). Conferido em 27/12/2026.",
+    "Paróquia de Assu, criada em 1726, a segunda do Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/assú-paróquia-tricentenária",
+    "Outras festas: https://www.arquidiocesedenatal.org.br/post/bairro-de-lagoa-seca-festeja-são-joão-batista , https://www.arquidiocesedenatal.org.br/post/pendências-celebra-festa-de-são-joão-batista e https://diocesecaico.com/festa-de-sao-joao-batista-cerro-cora-rn/",
+    "A oração é a do devocionário do app (texto da equipe), resumida."
+   ]
+  },
+  {
+   "data": "2027-06-27",
+   "nome": "Bom dia com Nossa Senhora do Perpétuo Socorro",
+   "obra": "perpetuo-socorro-icone",
+   "dia": {
+    "titulo": "Nossa Senhora do Perpétuo Socorro",
+    "sub": "Perpétuo quer dizer sempre: a Mãe de Jesus nunca se cansa de rezar por nós.",
+    "feed": {
+     "foco": [
+      0.5,
+      0.45
+     ],
+     "altura": 0.45,
+     "janela": {
+      "topo": 52,
+      "largura": 540,
+      "altura": 670,
+      "arco": false
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.45
+     ],
+     "altura": 0.45,
+     "janela": {
+      "topo": 170,
+      "largura": 740,
+      "altura": 900,
+      "arco": false
+     }
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Nossa Senhora do Perpétuo Socorro.",
+    "Este ícone é um dos mais conhecidos do mundo. As letras gregas são os nomes da Mãe de Deus, de Jesus e dos arcanjos Miguel e Gabriel. Maria segura o Filho, e os olhos dela estão voltados para nós.",
+    "Perpétuo quer dizer que não acaba. Maria cuidou de Jesus até a cruz e, no céu, continua a cuidar de nós, como Mãe. O socorro vem de Deus, e ela o pede conosco.",
+    "Hoje é domingo. Depois da Missa, reze um instante diante de uma imagem de Nossa Senhora e diga o nome de quem precisa de socorro.",
+    "Nossa Senhora do Perpétuo Socorro, rogai por nós."
+   ],
+   "hashtags": "#perpetuosocorro #nossasenhoradoperpetuosocorro #maedoperpetuosocorro #catolicos #minhaigrejinha",
+   "fontes": [
+    "Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-do-perpetuo-socorro.json`) e fontes da curiosidade deste dia: o ícone, os arcanjos e os redentoristas.",
+    "Catecismo da Igreja Católica, 969-970 (Maria, no céu, continua a interceder; a sua missão não ofusca a única mediação de Cristo). Conferido em 27/12/2026.",
+    "Em 2027, 27 de junho é domingo, e o domingo tem precedência na liturgia."
+   ]
+  },
+  {
+   "data": "2027-07-04",
+   "nome": "Bom dia com São Pedro e São Paulo",
+   "obra": "pp",
+   "dia": {
+    "titulo": "São Pedro e São Paulo",
+    "sub": "“Tu és Pedro, e sobre esta pedra edificarei a minha Igreja.”",
+    "ref": "Mateus 16,18",
+    "feed": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.36,
+     "parte": 0.88,
+     "zoom": 1.05
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.3
+     ],
+     "altura": 0.4,
+     "parte": 0.78,
+     "zoom": 1.04
+    }
+   },
+   "legenda": [
+    "Bom dia! No Brasil, a solenidade de São Pedro e São Paulo é celebrada hoje, domingo.",
+    "A Pedro, Jesus confiou as chaves do Reino e o cuidado da sua Igreja. A Paulo, enviou aos povos que ainda não o conheciam. Os dois deram a vida por Cristo em Roma. Na pintura, Pedro segura a chave, e Paulo, a Palavra que anunciou.",
+    "O Papa é o sucessor de Pedro. Por isso hoje a Igreja inteira reza por ele de modo especial.",
+    "Na Missa, reze pelo Papa e pelo seu bispo. E lembre com gratidão quem anunciou Jesus a você pela primeira vez.",
+    "São Pedro e São Paulo, rogai por nós."
+   ],
+   "hashtags": "#saopedroesaopaulo #saopedro #saopaulo #papa #minhaigrejinha",
+   "fontes": [
+    "Mt 16,13-19, texto da Bíblia do app (Evangelho da solenidade).",
+    "Catecismo da Igreja Católica, 552-553 (as chaves e a missão de Pedro), 442 (Paulo) e 882 (o Papa, sucessor de Pedro). Conferido em 27/12/2026.",
+    "No Brasil, a solenidade passa de 29 de junho para o domingo (`src/liturgia`)."
+   ]
+  },
+  {
+   "data": "2027-07-11",
+   "nome": "Bom dia com São Bento",
+   "obra": "bento",
+   "dia": {
+    "titulo": "São Bento",
+    "sub": "Ensinou a rezar, a trabalhar e a não pôr nada acima do amor de Cristo.",
+    "feed": {
+     "foco": [
+      0.5,
+      0.222
+     ],
+     "altura": 0.34,
+     "parte": 0.9,
+     "zoom": 1.07
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.3
+     ],
+     "altura": 0.36,
+     "parte": 0.8,
+     "zoom": 1.07
+    }
+   },
+   "legenda": [
+    "Bom dia! Hoje, domingo, é também o dia de São Bento.",
+    "Ele nasceu em Núrsia, na Itália, por volta do ano 480. Buscou a Deus no silêncio, reuniu irmãos e escreveu para eles uma Regra, que até hoje guia milhares de monges e monjas. O dia deles tem hora para rezar, para ler a Palavra e para trabalhar.",
+    "O conselho principal dele cabe em qualquer casa: não antepor nada ao amor de Cristo.",
+    "Muita gente usa a medalha de São Bento. Ela é um sinal de fé e um pedido de proteção a Deus, e não um amuleto.",
+    "Que tal ter também a sua regra? Escolha uma hora fixa para rezar todos os dias desta semana e escreva aqui qual é.",
+    "São Bento, rogai por nós."
+   ],
+   "hashtags": "#saobento #medalhadesaobento #regradesaobento #catolicos #minhaigrejinha",
+   "fontes": [
+    "Ficha do santo no app (`fontes/santos/fichas/sao-bento.json`): Núrsia, a Regra, Monte Cassino, padroeiro da Europa (1964).",
+    "“Nada antepor ao amor de Cristo”: Regra de São Bento, 4,21 e 72,11 (no post, sem aspas).",
+    "A medalha é sacramental: Catecismo da Igreja Católica, 1667-1670 e 2111 (contra a superstição).",
+    "Em 2027, 11 de julho é domingo, e o domingo tem precedência na liturgia."
+   ]
+  },
+  {
+   "data": "2027-07-16",
+   "nome": "Bom dia com Nossa Senhora do Carmo",
+   "obra": "carmo",
+   "dia": {
+    "titulo": "Nossa Senhora do Carmo",
+    "sub": "Mãe e guia de quem quer seguir Jesus na oração.",
+    "feed": {
+     "foco": [
+      0.48,
+      0.42
+     ],
+     "altura": 0.38,
+     "parte": 0.88,
+     "zoom": 1.08
+    },
+    "story": {
+     "foco": [
+      0.48,
+      0.42
+     ],
+     "altura": 0.4,
+     "parte": 0.8,
+     "zoom": 1.08
+    }
+   },
+   "oracao": {
+    "titulo": "Flor do Carmelo",
+    "nome": "Flor do Carmelo, a Nossa Senhora do Carmo",
+    "enquadre": {
+     "foco": [
+      0.48,
+      0.38
+     ],
+     "altura": 0.45,
+     "zoom": 1.12
+    },
+    "reza": [
+     "Flor do Carmelo, videira em flor, esplendor do céu, Virgem Mãe sem igual.",
+     "Mãe cheia de doçura, sempre virgem, dai aos filhos do Carmelo a vossa proteção, ó Estrela do Mar. Amém.",
+     "Nossa Senhora do Carmo, ensinai-nos a rezar, guardai a nossa família e levai-nos sempre a Jesus. Rogai por nós."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje é dia de Nossa Senhora do Carmo.",
+    "O escapulário que muita gente usa é um pedacinho do hábito dos carmelitas. Ele diz duas coisas: que nos colocamos debaixo do manto de Maria e que queremos viver como ela, perto de Deus. Não é amuleto. É um compromisso de rezar e de fazer o bem.",
+    "Na pintura estão com ela dois santos do Carmelo, Santa Teresa de Jesus e São João da Cruz, mestres da oração.",
+    "Em Parnamirim há festa no Parque das Nações e também no Carmelo de Emaús, onde as irmãs rezam por todos nós.",
+    "Se você usa o escapulário, segure-o hoje e reze uma Ave-Maria devagar. Se quer receber um, fale com o padre da sua paróquia.",
+    "Nossa Senhora do Carmo, rogai por nós."
+   ],
+   "hashtags": "#nossasenhoradocarmo #escapulario #carmelo #catolicos #minhaigrejinha",
+   "fontes": [
+    "O escapulário como sinal de proteção de Maria e compromisso de vida: São João Paulo II, mensagem aos carmelitas, 25/3/2001, e Diretório sobre a piedade popular, 205 (endereços no bloco do vídeo deste dia).",
+    "Parque das Nações e Carmelo de Emaús, em Parnamirim: https://www.arquidiocesedenatal.org.br/post/parque-das-nações-e-carmelo-festejam-nossa-senhora-do-carmo",
+    "Oração: “Flos Carmeli”, antífona tradicional, tradução da equipe do app (`src/oracao/devocionario/santos-1.ts`); a última parte é texto da equipe."
+   ]
+  },
+  {
+   "data": "2027-07-16",
+   "sufixo": "-2",
+   "slot": "extra1",
+   "nome": "Os Santos Mártires de Cunhaú",
+   "obra": "martires-de-cunhau-monumento",
+   "dia": {
+    "titulo": "Santos Mártires de Cunhaú",
+    "sub": "Em 16 de julho de 1645, durante a Missa, deram a vida pela fé.",
+    "rotulo": "Rio Grande do Norte",
+    "feed": {
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "altura": 0.5,
+     "janela": {
+      "topo": 60,
+      "largura": 860,
+      "altura": 645,
+      "arco": false
+     }
+    },
+    "story": {
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "altura": 0.5,
+     "janela": {
+      "topo": 320,
+      "largura": 900,
+      "altura": 675,
+      "arco": false
+     }
+    }
+   },
+   "oracao": {
+    "titulo": "Aos Santos Mártires",
+    "nome": "oração aos Santos Mártires de Cunhaú e Uruaçu",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.5
+     ],
+     "altura": 0.5,
+     "janela": {
+      "topo": 70,
+      "largura": 780,
+      "altura": 585,
+      "arco": false
+     }
+    },
+    "reza": [
+     "Ó Deus, que destes ao padre André de Soveral e aos seus companheiros a graça de morrer pela fé católica no Rio Grande do Norte, guardai a fé do nosso povo.",
+     "Dai-nos amor à Eucaristia e coragem de professar a fé sem medo. Abençoai as nossas famílias e as nossas paróquias.",
+     "Santos Mártires de Cunhaú e Uruaçu, rogai por nós. Por Cristo, nosso Senhor. Amém."
+    ]
+   },
+   "legenda": [
+    "Hoje o Rio Grande do Norte lembra os Santos Mártires de Cunhaú.",
+    "Era domingo, 16 de julho de 1645. Na capela do Engenho Cunhaú, em Canguaretama, o padre André de Soveral celebrava a Missa com os fiéis. A capela foi cercada e invadida, e eles morreram ali, sem renegar a fé.",
+    "São João Paulo II os declarou beatos no ano 2000, junto com os mártires de Uruaçu, mortos em outubro daquele mesmo ano. Em 2017, o Papa Francisco os declarou santos. São os primeiros mártires do Brasil.",
+    "A memória deles não acusa ninguém. Ela nos ensina a amar a Missa e a responder ao mal com a fidelidade.",
+    "A capela de Nossa Senhora das Candeias continua de pé, e a festa é celebrada em Cunhaú, no Santuário Chama de Amor. A foto é do Monumento aos Mártires, em São Gonçalo do Amarante.",
+    "Você já visitou esses lugares? Conte aqui. Santos Mártires de Cunhaú e Uruaçu, rogai por nós."
+   ],
+   "hashtags": "#martiresdecunhau #cunhaueuruacu #canguaretama #riograndedonorte #minhaigrejinha",
+   "fontes": [
+    "A Missa de 16/7/1645, o padre André de Soveral e a capela: ficha dos santos no app (`fontes/santos/fichas/santos-martires-de-cunhau-e-uruacu.json`), https://www.arquidiocesedenatal.org.br/post/igreja-recorda-378-anos-do-martírio-de-cunhaú e https://www.arquidiocesedenatal.org.br/post/canguaretama-celebra-festa-dos-mártires-de-cunhaú",
+    "Decreto para a canonização, 23/3/2017 (André de Soveral, Ambrósio Francisco Ferro, Mateus Moreira e 27 companheiros, mortos em 16 de julho e 3 de outubro de 1645): https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2017/03/23/170323d.html . Canonizados em 15/10/2017; beatificados em 5/3/2000.",
+    "O martírio: Catecismo da Igreja Católica, 2473-2474. Conferido em 27/12/2026.",
+    "A legenda não diz quem atacou nem de que confissão era, de propósito: conta a fidelidade dos mártires e não acusa ninguém. A memória litúrgica é 3 de outubro."
+   ]
+  },
+  {
+   "data": "2027-07-26",
+   "nome": "Bom dia com Sant'Ana e São Joaquim",
+   "obra": "ana",
+   "dia": {
+    "titulo": "Sant'Ana e São Joaquim",
+    "sub": "Pais da Virgem Maria e avós de Jesus.",
+    "feed": {
+     "foco": [
+      0.45,
+      0.36
+     ],
+     "altura": 0.38,
+     "parte": 0.9
+    },
+    "story": {
+     "foco": [
+      0.42,
+      0.36
+     ],
+     "altura": 0.4,
+     "parte": 0.8
+    }
+   },
+   "oracao": {
+    "titulo": "A Sant'Ana e São Joaquim",
+    "nome": "oração a Sant'Ana e São Joaquim",
+    "obra": "ana2",
+    "enquadre": {
+     "foco": [
+      0.5,
+      0.32
+     ],
+     "altura": 0.42
+    },
+    "reza": [
+     "São Joaquim e Sant'Ana, pais da Virgem Maria e avós de Jesus, rogai por nós.",
+     "Alcançai às nossas famílias a união, a fé e o amor. Protegei os avós: dai-lhes saúde, paciência e alegria, e fazei que passem aos netos a fé que receberam.",
+     "Ensinai os mais jovens a respeitar e a cuidar dos idosos. Apresentai ao vosso neto Jesus o pedido que hoje vos fazemos. Amém."
+    ]
+   },
+   "legenda": [
+    "Bom dia! Hoje a Igreja lembra Sant'Ana e São Joaquim, os pais de Nossa Senhora.",
+    "A Bíblia não diz o nome deles; foi a tradição que o guardou. Na pintura, Sant'Ana ensina a menina Maria a ler a Palavra de Deus. É o que tantas mães e avós fazem até hoje: abrem o livro, juntam as mãos da criança e ensinam a primeira oração.",
+    "O Seridó está em festa. Sant'Ana é a padroeira de Caicó e da diocese, e a festa dela é Patrimônio Cultural do Brasil desde 2010. Há festa também em Currais Novos, em Santana do Matos e em outras cidades do Rio Grande do Norte.",
+    "Hoje é dia dos avós. Peça a bênção aos seus, faça uma visita ou reze por eles. Qual oração você aprendeu com a sua avó ou com o seu avô?",
+    "Sant'Ana e São Joaquim, rogai por nós."
+   ],
+   "hashtags": "#santana #diadosavos #festadesantana #caico #minhaigrejinha",
+   "fontes": [
+    "Ficha dos santos no app (`fontes/santos/fichas/sao-joaquim-e-santana.json`): os nomes vêm da tradição (Protoevangelho de Tiago).",
+    "Catecismo da Igreja Católica, 2214-2215 (honrar os pais). Conferido em 27/12/2026.",
+    "Festa de Sant'Ana de Caicó, Patrimônio Cultural do Brasil (Iphan, 10/12/2010): parecer do Iphan, https://www.gov.br/iphan/pt-br/assuntos/noticias/aberta-consulta-publica-sobre-quatro-tres-bens-culturais/festa-de-santana-de-caico-sei_iphan-2942355-parecer-tecnico.pdf/@@download/file . Padroeira da diocese: https://diocesecaico.com/programacao-da-festa-de-santana-de-caico-2026/",
+    "Currais Novos: https://diocesecaico.com/programacao-da-festa-de-santana-de-currais-novos-2026/ . Santana do Matos: https://www.arquidiocesedenatal.org.br/post/santana-do-matos-vivencia-festa-em-honra-da-padroeira",
+    "A oração é a do devocionário do app (texto da equipe), resumida."
    ]
   }
  ]

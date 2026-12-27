@@ -9,3 +9,11 @@
 - Não repete: o vídeo de 19 de março conta a vida de José, a fuga e a boa morte. Este fala da festa de 1955, do valor do trabalho e da abertura de maio.
 - Imagem: José, Maria e o Menino com auréola; Jesus adulto de túnica branca e manto vermelho, também na oficina. Pio XII de branco e óculos, sem auréola (é venerável). Os trabalhadores usam roupa simples, com o sinal de cada ofício. A imagem de Nossa Senhora fica em cima da mesa com velas e flores, e a família reza com ela.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sao-jose-operario.js`.
+
+## Bom dia da festa e oração
+
+- Mt 13,55 e Mc 6,3, texto da Bíblia do app.
+- Catecismo da Igreja Católica, 533 (Nazaré) e 2427-2428 (o trabalho). Conferido em 27/12/2026.
+- Festa instituída por Pio XII em 1955: ficha do santo no app.
+- Jandaíra: https://www.arquidiocesedenatal.org.br/post/jandaíra-celebra-festa-de-são-josé-operário
+- Pintura: Rafael Flores, A Sagrada Família (1857). Domínio público. https://artvee.com/dl/the-holy-family-75/

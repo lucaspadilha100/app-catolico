@@ -34,11 +34,16 @@ body{background:#000}
 .reza{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.62em;font:450 44px/1.44 Literata;text-wrap:balance;padding:16px 0 34px}
 .oracao .marca{margin-top:0;color:#5b3a1c}
 .oracao .credito{margin-top:10px;opacity:.6}
+.janela{position:absolute;left:50%;transform:translateX(-50%);overflow:hidden;box-shadow:0 0 0 9px var(--fundo),0 0 0 12px #b98a3a}
+.janela img{position:absolute}
+.santinho .texto,.santinho .sub{color:#341e0d}.santinho .rotulo{color:#9a6a1f}.santinho .ref{color:#7a5a34}
+.santinho h1{text-shadow:none}.santinho .marca{color:#5b3a1c}.santinho .marca img{filter:none}.santinho .credito{opacity:.62}
+.oracao.santinho .texto{top:calc(var(--h) + 26px)}
 </style>
 <div id="arte"></div>
 <script>
 const FIO = (cor) => `<svg class="fio" viewBox="0 0 150 14"><path d="M0 7h62M88 7h62" stroke="${cor}" stroke-width="1.6"/><path d="M75 0v14M70 4.6h10" stroke="${cor}" stroke-width="2.4"/></svg>`;
-const texto = (t) => (t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+const texto = (t) => (t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/[^\s<>]+-[^\s<>]+/g, "<span style='white-space:nowrap'>$&</span>");
 function encaixar(img, L, A, { foco = [0.5, 0.4], zoom = 1, altura = 0.42 }) {
   const esc = Math.max(L / img.naturalWidth, A / img.naturalHeight) * zoom;
   const w = img.naturalWidth * esc, h = img.naturalHeight * esc;
@@ -48,18 +53,19 @@ function encaixar(img, L, A, { foco = [0.5, 0.4], zoom = 1, altura = 0.42 }) {
   return +esc.toFixed(2);
 }
 window.montar = async ({ formato, simbolo, foto, enquadre = {}, rotulo, titulo, sub, ref, credito, fundo, reza, corpo }) => {
-  const arte = document.getElementById("arte"), oracao = formato === "oracao", A = formato === "feed" ? 1350 : 1920;
-  arte.className = oracao ? "oracao" : `dia ${formato}`;
-  const parte = Math.round(A * (enquadre.parte ?? (oracao ? 0.385 : formato === "feed" ? 0.86 : 0.8)));
-  arte.style.setProperty("--fundo", fundo ?? (oracao ? "#fbf0dd" : "#120d09"));
+  const arte = document.getElementById("arte"), oracao = formato === "oracao", janela = enquadre.janela, A = formato === "feed" ? 1350 : 1920;
+  arte.className = `${oracao ? "oracao" : `dia ${formato}`}${janela ? " santinho" : ""}`;
+  const parte = janela ? janela.topo + janela.altura : Math.round(A * (enquadre.parte ?? (oracao ? 0.385 : formato === "feed" ? 0.86 : 0.8)));
+  arte.style.setProperty("--fundo", fundo ?? (oracao || janela ? "#fbf0dd" : "#120d09"));
   arte.style.setProperty("--h", `${parte}px`);
   const marca = `<div class="marca"><img src="${simbolo}">@minhaigrejinhaapp</div><div class="credito">${texto(credito)}</div>`;
+  const vitral = janela && `<div class="janela" style="top:${janela.topo}px;width:${janela.largura}px;height:${janela.altura}px;border-radius:${janela.arco === false ? "14px" : `${janela.largura / 2}px ${janela.largura / 2}px 10px 10px`}"><img src="${foto}"></div>`;
   arte.innerHTML = oracao
-    ? `<div class="moldura"><img src="${foto}"></div><div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO("#b98a3a")}<div class="reza">${reza.map((p) => `<p>${texto(p)}</p>`).join("")}</div>${marca}</div>`
-    : `<div class="quadro ${parte >= A ? "inteiro" : ""}" style="height:${parte}px"><img src="${foto}"></div><div class="veu"></div><div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO("#e3b85f")}<p class="sub">${texto(sub)}${ref ? `<span class="ref">${texto(ref)}</span>` : ""}</p>${marca}</div>`;
+    ? `${vitral || `<div class="moldura"><img src="${foto}"></div>`}<div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO("#b98a3a")}<div class="reza">${reza.map((p) => `<p>${texto(p)}</p>`).join("")}</div>${marca}</div>`
+    : `${vitral || `<div class="quadro ${parte >= A ? "inteiro" : ""}" style="height:${parte}px"><img src="${foto}"></div><div class="veu"></div>`}<div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO(janela ? "#b98a3a" : "#e3b85f")}<p class="sub">${texto(sub)}${ref ? `<span class="ref">${texto(ref)}</span>` : ""}</p>${marca}</div>`;
   await Promise.all(["600 92px Literata", "400 37px Literata", "450 44px Literata", "600 27px Inter", "400 19px Inter"].map((f) => document.fonts.load(f)));
   await Promise.all([...arte.querySelectorAll("img")].map((i) => i.decode()));
-  const escala = encaixar(arte.querySelector(oracao ? ".moldura img" : ".quadro img"), 1080, parte, enquadre);
+  const escala = encaixar(arte.querySelector(".janela img, .moldura img, .quadro img"), janela?.largura ?? 1080, janela?.altura ?? parte, enquadre);
   const h1 = arte.querySelector("h1"), linhas = (el) => Math.round(el.offsetHeight / parseFloat(getComputedStyle(el).lineHeight));
   let t = parseFloat(getComputedStyle(h1).fontSize);
   while (linhas(h1) > 2 && t > 54) h1.style.fontSize = `${(t -= 2)}px`;
@@ -74,6 +80,7 @@ window.montar = async ({ formato, simbolo, foto, enquadre = {}, rotulo, titulo, 
     }
     return { escala, titulo: t, corpo: c };
   }
+  if (janela) return { escala, titulo: t, janelaAcaba: parte, textoComeca: bloco.offsetTop };
   const veu = arte.querySelector(".veu"), alto = A - bloco.offsetTop + 190, f = getComputedStyle(arte).getPropertyValue("--fundo");
   veu.style.cssText = `height:${alto}px;background:linear-gradient(transparent,color-mix(in srgb,${f} 62%,transparent) ${Math.round((170 / alto) * 100)}%,color-mix(in srgb,${f} 90%,transparent) ${Math.round((370 / alto) * 100)}%,${f})`;
   return { escala, titulo: t, textoComeca: bloco.offsetTop };

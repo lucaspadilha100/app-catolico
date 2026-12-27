@@ -13,3 +13,18 @@
 - Não repete: `escapulario-do-carmo` (o que é e o que não é, o rito). Aqui é a história do monte, de Elias aos carmelitas.
 - Imagem: Nossa Senhora do Carmo com hábito marrom, manto claro, o Menino e o escapulário, a imagem tradicional; na cena da "figura de Maria", o manto azul de costume. Elias com roupa de pelos e cinto de couro (2Rs 1,8). Os santos do Carmelo com hábito marrom e capa clara; as santas, com véu preto.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-carmo.js` (peças em `curtas/pecas-especiais-junho.js`).
+
+## Bom dia da festa e oração
+
+- O escapulário como sinal de proteção de Maria e compromisso de vida: São João Paulo II, mensagem aos carmelitas, 25/3/2001, e Diretório sobre a piedade popular, 205 (endereços no bloco do vídeo deste dia).
+- Parque das Nações e Carmelo de Emaús, em Parnamirim: https://www.arquidiocesedenatal.org.br/post/parque-das-nações-e-carmelo-festejam-nossa-senhora-do-carmo
+- Oração: “Flos Carmeli”, antífona tradicional, tradução da equipe do app (`src/oracao/devocionario/santos-1.ts`); a última parte é texto da equipe.
+- Pintura: Juan Rodríguez Juárez, Nossa Senhora do Carmo (século XVIII). Domínio público. https://artvee.com/dl/the-virgin-of-the-carmen-with-saint-theresa-and-saint-john-of-the-cross/
+
+## Bom dia da festa e oração: Os Santos Mártires de Cunhaú
+
+- A Missa de 16/7/1645, o padre André de Soveral e a capela: ficha dos santos no app (`fontes/santos/fichas/santos-martires-de-cunhau-e-uruacu.json`), https://www.arquidiocesedenatal.org.br/post/igreja-recorda-378-anos-do-martírio-de-cunhaú e https://www.arquidiocesedenatal.org.br/post/canguaretama-celebra-festa-dos-mártires-de-cunhaú
+- Decreto para a canonização, 23/3/2017 (André de Soveral, Ambrósio Francisco Ferro, Mateus Moreira e 27 companheiros, mortos em 16 de julho e 3 de outubro de 1645): https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2017/03/23/170323d.html . Canonizados em 15/10/2017; beatificados em 5/3/2000.
+- O martírio: Catecismo da Igreja Católica, 2473-2474. Conferido em 27/12/2026.
+- A legenda não diz quem atacou nem de que confissão era, de propósito: conta a fidelidade dos mártires e não acusa ninguém. A memória litúrgica é 3 de outubro.
+- Foto: Carla Salgueiro, Monumento aos Mártires, São Gonçalo do Amarante (RN). CC BY 2.0. https://commons.wikimedia.org/wiki/File:Monumento_aos_M%C3%A1rtires,_S%C3%A3o_Gon%C3%A7alo_do_Amarante_(RN).jpg

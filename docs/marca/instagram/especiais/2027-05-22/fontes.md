@@ -10,3 +10,11 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta a vida inteira. O curto pode ficar com a bênção das rosas: sinal de oração e de carinho, e não amuleto. Não repetir a videira nem o espinho.
 - Imagem: a violência não aparece; a briga é só uma nuvem ao longe. Rita com auréola; de monja, hábito preto e véu, com a marca pequena na testa e sem sangue escorrendo. A cruz tem o Cristo. A última pergunta é sobre levar a paz, e não "quem você precisa perdoar?", para não pesar em quem sofre violência.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-santa-rita.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Ficha da santa no app (`fontes/santos/fichas/santa-rita-de-cassia.json`) e fontes do vídeo deste dia.
+- A intercessão dos santos: Catecismo da Igreja Católica, 956 e 2683. Conferido em 27/12/2026.
+- Padroeira de Santa Cruz, a Matriz e o Santuário: https://www.arquidiocesedenatal.org.br/post/santa-cruz-celebra-festa-de-santa-rita-de-cássia . Ponta Negra: https://www.arquidiocesedenatal.org.br/post/ponta-negra-festeja-santa-rita-de-cássia-dos-impossíveis
+- A oração é a do devocionário do app (texto da equipe), resumida.
+- Pintura: Antonio de Torres, Santa Rita de Cássia (c. 1720). Domínio público. https://commons.wikimedia.org/wiki/File:%27Saint_Rita_of_Cascia%27_by_Antonio_de_Torres,_c._1720.JPG

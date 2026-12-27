@@ -10,3 +10,11 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta a história inteira; o curto pode ficar com um detalhe (o terço branco, a azinheira ou a oração das crianças).
 - Imagem: em Fátima, Nossa Senhora toda de branco, manto com borda dourada, cordão de ouro e terço branco nas mãos, sobre a azinheira. O coração aparece só na cena da conversão. Francisco e Jacinta com auréola, porque são santos; Lúcia sem, porque não foi canonizada. Jesus só na cena do Evangelho. O bispo de mitra e casula branca; o Papa Francisco de branco, sem auréola.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-fatima.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-de-fatima.json`) e fontes do vídeo deste dia: as aparições de 1917, o pedido do terço, o reconhecimento do bispo de Leiria em 1930.
+- Catecismo da Igreja Católica, 67 (as revelações privadas ajudam a viver o Evangelho).
+- Padroeira de Parnamirim: https://www.arquidiocesedenatal.org.br/post/parnamirim-celebra-festa-de-nossa-senhora-de-fátima
+- A oração é a do devocionário do app (texto da equipe), resumida.
+- Imagem: Santuário de Fátima, Imagem de Nossa Senhora de Fátima. Domínio público. https://commons.wikimedia.org/wiki/File:Our_Lady_of_Fatima_Statue.jpg

@@ -11,3 +11,11 @@
 - Não repete: `primeira-sexta` (a comunhão da primeira sexta-feira, 2/6), `vinde-a-mim` (Mt 11,28-30, o curto deste dia) e `mes-do-sagrado-coracao` (o que quer dizer cada símbolo da imagem). Aqui a história é a do lado aberto: a cruz, Tomé e a resposta.
 - Imagem: só Maria de azul. A cruz é vista em paz, sem golpe nem lança encostada; o sangue e a água são uma fita de luz, sem ferida à mostra. A chaga de Jesus ressuscitado é um ponto de luz. A hóstia está só nas mãos do padre, no altar. Santa Margarida Maria com o hábito preto da Visitação e a cruz de prata.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sagrado-coracao.js` (peças em `curtas/pecas-especiais-junho.js`).
+
+## Bom dia da festa e oração
+
+- Mt 11,25-30, texto da Bíblia do app. A frase da arte é parte do versículo 29.
+- Catecismo da Igreja Católica, 478 (Jesus nos amou a todos e a cada um com um coração humano) e 2669. Conferido em 27/12/2026.
+- As invocações são jaculatórias tradicionais (`src/oracao/devocionario/senhor.ts`); o parágrafo do meio é texto da equipe.
+- Pintura: Autor desconhecido, O Sagrado Coração de Jesus (1875-1890). Domínio público. https://artvee.com/dl/portrait-of-jesus-with-wounds-in-hands-and-halo/
+- Pintura: William Bruns, O Sagrado Coração de Jesus (1880). Domínio público. https://artvee.com/dl/s-s-heart-of-jesus/

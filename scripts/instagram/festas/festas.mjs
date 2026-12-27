@@ -17,6 +17,7 @@ const creditoDe = (id) => {
   if (!o) throw new Error(`Obra sem crédito: ${id}`);
   return `${o.autor}, ${o.obra}${o.data ? ` (${o.data})` : ""}. ${o.licenca ?? "Domínio público"}`;
 };
+const tipoDe = (id) => obras[id].tipo ?? "Pintura";
 const html = join(resolve(pinturas), ".festa.html");
 writeFileSync(html, readFileSync(join(import.meta.dirname, "festa.html"), "utf8").replace("LITERATA", fonte("literata")).replace("INTER", fonte("inter")));
 const navegador = await chromium.launch();
@@ -35,18 +36,18 @@ for (const f of festas) {
     await pagina.locator("#arte").screenshot({ path: join(pasta, nome), type: "jpeg", quality: 88 });
     console.log(f.data, nome, JSON.stringify(medidas));
   };
-  const itens = [];
+  const itens = [], sufixo = f.sufixo ?? "";
   if (f.dia) {
     const { feed, story, ...d } = f.dia;
     const base = { rotulo: porExtenso(f.data), obra: f.obra, ...d };
-    await fotografar("post-dia.jpg", { ...base, formato: "feed", enquadre: feed });
-    await fotografar("story-dia.jpg", { ...base, formato: "story", enquadre: story ?? feed });
-    itens.push({ slot: "data", ...(f.substitui ? { substitui: true } : {}), nome: f.nome, feed: ["post-dia.jpg"], stories: ["story-dia.jpg"], legenda: [...f.legenda, `Pintura: ${creditoDe(f.obra)}.`, f.hashtags].join("\n\n") });
+    await fotografar(`post-dia${sufixo}.jpg`, { ...base, formato: "feed", enquadre: feed });
+    await fotografar(`story-dia${sufixo}.jpg`, { ...base, formato: "story", enquadre: story ?? feed });
+    itens.push({ slot: f.slot ?? "data", ...(f.substitui ? { substitui: true } : {}), nome: f.nome, feed: [`post-dia${sufixo}.jpg`], stories: [`story-dia${sufixo}.jpg`], legenda: [...f.legenda, `${tipoDe(f.obra)}: ${creditoDe(f.obra)}.`, f.hashtags].join("\n\n") });
   }
   if (f.oracao) {
     const { enquadre, ...o } = f.oracao;
-    await fotografar("story-oracao.jpg", { rotulo: "Oração", obra: f.obra, ...o, formato: "oracao", enquadre });
-    itens.push({ slot: "reflexao", nome: `Story: ${f.oracao.nome ?? f.oracao.titulo}`, feed: [], stories: ["story-oracao.jpg"], legenda: "" });
+    await fotografar(`story-oracao${sufixo}.jpg`, { rotulo: "Oração", obra: f.obra, ...o, formato: "oracao", enquadre });
+    itens.push({ slot: "reflexao", nome: `Story: ${f.oracao.nome ?? f.oracao.titulo}`, feed: [], stories: [`story-oracao${sufixo}.jpg`], legenda: "" });
   }
   const arquivo = join(pasta, "especial.json");
   const atuais = existsSync(arquivo) ? JSON.parse(readFileSync(arquivo, "utf8")) : [];
@@ -57,10 +58,10 @@ for (const f of festas) {
   }
   writeFileSync(arquivo, JSON.stringify(atuais, null, 1));
   if (f.fontes) {
-    const md = join(pasta, "fontes.md"), INICIO = "## Bom dia da festa e oração";
-    const antes = existsSync(md) ? readFileSync(md, "utf8").split(`\n${INICIO}`)[0].trimEnd() : "";
+    const md = join(pasta, "fontes.md"), INICIO = `## Bom dia da festa e oração${sufixo && `: ${f.nome}`}`;
+    const antes = existsSync(md) ? readFileSync(md, "utf8").split(/\n(?=## )/).filter((b) => b.trimEnd() !== INICIO && !b.startsWith(`${INICIO}\n`)).join("\n").trimEnd() : "";
     const usadas = [...new Set([f.dia && f.obra, f.oracao && (f.oracao.obra ?? f.obra)].filter(Boolean))];
-    writeFileSync(md, `${antes || `# Fontes: ${f.nome} (${f.data.split("-").reverse().join("/")})`}\n\n${INICIO}\n\n${[...f.fontes, ...usadas.map((o) => `Pintura: ${creditoDe(o)}. ${obras[o].url}`)].map((x) => `- ${x}`).join("\n")}\n`);
+    writeFileSync(md, `${antes || `# Fontes: ${f.nome} (${f.data.split("-").reverse().join("/")})`}\n\n${INICIO}\n\n${[...f.fontes, ...usadas.map((o) => `${tipoDe(o)}: ${creditoDe(o)}. ${obras[o].url}`)].map((x) => `- ${x}`).join("\n")}\n`);
   }
 }
 await navegador.close();

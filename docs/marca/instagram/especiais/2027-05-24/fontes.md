@@ -10,3 +10,11 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta a festa e Dom Bosco. O curto pode ficar com uma palavra da Ladainha, "Auxílio dos cristãos", ou com o Menino que ela traz no braço. Não repetir Caná nem o sonho.
 - Imagem: Maria de manto azul e túnica rosa, com coroa e o Menino Jesus de braços abertos e coroado, como na imagem de Turim. Dom Bosco de batina preta e auréola, porque é santo; Santa Maria Mazzarello de hábito preto, com auréola. O Papa preso aparece rezando, sem maus-tratos. Nenhum soldado, nenhuma arma.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-auxiliadora.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Jo 2,1-11, texto da Bíblia do app.
+- Catecismo da Igreja Católica, 969-970 (Maria, auxiliadora; a sua missão não tira nada à única mediação de Cristo). Conferido em 27/12/2026.
+- Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-auxiliadora.json`): a festa de Pio VII, Dom Bosco e a basílica de Turim, consagrada em 1868.
+- Felipe Camarão: https://www.arquidiocesedenatal.org.br/post/paróquia-nossa-senhora-auxiliadora-promove-festa-da-padroeira
+- Pintura: Tommaso Lorenzone, Nossa Senhora Auxiliadora (século XIX). Domínio público. https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_Auxiliadora_Entera.jpg

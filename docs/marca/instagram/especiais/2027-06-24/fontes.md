@@ -12,3 +12,13 @@
 - Não repete: `fogueira-de-sao-joao` (a fogueira e a Visitação, 23/6) e `tres-nascimentos` (o curto deste dia: Zacarias mudo e o nome João). Aqui é a vida adulta e o "diminuir".
 - Imagem: João com pele de camelo e cinto de couro, como em Mt 3,4. O martírio é só a palma e a luz. O Pai é luz, o Espírito Santo é pomba. Jesus "cresce" no desenho para mostrar o versículo; não é figura de gigante. Na festa junina, a fogueira está longe das crianças, e ninguém pula nem solta fogos.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sao-joao.js` (peças em `curtas/pecas-especiais-junho.js`).
+
+## Bom dia da festa e oração
+
+- Lc 1,5-25.57-80, texto da Bíblia do app.
+- Catecismo da Igreja Católica, 523 e 717-720 (João, o precursor). Conferido em 27/12/2026.
+- Paróquia de Assu, criada em 1726, a segunda do Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/assú-paróquia-tricentenária
+- Outras festas: https://www.arquidiocesedenatal.org.br/post/bairro-de-lagoa-seca-festeja-são-joão-batista , https://www.arquidiocesedenatal.org.br/post/pendências-celebra-festa-de-são-joão-batista e https://diocesecaico.com/festa-de-sao-joao-batista-cerro-cora-rn/
+- A oração é a do devocionário do app (texto da equipe), resumida.
+- Pintura: Juan de Flandes, O nascimento de São João Batista (1496-1499). Domínio público. https://artvee.com/dl/the-birth-and-naming-of-john-the-baptist/
+- Pintura: Anton Raphael Mengs, São João Batista prega no deserto (década de 1760). Domínio público. https://artvee.com/dl/saint-john-the-baptist-preaching-in-the-wilderness-4/

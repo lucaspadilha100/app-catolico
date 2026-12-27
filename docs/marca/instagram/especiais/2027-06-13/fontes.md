@@ -10,3 +10,12 @@
 - Imagem: ele não tem o Menino nos braços, para não figurar como fato o que é tradição. O hábito branco com capa escura é o dos cônegos de Santo Agostinho; depois, o marrom com a corda. Os cinco mártires aparecem com palma e luz, sem violência. As relíquias estão numa arca fechada. Os que não quiseram ouvir estão vestidos como gente comum, sem sinal de outra religião. O Papa é figura genérica de Papa, sem retrato de Gregório IX.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-santo-antonio.js` (peças em `curtas/pecas-especiais-junho.js`).
 - A narração diz "em menos de um ano": morte em 13/06/1231, canonização em 30/05/1232.
+
+## Bom dia da festa e oração
+
+- Ficha do santo no app (`fontes/santos/fichas/santo-antonio-de-padua.json`): franciscano, pregador, doutor da Igreja (Pio XII, 1946).
+- Em 2027, 13 de junho é domingo, e o domingo tem precedência: o post fala do dia do santo e convida para a Missa.
+- Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/igreja-do-galo-celebra-festa-de-santo-antônio , https://www.arquidiocesedenatal.org.br/post/paróquias-e-comunidades-festejam-santo-antônio e https://www.arquidiocesedenatal.org.br/post/tibau-do-sul-celebrará-festa-do-padroeiro
+- A oração é a do devocionário do app (texto da equipe), resumida.
+- Pintura: Gioacchino Assereto, Santo Antônio com o Menino Jesus (século XVII). Domínio público. https://artvee.com/dl/saint-anthony-of-padua-with-the-christ-child/
+- Pintura: Bolesław Rusiecki, Santo Antônio de Pádua (século XIX). Domínio público. https://artvee.com/dl/saint-anthony-of-padua-6/

@@ -10,3 +10,11 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta o dia inteiro; o curto pode ficar com Maria no Cenáculo (At 1,14), que é da grade de maio.
 - Imagem: Maria de azul no meio dos Doze, em oração, com uma língua de fogo sobre cada um. Matias já no lugar de Judas; Judas não aparece. No Cenáculo, o Espírito Santo é fogo e vento, como diz o texto; a pomba só nas cenas do Batismo, da Crisma e da vida cristã. Batismo com água correndo na cabeça. Missa com casula vermelha, crucifixo e velas. Os povos aparecem com respeito, sem caricatura; ninguém zomba. Os balões trazem o nome de Jesus em latim, grego e português.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-pentecostes.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- At 1,14 e 2,1-11, texto da Bíblia do app. A frase da arte é parte do versículo 4.
+- Catecismo da Igreja Católica, 731-732 (Pentecostes), 696 (o fogo), 2671 (“Vinde, Espírito Santo”) e 1831 (os sete dons). Conferido em 27/12/2026.
+- Oração tradicional (`src/oracao/oracoes.ts`).
+- Pintura: Antonio González Velázquez, Pentecostes (século XVIII). Domínio público. https://artvee.com/dl/the-pentecost-3/
+- Pintura: Otto van Veen, Pentecostes (c. 1600). Domínio público. https://artvee.com/dl/the-pentecost-2/

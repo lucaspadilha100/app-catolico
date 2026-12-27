@@ -11,3 +11,10 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. O curto deve ficar com outro ângulo, pela grade de maio (um título ou passagem de Nossa Senhora). O curto de 3/4, “Ide por todo o mundo”, trata do envio (Mc 16,15), não da Ascensão.
 - Imagem: Jesus de túnica branca e manto vermelho, com as marcas em forma de luz, mãos erguidas que abençoam enquanto sobe (Lc 24,51). São onze apóstolos, porque Matias ainda não tinha sido escolhido. A nuvem o esconde. Os dois homens de branco sem asas. Deus Pai só como luz. Na missa, padre de casula branca, crucifixo e velas. Na casa, crucifixo com a imagem de Cristo. Ninguém usa manto azul de Nossa Senhora.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-ascensao.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- At 1,1-11 e Mt 28,16-20, texto da Bíblia do app. A frase da arte é parte do versículo 20.
+- Catecismo da Igreja Católica, 659, 661-662 e 667 (Cristo nos precede no Reino do Pai e intercede sem cessar por nós). Conferido em 27/12/2026.
+- No Brasil a Ascensão é celebrada no domingo (`src/liturgia`). O Dia das Mães é o segundo domingo de maio.
+- Pintura: Francisco Camilo, A Ascensão (1651). Domínio público. https://artvee.com/dl/ascension-2/

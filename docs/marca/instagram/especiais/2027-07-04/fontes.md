@@ -12,3 +12,10 @@
 - Não repete: `chaves-de-pedro` (as chaves, Mt 16, o Papa, 29/6) nem `santos-de-junho` (25/6). Aqui é a amizade dos dois.
 - Imagem: os mártires têm palma e luz, sem cruz nem espada. Paulo não toca em ninguém ao prender. Ele só ganha auréola depois do batismo. O mapa é esquemático, sem escala.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-pedro-e-paulo.js` (peças em `curtas/pecas-especiais-junho.js`).
+
+## Bom dia da festa e oração
+
+- Mt 16,13-19, texto da Bíblia do app (Evangelho da solenidade).
+- Catecismo da Igreja Católica, 552-553 (as chaves e a missão de Pedro), 442 (Paulo) e 882 (o Papa, sucessor de Pedro). Conferido em 27/12/2026.
+- No Brasil, a solenidade passa de 29 de junho para o domingo (`src/liturgia`).
+- Pintura: El Greco, São Pedro e São Paulo (1590-1600). Domínio público. https://artvee.com/dl/saint-peter-and-saint-paul/

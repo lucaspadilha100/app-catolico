@@ -9,3 +9,16 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta a visita. O curto pode ficar com a coroação de Nossa Senhora, no último dia de maio (Catecismo, 966), ou com o Magnificat na Liturgia das Horas, à tarde. Não repetir o bebê que pula.
 - Imagem: só Maria de azul. Uma luz pequena mostra Jesus no ventre, sem desenhar o Menino antes de nascer; ele só aparece no colo quando o vídeo diz "Mãe de Deus". João está numa roda de luz, sem figura de anatomia, enrolado num pano. Isabel idosa, de verde, e Zacarias, os dois com auréola, porque são santos. O Espírito Santo é pomba, e o Pai é luz. A viagem não tem jumento nem companhia: o texto não diz nada disso.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-visitacao.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Lc 1,39-56, texto da Bíblia do app. “Parenta”: Lc 1,36.
+- Catecismo da Igreja Católica, 717. Conferido em 27/12/2026.
+- Pintura: Philippe de Champaigne, A Visitação (1643-1648). Domínio público. https://artvee.com/dl/the-visitation-19/
+
+## Bom dia da festa e oração: 30 anos da morte do Venerável Frei Damião
+
+- Arquidiocese de Natal, artigo sobre Frei Damião (31/5/2026): vinda ao Brasil em 1931, as missões populares, as confissões, o Largo Frei Damião em Ceará-Mirim (12/9/1983) e a estátua em Lajes Pintadas. https://www.arquidiocesedenatal.org.br/post/artigo-frei-damião-o-missionário-que-marcou-o-coração-do-povo-nordestino
+- Nascimento em Bozzano (5/11/1898), morte no Recife (31/5/1997) e virtudes heroicas reconhecidas em 6/4/2019: ficha no acervo do app.
+- Venerável não tem culto público: o post não o invoca nem diz “rogai por nós”.
+- Foto: Autor desconhecido, Frei Damião de Bozzano. CC BY-SA 3.0. https://commons.wikimedia.org/w/index.php?curid=2796175

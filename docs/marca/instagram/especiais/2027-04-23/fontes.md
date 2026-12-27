@@ -10,3 +10,9 @@
 - Não repete: o Reels das 17:40 deste dia é da série de curiosidades de abril; nenhum trata de São Jorge até 26/12/2026.
 - Imagem: Jorge com auréola, couraça cinza e capa cor de bronze (o vermelho e branco fica com Jesus), palma do martírio, escudo e bandeira com a cruz. O dragão aparece duas vezes: como figura num livro antigo e como fumaça que a luz desfaz, sem lança e sem ferida. A execução não é mostrada. O guarda só lê a ordem.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sao-jorge.js`.
+
+## Bom dia da festa e oração
+
+- Ficha do santo no app (`fontes/santos/fichas/sao-jorge.json`): mártir do início do século IV, túmulo em Lida; o dragão é lenda.
+- Catecismo da Igreja Católica, 2473 (o martírio). Conferido em 27/12/2026.
+- Pintura: Rafael, São Jorge e o dragão (c. 1506). Domínio público. https://artvee.com/dl/saint-george-and-the-dragon/

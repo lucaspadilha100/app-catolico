@@ -11,3 +11,12 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este conta a festa, os tapetes e a presença real. O curto pode ficar com o ostensório por dentro (o que é cada parte) ou com o "Tão sublime sacramento", de São Tomás de Aquino. Não repetir os tapetes nem o véu.
 - Imagem: a hóstia aparece só nas mãos do padre, na elevação, e no ostensório, sempre com luz e gente rezando. O ostensório anda só nas mãos do padre, com véu umeral, debaixo do pálio; fora disso está no altar, com velas, ou sozinho na luz. Missa com casula branca, crucifixo e velas. O tapete tem cruz, cálice, coração, flor e peixe, sem hóstia, porque é feito para ser pisado. O Papa sem auréola: Urbano IV não é santo.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-corpus-christi.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Jo 6,51-58 e 20,28, texto da Bíblia do app.
+- Catecismo da Igreja Católica, 1374, 1376-1378 e 1381-1382 (presença real, transubstanciação, adoração e procissões). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 27/12/2026.
+- Dia santo de guarda: Código de Direito Canônico, cân. 1246.
+- “Graças e louvores” é aclamação tradicional; o resto da oração é texto da equipe.
+- Pintura: Jan Ladislav Sýkora, Jesus abençoa o pão e o vinho (1899). Domínio público. https://artvee.com/dl/christ-blessing-the-bread-and-wine/
+- Pintura: Autor desconhecido, Alegoria da Eucaristia (c. 1676-1725). Domínio público. https://artvee.com/dl/allegory-of-the-eucharist/

@@ -10,3 +10,11 @@
 - Não repete: o Reels das 17:40 explica os dois raios da imagem. Este conta de onde vem a festa e não explica os raios.
 - Imagem: Jesus ressuscitado com as marcas em forma de luz; na cena do pedido, a veste branca e os raios da imagem da Divina Misericórdia. Pomba para o Espírito Santo. Padre de alva e estola roxa no confessionário. João Paulo II de branco, com a auréola de santo. Deus Pai só como luz.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-misericordia.js` (peças em `curtas/pecas-especiais-abril.js`).
+
+## Bom dia da festa e oração
+
+- Jo 20,19-31, texto da Bíblia do app (Evangelho do dia).
+- O domingo foi dado a toda a Igreja por São João Paulo II no ano 2000 (fontes no bloco do vídeo deste dia).
+- A oração é texto da equipe. “Jesus, eu confio em vós” é a invocação ligada à devoção.
+- Pintura: Giuseppe Bottani, A incredulidade de São Tomé (século XVIII). Domínio público. https://artvee.com/dl/the-incredulity-of-saint-thomas-2/
+- Pintura: Eugeniusz Kazimirowski, Jesus Misericordioso (1934). Domínio público. https://commons.wikimedia.org/wiki/File:Kazimirowski_Eugeniusz,_Divine_Mercy,_1934.jpg

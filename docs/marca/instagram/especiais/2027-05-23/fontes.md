@@ -12,3 +12,10 @@
 - Não repete: em 26/12/2026 o Reels das 17:40 deste dia ainda não estava escrito. Este explica o mistério. O curto pode ficar com o Glória ao Pai: quando rezamos e por que inclinamos a cabeça. O gesto do sinal da cruz já tem Reels próprio na Quaresma, e "em nome, e não nos nomes" já está aqui.
 - Imagem: o Pai é só luz, nunca figura de homem. O Filho é Jesus, de túnica branca e manto vermelho. O Espírito Santo é a pomba, como no batismo do Senhor. As três Pessoas aparecem juntas numa só luz. Batismo com água correndo na cabeça.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-trindade.js` (peças em `curtas/pecas-especiais-maio.js`).
+
+## Bom dia da festa e oração
+
+- Mt 3,13-17 e 28,19, texto da Bíblia do app.
+- Catecismo da Igreja Católica, 232, 234, 253-254, 261 e 265. https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html. Conferido em 27/12/2026.
+- A pintura mostra Jesus e a pomba, com raios de luz, sem figura humana para o Pai (`docs/imagens-conforme-a-igreja.md`).
+- Pintura: James Fuller Queen, O Batismo de Cristo (1873). Domínio público. https://artvee.com/dl/the-baptism-of-christ-54/
