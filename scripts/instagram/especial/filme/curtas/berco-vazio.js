@@ -1,0 +1,21 @@
+// inclui: pecas-dezembro-1.js
+const TITULO = "Cadê o Menino Jesus do presépio?";
+const planos = [
+  { f: 0, t: "Cadê o Menino Jesus do presépio?", limpo: 1, som: [[0.2, "vento"], [0.8, "batida"]], d: inicio("Cadê o Menino Jesus", "do presépio?", casaDe(0), (t) => g(540, 1310, 1.45, presepinho(t, { estrela: 0 })) + P("menina", 540, 1880, 3.3, t, { cara: "surpresa", cima: -0.8, olhar: S(t * 3) * 0.4, pose: "abre" }), AB) },
+  Z12(1, "Maria, José e o burrinho estão aí.", ceuLuz("noite", 700, 900), (t) => g(540, 1290, 1.4, presepinho(t)), "corte", null, [1, 1.14, 540, 1040]),
+  Z12(1, "Mas o berço está vazio.", ceuLuz("noite", 800, 900), (t) => g(540, 1050, 2.7, cochoVazio(t)), "corte", "sombra", [1, 1.18, 540, 1020]),
+  Z12(2, "Calma, ninguém perdeu a imagem!", casaDe(0), (t) => P("idosa", 540, 1430, 3.6, t, { cara: "riso", fala: 1, olhar: S(t * 2) * 0.3, pose: "nega" }), "corte", "risada"),
+  Z12(2, "Em muitas casas, ele só chega no Natal.", quartoDaNoite, (t) => P("idosa", 540, 1430, 3.5, t, { cara: "feliz", cima: 0.4, pose: "colo" }) + g(545, 1110, 1.5, nenem(t, { santo: 1, acordado: 1 })) + clarao(545, 1090, 260, 0.8), "funde", "coro"),
+  Z12(3, "Assim, o presépio ensina a esperar.", casaDe(0), (t) => g(690, 1290, 0.95, presepinho(t, { estrela: 0 })) + P("menino2", 250, 1420, 3, t, { cara: "feliz", olhar: 0.6, cima: 0.1, pose: "maos" }), "corte", null, [1, 1.12, 540, 980]),
+  Z12(3, "Em Roma, tem até um dia para isso:", pracaSaoPedro("dia"), (t) => povo(t, [["menino", 170, 2.6], ["menina2", 400, 2.6], ["menino2", 660, 2.6], ["menina", 900, 2.6]], (i) => ({ cara: "riso", olhar: 0.2, pose: "alegria" }), 1330), "desliza", "risada", [1, 1.1, 540, 960]),
+  Z12(3, "as crianças levam o seu Menino Jesus,", pracaSaoPedro("dia"), (t) => [["menino2", 290], ["menina2", 780]].map(([p, x], i) => P(p, x, 1430, 3.4, t, { k: i * 3, dir: i ? -1 : 1, cara: "riso", olhar: 0.3, pose: "colo" }) + g(x + 4, 1200, 0.95, nenem(t, { santo: 1, acordado: 1 }))).join(""), "corte", null),
+  Z12(3, "e o papa abençoa!", pracaSaoPedro("dia"), (t) => papa(540, 1430, 3.4, t, { cara: "riso", pose: "abencoa" }) + clarao(540, 900, 460, 0.5), "corte", "coro"),
+  Z12(4, "Em casa, a imagem espera o Natal.", ruaDeHoje("noite"), (t, d) => P("menina2", lerp(330, 620, t / d), 1420, 3.3, t, { anda: "anda", cara: "riso", pose: "colo", cima: 0.3 }) + g(lerp(334, 624, t / d), 1200, 0.95, nenem(t, { santo: 1, acordado: 1 })), "funde", "passos"),
+  Z12(5, "Que tal uma ideia para a sua casa?", casaDe(0), (t) => P("mulher2", 540, 1430, 3.6, t, { cara: "riso", fala: 1, olhar: 0.2, pose: "apontaAlto" }), "corte"),
+  Z12(5, "A cada gesto de amor, uma palhinha.", ceuLuz("ouro", 900, 900), (t) => g(540, 1130, 2.2, cochoVazio(t)) + vezes(4, (i) => { const u = cl(t * 0.8 - i * 0.28); return u <= 0 || u >= 1 ? "" : palhinha(540 + (i - 1.5) * 120 * (1 - u), lerp(340, 1080, u), t, i * 40 - 50, 1.2); }), "corte", "papel", [1, 1.12, 540, 960]),
+  Z12(5, "Ajudou em casa? Uma!", cozinhaDeCasa, (t) => P("menino2", 540, 1430, 3.6, t, { cara: "riso", cima: 0.2, pose: "maos" }) + g(540, 1190, 1, pratosDaPia(t, 4)) + palhinha(810, 560, t, -20, 1.6), "desliza", "agua"),
+  Z12(5, "Perdoou o irmão? Outra!", casaDe(0), (t) => P("menino", 360, 1430, 3.4, t, { cara: "riso", olhar: 0.6, pose: "abraca" }) + P("menina", 700, 1430, 3.4, t, { dir: -1, cara: "riso", olhar: 0.6, pose: "abraca" }) + palhinha(540, 470, t, 12, 1.6), "desliza", "risada"),
+  Z12(6, "No Natal, o berço vai estar macio!", estabulo, (t) => mariaDe(290, 1330, 2.5, t, { cara: "riso", olhar: 0.6, cima: 0.5, pose: "ora" }) + joseDe(800, 1330, 2.5, t, { dir: -1, cara: "riso", olhar: 0.6, cima: 0.5, pose: "peito" }) + clarao(545, 1130, 360, 1) + g(545, 1190, 1.6, cocho(t)), "luz", "coro", [1, 1.12, 540, 960]),
+  Z12(6, "Hoje, ponha a primeira palhinha.", casaDe(0), (t) => g(600, 1240, 1.6, cochoVazio(t)) + P("menina2", 230, 1430, 3, t, { cara: "riso", olhar: 0.6, cima: 0.2, pose: "leva" }) + palhinha(560, lerp(860, 1130, ease(t / 1.6)), t, 10, 1.3), "funde", "papel"),
+  { f: 7, ...fecho((t) => ceuLuz("noite", 760, 900)([540, 820, 1.06], t) + estrelas(t, 60, 1000) + g(540, 1330, 1.45, presepinho(t)), "O Advento de cada dia, no app."), t: "Vinde, Senhor Jesus!" },
+];

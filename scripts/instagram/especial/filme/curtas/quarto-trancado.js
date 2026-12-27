@@ -1,0 +1,21 @@
+// inclui: pecas-dezembro-1.js
+const TITULO = "Não abra essa porta!";
+const planos = [
+  { f: 0, t: "Não abra essa porta!", limpo: 1, som: [[0.1, "batida"], [0.7, "batida"]], d: inicio("Não abra", "essa porta!", salaDeNatal, (t) => g(700, 1640, 1.45, portaDoQuarto(t, 0.05 + 0.03 * S(t * 22), "")) + P("mulher2", 330, 1820, 3.5, t, { cara: "surpresa", olhar: S(t * 4) * 0.5, pose: "nega" }), AB) },
+  Z12(1, "A casa já está linda para o Natal:", salaDeNatal, (t) => g(790, 1300, 1.02, pinheiroDeNatal(t)) + P("mulher2", 320, 1410, 3.1, t, { cara: "riso", olhar: 0.5, pose: "abre" }), "funde", "coro"),
+  Z12(1, "árvore, presépio, chão brilhando...", salaDeNatal, (t) => g(540, 1290, 1.35, presepinho(t)) + vezes(8, (i) => estrelinha(120 + i * 120, 1380 + (i % 2) * 40, 1.5 + S(t * 5 + i) * 0.8, t * 30)), "corte", null, [1, 1.12, 540, 1000]),
+  Z12(1, "Mas tem um quarto que ninguém mostra!", salaDeNatal, (t) => g(690, 1320, 1.25, portaDoQuarto(t, 0)) + P("menino2", 260, 1420, 3, t, { cara: "surpresa", olhar: 0.6, cima: -0.3, pose: "aponta" }), "corte", "sombra"),
+  Z12(2, "Foi tudo empurrado lá para dentro!", salaDeNatal, (t) => g(540, 1330, 1.35, portaDoQuarto(t, ease(t / 0.5), g(0, 0, 0.8, bagunca(t, 34, 440, 640)))) + op(cl((t - 0.3) * 3), g(560, 1400, 0.9, bagunca(t, 14, 760, 150, 1.25))), "corte", "porta", [1, 1.12, 540, 960]),
+  Z12(3, "O coração também tem um quarto assim.", ceuLuz("tarde", 760, 900), (t) => P("homem2", 540, 1440, 3.7, t, { cara: "triste", olhar: 0.2, cima: 0.4, pose: "peito" }) + g(500, 1080, 0.2, portaDoQuarto(t, 0)), "funde"),
+  Z12(3, "Aquela mentira, aquela briga, aquele rancor...", ceuLuz("breu", 760, 700), (t) => [["mentira", 330, 520, -6], ["briga", 740, 700, 7], ["rancor", 400, 900, -4]].map(([n, x, y, r], i) => g(x + S(t * 3 + i) * 10, y, pop(t, i * 0.55, 0.35), `<rect x="-210" y="-80" width="420" height="160" rx="18" fill="#a87848"/><path d="M-210 -20 H210" stroke="#e0b985" stroke-width="26"/><rect x="-150" y="-52" width="300" height="104" rx="12" fill="#fff6df"/>` + txt(0, 0, 66, n), r)).join(""), "corte", "batida", [1, 1.1, 540, 760]),
+  Z12(4, "“Eis que estou à porta e bato.”", campo("ouro"), (t) => g(730, 1330, 1.2, portaDoQuarto(t, 0)) + P("jesus", 330, 1410, 3, t, { cara: "feliz", olhar: 0.6, pose: "bate" }), "luz", "batida"),
+  Z12(4, "Ele não se assusta com a bagunça.", salaDeNatal, (t) => g(770, 1350, 1, montanhaDeRoupa(t, 16, 430)) + P("jesus", 330, 1410, 3.1, t, { cara: "riso", olhar: 0.5, cima: 0.2, pose: "acolhe" }), "corte", "coro"),
+  Z12(5, "A confissão é para isso:", nave(ROXO), (t) => aoPadre("homem2", 540, 1330, 1.55, t, 1, {}, {}), "funde", null, [1, 1.08, 540, 1000]),
+  Z12(5, "você conta tudo, e Deus perdoa.", nave(ROXO), (t) => clarao(540, 480, 620, 1) + P("homem2", 740, 1420, 3, t, { dir: -1, cara: "reza", pose: "ora" }) + alva(300, 1410, 3, t, { cara: "feliz", olhar: 0.6, pose: "absolve" }), "luz", "coro"),
+  Z12(5, "E você sai em paz, amigo de Deus.", praca("dia"), (t) => P("homem2", 540, 1410, 3.3, t, { cara: "riso", cima: -0.4, pose: "alegria" }) + petalas(t, 12), "corte", "passaros"),
+  Z12(6, "O papa Francisco fez uma pergunta boa:", pracaSaoPedro("dia"), (t) => papa(540, 1430, 3.4, t, { cara: "riso", fala: 1, pose: "estende", olhar: 0.3 }), "funde"),
+  Z12(6, "quando foi a última vez que você se confessou?", casaDe(0), (t) => P("mulher2", 540, 1430, 3.6, t, { cara: "surpresa", cima: -0.4, olhar: S(t * 2.5) * 0.5, pose: "queixo" }) + interrogacao(200, 560, 1.4, t, -10) + interrogacao(890, 560, 1.4, t + 1, 10), "corte"),
+  Z12(7, "Faltam catorze dias para o Natal!", ceuLuz("ouro", 760, 900), (t) => g(540, 820 - Math.abs(S(t * 4)) * 20, 1.7, folhinha(Math.min(25, 11 + Math.floor(t * 11)), "dezembro", ROXO)), "corte", "papel", [1, 1.16, 540, 820]),
+  Z12(7, "Hoje, veja o horário da confissão na paróquia.", casaDe(0), (t) => P("mulher2", 540, 1430, 3.5, t, { cara: "riso", cima: 0.4, olhar: 0.2, pose: "segura" }) + g(720, 1010, 1.15, celular(1, g(0, -40, 0.32, igrejinha(t, 1)) + `<rect x="-42" y="20" width="84" height="12" rx="6" fill="#7a3f96"/><rect x="-42" y="42" width="60" height="12" rx="6" fill="#7a3f96"/>`), 8), "corte", "papel"),
+  { f: 8, ...fecho((t) => salaDeNatal([540, 820, 1.06], t) + g(540, 1330, 1.35, presepinho(t, { luz: 1 })), "O exame de consciência está no app."), t: "“Cria em mim, ó Deus, um coração puro.”" },
+];
