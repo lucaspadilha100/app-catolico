@@ -1,0 +1,26 @@
+// inclui: pecas-festas-3.js
+const TITULO = "O que a imagem conta";
+const mex = tepeyac("dia"), SG = senhoraDeGuadalupe, INDIA = { tunica: "#f1e6cf", manto: "#c9603f", faixa: "#2a1a24", pele: 2, cabelo: "#1d1512", veu: undefined, longo: 1 };
+
+const planos = [
+  { f: 0, t: "Olhe bem para esta imagem: Maria está esperando um bebê!", limpo: 1, som: [[0.2, "coro"], [1.4, "passaros"]], d: inicio("O que esta", "imagem conta?", tepeyac("ouro"), (t) => SG(540, 1760, 3.5, t, { cara: "feliz" }), "Nossa Senhora de Guadalupe") },
+  K(1, "É Nossa Senhora de Guadalupe, no México.", mex, (t) => petalas(t, 12) + SG(540, 1290, 2.6, t), { z: [1, 1.12, 540, 920], tr: "luz", som: [[0.2, "coro"]] }),
+  K(1, "Conta a tradição: ficou num manto.", mex, (t) => g(540, 640, 1.35, tilma(t, ease(t / 1.2), 340, 440)) + juanDiego(200, 1370, 2.3, t, { cara: "surpresa", olhar: 0.6, cima: 0.5, pose: "maos" }) + bispo(890, 1370, 2.2, t, { dir: -1, cara: "surpresa", olhar: 0.6, cima: 0.5, pose: "maos" }), { z: [1, 1.1, 540, 920], tr: "desliza", som: [[0.4, "coro"]] }),
+  K(1, "Vamos olhar de perto?", casaDe(0), (t) => comLupa("menina2", 540, 1510, 4.1, t, { olhar: S(t * 2) * 0.5, cima: 0.3 }), { z: [1, 1.12, 540, 900], tr: "corte", som: [[0.3, "risada"]] }),
+  K(2, "Viu a fita escura na cintura?", (c, t) => cinturaDaMae(t), (t) => g(lerp(980, 760, ease(t / 1.2)), lerp(640, 900, ease(t / 1.2)), 1.7, lupaDeMao(t)), { z: [1, 1.14, 540, 1060], tr: "corte", som: [[0.4, "papel"]] }),
+  K(2, "Contam que as mães de lá a usavam", tepeyac("ouro"), (t) => maeQueEspera("mulher2", 540, 1330, 3.1, t, { roupa: INDIA }) + petalas(t, 8), { z: [1, 1.12, 540, 900], tr: "desliza", som: [[0.2, "passaros"]] }),
+  K(2, "quando esperavam um filho.", casaDe(1), (t) => maeQueEspera("mulher2", 350, 1330, 2.7, t, { olhar: 0.4, roupa: INDIA }) + P("homem2", 760, 1340, 2.6, t, { dir: -1, cara: "riso", olhar: 0.6, cima: -0.3, pose: "peito", roupa: { tunica: "#e9dcc0", manto: "#6f8f5f", pele: 2, cabelo: "#1d1512" } }), { z: [1, 1.1, 540, 920], tr: "corte", som: [[0.4, "risada"]] }),
+  K(3, "O Papa Francisco disse:", ceuLuz("dia", 700, 1000), (t) => papaFrancisco(540, 1510, 3.8, t, { cara: "riso", fala: 1, pose: "peito" }), { z: [1, 1.12, 540, 880], tr: "luz" }),
+  K(3, "ela anuncia o nascimento do Salvador!", ceuLuz("ouro", 760, 1000), (t) => SG(540, 1330, 2.8, t, { cara: "feliz", cima: -0.6 }) + junto("maria", 540, 1330, 2.8, t, { k: 2.3 }, clarao(0, -76, 66 + 6 * S(t * 4), 0.9) + g(0, -64, 0.26, coracao(0, 0, 1 + 0.12 * S(t * 6), t))), { z: [1, 1.14, 540, 960], tr: "funde", som: [[0.2, "coro"]] }),
+  K(4, "E era dezembro: o Natal chegava!", tepeyac("noite"), (t) => estrelas(t, 40, 700) + juanDiego(540, 1330, 3, t, { cara: "riso", cima: 0.7, pose: "maos" }) + g(800, 460, 2.2 * pop(t, 0.2, 0.5), estrelinha(0, 0, 2, t * 30)), { z: [1, 1.12, 540, 880], tr: "corte", som: [[0.4, "coro"]] }),
+  K(4, "As mãos juntas? Ela reza.", ceuLuz("dia", 760, 1000), (t) => SG(540, 1660, 4.3, t, { cara: [[0, "feliz"], [1.1, "reza"]] }), { z: [1, 1.12, 540, 960], tr: "desliza", som: [[0.3, "coro"]] }),
+  K(5, "O manto? Um céu de estrelas!", (c, t) => mantoDeEstrelas(t), () => "", { z: [1, 1.2, 540, 800], tr: "luz", som: [[0.2, "coro"]] }),
+  K(5, "E atrás dela brilha o sol.", (c, t) => ret("#f6cf72") + raios(540, 860, 1500, t * 2.4, 30, 0.6), (t) => mandorlaViva(t, 540, 1330, 3) + SG(540, 1330, 2.5, t), { z: [1, 1.12, 540, 880], tr: "corte", som: [[0.1, "coro"]] }),
+  K(5, "É como na Bíblia: “vestida de sol”.", ceuLuz("ouro", 600, 1000), (t) => raios(540, 760, 620, t * 2, 20, 0.7) + g(540, 1000, 2.1, biblia(t)), { z: [1, 1.14, 540, 880], tr: "corte", som: [[0.2, "papel"]] }),
+  K(6, "Tudo nela aponta para Jesus.", estabulo, (t) => clarao(620, 1100, 520 + 20 * S(t * 3), 1) + g(660, 1190, 1.7, cocho(t)) + mariaDe(250, 1330, 2.5, t, { cara: "feliz", olhar: 0.6, cima: -0.5, pose: "ora" }), { z: [1, 1.14, 540, 1000], tr: "funde", som: [[0.3, "coro"]] }),
+  K(7, "Hoje também falta pouco para o Natal!", salaDeNatal({ x: 840 }), (t) => P("menino2", 330, 1370, 3.1, t, { cara: "riso", pose: "alegria" }), { z: [1, 1.1, 540, 920], tr: "luz", som: [[0.3, "risada"]] }),
+  K(7, "Conhece alguém que espera um filho?", casaDe(0), (t) => maeQueEspera("mulher", 540, 1330, 3.1, t, { cara: "feliz", roupa: { veu: undefined, longo: 1 } }), { z: [1, 1.12, 540, 900], tr: "corte" }),
+  K(8, "Leve um presente. Ajude!", casaDe(0), (t) => maeQueEspera("mulher", 310, 1330, 2.7, t, { cara: "riso", olhar: 0.5, roupa: { veu: undefined, longo: 1 } }) + P("mulher2", 800, 1340, 2.6, t, { dir: -1, cara: "riso", olhar: 0.5, pose: "oferece" }) + g(570, 1180 + S(t * 4) * 8, 0.95, presenteDeNatal("#7fc0d9", "#fff3b0")), { z: [1, 1.1, 540, 920], tr: "desliza", som: [[0.2, "porta"], [0.7, "risada"]] }),
+  K(8, "E peça por ela a Nossa Senhora.", capela, (t) => g(740, 1160, 1, SG(0, 0, 1.9, t)) + ajoelhado("mulher2", 280, 1330, 2.4, t, { cara: "reza", olhar: 0.4, pose: "ora" }), { z: [1, 1.1, 540, 920], tr: "funde", som: [[0.2, "coro"]] }),
+  { f: 9, ...fecho((t) => ceuLuz("ouro", 760, 1000)([540, 820, 1.04], t) + petalas(t, 16) + SG(540, 1330, 2.9, t, { cara: "feliz" }), "A oração de hoje está no app."), t: "Nossa Senhora de Guadalupe, rogai por nós!" },
+];
