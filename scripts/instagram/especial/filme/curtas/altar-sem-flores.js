@@ -41,7 +41,7 @@ const planos = [
   }, { tr: "desliza", som: [[0.1, "coro"]] }),
   Q(6, "Mas há dias em que as flores voltam!", (t, d) => {
     const c = zu(t, d, 1, 1.12, 540, 820);
-    return ret("#e9b9c9") + clarao(540, 760, 1000, 0.9) + raios(540, 760, 1300, t, 28, 0.5) + cam(c, g(540, 1200, 3.4 * pop(t, 0.1, 0.6), vaso(t)) + g(170, 1210, 2 * pop(t, 0.4, 0.5), vaso(t, 3)) + g(910, 1210, 2 * pop(t, 0.6, 0.5), vaso(t, 5)) + borboleta(300 + t * 120, 560 + S(t * 5) * 40, 1.2, t) + faiscas(540, 800, t, 0.3, 18, 420));
+    return ret("#e9b9c9") + clarao(540, 760, 1000, 0.9) + raios(540, 760, 1300, t, 28, 0.5) + cam(c, g(540, 1200, 3.4 * pop(t, 0.1, 0.6), vaso(t)) + g(170, 1210, 2 * pop(t, 0.4, 0.5), vaso(t, 3)) + g(910, 1210, 2 * pop(t, 0.6, 0.5), vaso(t, 5)) + g(300 + t * 120, 560 + S(t * 5) * 40, 1.2, borboleta(t)) + faiscas(540, 800, t, 0.3, 18, 420));
   }, { tr: "luz", som: [[0.1, "estouro"], [0.4, "passaros"]] }),
   Q(6, "No quarto domingo, o da alegria,", (t, d) => {
     const c = zu(t, d, 1, 1.12, 540, 820);

@@ -2,9 +2,11 @@
 const fs = require("fs"), os = require("os"), path = require("path"), { execFileSync } = require("child_process");
 const filtro = process.argv.slice(2);
 const js = (d, ok = () => true) => fs.readdirSync(path.join(__dirname, d)).filter((n) => n.endsWith(".js") && ok(n)).map((n) => `${d}/${n}`);
-const lista = [...js("roteiros"), ...["mc", "mt", "lc", "jo", "at", "gn"].flatMap((l) => js(`livros/${l}`, (n) => /^\d+\.js$/.test(n))), ...js("livros/ss", (n) => /^[a-z]+\.js$/.test(n))].filter((n) => !filtro.length || filtro.some((f) => n.includes(f)));
+const lista = [...js("roteiros"), ...["mc", "mt", "lc", "jo", "at", "gn"].flatMap((l) => js(`livros/${l}`, (n) => /^\d+\.js$/.test(n))), ...js("livros/ss", (n) => /^[a-z]+\.js$/.test(n)), ...js("curtas", (n) => !n.startsWith("pecas-"))].filter((n) => !filtro.length || filtro.some((f) => n.includes(f)));
 const pasta = fs.mkdtempSync(path.join(os.tmpdir(), "inteiro-"));
 const erros = [];
+const CORES = new Set("none white black transparent currentColor red gold inherit".split(" "));
+const corRuim = (s) => { for (const [, c] of s.matchAll(/(?:fill|stroke|stop-color)="([^"]*)"/g)) if (!/^(#[0-9a-f]{3,8}|url\(#[^)]+\)|rgba?\([^)]+\)|hsla?\([^)]+\))$/i.test(c) && !CORES.has(c)) return `cor que não existe: "${c}"`; return ""; };
 for (const n of lista) {
   const codigo = path.join(pasta, "c.js");
   try {
@@ -14,7 +16,7 @@ for (const n of lista) {
       const dur = p.mudo ?? Math.max(1.2, p.t.length / 15), vistos = new Set();
       for (const u of [0.02, 0.3, 0.6, 0.98]) {
         let ruim = "";
-        try { const s = p.d(dur * u, dur); ruim = /NaN|undefined/.test(s) ? "tem NaN ou undefined no desenho" : ""; } catch (e) { ruim = e.message; }
+        try { const s = p.d(dur * u, dur); ruim = /NaN|undefined/.test(s) ? "tem NaN ou undefined no desenho" : corRuim(s); } catch (e) { ruim = e.message; }
         if (ruim && !vistos.has(ruim)) { vistos.add(ruim); erros.push(`${n} cena ${i} (${p.ref ?? ""} ${p.t.slice(0, 40)}): ${ruim}`); }
       }
     });

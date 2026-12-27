@@ -43,7 +43,7 @@ const planos = [
   }, { tr: "funde", som: [[0, "sombra"], [0.4, "vento"], [1, "coro"]] }),
   D(2, 13, "Vivia entre as feras,", (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.18], [d, 540, 780, 1]]), e = (i) => sai((t - i * 0.18) / 0.5);
-    return duna(c, t, "madrugada", clarao(540, 860, 620, 0.8) + g(lerp(1700, 1020, e(1)), 1165, [-1.25, 1.25], camelo(t)) + g(lerp(-400, 150, e(0)), 1195, 1.45, leao(t)) + P("jesus", 520, 1225, 2.3, t, { ajoelha: 1, pose: [[0, "abre"], [0.7, "estende"]], cara: "riso", olhar: [[0, -0.6], [0.8, 0.7]] }) + g(740, 1275, 1.25 * (0.4 + 0.6 * e(0)), raposa(t), S(t * 9) * 4) + ave(520, lerp(300, 700, e(2)), 0.9, t), AREIA);
+    return duna(c, t, "madrugada", clarao(540, 860, 620, 0.8) + g(lerp(1700, 1020, e(1)), 1165, [-1.25, 1.25], camelo(t)) + g(lerp(-400, 150, e(0)), 1195, 1.45, leao(t)) + P("jesus", 520, 1225, 2.3, t, { ajoelha: 1, pose: [[0, "abre"], [0.7, "estende"]], cara: "riso", olhar: [[0, -0.6], [0.8, 0.7]] }) + g(740, 1275, 1.25 * (0.4 + 0.6 * e(0)), raposa(t), S(t * 9) * 4) + g(520, lerp(300, 700, e(2)), 0.9, ave(t)), AREIA);
   }, { tr: "luz", som: [[0.2, "passos"], [0.7, "risada"]] }),
   D(2, 13, "e os anjos o serviam.", (t, d) => {
     const u = sai(t / 0.9), c = [540, 780, lerp(1, 1.12, t / d)];
@@ -67,7 +67,7 @@ const planos = [
   }, { tr: "funde", som: [[0.9, "coro"], [1.2, "passaros"]] }),
   D(4, 15, "e o Reino de Deus está perto.", (t, d) => {
     const u = ease((t - 0.2) / (d * 0.7)), c = chaves(t, [[0, 540, 840, 1.3], [d, 540, 790, 1.02]]);
-    return duna(c, t, "ouro", clarao(540, 900, 700 * u, 0.7) + op(u, `<path d="M-900 1175 Q540 1130 2400 1175 V2400 H-900Z" fill="#8fc46a"/>`) + `<ellipse cx="540" cy="1190" rx="${n1(320 * u)}" ry="${n1(46 * u)}" fill="#6ab4d8"/><ellipse cx="540" cy="1184" rx="${n1(220 * u)}" ry="${n1(22 * u)}" fill="#a8dcf0"/>` + P("jesus", 540, 1170, 2.35, t, { pose: "abre", fala: 1, cara: "riso", olhar: S(t * 3) * 0.6 }) + vezes(10, (i) => { const x = 40 + i * 112; return Math.abs(x - 540) < 130 ? "" : g(x, 1240 + (i % 3) * 36, 1, broto(cl((t - 0.3 - Math.abs(x - 540) / 900) / 0.6), t, i)); }) + g(130, 1210, 1.25 * ease((t - 0.5) / 0.7), arvore(t, 1)) + g(960, 1210, 1.25 * ease((t - 0.7) / 0.7), arvore(t, 1)) + borboleta(300 + t * 90, 760 + S(t * 5) * 40, 1.1, t) + g(820, 1330, 1.15, raposa(t))) + bando(100 + t * 260, 340, t, 4, "#fff");
+    return duna(c, t, "ouro", clarao(540, 900, 700 * u, 0.7) + op(u, `<path d="M-900 1175 Q540 1130 2400 1175 V2400 H-900Z" fill="#8fc46a"/>`) + `<ellipse cx="540" cy="1190" rx="${n1(320 * u)}" ry="${n1(46 * u)}" fill="#6ab4d8"/><ellipse cx="540" cy="1184" rx="${n1(220 * u)}" ry="${n1(22 * u)}" fill="#a8dcf0"/>` + P("jesus", 540, 1170, 2.35, t, { pose: "abre", fala: 1, cara: "riso", olhar: S(t * 3) * 0.6 }) + vezes(10, (i) => { const x = 40 + i * 112; return Math.abs(x - 540) < 130 ? "" : g(x, 1240 + (i % 3) * 36, 1, broto(cl((t - 0.3 - Math.abs(x - 540) / 900) / 0.6), t, i)); }) + g(130, 1210, 1.25 * ease((t - 0.5) / 0.7), arvore(t, 1)) + g(960, 1210, 1.25 * ease((t - 0.7) / 0.7), arvore(t, 1)) + g(300 + t * 90, 760 + S(t * 5) * 40, 1.1, borboleta(t)) + g(820, 1330, 1.15, raposa(t))) + bando(100 + t * 260, 340, t, 4, "#fff");
   }, { tr: "luz", som: [[0.3, "agua"], [0.7, "passaros"], [1, "coro"]] }),
   D(4, 15, "Fazei penitência", (t, d) => {
     const h = d * 0.4, u = ease((t - h) / 0.35), x = t < h ? lerp(420, 720, t / h) : lerp(720, 560, ease((t - h - 0.2) / 0.7)), c = [540, 790, lerp(1.04, 1.16, t / d)];

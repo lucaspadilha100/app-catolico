@@ -16,7 +16,7 @@ const planos = [
   }, { musica: "gloria", som: [[0.3, "vento"], [0.8, "coro"]] }),
   Q(1, 1, "de Jesus Cristo, Filho de Deus.", (t, d) => {
     const u = sai(t / 1.1), c = [540, 760, lerp(1.02, 1.12, t / d)];
-    return colinas(c, t, "ouro") + clarao(540, 620, 1000 * u, 1) + raios(540, 620, 1300 * u, t, 28, 0.6) + cam(c, P("jesus", 540, 1330, lerp(2.2, 3.1, u), t, { pose: [[0, "peito"], [0.7, "abre"]], cara: [[0, "feliz"], [0.8, "riso"]], cima: [[0, 0.3], [0.8, 0]], olhar: 0 }) + vezes(8, (i) => g(-160 + i * 200, 1350 + (i % 2) * 34, pop(t, 0.3 + i * 0.08, 0.5) * 1.3, flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3])))) + borboleta(lerp(150, 330, t / d), 560 + S(t * 4) * 40, 1.1, t);
+    return colinas(c, t, "ouro") + clarao(540, 620, 1000 * u, 1) + raios(540, 620, 1300 * u, t, 28, 0.6) + cam(c, P("jesus", 540, 1330, lerp(2.2, 3.1, u), t, { pose: [[0, "peito"], [0.7, "abre"]], cara: [[0, "feliz"], [0.8, "riso"]], cima: [[0, 0.3], [0.8, 0]], olhar: 0 }) + vezes(8, (i) => g(-160 + i * 200, 1350 + (i % 2) * 34, pop(t, 0.3 + i * 0.08, 0.5) * 1.3, flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3])))) + g(lerp(150, 330, t / d), 560 + S(t * 4) * 40, 1.1, borboleta(t));
   }, { tr: "luz", som: [[0.1, "coro"]] }),
   Q(2, 2, "Como está escrito no profeta Isaías:", (t, d) => {
     const c = chaves(t, [[0, 560, 860, 1.22], [d, 540, 790, 1.02]]), k = d * 0.55, u = ease((t - k) / 0.4);
