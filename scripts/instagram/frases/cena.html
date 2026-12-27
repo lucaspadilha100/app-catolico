@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(FONTE) format("woff2");font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{background:#000}
+#arte{position:relative;width:1080px;background:#0b0907;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+#arte.feed{height:1350px}#arte.stories{height:1920px}
+.cenas{position:relative;height:1350px;display:flex;flex-direction:column;gap:3px}
+.cena{position:relative;flex:1;overflow:hidden;background:#0b0907}
+.cena img{position:absolute;filter:brightness(.87) contrast(1.06) saturate(.82) sepia(.2)}
+.cena::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(8,5,2,.62)),radial-gradient(ellipse at 50% 40%,transparent 45%,rgba(8,5,2,.42))}
+.cena p{position:absolute;z-index:2;left:80px;right:80px;bottom:26px;text-align:center;text-wrap:balance;font:600 43px/1.24 Inter;letter-spacing:-.2px;color:#f6ec9c;text-shadow:0 0 3px #000,0 0 3px #000,0 2px 4px #000,0 0 14px rgba(0,0,0,.7)}
+.duas .cena p{font-size:49px;bottom:40px}
+.marca{position:absolute;z-index:3;right:44px;top:44px;display:flex;flex-direction:column;align-items:center;gap:7px;opacity:.62;color:#fff;font:600 19px Inter}
+.marca img{width:66px;filter:brightness(0) invert(1)}
+</style>
+<div id="arte"></div>
+<script>
+window.montar = async ({ formato, cenas, simbolo }) => {
+  const arte = document.getElementById("arte");
+  arte.className = formato;
+  arte.innerHTML = `<div class="cenas ${cenas.length === 2 ? "duas" : ""}">${cenas.map((c) => `<div class="cena"><img src="${c.foto}"><p></p></div>`).join("")}<div class="marca"><img src="${simbolo}">@minhaigrejinhaapp</div></div>`;
+  await document.fonts.load("600 43px Inter");
+  await Promise.all([...arte.querySelectorAll("img")].map((i) => i.decode()));
+  return [...arte.querySelectorAll(".cena")].map((el, i) => {
+    const c = cenas[i], img = el.querySelector("img"), p = el.querySelector("p"), L = el.clientWidth, A = el.clientHeight;
+    p.textContent = c.texto;
+    const [x, y, zoom = 1] = c.foco ?? [0.5, 0.4], esc = Math.max(L / img.naturalWidth, A / img.naturalHeight) * zoom;
+    const w = img.naturalWidth * esc, h = img.naturalHeight * esc;
+    img.style.width = `${w}px`;
+    img.style.left = `${Math.min(0, Math.max(L - w, L / 2 - x * w))}px`;
+    img.style.top = `${Math.min(0, Math.max(A - h, A * (c.altura ?? 0.36) - y * h))}px`;
+    return { escala: +esc.toFixed(2), linhas: Math.round(p.offsetHeight / parseFloat(getComputedStyle(p).lineHeight)) };
+  });
+};
+</script>
