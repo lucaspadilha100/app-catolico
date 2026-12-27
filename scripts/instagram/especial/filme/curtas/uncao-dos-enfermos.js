@@ -3,7 +3,7 @@ const TITULO = "Unção: só para quem está morrendo?";
 const planos = [
   { f: 0, t: "A Unção é só para quem está morrendo?", limpo: 1, som: [[0.2, "papel"]], d: abertura("Unção dos Enfermos:", "só para o fim da vida?", (t, d) => {
     const c = zu(t, d, 1, 1.07, 540, 960);
-    return quartoClaro()([c[0], c[1] - 160, c[2]], t) + cam(c, noLeito("idosa", 730, 1420, 2.2, t, { cara: [[0, "surpresa"], [1.4, "feliz"]], olhar: -0.5 }) + padreDaUncao(270, 1590, 2.5, t, { cara: "feliz", olhar: 0.5, pose: "abencoa" }));
+    return quartoClaro("dia", 0)([c[0], c[1] - 160, c[2]], t) + cam(c, noLeito("idosa", 730, 1420, 2.2, t, { cara: [[0, "surpresa"], [1.4, "feliz"]], olhar: -0.5 }) + padreDaUncao(270, 1590, 2.5, t, { cara: "feliz", olhar: 0.5, pose: "abencoa" }));
   }, AB) },
   K(1, "Não! Ela é para quem tem uma doença séria", quartoClaro(), (t) => noLeito("homem2", 540, 1090, 2.7, t, { cara: "feliz", olhar: S(t * 1.2) * 0.4, manta: "#7f9f8f" }), { z: [1, 1.14, 540, 860], tr: "corte", som: [[0, "estouro"]] }),
   K(1, "ou sente o peso da idade.", campo("ouro"), (t) => P("idoso", 420, 1240, 2.7, t, { cara: "feliz", inclina: 5, olhar: 0.4, pose: "peito" }) + P("menina", 770, 1290, 2.6, t, { dir: -1, cara: "riso", olhar: 0.5, cima: 0.3, pose: "ampara" }), { z: [1, 1.12, 540, 840], tr: "desliza", som: [[0.2, "passaros"]] }),
