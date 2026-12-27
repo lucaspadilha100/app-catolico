@@ -2,17 +2,15 @@
 
 Aprovado pelo dono em 26/12/2026. Pedido dele: parar depois de Marcos e da Semana Santa, ver até onde há posts e organizar o primeiro semestre, com prioridade para Reels em 2D, que alcançam mais que o carrossel. Datas conferidas no motor litúrgico do app.
 
-## Até onde já há posts
-| O quê | Pronto até | Falta |
-|---|---|---|
-| Evangelho narrado (05:40), santos (08:40), santo do dia em Reels (12:40), terço, stories | sem data para acabar | nada |
-| Evangelho do dia em desenho (10:10) | 28/2 | 93 dias, 90 Evangelhos diferentes: 59 são de João. Sem roteiro, sai o desenho simples |
-| Post das 17:40 (carrossel) | 31/1 | de 1/2 em diante |
-| Bíblia em desenho (18:40) | Marcos, 27/1 | João, 21 capítulos, a partir de 29/1 |
-| Semana Santa | desenhada e aprovada, 21 a 28/3 | os posts de frases |
-| Datas grandes | 1/1 | as da lista abaixo |
-
-**Um trabalho serve a dois:** os 59 Evangelhos do dia que são de João saem dos capítulos de João, e os de Marcos já estão desenhados. Por isso João vem primeiro.
+## Até onde já há posts (atualizado em 27/12/2026)
+| O quê | Escrito até | Gravado até | Falta |
+|---|---|---|---|
+| Evangelho narrado (05:40), santos (08:40), santo do dia em Reels (12:40), terço, stories | sem data para acabar | montado na hora | nada |
+| Evangelho do dia em desenho (10:10) | 28/2 com roteiro próprio | montado na hora | roteiros próprios e dinâmicos de 1/3 a 1/6. O piloto é `lc-18-9-14` (6/3), à espera do ok do dono. O recorte do capítulo é só reserva |
+| Reels das 17:40 | 1/6 | 3/5, em ordem | gravar maio; junho e julho em `JUNHO-E-JULHO-2027.md` |
+| Bíblia em desenho (18:40) | Mateus 28, 10/7 | Lucas 6 (montado na hora; a gravação é para o dono assistir) | ok do dono de João 8 em diante |
+| Dias especiais | 31/5 | 31/5 | junho e julho |
+| Frases | Semana Santa, 28 frases | falta o ok do modelo | frases do ano todo, três por semana |
 
 ## O horário das 17:40 vira Reels em desenho
 O carrossel sai no dia 31/1. De 1/2 em diante, um Reels curto em 2D (30 a 60 segundos), um assunto por dia, com as mesmas regras de fonte.
