@@ -1,0 +1,25 @@
+// inclui: pecas-dezembro-2.js
+const TITULO = "Este apóstolo repetia sempre a mesma frase!";
+const salaDeEfeso = casaDe(0);
+const quemOuve = (t, cara, y = 1310) => [[60, 1.8], [250, 1.9], [830, 1.9], [1020, 1.8]].map(([x, s], i) => efesio(i, x, y + (i % 2) * 20, s, t, { cara: typeof cara === "string" ? cara : cara(i), olhar: 540 > x ? 0.5 : -0.5, cima: 0.3 })).join("");
+const planos = [
+  { f: 0, t: "Este apóstolo repetia sempre a mesma frase!", limpo: 1, som: [[0.2, "vento"], [1, "risada"]], d: inicio("De novo", "a mesma frase?!", salaDeEfeso, (t) => joaoIdoso(540, 1780, 3.5, t, { cara: "riso", fala: 1, olhar: S(t * 2) * 0.4, pose: "abre" }), "O santo do dia em desenho") },
+  K(1, "É São João,", salaDeEfeso, (t) => joaoIdoso(540, 1470, 3.8, t, { cara: "riso", olhar: S(t * 3) * 0.4, pose: "acena" }), { z: [1, 1.13, 540, 860], tr: "corte" }),
+  K(1, "o discípulo que Jesus amava.", ceuLuz("ouro", 760, 1000), (t) => joaoIdoso(540, 1430, 3.4, t, { cara: "feliz", olhar: S(t * 2) * 0.3, pose: "peito" }), { z: [1, 1.13, 540, 880], tr: "corte", som: [[0.05, "coro"]] }),
+  K(1, "São Jerônimo conta que, bem velhinho,", salaDeEfeso, (t) => joaoIdoso(540, 1440, 3.5, t, { cara: "dorme", olhar: 0, inclina: S(t * 1.4) * 4, pose: "maos" }), { z: [1, 1.12, 540, 880], tr: "funde", som: [[0.05, "vento"]] }),
+  K(1, "ele era levado nos braços até a igreja.", casario("dia"), (t, d) => levandoJoao(lerp(430, 640, t / d), 1310, 2, t, { cara: "riso" }), { z: [1, 1.1, 540, 980], tr: "corte", som: [[0.05, "passos"], [0.4, "passos"], [0.8, "passos"], [1.2, "passos"]] }),
+  K(2, "Já sem força para falar muito,", salaDeEfeso, (t) => efesio(2, 210, 1310, 2.2, t, { olhar: 0.6 }) + efesio(1, 880, 1310, 2.2, t, { dir: -1, olhar: 0.6 }) + joaoIdoso(540, 1330, 2.4, t, { cara: "feliz", inclina: S(t * 1.4) * 4, pose: "peito" }), { z: [1, 1.12, 540, 940], tr: "corte", som: [[0.05, "vento"]] }),
+  K(2, "dizia só isto:", salaDeEfeso, (t) => joaoIdoso(540, 1460, 3.6, t, { cara: "feliz", fala: [[0, 0], [0.7, 1]], pose: "peito" }), { z: [1, 1.13, 540, 860], tr: "corte" }),
+  K(2, "filhinhos, amai-vos uns aos outros!", ceuLuz("ouro", 760, 1000), (t) => joaoIdoso(540, 1440, 3.5, t, { cara: "riso", fala: 1, pose: "abre" }) + coracao(230, 620 - t * 20, 1.8, t) + coracao(850, 560 - t * 26, 2.2, t + 1), { z: [1, 1.14, 540, 860], tr: "luz", som: [[0.05, "coro"]] }),
+  K(3, "No outro encontro, de novo.", salaDeEfeso, (t) => quemOuve(t, "feliz") + joaoIdoso(540, 1240, 2.3, t, { cara: "riso", fala: 1, pose: "maos" }), { z: [1, 1.12, 540, 940], tr: "corte", som: [[0.05, "passos"]] }),
+  K(3, "E de novo!", salaDeEfeso, (t) => efesio(3, 540, 1420, 3.3, t, { cara: "surpresa", olhar: S(t * 4) * 0.5, pose: "cobre" }), { z: [1, 1.14, 540, 880], tr: "corte", som: [[0.05, "risada"]] }),
+  K(4, "Mestre, por que o senhor", salaDeEfeso, (t) => efesio(0, 540, 1420, 3.4, t, { cara: "surpresa", fala: 1, olhar: 0.4, pose: "peito" }), { z: [1, 1.12, 540, 880], tr: "corte" }),
+  K(4, "repete sempre isso?", salaDeEfeso, (t) => efesio(0, 330, 1320, 2.8, t, { cara: "surpresa", fala: 1, olhar: 0.6, pose: "maos" }) + joaoIdoso(790, 1320, 2.6, t, { dir: -1, cara: "feliz", olhar: 0.6, pose: "peito" }), { z: [1, 1.12, 540, 920], tr: "corte" }),
+  K(5, "Porque é o mandamento do Senhor.", salaDeEfeso, (t) => clarao(540, 820, 500, 0.7) + joaoIdoso(540, 1460, 3.7, t, { cara: "feliz", fala: 1, cima: 0.3, pose: "apontaAlto" }), { z: [1, 1.13, 540, 860], tr: "corte", som: [[0.05, "vento"]] }),
+  K(5, "Se só isso for feito, já basta!", ceuLuz("ouro", 760, 1000), (t) => efesio(2, 330, 1320, 2.7, t, { cara: "riso", olhar: 0.6, pose: "abraca" }) + efesio(3, 730, 1320, 2.7, t, { dir: -1, cara: "riso", olhar: 0.6, pose: "abraca" }) + coracao(535, 610 - S(t * 3) * 10, 2.4, t), { z: [1, 1.13, 540, 920], tr: "luz", som: [[0.05, "coro"]] }),
+  K(6, "João tinha ouvido isso", ceuLuz("noite", 760, 1000), (t) => clarao(540, 820, 480, 0.8) + joaoIdoso(540, 1450, 3.6, t, { cara: "feliz", cima: 0.6, olhar: 0.3, pose: "peito" }), { z: [1, 1.13, 540, 860], tr: "funde", som: [[0.05, "vento"]] }),
+  K(6, "do próprio Jesus, na última ceia.", casaDe(1), (t) => clarao(540, 760, 560, 0.9) + P("jesus", 540, 1330, 3.1, t, { cara: "feliz", fala: 1, pose: "abre" }) + g(540, 1270, 1.5, mesa(330, g(-90, -36, 1, pao(1)) + g(110, -24, 0.8, calice))), { z: [1, 1.12, 540, 900], tr: "funde", som: [[0.05, "coro"]] }),
+  K(7, "Hoje, procure um velhinho da sua família", casaDe(1), (t) => P("menino", 540, 1460, 4, t, { cara: "riso", olhar: 0.4, fala: 1, pose: "peito" }), { z: [1, 1.12, 540, 880], tr: "corte", som: [[0.05, "risada"]] }),
+  K(7, "e escute de novo aquela mesma história.", casaDe(1), (t) => P("idoso", 350, 1330, 2.8, t, { cara: "riso", fala: 1, olhar: 0.5, cima: -0.3, pose: "abre" }) + P("menino", 780, 1350, 3, t, { dir: -1, cara: "riso", olhar: 0.5, cima: 0.4, pose: "peito" }), { z: [1, 1.13, 540, 920], tr: "luz", som: [[0.3, "risada"]] }),
+  { f: 8, ...fecho((t) => ceuLuz("ouro", 760, 1000)([540, 820, 1.06], t) + joaoIdoso(540, 1490, 3.4, t, { cara: "feliz", pose: "abre" }), "O santo de cada dia, no app."), t: "São João, rogai por nós!" },
+];

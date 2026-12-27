@@ -1,0 +1,23 @@
+// inclui: pecas-dezembro-2.js
+const TITULO = "Por que hoje todo mundo se ajoelha no Credo?";
+const festa = nave(OURO);
+const planos = [
+  { f: 0, t: "Por que todo mundo se ajoelha hoje?", limpo: 1, som: [[0.2, "passos"], [0.8, "batida"]], d: inicio("Todo mundo", "se ajoelha hoje?", festa, (t) => P("menino2", 540, 1790, 4.5, t, { cara: "surpresa", olhar: S(t * 3) * 0.8, cima: -0.2, pose: "peito" }) + [[180, 1660, "homem"], [900, 1660, "mulher"]].map(([x, y, p], i) => t > 0.7 + i * 0.25 ? ajoelhado(p, x, y, 2.3, t, { dir: i ? -1 : 1 }) : P(p, x, y, 2.3, t, { dir: i ? -1 : 1, cara: "feliz" })).join(""), "Missa de Natal em desenho") },
+  K(1, "Na missa de Natal,", festa, (t) => g(540, 1310, 0.95, estabuloPequeno(t)), { z: [1, 1.16, 540, 1100], tr: "corte", som: [[0.05, "coro"]] }),
+  K(1, "preste atenção no Credo.", festa, (t) => povo(t, [["idosa", 150, 2.2], ["homem2", 390, 2.2], ["menina", 630, 2.6], ["mulher2", 890, 2.2]], () => ({ cara: "feliz", fala: 1, cima: 0.3, pose: "peito" }), 1310), { z: [1, 1.12, 540, 920], tr: "corte", som: [[0.05, "coro"]] }),
+  K(1, "Nos outros domingos, todos se inclinam", nave(VERDE), (t) => povo(t, [["homem", 190, 2.3], ["menino", 480, 2.8], ["mulher", 830, 2.3]], () => ({ cara: "reza", pose: "ora", inclina: 22 * ease((t - 0.3) / 0.7) }), 1310), { z: [1, 1.1, 540, 920], tr: "corte", som: [[0.4, "vento"]] }),
+  K(1, "quando se diz que o Filho de Deus se fez homem.", nave(VERDE), (t) => P("menina", 540, 1470, 4.1, t, { cara: "reza", pose: "peito", inclina: 14 + S(t * 2) * 2 }), { z: [1, 1.13, 540, 860], tr: "funde", som: [[0.05, "coro"]] }),
+  K(2, "Hoje, o joelho vai até o chão!", festa, (t) => (t < 0.55 ? P("homem2", 540, 1360, 3.2, t, { cara: "feliz", pose: "ora" }) : ajoelhado("homem2", 540, 1360, 3.2, t)), { z: [1, 1.13, 540, 960], tr: "corte", som: [[0.5, "batida"]] }),
+  K(2, "Só acontece em dois dias do ano:", ceuLuz("ouro", 760, 1000), (t) => g(310, 860, 1.35 * pop(t, 0.1, 0.4), folhinha(25, "dezembro"), -4) + g(780, 900, 1.35 * pop(t, 0.7, 0.4), folhinha(25, "março"), 4), { z: [1, 1.1, 540, 860], tr: "corte", som: [[0.1, "papel"], [0.7, "papel"]] }),
+  K(2, "no dia de Natal", estabulo, (t) => clarao(540, 980, 520, 1) + g(540, 1090, 2.4, cocho(t)), { z: [1, 1.16, 540, 980], tr: "corte", som: [[0.05, "coro"]] }),
+  K(2, "e na Anunciação do anjo a Maria.", casaDe(0), (t) => gabriel(270, 1120, 2.3, t, { cara: "feliz", fala: 1, olhar: 0.5, pose: "estende" }) + mariaDe(780, 1310, 2.6, t, { dir: -1, olhar: 0.5, cima: 0.2, pose: "peito" }), { z: [1, 1.12, 540, 920], tr: "luz", som: [[0.05, "vento"]] }),
+  K(3, "“E o Verbo se fez carne", ceuLuz("noite", 760, 1000), (t) => estrelas(t, 60, 900) + maeQueEspera("maria", 540, 1430, 3.4, t, { k: 2.3, cara: "reza", pose: "peito" }), { z: [1, 1.13, 540, 900], tr: "luz", som: [[0.05, "coro"]] }),
+  K(3, "e habitou entre nós.”", ceuLuz("noite", 860, 1000), (t) => estrelas(t, 60, 900) + raios(540, 960, 640, t, 26, 0.5) + clarao(540, 960, 560, 1) + g(540, 1070, 2.6, cocho(t)), { z: [1, 1.18, 540, 960], tr: "luz", som: [[0.05, "coro"]] }),
+  K(3, "Deus ficou tão pequeno que coube no colo.", estabulo, (t) => comBebe(540, 1450, 3.5, t, { cara: "feliz", inclina: S(t * 1.6) * 3 }), { z: [1, 1.14, 540, 900], tr: "funde", som: [[0.05, "vento"]] }),
+  K(4, "Não consegue se ajoelhar?", festa, (t) => P("idoso", 540, 1420, 3.4, t, { cara: "triste", cima: -0.3, pose: "peito" }), { z: [1, 1.12, 540, 880], tr: "corte" }),
+  K(4, "Incline a cabeça, e o coração junto.", festa, (t) => clarao(540, 860, 520, 0.8) + P("idoso", 540, 1420, 3.4, t, { cara: "reza", pose: "ora", inclina: 16 * ease(t / 0.8) }) + coracao(790, 900 - S(t * 3) * 12, 2.2, t), { z: [1, 1.13, 540, 880], tr: "luz", som: [[0.05, "coro"]] }),
+  K(5, "E em casa, hoje, ajoelhe-se um minutinho", salaDeNatal(), (t) => g(730, 1310, 0.62, estabuloPequeno(t)) + ajoelhado("menina", 270, 1330, 3.2, t, { cara: "feliz", olhar: 0.6 }), { z: [1, 1.12, 540, 1020], tr: "corte", som: [[0.05, "passos"]] }),
+  K(5, "diante do presépio,", salaDeNatal({ escura: 1 }), (t) => clarao(540, 1000, 460, 0.8) + g(540, 1300, 0.95, estabuloPequeno(t)), { z: [1, 1.16, 540, 1100], tr: "funde", som: [[0.05, "vento"]] }),
+  K(5, "e diga: obrigado por ter vindo!", salaDeNatal({ escura: 1 }), (t) => clarao(540, 820, 520, 0.8) + P("menina", 540, 1470, 4.1, t, { cara: "riso", fala: 1, pose: "ora", cima: -0.2 }), { z: [1, 1.13, 540, 860], tr: "luz", som: [[0.05, "coro"]] }),
+  { f: 6, ...fecho((t) => ceuLuz("noite", 800, 1000)([540, 820, 1.06], t) + estrelas(t, 60, 900) + g(540, 1360, 1.05, estabuloPequeno(t)), "As orações de cada dia, no app."), t: "Menino Jesus, nós te adoramos!" },
+];
