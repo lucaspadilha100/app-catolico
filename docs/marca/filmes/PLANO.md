@@ -29,12 +29,15 @@ A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true
 |---|---|---|---|
 | Marcos | 16 | 28/12 | 27/1 |
 | João | 21 | 29/1 | 10/3 |
-| Folga para atraso (ou os primeiros de Lucas) | | 12/3 | 20/3 |
+| Pausa (aprovada pelo dono) | | 12/3 | 20/3 |
 | **Série da Semana Santa** | 8, um por dia | 21/3 | 28/3 |
 | Lucas | 24 | 30/3 | 15/5 |
 | Mateus | 28 | 17/5 | 10/7 |
+| Atos dos Apóstolos | 28 | 12/7 | 4/9 |
+| Gênesis 1 a 3 | 3 | 6/9 | 10/9 |
+| Gênesis 4 a 50 | 47 | 12/9 | 13/12 (quando o dono aprovar) |
 
-Se um capítulo não ficar pronto na data, a fila inteira anda para a frente: nunca se pula capítulo. Na Semana Santa não sai capítulo. No fim de cada livro, o filme completo no YouTube. Por ora, só os Evangelhos.
+Se um capítulo não ficar pronto na data, a fila inteira anda para a frente: nunca se pula capítulo. Na Semana Santa não sai capítulo. No fim de cada livro, o filme completo no YouTube. Os Evangelhos, Atos e Gênesis 1 a 3 estão aprovados (27/12/2026).
 
 ## A série da Semana Santa (21 a 28 de março de 2027)
 Pedido do dono: a semana inteira dedicada, um Reels por dia, como uma série. Cada dia segue o que a Igreja lê naquele dia. Capa própria: "Semana Santa" e o nome do dia.
