@@ -1,0 +1,22 @@
+// inclui: pecas-dezembro-1.js
+const TITULO = "Desse toco seco nasceu uma flor!";
+const planos = [
+  { f: 0, t: "Desse toco seco nasceu uma flor!", limpo: 1, som: [[0.2, "vento"], [1, "coro"]], d: inicio("Desse toco seco", "nasceu uma flor!", bosqueCortado("ouro"), (t) => g(540, 1680, 2.3, toco(t, ease((t - 0.3) / 1.4))), AB) },
+  Z12(1, "Quem contou foi o profeta Isaías,", campo("ouro"), (t) => isaias(540, 1420, 3.4, t, { cara: "feliz", fala: 1, pose: "prega", olhar: S(t * 2) * 0.3 }), "funde"),
+  Z12(1, "séculos antes de Jesus nascer.", quartoDaNoite, (t) => isaias(540, 1410, 3.4, t, { cara: "serio", cima: 0.6, pose: "escreve" }) + g(540, 1240, 1.5, mesa(330, g(-40, -34, 0.5, `<g transform="scale(1 .42)">${folhaEscrita(t, 1.2, "#5a4632")}</g>`) + g(230, -26, 1.2, lamparina(t)))), "corte", "papel", [1, 1.13, 540, 900]),
+  Z12(2, "A família do rei Davi era uma árvore enorme.", campo("dia"), (t) => g(540, 1330, 3.6 * pop(t, 0, 0.7), arvore(t, 1)) + P("rei", 210, 1370, 1.9, t, { cara: "riso", olhar: 0.6, cima: -0.5, pose: "abre", roupa: { tunica: "#b5743c", manto: "#7a4d9a" } }), "corte", null, [1, 1.1, 540, 900]),
+  Z12(2, "Depois, só sobrou o toco.", bosqueCortado("tarde"), (t) => g(540, 1360, 2.1, toco(t, 0)) + folhasAoVento(t, 12), "funde", "vento", [1, 1.18, 540, 1000]),
+  Z12(3, "Mas Deus prometeu:", ceuLuz("madrugada", 520, 1200), (t) => isaias(540, 1450, 3.2, t, { cara: "surpresa", cima: -0.7, pose: "maos" }) + clarao(540, 380, 500, 1), "luz", "coro"),
+  Z12(4, "“Uma vara sairá do tronco de Jessé,", bosqueCortado("ouro"), (t, d) => g(540, 1340, 2, toco(t, 0.15 + 0.55 * ease(t / d), 1, 0)), "corte", null, [1, 1.16, 540, 880]),
+  Z12(4, "e uma flor brotará da sua raiz.”", bosqueCortado("ouro"), (t, d) => g(540, 1400, 2.4, toco(t, 0.7 + 0.3 * ease(t / d), 1, ease((t + 0.4) / 1.2))) + petalas(t, 10), "corte", "coro", [1, 1.16, 540, 860]),
+  Z12(5, "Jessé era o pai de Davi.", campo("dia"), (t) => P("idoso", 390, 1400, 3.1, t, { cara: "riso", olhar: 0.5, cima: 0.3, pose: "estende" }) + P("menino", 720, 1420, 3.4, t, { dir: -1, cara: "riso", olhar: 0.4, cima: -0.4, pose: "peito" }) + g(940, 1420, 1.5, ovelha(t)) + g(150, 1430, 1.4, ovelha(t, 2)), "corte"),
+  Z12(5, "E da família de Davi nasceu Jesus!", estabulo, (t) => mariaDe(290, 1330, 2.5, t, { cara: "feliz", olhar: 0.6, cima: 0.5, pose: "ora" }) + joseDe(800, 1330, 2.5, t, { dir: -1, cara: "riso", olhar: 0.6, cima: 0.5, pose: "peito" }) + clarao(545, 1130, 330, 0.9) + g(545, 1190, 1.6, cocho(t)), "luz", "coro", [1, 1.12, 540, 960]),
+  Z12(6, "Com ele, vem a paz:", campo("ouro"), (t) => g(260, 1330, 2, lobo(t)) + g(850, 1340, [-2.2, 2.2], ovelha(t, 1)), "funde", null, [1, 1.12, 540, 1150]),
+  Z12(6, "“O lobo morará com o cordeiro...", campo("ouro"), (t) => g(430, 1390, 2.9, lobo(t)) + g(420 + S(t * 2) * 4, 1160, 1.5, ovelha(t, 2)) + g(880, 640, 1.4, coracao(0, 0, 1, t)), "corte", null, [1, 1.12, 560, 1080]),
+  Z12(6, "e um menino pequenino os guiará.”", campo("ouro"), (t, d) => g(lerp(700, 640, t / d), 1310, 1.3, leao(t)) + g(lerp(960, 900, t / d), 1330, [-1.3, 1.3], ovelha(t)) + g(lerp(250, 200, t / d), 1310, 1.1, lobo(t)) + P("menino2", lerp(480, 430, t / d), 1400, 3, t, { dir: -1, anda: "anda", cara: "riso", pose: "aponta" }), "corte", "passos", [1, 1.12, 540, 1000]),
+  Z12(7, "Repare: Deus não mandou um exército.", romaAntiga("dia"), (t) => vezes(5, (i) => P("soldado", 140 + i * 200, 1330 + (i % 2) * 40, 2.2, t, { cara: "serio", k: i, anda: "anda", pose: "parado" })), "corte", "passos", [1, 1.1, 540, 950]),
+  Z12(7, "Mandou um brotinho.", ceuLuz("ouro", 860, 1000), (t) => g(540, 1290, 1.7, toco(t, 0.35 + 0.1 * S(t * 2), 1, 0)) + P("menina", 860, 1420, 2.6, t, { dir: -1, cara: "surpresa", cima: 0.3, olhar: 0.5, pose: "maos" }), "luz", "coro", [1, 1.18, 560, 1000]),
+  Z12(8, "Hoje, plante um broto de paz:", casaDe(0), (t) => P("mulher2", 540, 1430, 3.5, t, { cara: "feliz", cima: 0.4, pose: "carrega" }) + g(550, 1180, 0.62, toco(t, 0.5, 1, 0)), "funde"),
+  Z12(8, "mande um oi para quem anda longe de você.", casaDe(0), (t) => P("mulher2", 540, 1430, 3.5, t, { cara: [[0, "serio"], [0.9, "riso"]], cima: 0.4, olhar: 0.2, pose: "segura" }) + g(720, 1010, 1.15, celular(1, g(0, -10, pop(t, 0.8, 0.4), `<rect x="-42" y="-30" width="84" height="54" rx="14" fill="#7fc26a"/>` + txt(0, -3, 34, "Oi!", "#fff"))), 8), "corte", "papel"),
+  { f: 9, ...fecho((t) => bosqueCortado("ouro")([540, 820, 1.06], t) + g(540, 1400, 2.4, toco(t, 1)) + petalas(t, 16), "O Advento de cada dia, no app."), t: "Vinde, Senhor Jesus!" },
+];

@@ -1,0 +1,7 @@
+# Fontes: Ele recortou o nome dos amigos! (Reels de 03/12/2027)
+
+- **Ele tirou das cartas dos companheiros os nomes, escritos pela mão de cada um, e os levava sempre consigo, com a fórmula da sua profissão:** carta de São Francisco Xavier aos companheiros da Europa, de Amboino, 10/05/1546, n. 10. Lida em espanhol na edição digital das Cartas (Biblioteca Alexandriae), nota da edição incluída: ao morrer, no relicário do pescoço estavam a fórmula da profissão e a assinatura de Santo Inácio cortada de uma carta. https://ia600702.us.archive.org/34/items/ColeccionGrandesSantos/SanFranciscoJavier-Cartas.pdf Arquivo PDF baixado (não passou pelo WebFetch) e lido em 27/12/2026.
+- **Paris com Santo Inácio, mais de três anos em navios, os doentes, os pobres, as crianças e o catecismo cantado, o Japão, a morte em 03/12/1552 numa ilha diante da China:** Francisco, audiência de 17/05/2023. https://www.vatican.va/content/francesco/pt/audiences/2023/documents/20230517-udienza-generale.html Lido por WebFetch em 27/12/2026.
+- **O que ficou de fora:** os perigos do mar e os tesouros da terra, que são o assunto da frase do mesmo dia; números de batizados.
+- **Desenho:** a carta não diz quais eram os nomes. "Inácio" vem da nota da edição; "Pedro" (Fabro) e "Simão" (Rodrigues), companheiros de Paris, são escolha do desenho. O saquinho no peito representa o relicário.
+- Roteiro: `scripts/instagram/especial/filme/curtas/nomes-no-peito.js`.
