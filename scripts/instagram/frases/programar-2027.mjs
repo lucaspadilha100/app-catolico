@@ -1,9 +1,10 @@
-// ARTES=<pasta com data/feed.jpg> node scripts/instagram/frases/programar-2027.mjs [--ver]: guarda as artes aprovadas e põe cada frase às 13:40 do seu dia
+// ARTES=<pasta com data/feed.jpg> node scripts/instagram/frases/programar-2027.mjs [--ver] [junho-a-setembro setembro-a-dezembro]: guarda as artes aprovadas e põe cada frase às 13:40 do seu dia
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const instagram = join(import.meta.dirname, "../../../docs/marca/instagram");
-const frases = JSON.parse(readFileSync(join(instagram, "frases-2027/frases.json"), "utf8"));
+const listas = process.argv.slice(2).filter((a) => !a.startsWith("--"));
+const frases = (listas.length ? listas : ["frases"]).flatMap((l) => JSON.parse(readFileSync(join(instagram, `frases-2027/${l}.json`), "utf8")));
 const artes = process.env.ARTES, ver = process.argv.includes("--ver");
 const faltam = frases.filter((f) => ["feed.jpg", "stories.jpg"].some((n) => !existsSync(join(artes, f.data, n))));
 if (faltam.length) throw new Error(`Falta a arte de: ${faltam.map((f) => f.data).join(", ")}`);
