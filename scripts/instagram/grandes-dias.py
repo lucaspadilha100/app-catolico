@@ -1,6 +1,6 @@
-# python3 scripts/instagram/grandes-dias.py: escreve docs/marca/instagram/grandes-dias-2027.json
+# python3 scripts/instagram/grandes-dias.py: junta as festas da Igreja e as do RN (grandes-dias-rn.json) e escreve grandes-dias-2027.json e GRANDES-DIAS-2027.md
 # peso 1 = dia cheio (bom dia, história, frase, vídeo e oração); 2 = vídeo especial e post; 3 = entra no santo do dia e no Reels das 17:40
-import json, os
+import datetime, json, os
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SAIDA = os.path.join(AQUI, "../../docs/marca/instagram/grandes-dias-2027.json")
@@ -129,3 +129,18 @@ dias.sort(key=lambda d: (d["data"], d["peso"]))
 with open(SAIDA, "w", encoding="utf-8") as f:
     f.write("[\n" + ",\n".join("  " + json.dumps(d, ensure_ascii=False) for d in dias) + "\n]\n")
 print(len(dias), "grandes dias;", sum(d["peso"] == 1 for d in dias), "de peso 1")
+
+MESES = "Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro Dezembro".split()
+SEMANA = "seg ter qua qui sex sáb dom".split()
+TRATO = {1: "Dia cheio", 2: "Dia importante", 3: "Lembrança"}
+md = ["# Os grandes dias de 2027", "", "Pedido do dono (27/12/2026): nenhuma festa da Igreja, de Nossa Senhora, dos santos importantes, do Rio Grande do Norte ou de Natal pode passar em branco. Este arquivo é gerado por `scripts/instagram/grandes-dias.py`; o que falta em cada dia sai em `node scripts/instagram/conferir-agenda.mjs`.", "",
+      "- **Dia cheio:** bom dia (07:10), oração nos stories (11:10), frase (13:40) e vídeo em desenho (19:20), além da grade normal.", "- **Dia importante:** bom dia (07:10) e vídeo em desenho (19:20).", "- **Lembrança:** o santo do dia (08:40 e 12:40), que o robô faz sozinho, ou uma menção na legenda.", "", "Data móvel ou calculada, feriado e fonte de cada festa do RN estão em `grandes-dias-rn.json`. Festa com `duvida` ali é conferida de novo antes de publicar.", ""]
+for m, nome in enumerate(MESES, 1):
+    md += ["## " + nome, "", "| Dia | Festa | Como tratamos |", "|---|---|---|"]
+    for d in dias:
+        q = datetime.date.fromisoformat(d["data"])
+        if q.month == m:
+            f = d["nome"] + (f", {d['lugar']}" if d.get("lugar") else "")
+            md.append(f"| {SEMANA[q.weekday()]} {q.day}/{q.month} | {'**' + f + '**' if d['peso'] == 1 else f} | {TRATO[d['peso']]} |")
+    md.append("")
+open(os.path.join(os.path.dirname(SAIDA), "GRANDES-DIAS-2027.md"), "w", encoding="utf-8").write("\n".join(md))

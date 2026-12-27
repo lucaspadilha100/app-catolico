@@ -31,6 +31,8 @@ Pedido do dono (27/12/2026): "deixar o ano todo completo e depois só ver se sur
 Roteiro próprio até 1/6 primeiro. De 2/6 a 31/12, a maior parte dos trechos são de Mateus e Lucas, já desenhados nos capítulos: o roteiro dinâmico aproveita os personagens e cenários. Dia sem roteiro próprio usa o recorte do capítulo, para nunca faltar.
 
 ## Dias especiais (19:20), de agosto a dezembro
+A lista completa das festas, com as do RN e de Natal e o que cada uma leva, está em `GRANDES-DIAS-2027.md`.
+
 | Data | Dia |
 |---|---|
 | qua 4/8 | Santo Cura d'Ars, dia do padre |
