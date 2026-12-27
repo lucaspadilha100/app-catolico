@@ -1,0 +1,13 @@
+// inclui: 7-pecas.js
+const planos = [
+  // capa: Estêvão no conselho, com a luz do céu sobre ele
+  { d: (t, d, x = 540) => { const c = [540, 780, lerp(1, 1.05, t / d)], y = DEITADO ? 1250 : 1262, e = DEITADO ? 1 : 0.76; return conselho(c, t) + luzAlta7(t, x, 1) + cam(c, clarao(x, 960, 520, 0.8) + chefe(0, x - 350, y - 10, 1.85 * e, t, { pose: "queixo", olhar: 0.7 }) + chefe(1, x + 350, y - 10, 1.85 * e, t, { dir: -1, pose: "cruzados", olhar: 0.7 }) + est7(x, y + 10, 2.35 * e, t, { pose: [[0, "noPeito"], [1.6, "levanta"]], cara: "feliz", cima: 0.7, olhar: 0.2 })); } },
+  // o ancião cochila, o vizinho o cutuca, e Estêvão segue falando
+  { d: (t, d) => { const c = zum(t, d, 1.02, 1.09, 540, 880), q = t > 1.5; return conselho(c, t) + cam(c, clarao(230, 900, 380, 0.6) + est7(165, 1250, 2.1, t, { pose: "maosA7", cara: "feliz", fala: 1, olhar: 0.7 }) + chefe(2, 520, 1250, 2.05, t, { pose: "peito", cara: q ? "surpresa" : "dorme", tomba: q ? 0 : 8 + S(t * 3) * 3 }) + chefe(3, 880, 1250, 2.05, t, { dir: -1, pose: q ? "maos" : "leva", cara: "serio", olhar: 0.6 }) + chefe(4, 1230, 1240, 2, t, { dir: -1, pose: "queixo", olhar: 0.7 }) + ouvinte7(-160, 1240, 2, t, { pose: "queixo", cara: "feliz", olhar: 0.7 })); } },
+  // quem escuta de coração aberto enxuga uma lágrima
+  { d: (t, d) => { const c = zum(t, d, 1.03, 1.12, 540, 840); return conselho(c, t) + clarao(420, 820, 520, 0.7) + ouvinte7(400, 1450, 3.2, t, { pose: [[0, "queixo"], [1.1, "noPeito"]], cara: "feliz", lagrima: 1, olhar: 0.6 }) + chefe(1, 870, 1420, 2.7, t, { dir: -1, pose: "cruzados", cara: "bravo", olhar: [[0, 0.6], [1.4, -0.4]] }); } },
+  // Jerusalém vista do monte, no fim da tarde
+  { d: (t, d) => { const c = [540, 780, lerp(1, 1.08, t / d)]; return cam(c, ceu("ouro"), 0.08) + clarao(700, 520, 620, 0.9) + cam(c, nuvens15(t, "#fff", 0.8, 340), 0.2) + cam(c, monte(960, 50, 0.9, "#c9a277"), 0.4) + cam(c, g(560, 1040, 1.25, cidade15("#ecca98", "#d9b27e")), 0.6) + cam(c, `<path d="M-1200 1130 Q500 1040 2300 1130 V2600 H-1200Z" fill="#a8a05c"/>` + g(130, 1180, 1.3, oliveira15(t, 1)) + g(970, 1190, 1.4, oliveira15(t, 4)) + g(-250, 1190, 1.5, oliveira15(t, 3)) + g(1340, 1190, 1.5, oliveira15(t, 6)) + g(430, 1230, 1.3, ovelha(t)) + g(610, 1250, 1.2, ovelha(t, 2))) + bando(200 + t * 170, 420, t, 6, "#fff"); } },
+  // os mantos ficam no chão, a noite cai e as estrelas aparecem
+  { d: (t, d) => { const c = [540, lerp(860, 700, ease(t / d)), 1.03]; return muros7(c, t, "madrugada") + estrelas(t, 120, 900) + luzAlta7(t, 540, 0.7) + cam(c, clarao(540, 1180, 380, 0.6) + vezes(11, (i) => g(40 + i * 100, 1240 + (i % 2) * 30, 1.2 * pop(t, 0.1 + i * 0.13, 0.6), flor(t, i, ["#fff", "#fff1a0", "#ffb3c1", "#b9a2ff"][i % 4])))) + estrelinha(540, 420, 3 + S(t * 3) * 0.4, t * 20); } },
+];
