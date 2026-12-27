@@ -1,0 +1,81 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Literata;src:url(LITERATA) format("woff2");font-weight:200 900}
+@font-face{font-family:Inter;src:url(INTER) format("woff2");font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{background:#000}
+#arte{position:relative;width:1080px;overflow:hidden;background:var(--fundo)}
+#arte.feed{height:1350px}#arte.story,#arte.oracao{height:1920px}
+.quadro{position:absolute;left:0;top:0;width:100%;overflow:hidden}
+.quadro img{position:absolute}
+.dia .quadro{mask-image:linear-gradient(#000 72%,transparent)}
+.dia .quadro.inteiro{mask-image:none}
+.veu{position:absolute;left:0;right:0;bottom:0}
+.texto{position:absolute;left:80px;right:80px;text-align:center;color:#fff}
+.feed .texto{bottom:52px}.story .texto{bottom:200px}
+.story h1{font-size:104px}.story .sub{font-size:43px}.story .ref{font-size:28px}.story .rotulo{font-size:30px}
+.rotulo{font:600 27px/1.3 Inter;letter-spacing:7px;margin-right:-7px;text-transform:uppercase;color:#e3b85f}
+.dia h1{font:600 92px/1.08 Literata;letter-spacing:-1px;text-wrap:balance;margin-top:20px;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.fio{display:block;flex:none;margin:28px auto 0;width:150px;height:14px}
+.sub{font:400 37px/1.42 Literata;text-wrap:balance;margin:24px auto 0;max-width:860px;color:#f3e9da}
+.ref{display:block;font:500 25px/1.4 Inter;color:#d8c7a8;margin-top:8px}
+.marca{display:flex;align-items:center;justify-content:center;gap:12px;font:600 25px Inter;margin-top:34px;opacity:.86}
+.marca img{height:38px}
+.dia .marca img{filter:brightness(0) invert(1)}
+.credito{font:400 19px/1.35 Inter;opacity:.55;margin-top:14px}
+.oracao{color:#341e0d}
+.oracao .moldura{position:absolute;left:0;right:0;top:0;height:var(--h);overflow:hidden}
+.oracao .moldura img{position:absolute}
+.oracao .moldura::after{content:"";position:absolute;inset:auto 0 0;height:210px;background:linear-gradient(transparent,var(--fundo))}
+.oracao .texto{color:#341e0d;top:calc(var(--h) - 6px);bottom:170px;display:flex;flex-direction:column;left:84px;right:84px}
+.oracao .rotulo{color:#9a6a1f}
+.oracao h1{font:600 62px/1.12 Literata;letter-spacing:-.5px;text-wrap:balance;margin-top:12px}
+.oracao .fio{margin-top:22px}
+.reza{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.62em;font:450 44px/1.44 Literata;text-wrap:balance;padding:16px 0 34px}
+.oracao .marca{margin-top:0;color:#5b3a1c}
+.oracao .credito{margin-top:10px;opacity:.6}
+</style>
+<div id="arte"></div>
+<script>
+const FIO = (cor) => `<svg class="fio" viewBox="0 0 150 14"><path d="M0 7h62M88 7h62" stroke="${cor}" stroke-width="1.6"/><path d="M75 0v14M70 4.6h10" stroke="${cor}" stroke-width="2.4"/></svg>`;
+const texto = (t) => (t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;");
+function encaixar(img, L, A, { foco = [0.5, 0.4], zoom = 1, altura = 0.42 }) {
+  const esc = Math.max(L / img.naturalWidth, A / img.naturalHeight) * zoom;
+  const w = img.naturalWidth * esc, h = img.naturalHeight * esc;
+  img.style.width = `${w}px`;
+  img.style.left = `${Math.min(0, Math.max(L - w, L / 2 - foco[0] * w))}px`;
+  img.style.top = `${Math.min(0, Math.max(A - h, A * altura - foco[1] * h))}px`;
+  return +esc.toFixed(2);
+}
+window.montar = async ({ formato, simbolo, foto, enquadre = {}, rotulo, titulo, sub, ref, credito, fundo, reza, corpo }) => {
+  const arte = document.getElementById("arte"), oracao = formato === "oracao", A = formato === "feed" ? 1350 : 1920;
+  arte.className = oracao ? "oracao" : `dia ${formato}`;
+  const parte = Math.round(A * (enquadre.parte ?? (oracao ? 0.385 : formato === "feed" ? 0.86 : 0.8)));
+  arte.style.setProperty("--fundo", fundo ?? (oracao ? "#fbf0dd" : "#120d09"));
+  arte.style.setProperty("--h", `${parte}px`);
+  const marca = `<div class="marca"><img src="${simbolo}">@minhaigrejinhaapp</div><div class="credito">${texto(credito)}</div>`;
+  arte.innerHTML = oracao
+    ? `<div class="moldura"><img src="${foto}"></div><div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO("#b98a3a")}<div class="reza">${reza.map((p) => `<p>${texto(p)}</p>`).join("")}</div>${marca}</div>`
+    : `<div class="quadro ${parte >= A ? "inteiro" : ""}" style="height:${parte}px"><img src="${foto}"></div><div class="veu"></div><div class="texto"><div class="rotulo">${texto(rotulo)}</div><h1>${texto(titulo)}</h1>${FIO("#e3b85f")}<p class="sub">${texto(sub)}${ref ? `<span class="ref">${texto(ref)}</span>` : ""}</p>${marca}</div>`;
+  await Promise.all(["600 92px Literata", "400 37px Literata", "450 44px Literata", "600 27px Inter", "400 19px Inter"].map((f) => document.fonts.load(f)));
+  await Promise.all([...arte.querySelectorAll("img")].map((i) => i.decode()));
+  const escala = encaixar(arte.querySelector(oracao ? ".moldura img" : ".quadro img"), 1080, parte, enquadre);
+  const h1 = arte.querySelector("h1"), linhas = (el) => Math.round(el.offsetHeight / parseFloat(getComputedStyle(el).lineHeight));
+  let t = parseFloat(getComputedStyle(h1).fontSize);
+  while (linhas(h1) > 2 && t > 54) h1.style.fontSize = `${(t -= 2)}px`;
+  const bloco = arte.querySelector(".texto");
+  if (oracao) {
+    const r = arte.querySelector(".reza");
+    let c = corpo ?? 48;
+    r.style.fontSize = `${c}px`;
+    while (r.scrollHeight > r.clientHeight + 1 || bloco.scrollHeight > bloco.clientHeight + 1) {
+      if (c <= 30) break;
+      r.style.fontSize = `${(c -= 0.5)}px`;
+    }
+    return { escala, titulo: t, corpo: c };
+  }
+  const veu = arte.querySelector(".veu"), alto = A - bloco.offsetTop + 190, f = getComputedStyle(arte).getPropertyValue("--fundo");
+  veu.style.cssText = `height:${alto}px;background:linear-gradient(transparent,color-mix(in srgb,${f} 62%,transparent) ${Math.round((170 / alto) * 100)}%,color-mix(in srgb,${f} 90%,transparent) ${Math.round((370 / alto) * 100)}%,${f})`;
+  return { escala, titulo: t, textoComeca: bloco.offsetTop };
+};
+</script>
