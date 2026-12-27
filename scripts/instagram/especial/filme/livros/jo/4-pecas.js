@@ -34,7 +34,7 @@ const JOSE4 = { tunica: "#e2583e", manto: "#f0c04a", faixa: "#3f8fb0", pele: 1, 
 const CAJADO4 = `<path d="M0 210 V-150 Q0 -196 34 -196 Q62 -190 56 -160" stroke="#7d5230" stroke-width="14" fill="none" stroke-linecap="round"/>`;
 const OFICIAL = { tunica: "#3f5f9a", manto: "#8a4a9f", faixa: OURO, pele: 1, cabelo: "#2a1a0c", barba: 1, turbante: "#f6e7c4" };
 const oficial = (x, y, s, t, o = {}) => P("homem", x, y, s, t, { k: 3.6, ...o, roupa: OFICIAL });
-const ESPOSA4 = { tunica: "#f3dcb4", manto: "#3f5f9a", veu: "#7f6ab0", faixa: OURO, pele: 0, cabelo: "#4a2c16" };
+const ESPOSA4 = { tunica: "#f3dcb4", manto: "#8a5a8f", veu: "#9a6fae", faixa: OURO, pele: 0, cabelo: "#4a2c16" };
 const esposa4 = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 8.2, ...o, roupa: ESPOSA4 });
 const FILHO4 = { tunica: "#9ed0c0", manto: "#9ed0c0", faixa: "#4f8f80", pele: 1, cabelo: "#3b2412" };
 const filho4 = (x, y, s, t, o = {}) => P("menino", x, y, s, t, { k: 4.4, ...o, roupa: FILHO4 });
