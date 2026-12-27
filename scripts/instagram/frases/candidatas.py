@@ -3,11 +3,9 @@ import html, json, os, re, sys, time, urllib.parse, urllib.request
 UA = "MinhaIgrejinhaImagens/1.2 python-urllib"
 API = "https://commons.wikimedia.org/w/api.php"
 BUSCAS = {
-    "francisco": ["Pope Francis portrait", "Pope Francis smiling", "Papa Francisco Brasil 2013", "Pope Francis general audience", "Pope Francis Korea"],
-    "leao": ["Pope Leo XIV portrait", "Pope Leo XIV 2025", "Papa Leone XIV", "Pope Leo XIV audience"],
-    "bento": ["Pope Benedict XVI portrait", "Papa Bento XVI Brasil 2007", "Pope Benedict XVI smiling"],
-    "joaopaulo": ["Pope John Paul II portrait", "Pope John Paul II 1980", "Papa João Paulo II", "Pope John Paul II smiling"],
-    "pauloricardo": ["Padre Paulo Ricardo"],
+    "francisco": ["intitle:\"Pope Francis Korea\"", "intitle:\"Papa Francisco\" intitle:2013", "intitle:\"Pope Francis\" intitle:cropped", "incategory:\"Pope Francis in 2014\"", "incategory:\"Portrait photographs of Pope Francis\"", "incategory:\"Pope Francis in Brazil\""],
+    "bento": ["intitle:BentoXVI", "intitle:\"Benedict XVI\" intitle:cropped", "intitle:\"Benedykt XVI\"", "incategory:\"Portrait photographs of Pope Benedict XVI\""],
+    "joaopaulo": ["intitle:\"Pope John Paul II\"", "intitle:\"John Paul II\" intitle:cropped", "intitle:\"Jan Paweł II\" intitle:1979", "incategory:\"Portrait photographs of Pope John Paul II\""],
 }
 saida = sys.argv[1]
 
@@ -33,7 +31,7 @@ for quem, buscas in BUSCAS.items():
     os.makedirs(f"{saida}/{quem}", exist_ok=True)
     vistos = set()
     for b in buscas:
-        q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6", "gsrlimit": "25", "gsrsearch": f"{b} filetype:bitmap filew:>900 fileh:>900", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "960"})
+        q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6", "gsrlimit": "25", "gsrsearch": f"{b} filetype:bitmap filew:>700 fileh:>700", "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": "960"})
         dados = json.loads(pedir(f"{API}?{q}") or "{}")
         for p in dados.get("query", {}).get("pages", {}).values():
             i = p["imageinfo"][0]
