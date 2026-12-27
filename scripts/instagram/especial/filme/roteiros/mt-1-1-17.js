@@ -18,7 +18,7 @@ const pisa_ = (x, y, t) => vezes(6, (i) => { const v = (t * 2.2 + i / 6) % 1; re
 
 const corre_ = (fundo, a, b, o = {}) => (t, d) => {
   const m = d * 0.45, s = o.s ?? 2.3, xa = lerp(-80, 330, ease(t / m)), v = ease((t - m) / (d - m)), xb = lerp(690, 1080, v * v), c = [lerp(400, 690, ease(t / d)), 850, 1.08], y = 1290;
-  return fundo(c, t) + cam(c, clarao(t < m ? xa + 200 : xb + 180, 860, 420, 0.6) + pai_(a[1], xa, y - (t < m ? passo_(t, 13) * 1.4 : 0), s, t, { anda: t < m ? "corre" : 0, pose: t < m + 0.12 ? "tocha12" : "alegria", mao: t < m + 0.12 ? tocha_(t, 0.78) : "", cara: "riso", ...a[2] }) + pai_(b[1], xb, y - (t > m ? passo_(t, 13) * 1.4 : 0), s, t, { dir: t < m + 0.12 ? -1 : 1, anda: t > m + 0.2 ? "corre" : 0, pose: t < m + 0.12 ? "estende" : "tocha12", mao: t >= m + 0.12 ? tocha_(t, 0.78) : "", cara: "riso", ...b[2] }) + (t < m ? pisa_(xa - 60, y, t) : t > m + 0.2 ? pisa_(xb - 60, y, t) : "") + (o.frente ? o.frente(t, d) : "")) + nome_(a[0], 285, 470, t, 0, 400) + nome_(b[0], 770, 585, t, m * 0.75, 420, OURO);
+  return fundo(c, t) + cam(c, clarao(t < m ? xa + 200 : xb + 180, 860, 420, 0.6) + pai_(a[1], xa, y - (t < m ? passo_(t, 13) * 1.4 : 0), s, t, { anda: t < m ? "corre" : 0, pose: t < m + 0.12 ? "tocha12" : "alegria", mao: t < m + 0.12 ? tocha_(t, 0.78) : "", cara: "riso", ...a[2] }) + pai_(b[1], xb, y - (t > m ? passo_(t, 13) * 1.4 : 0), s, t, { dir: t < m + 0.12 ? -1 : 1, anda: t > m + 0.2 ? "corre" : 0, pose: t < m + 0.12 ? "estende" : "tocha12", mao: t >= m + 0.12 ? tocha_(t, 0.78) : "", cara: "riso", ...b[2] }) + (t < m ? pisa_(xa - 60, y, t) : t > m + 0.2 ? pisa_(xb - 60, y, t) : "") + (o.frente ? o.frente(t, d) : "")) + nome_(a[0], 285, 470, t, 0, 400) + nome_(b[0], 755, 505, t, m * 0.75, 420, OURO);
 };
 const salta_ = (fundo, l, o = {}) => (t, d) => {
   const n = l.length, xs = n === 2 ? [250, 830] : [170, 540, 910], s = o.s ?? (n === 2 ? 2.5 : 2), y = 1290, q = d * 0.8 / (n - 1), i = Math.min(n - 2, Math.floor(t / q)), v = cl((t - i * q) / (q * 0.8)), hy = y - 190 * s, dx = 62 * s, fx = lerp(xs[i] + dx, xs[i + 1] - dx * (o.dx ?? 1), v), fy = hy - 210 * S(PI * v), c = [lerp(515, 565, ease(t / d)), 850, (n === 2 ? 1.05 : 0.99) + 0.05 * (t / d)];
@@ -30,7 +30,7 @@ const torres_ = (n, l) => (t, d) => {
 };
 const perto_ = (fundo, a, b, o = {}) => (t, d) => {
   const m = d * 0.35, u = ease((t - m * 0.5) / 0.5), c = [lerp(600, 520, ease(t / d)), 850, 1.03 + 0.1 * (t / d)];
-  return fundo(c, t) + multiplica("#3f3c74", 0.72 * (1 - 0.6 * u)) + cam(c, clarao(600, 900, 640 * (0.4 + 0.6 * u), 0.95) + pai_(b[1], 640, 1480, 3.3, t, { dir: -1, pose: "maos", cara: u > 0.5 ? "riso" : "surpresa", olhar: 0.5, cima: -0.4, ...b[2] }) + pai_(a[1], lerp(-260, 30, sai(t / m)), 1450, 2.8, t, { pose: "ampara6", cara: "feliz", olhar: 0.7, ...a[2] }) + g(lerp(120, 375, sai(t / m)), 1170, 1.7, lamparina(t, 1))) + nome_(a[0], 240, 330, t, 0, 330) + nome_(b[0], 750, 370, t, m, 460, OURO);
+  return fundo(c, t) + multiplica("#3f3c74", 0.72 * (1 - 0.6 * u)) + cam(c, clarao(600, 900, 640 * (0.4 + 0.6 * u), 0.95) + pai_(b[1], 640, 1480, 3.3, t, { dir: -1, pose: "maos", cara: u > 0.5 ? "riso" : "surpresa", olhar: 0.5, cima: -0.4, ...b[2] }) + pai_(a[1], lerp(-260, 30, sai(t / m)), 1450, 2.8, t, { pose: "ampara6", cara: "feliz", olhar: 0.7, ...a[2] }) + g(lerp(120, 375, sai(t / m)), 1170, 1.7, lamparina(t, 1))) + nome_(a[0], 240, 330, t, 0, 330) + nome_(b[0], 745, 285, t, m, 460, OURO);
 };
 const janelas_ = (n, l) => (t, d) => {
   const k = l.length, q = d * 0.8 / k, c = [lerp(440, 640, ease(t / d)), 850, 1.06];
