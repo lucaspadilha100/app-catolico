@@ -1,5 +1,5 @@
 # python narrar.py <planos.json> <pasta> [voz.zip]: narra cada fala, acha o tempo de cada palavra e grava <pasta>/tempos.json. Fala que está em voz.zip não é narrada de novo
-import asyncio, json, os, re, subprocess, sys, zipfile
+import asyncio, json, os, re, subprocess, sys, time, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "../../reel"))
@@ -8,6 +8,7 @@ from montar import duracao
 
 LETRAS = re.compile(r"[^0-9a-zà-úâêôãõç]", re.I)
 ENTRE_FALAS = 0.28
+ESPERAS = [2, 6, 15, 30]
 
 
 def limpa(t):
@@ -39,6 +40,7 @@ def da_guarda(texto, wav):
 
 
 def narrar(texto, wav, ritmo=None):
+    global ESPERAS
     guardado = wav + ".json"
     if os.path.exists(wav) and os.path.exists(guardado):
         marcas = json.load(open(guardado))
@@ -50,7 +52,7 @@ def narrar(texto, wav, ritmo=None):
         json.dump(marcas, open(guardado, "w"), ensure_ascii=False)
         return marcas
     marcas = []
-    for tentativa in range(3):
+    for espera in [*ESPERAS, None]:
         try:
             mp3 = wav + ".mp3"
             marcas = asyncio.run(ouvir(texto, mp3, ritmo))
@@ -58,7 +60,10 @@ def narrar(texto, wav, ritmo=None):
             os.remove(mp3)
             break
         except Exception as e:
-            if tentativa == 2:
+            if espera is not None:
+                time.sleep(espera)
+            else:
+                ESPERAS = []
                 print(f"::warning::A voz neural falhou ({e}); a narração sai na voz livre.", file=sys.stderr)
                 piper(texto, wav)
                 marcas = []
