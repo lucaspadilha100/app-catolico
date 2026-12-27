@@ -1,0 +1,40 @@
+name: Instagram (números)
+
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/instagram-numeros.yml, scripts/instagram/numeros.mjs]
+  schedule:
+    - cron: "25 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/instagram
+          filter: blob:none
+      - name: Manter os agendamentos ligados
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for w in instagram.yml instagram-relogio.yml instagram-token.yml instagram-numeros.yml youtube.yml; do
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/$w/enable" && echo "$w ligado" || echo "::warning::Não deu para religar $w."
+          done
+      - name: Ler e cifrar
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          node scripts/instagram/numeros.mjs /tmp/n.json
+          openssl rand -hex 32 > /tmp/k
+          gzip -9 /tmp/n.json
+          echo "CHAVE:$(openssl pkeyutl -encrypt -pubin -inkey scripts/instagram/numeros-publica.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/k | base64 -w0)"
+          openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k -in /tmp/n.json.gz | base64 -w 2000 | sed 's/^/DADO:/'
