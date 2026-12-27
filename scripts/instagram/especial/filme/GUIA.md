@@ -40,3 +40,12 @@ Padrão aprovado pelo dono em 25/12/2026. O que ele pediu: nada estático. Cada 
 
 ## Capítulo inteiro e versão deitada
 A mesma cena sai em pé e deitada (`FORMATO=deitado`: a janela vai de x = -484 a 1564 e de y = 168 a 1320, com a legenda a partir de y = 1090). Ao escrever, deixe rostos, nomes e balões abaixo de y = 230, cenário sem buraco dos lados, e ninguém parado "fora da tela" em x entre -400 e 0 ou 1080 e 1500: deitado, ele aparece. Capítulos: `docs/marca/filmes/PLANO.md`.
+
+## Evangelho do dia dinâmico (padrão aprovado pelo dono em 27/12/2026)
+O das 10:10 não é um pedaço do capítulo: "um queremos fisgar o público com vídeos mais longos e calmos; o Evangelho do dia é mais dinâmico". Modelo: `roteiros/lc-18-9-14.js`. Todo dia de 1/3/2027 em diante tem roteiro próprio, feito assim:
+- **Gancho no lugar do anúncio:** o primeiro plano narra uma ou duas frases curtas que dão vontade de saber o resto ("Dois homens rezaram. Só um voltou perdoado. Qual?"), com a pergunta na tela em letra grande. Só o que está no texto daquele dia: nada de suspense falso, de medo nem de julgar pessoa ou povo. `TITULO` é curto e honesto.
+- **Ritmo:** primeiro plano com `ritmo: "+6%", respiro: 0.12, dia: 1`. Planos de 0,8 a 2,2 s, raramente 2,8. Cada corte muda enquadramento, lado ou lugar.
+- **Movimento forte de câmera** (chega de repente, acompanha, vira), gesto que se vê no celular pequeno, comparação visual que explica a frase num segundo. Humor leve quando o trecho aceita; em Paixão, Eucaristia, pecado e doença, não.
+- **Cena nova:** personagens e cenários podem vir de `livros/<livro>/<cap>-pecas.js` (`// inclui:`), mas as cenas e enquadramentos são outros. Quem viu o capítulo não pode achar que é o mesmo vídeo.
+- **Discurso** (João 5, 6, 14 a 17): cada frase vira imagem (o caminho que se abre, a videira, a casa acesa). Jesus falando parado, no máximo um plano em cada quatro.
+- O texto do Evangelho continua inteiro e sem mudar uma letra, e o fim é o `fecho` de sempre.
