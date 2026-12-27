@@ -14,3 +14,11 @@
 - Imagem: cruz de cinza na testa, padre de roxo, a igreja com panos roxos e sem flores.
 - Cenas: igreja da Quaresma e livro vêm de `curtas/pecas-quaresma.js`, copiadas para `curtas/pecas-especiais.js`.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-cinzas.js`.
+
+## Bom dia da festa e oração
+
+- Jl 2,12-13 e Sl 50(51),12, texto da Bíblia do app. As três práticas: Mt 6,1-18.
+- Catecismo da Igreja Católica, 540 (os quarenta dias de Jesus no deserto e a Quaresma), 1430-1434 (a conversão do coração; jejum, oração e esmola) e 1438. Conferido em 27/12/2026.
+- Jejum e abstinência: Código de Direito Canônico, cân. 1251 e 1252 (conferidos na lista de revisão `docs/cursos/a-revisar-o-ano-liturgico.md`).
+- Pintura: Marie Eugénie Gomier, Cristo rezando no deserto (1848). Domínio público. https://artvee.com/dl/christ-praying-in-the-desert/
+- Pintura: Moretto da Brescia, Cristo no deserto (c. 1515-1520). Domínio público. https://artvee.com/dl/christ-in-the-wilderness/

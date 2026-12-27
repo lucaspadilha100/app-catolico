@@ -10,3 +10,10 @@
 - Imagem: Maria de azul, José com a auréola, o Menino com a auréola nos braços de Simeão; Simeão e Ana, venerados como santos, também têm auréola. A espada é mostrada pela cruz, sem lâmina no corpo.
 - Cenas: templo e rolinha vêm de `curtas/candelaria.js`, copiadas para `curtas/pecas-especiais.js`.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-candeias.js`.
+
+## Bom dia da festa e oração
+
+- Lc 2,22-38, texto da Bíblia do app. A frase da arte é parte do versículo 30.
+- Catecismo da Igreja Católica, 529 (Simeão e Ana, a espera de Israel, “luz das nações”). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026.
+- Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/festa-de-nossa-senhora-da-candelária-começa-dia-28 e https://www.arquidiocesedenatal.org.br/post/boa-saúde-celebra-festa-da-padroeira
+- Pintura: Charles Le Brun, A Apresentação de Jesus no Templo (1645). Domínio público. https://artvee.com/dl/the-presentation-of-christ-in-the-temple/

@@ -10,3 +10,9 @@
 - Imagem: São Brás de vermelho, com mitra e auréola; o menino aparece triste e depois bem, sem cena de engasgo e sem gesto para imitar; o martírio é mostrado com a palma, sem violência; as velas da bênção estão cruzadas e apagadas, com fita vermelha.
 - Cenas: São Brás e o padre vêm de `curtas/sao-bras.js`, copiadas para `curtas/pecas-especiais.js`.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sao-bras.js`.
+
+## Bom dia da festa e oração
+
+- Ficha do santo no app (`fontes/santos/fichas/sao-bras.json`): bispo de Sebaste, morto por volta de 316; o relato do médico e da espinha de peixe é tradição.
+- A bênção é sacramental: Catecismo, 1667-1671. O post não promete cura.
+- Pintura: Artemisia Gentileschi, Uma mãe apresenta o filho a São Brás (século XVII). Domínio público. https://artvee.com/dl/a-woman-presenting-her-child-to-saint-blaise/

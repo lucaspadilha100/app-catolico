@@ -12,3 +12,14 @@
 - Imagem: José com a auréola, o lírio e as ferramentas; o Menino e Maria sempre com auréola. O vídeo diz “não era pai de sangue” com o Menino voltado para a luz do céu. Pio IX de branco. A igreja de branco e com flores, porque é solenidade.
 - Cenas: oficina, sonho e fuga vêm de `roteiros/mc-6-1-6.js` e `roteiros/mt-2-13-18.js`, copiadas para `curtas/pecas-especiais.js`.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-sao-jose.js`.
+
+## Bom dia da festa e oração
+
+- Mt 1,24, texto da Bíblia do app. A frase da arte é parte do versículo.
+- Catecismo da Igreja Católica, 437 e 532 (a obediência de Jesus a José e a Maria: Lc 2,51). Conferido em 27/12/2026.
+- Padroeiro da Igreja: Pio IX, 1870 (ficha do santo no app).
+- Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/angicos-celebra-festa-de-são-josé-1 e https://www.arquidiocesedenatal.org.br/post/campestre-celebra-festa-de-são-josé-1
+- A chuva no dia de São José é crença popular, contada como tradição e sem promessa: https://www.arquidiocesedenatal.org.br/post/são-josé-o-santo-das-chuvas
+- Oração tradicional (Memorare a São José), tradução da equipe do app (`src/oracao/devocionario/sao-jose.ts`).
+- Pintura: Guido Reni, São José com o Menino Jesus (século XVII). Domínio público. https://artvee.com/dl/saint-joseph-and-the-christ-child/
+- Pintura: Giovanni Battista Tiepolo, São José com o Menino Jesus (1767-1769). Domínio público. https://artvee.com/dl/saint-joseph-and-the-christ-child-2/

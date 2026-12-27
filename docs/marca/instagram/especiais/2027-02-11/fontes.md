@@ -14,3 +14,11 @@
 - Imagem: Nossa Senhora como em Lourdes: vestido e véu brancos, faixa azul, terço, uma rosa dourada em cada pé, na cavidade da gruta. Santa Bernadette com a auréola e lenço bege, para não confundir com Nossa Senhora. O padre leva a estola na visita ao doente.
 - Cenas: gruta, Nossa Senhora de Lourdes e Santa Bernadette são desenho novo, em `curtas/pecas-especiais.js`.
 - Roteiro: `scripts/instagram/especial/filme/curtas/especial-lourdes.js`.
+
+## Bom dia da festa e oração
+
+- Mt 25,36, texto da Bíblia do app.
+- Ficha da festa no app (`fontes/santos/fichas/nossa-senhora-de-lourdes.json`): as aparições de 1858, o reconhecimento do bispo de Tarbes em 1862 e o Dia Mundial do Doente, instituído por São João Paulo II.
+- Catecismo da Igreja Católica, 1503-1505 e 1509. Conferido em 27/12/2026.
+- Festas no Rio Grande do Norte: https://www.arquidiocesedenatal.org.br/post/paróquias-celebram-festa-de-nossa-senhora-de-lourdes
+- Foto: Dennis G. Jarvis, Imagem de Nossa Senhora na gruta de Lourdes. CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:France-002009_-_Our_Lady_of_Lourdes_(15774765182).jpg
