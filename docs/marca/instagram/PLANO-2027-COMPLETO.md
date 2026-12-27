@@ -24,7 +24,7 @@ Pedido do dono (27/12/2026): "deixar o ano todo completo e depois só ver se sur
 | Lucas | 24 | 30/3 | 15/5 |
 | Mateus | 28 | 17/5 | 10/7 |
 | Atos dos Apóstolos | 28 | 12/7 | 4/9 |
-| Gênesis (sugestão, falta o dono decidir) | 50 | 6/9 | 13/12 |
+| Gênesis (o dono confirmou em 27/12/2026) | 50 | 6/9 | 13/12 |
 | Natal em desenho, do anúncio aos magos (sugestão) | 8, um por dia | 17/12 | 24/12 |
 
 ## Evangelho do dia em desenho (10:10)
@@ -88,5 +88,5 @@ Um assunto por dia, com fonte da Igreja conferida em cada `fontes.md` antes de g
 3. Mateus 26 a 28 e Atos, para o dono assistir.
 4. Reels de julho e frases de junho a dezembro.
 5. Reels de agosto a dezembro, um mês por vez, e os especiais do mês.
-6. Gênesis, se o dono confirmar.
+6. Gênesis, logo depois de Atos (confirmado pelo dono em 27/12/2026).
 7. Evangelho do dia dinâmico de junho a dezembro.
