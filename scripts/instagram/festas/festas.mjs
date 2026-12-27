@@ -59,7 +59,7 @@ for (const f of festas) {
   writeFileSync(arquivo, JSON.stringify(atuais, null, 1));
   if (f.fontes) {
     const md = join(pasta, "fontes.md"), INICIO = `## Bom dia da festa e oração${sufixo && `: ${f.nome}`}`;
-    const antes = existsSync(md) ? readFileSync(md, "utf8").split(/\n(?=## )/).filter((b) => b.trimEnd() !== INICIO && !b.startsWith(`${INICIO}\n`)).join("\n").trimEnd() : "";
+    const antes = existsSync(md) ? readFileSync(md, "utf8").split(/\n(?=#{1,2} )/).filter((b) => b.trimEnd() !== INICIO && !b.startsWith(`${INICIO}\n`)).join("\n").trimEnd() : "";
     const usadas = [...new Set([f.dia && f.obra, f.oracao && (f.oracao.obra ?? f.obra)].filter(Boolean))];
     writeFileSync(md, `${antes || `# Fontes: ${f.nome} (${f.data.split("-").reverse().join("/")})`}\n\n${INICIO}\n\n${[...f.fontes, ...usadas.map((o) => `${tipoDe(o)}: ${creditoDe(o)}. ${obras[o].url}`)].map((x) => `- ${x}`).join("\n")}\n`);
   }
