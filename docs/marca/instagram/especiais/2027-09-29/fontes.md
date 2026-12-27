@@ -9,3 +9,17 @@
 - A oração é a do devocionário do app (texto da equipe), resumida.
 - Pintura: Neri di Bicci, Tobias e os três arcanjos (1471). Domínio público. https://artvee.com/dl/tobias-and-three-archangels/
 - Pintura: Francisco de Zurbarán, O Arcanjo Miguel. Domínio público. https://artvee.com/dl/the-archangel-michael/
+
+## Vídeo das 19:20 (extra4)
+
+Roteiro: `scripts/instagram/especial/filme/curtas/especial-arcanjos.js`
+
+- 29/9: festa dos Santos Miguel, Gabriel e Rafael, arcanjos (`src/liturgia/calendario.ts`).
+- Livro de Tobias, na Bíblia do app: Tb 2,10-11 (a cegueira do pai), 5,4-8 (“procura algum homem de confiança”; o moço pronto para caminhar), 6,1-6 (o cão, o rio Tigre, o peixe, “Agarra-o”), 11,4-15 (a volta, o cão na frente, a cura), 12,15-20 (“eu sou o anjo Rafael”; “bendizei a Deus”; “estava por vontade de Deus”).
+- Miguel: Ap 12,7-9 e Dn 12,1. Gabriel: Lc 1,26-28.
+- O remédio era o fel do peixe (Tb 11,13); o vídeo diz só “remédio”.
+- Pedir a companhia de São Rafael: o Catecismo, 334-336, ensina que a vida da Igreja se beneficia da ajuda dos anjos. https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html . Conferido em 27/12/2026.
+- Oração no app: `oracao-a-santos-arcanjos-miguel-gabriel-e-rafael`.
+- São Miguel só com o escudo; o mal aparece como fumaça que se desfaz, sem figura e sem luta.
+- Ficaram de fora, de propósito: Sara e os sete maridos, o demônio Asmodeu, o dinheiro de Gabelo e outros nomes de anjos que não estão na Bíblia.
+- Não repete: o vídeo das 17:40 (o que quer dizer o nome de cada um) nem o post da manhã (os três juntos).
