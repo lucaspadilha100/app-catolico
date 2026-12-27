@@ -42,7 +42,7 @@ O dono não publica nada à mão. Horário de Brasília (o GitHub costuma atrasa
 | 12:40 | **Conheça o app** em Reels narrado (o vídeo do dia desta pasta `conheca/`, pela data no nome); dia sem vídeo na pasta (desde 14/12): **Reels do santo do dia** | |
 | 14:50 | | Hora da Misericórdia |
 | 17:40 | O post do dia desta pasta `curiosidades/` (pela data no nome); de julho de 2027 em diante a pasta só tem o texto e o robô grava o Reels no dia | |
-| 20:10 | Terço de hoje (mistérios do dia) | Terço, com os 5 mistérios |
+| 20:10 | não sai no feed (decisão do dono, 27/12/2026: imagem parada quase sem reação) | Terço, com os 5 mistérios |
 | 21:40 | | Oração da noite |
 
 - **Reels do Evangelho** (pedido do dono, 18/11/2026: "pra conseguir seguidores tem que postar reels"): telas desenhadas por `gerar-do-dia.mjs` (abertura com a pintura, até 5 telas do texto, fecho), narração na voz neural **Antonio** da Microsoft (`pt-BR-AntonioNeural`, ritmo -6%, pelo `edge-tts`, sem conta nem chave; escolhida pelo dono em 19/11/2026: "ficou mt boa e natural"). É o "ler em voz alta" do Edge usado fora do navegador: grátis, mas sem garantia, e pode parar. Se falhar, `falar.py` passa sozinho para a voz livre Piper `pt_BR-faber-medium` (dados CC0, frase por frase, pausas de 0,52 s e 0,3 s), e a trilha de órgão composta por nós (`scripts/instagram/reel/trilha.py` gera `trilha.m4a`; sem direito de terceiros). Montagem: `scripts/instagram/reel/montar.py` (ffmpeg, sem zoom: o zoom tremia). Abre com "Evangelho de Jesus Cristo segundo São ..." e fecha com "Palavra da Salvação" (ou "Continue a leitura no app" quando o texto não coube).

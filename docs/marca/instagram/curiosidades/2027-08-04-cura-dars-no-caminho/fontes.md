@@ -1,0 +1,9 @@
+# Fontes: O padre que se perdeu no caminho (Reels de 04/08/2027)
+
+- **O encontro com o jovem pastor e a frase:** Santuário de Ars, página dos visitantes: sem achar o caminho no dia da chegada, ele pediu ajuda a um jovem pastor, Antoine Givre, e disse: "You showed me the way to Ars, I'll show you the way to heaven!"; a cena está no "Monument de la Rencontre". https://www.arsnet.org/en/visitors/ Vatican News, 04/08/2020: "Você me indicou o caminho para Ars, eu lhe ensinarei o caminho para o Paraíso", frase gravada no monumento. https://www.vaticannews.va/pt/igreja/news/2020-08/sao-joao-maria-vianney-cura-ars-parocos-sacerdote.html Lidas por WebFetch em 27/12/2026. A narração traduz a versão do Santuário. As fontes dizem "jovem pastor"; "pastorzinho" e o desenho de menino são nossos.
+- **Fevereiro de 1818:** Santuário de Ars. https://www.arsnet.org/en/sanctuary/visit/ Lido por WebFetch em 27/12/2026.
+- **Foi pastor de animais, aos 17 anos ainda não sabia ler, rezava as orações ensinadas pela mãe, foi ordenado aos 29 depois de muitos reveses:** Bento XVI, audiência de 05/08/2009. https://www.vatican.va/content/benedict-xvi/pt/audiences/2009/documents/hf_ben-xvi_aud_20090805.html Conferido em 27/12/2026.
+- **230 habitantes, penitentes de toda a França e até 16 horas por dia no confessionário:** Bento XVI, carta de 16/06/2009 para o Ano Sacerdotal. https://www.vatican.va/content/benedict-xvi/pt/letters/2009/documents/hf_ben-xvi_let_20090616_anno-sacerdotale.html Conferido em 27/12/2026.
+- **Outro ângulo:** o post da festa conta a mudança da aldeia; este conta o encontro na estrada.
+- **Desenho:** batina preta com colarinho, casula branca depois da ordenação, estola roxa no confessionário, cabelo branco só na velhice. Cabelo comprido como nas pinturas dele.
+- Roteiro: `scripts/instagram/especial/filme/curtas/cura-dars-no-caminho.js`.

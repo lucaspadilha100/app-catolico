@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FILME = os.path.dirname(AQUI)
 RAIZ = os.path.abspath(os.path.join(AQUI, "../../../../.."))
-LIVROS = {"mt": "MAT", "mc": "MRK", "lc": "LUK", "jo": "JHN", "at": "ACT"}
+LIVROS = {"mt": "MAT", "mc": "MRK", "lc": "LUK", "jo": "JHN", "at": "ACT", "gn": "GEN"}
 livro, cap = sys.argv[1].split("/")
 ids = [int(x) for x in sys.argv[sys.argv.index("--ids") + 1].split(",")] if "--ids" in sys.argv else None
 O = os.path.join(os.path.abspath(sys.argv[2]), f"{livro}-{cap}")

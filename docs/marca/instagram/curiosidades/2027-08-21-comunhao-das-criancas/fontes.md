@@ -1,0 +1,9 @@
+# Fontes: As crianças e a Comunhão (Reels de 21/08/2027, memória de São Pio X)
+
+- **São Pio X convidou à Comunhão frequente e antecipou a Primeira Comunhão das crianças para perto dos sete anos, quando a criança começa a raciocinar (decreto Quam singulari, 1910):** Bento XVI, audiência de 18/8/2010. https://www.vatican.va/content/benedict-xvi/pt/audiences/2010/documents/hf_ben-xvi_aud_20100818.html Conferido em 27/12/2026.
+- **Antes, a Primeira Comunhão costumava ser por volta dos doze a quatorze anos:** Vatican News, agosto de 2026, artigo em vietnamita sobre o legado pastoral de São Pio X. https://www.vaticannews.va/vi/church/news/2026-08/tinh-thoi-dai-va-di-san-muc-vu-cua-duc-thanh-giao-hoang-pio-x.html Lido pelo trecho que a busca mostra, em 27/12/2026. O costume mudava de lugar para lugar; por isso o vídeo diz só "esperar até os doze anos".
+- **O que a criança precisa saber: distinguir o pão eucarístico do pão comum, e confessar-se antes:** Sínodo dos Bispos de 2005, Instrumentum laboris. https://www.vatican.va/roman_curia/synod/documents/rc_synod_doc_20050707_instrlabor-xi-assembly_po.html A confissão antes da Primeira Comunhão está também no Catecismo, 1457. https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html
+- **Menino pobre, segundo de dez filhos, que ia a pé para a escola em Castelfranco:** Vatican News, santo do dia 21/8. https://www.vaticannews.va/pt/santo-do-dia/08/21/s--pio-x--papa.html Conferido em 27/12/2026.
+- **"Deixai vir a mim as crianças":** Marcos 10,14, Bíblia do app, sem mudar palavra (começo da frase).
+- **Desenho:** Pio X com batina branca, solidéu branco, estola vermelha e auréola. Na Comunhão, a hóstia está na mão do padre, e a criança recebe com reverência. A cena "É Jesus!" mostra o Santíssimo na custódia, no altar, e duas crianças de joelhos.
+- Roteiro: `scripts/instagram/especial/filme/curtas/comunhao-das-criancas.js`.

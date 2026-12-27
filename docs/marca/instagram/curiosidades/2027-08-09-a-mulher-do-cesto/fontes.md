@@ -1,0 +1,8 @@
+# Fontes: Santa Edith Stein e a mulher do cesto (Reels de 09/08/2027)
+
+- **A vida:** biografia oficial da canonização, em inglês. https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_19981011_edith_stein_en.html Lido por WebFetch em 27/12/2026. De lá vêm: a família judia; a adolescência ("I consciously decided, of my own volition, to give up praying"); a mulher que entrou na catedral de Frankfurt com um cesto de compras e se ajoelhou para uma oração breve ("I saw someone coming straight from the busy marketplace into this empty church"; "It was something I never forgot"); a leitura da vida de Santa Teresa de Ávila numa noite de 1921 ("This is the truth"); o batismo em 01/01/1922; o Carmelo de Colônia em outubro de 1933.
+- **Procurava a verdade; santa e mártir:** São João Paulo II, homilia da canonização, 11/10/1998. https://www.vatican.va/content/john-paul-ii/pt/homilies/1998/documents/hf_jp-ii_hom_11101998_stein.html Conferido em 27/12/2026.
+- **Copadroeira da Europa:** São João Paulo II, Spes aedificandi, 01/10/1999, nn. 3, 9 e 11. https://www.vatican.va/content/john-paul-ii/pt/motu_proprio/documents/hf_jp-ii_motu-proprio_01101999_co-patronesses-europe.html Lido por WebFetch em 27/12/2026.
+- **O que ficou de fora, de propósito:** a biografia compara a cena com outros lugares de oração; não citamos a comparação. A morte dela não é mostrada nem contada no vídeo; a legenda diz só que é mártir.
+- **Desenho:** o véu da carmelita é escuro. A mulher do cesto não tem nome na fonte, e o rosto é nosso. "Como com um amigo" traduz "intimate conversation" com as nossas palavras. Ela era a caçula de 11 filhos (mesma biografia); as crianças da primeira cena são ilustração.
+- Roteiro: `scripts/instagram/especial/filme/curtas/a-mulher-do-cesto.js`.

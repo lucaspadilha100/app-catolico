@@ -439,7 +439,7 @@ try {
     itens.push({
       slot: "terco",
       nome: `Terço: ${misterios.nome}`,
-      feed: [await jpg("terco-post.jpg", await extra.imagemDoTerco({ misterios, diaDaSemana, data: diaEMes, formato: "post" }))],
+      feed: [],
       stories: [await jpg("terco-story.jpg", await extra.imagemDoTerco({ misterios, diaDaSemana, data: diaEMes, formato: "story" }))],
       legenda: extra.legendaDoTerco({ misterios, diaDaSemana }),
     });

@@ -1,0 +1,7 @@
+# Fontes: Nevou em Roma no meio do verão? (Reels de 05/08/2027)
+
+- **A neve é TRADIÇÃO, e o vídeo diz isso duas vezes** ("quem conta é uma tradição bem antiga"; "diz a tradição"). O sonho do Papa Libério e do patrício João, a neve no Esquilino na noite de 4 para 5 de agosto e o Papa que teria traçado na neve as proporções da igreja: Vatican News, agosto de 2026. https://www.vaticannews.va/pt/vaticano/news/2026-08/roma-5-agosto-retorna-festa-nossa-senhora-neves.html Lido por WebFetch em 27/12/2026.
+- **O mesmo, "segundo a tradição", e a chuva de pétalas brancas que cai do teto todo dia 5 de agosto:** página oficial da Basílica de Santa Maria Maior, "História, Arte e Espiritualidade". https://www.basilicasantamariamaggiore.va/pt/basilica/storia-e-arte.html Lido por WebFetch em 27/12/2026. Também Vatican News, julho de 2024. https://www.vaticannews.va/pt/vaticano/news/2024-07/papa-francisco-celebracao-milagre-da-neve-santa-maria-maior-roma.html
+- **Aniversário da dedicação da basílica, memória facultativa de 5 de agosto:** calendário do app (05/08/2027) e as páginas acima.
+- **Desenho:** a fachada e a torre são um desenho simplificado da basílica de hoje. O Papa Libério leva mitra e capa, como nas pinturas antigas (não é retrato). Só Nossa Senhora usa azul; o sonho aparece num balão. A fala dela é resumo nosso do pedido que a tradição conta.
+- Roteiro: `scripts/instagram/especial/filme/curtas/neve-em-agosto.js`.

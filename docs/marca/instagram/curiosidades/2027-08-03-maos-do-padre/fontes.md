@@ -1,0 +1,9 @@
+# Fontes: Por que passam óleo nas mãos do padre (Reels de 03/08/2027)
+
+- **A unção com o santo crisma na ordenação, sinal do Espírito Santo que torna fecundo o ministério:** Catecismo, 1574. https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap3_1533-1666_po.html Conferido em 27/12/2026.
+- **São as palmas das mãos, já com a casula vestida, e quem unge é o celebrante:** livreto da ordenação presbiteral em São Pedro, 26/04/2026, página 30 ("unge con il sacro crisma le palme delle mani"). https://www.vatican.va/content/dam/liturgy/pdf/2026/20260426-libretto-ordinazione-presbiterale.pdf Texto do PDF lido (baixado por WebFetch) em 27/12/2026.
+- **"Jesus quer as nossas mãos, para que sejam as dele":** Bento XVI, homilia da Missa do Crisma, 13/04/2006: "O Senhor impôs as suas mãos sobre nós e agora quer as nossas mãos a fim de que, no mundo, se tornem suas." A narração resume com as nossas palavras. A mesma homilia diz que o óleo "é o sinal do Espírito Santo e da sua força". https://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20060413_messa-crismale.html Lido por WebFetch em 27/12/2026.
+- **O santo crisma é óleo perfumado consagrado pelo bispo, e o batizado também é ungido com ele:** Catecismo, 1241. https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html Conferido em 27/12/2026.
+- **Desenho:** a unção aparece como uma cruz de óleo dourado nas palmas. O jarro traz a pomba, sinal do santo crisma, como no Reels dos santos óleos. O Espírito Santo é a pomba na luz. Na Confissão e com o doente, estola roxa; no Batismo, dourada. "Senhor, usai as minhas mãos" é jaculatória nossa.
+- Atenção: quem é batizado e crismado na mesma celebração, já adulto, recebe o crisma na Crisma; por isso o vídeo fala do Batismo como é o costume com as crianças.
+- Roteiro: `scripts/instagram/especial/filme/curtas/maos-do-padre.js`.

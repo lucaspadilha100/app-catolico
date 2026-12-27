@@ -1,0 +1,25 @@
+// inclui: pecas-agosto-1.js
+const TITULO = "O que o padre prometeu";
+const povoNaMissa = (t, y = 1290) => povo(t, [["idosa", 130, 1.9], ["homem2", 400, 1.9], ["mulher2", 680, 1.9], ["idoso", 950, 1.9]], () => ({ cara: "riso", cima: 0.2, pose: "maos" }), y);
+const planos = [
+  { f: 0, t: "Você sabe o que o padre prometeu?", limpo: 1, som: [[0.2, "coro"]], d: inicio("Você sabe o que", "o padre prometeu?", nave(ALVO), (t) => casula(ALVO, 540, 1800, 3.5, t, { roupa: PADRE_NOVO, cara: "riso", olhar: S(t * 2) * 0.5, pose: "peito" })) },
+  K(1, "No dia em que ele virou padre,", nave(ALVO), (t) => clarao(540, 900, 640, 0.7) + diacono(540, 1290, 2.8, t, OURO, { cara: "riso", olhar: S(t * 2) * 0.4, pose: "peito" }), { z: [1, 1.14, 540, 860], tr: "luz" }),
+  K(1, "o bispo fez perguntas na frente de todos.", nave(ALVO), (t) => bispo(330, 1250, 2.4, t, { fala: 1, cara: "feliz", olhar: 0.6, pose: "aponta" }) + diacono(790, 1250, 2.3, t, OURO, { dir: -1, cara: "feliz", olhar: 0.6, pose: "maos" }), { z: [1, 1.13, 540, 860], tr: "desliza" }),
+  K(2, "“Quer servir o povo a vida toda?”", nave(ALVO), (t) => povoNaMissa(t, 1180) + bispo(540, 1310, 2.2, t, { fala: 1, cara: "feliz", olhar: S(t * 2) * 0.5, pose: "abre" }), { z: [1, 1.12, 540, 900], tr: "funde" }),
+  K(2, "“Quero!”", nave(ALVO), (t) => diacono(540, 1500, 3.6, t, OURO, { fala: 1, cara: "riso", cima: 0.2, pose: "peito" }), { z: [1, 1.14, 540, 860], tr: "corte" }),
+  K(3, "“Quer anunciar o Evangelho?”", nave(ALVO), (t) => clarao(540, 900, 620, 0.8) + g(540, 940 + S(t * 2) * 12, 1.6 * pop(t, 0, 0.5), livro(1, t, { cruz: 1 })), { z: [1, 1.14, 540, 900], tr: "luz", som: [[0.05, "papel"]] }),
+  K(3, "“Celebrar a Missa", altarDe(ALVO), (t) => clarao(540, 900, 620, 0.8) + mesaDoAltar + g(420, 985, 2.4, calice) + g(640, 880 + S(t * 3) * 10, 2, hostia(34)), { z: [1, 1.14, 540, 900], tr: "funde", som: [[0.05, "coro"]] }),
+  K(3, "e perdoar os pecados em nome de Deus?”", nave(ROXO), (t) => clarao(780, 860, 420, 0.8) + ajoelhado("mulher2", 780, 1310, 2.5, t, { dir: -1 }) + alva(330, 1290, 2.6, t, { cara: "feliz", olhar: 0.6, cima: -0.4, pose: "estende", roupa: PADRE_NOVO }), { z: [1, 1.12, 540, 880], tr: "funde" }),
+  K(3, "“Quero!”", nave(ALVO), (t) => diacono(540, 1290, 2.8, t, OURO, { fala: 1, cara: "riso", cima: 0.3, pose: "maos" }), { z: [1, 1.14, 540, 860], tr: "corte" }),
+  K(4, "E esta aqui pouca gente conhece:", nave(ALVO), (t) => P("menina", 300, 1340, 3.4, t, { cara: "surpresa", olhar: 0.6, cima: 0.3, pose: "procura" }) + P("menino2", 780, 1340, 3.4, t, { dir: -1, cara: "surpresa", olhar: 0.6, cima: 0.3, pose: "abre" }), { z: [1, 1.12, 540, 920], tr: "sobe" }),
+  K(4, "“Quer rezar sempre pelo povo?”", nave(ALVO), (t) => povoNaMissa(t, 1190) + bispo(540, 1310, 2.2, t, { fala: 1, cara: "feliz", olhar: S(t * 2) * 0.5, pose: "maos" }), { z: [1.12, 1, 540, 900], tr: "funde" }),
+  K(4, "“Quero!”", nave(ALVO), (t) => diacono(540, 1500, 3.6, t, OURO, { fala: 1, cara: "riso", cima: 0.3, pose: "ora" }) + coracao(840, 700 - t * 50, 1.4, t), { z: [1, 1.14, 540, 860], tr: "corte" }),
+  K(5, "Depois ele se ajoelhou,", nave(ALVO), (t) => bispo(300, 1250, 2.5, t, { cara: "feliz", olhar: 0.6, cima: -0.4, pose: "maos" }) + ordinando(790, 1300, 2.5, t, { dir: -1, olhar: 0.4, cima: 0.4 }), { z: [1, 1.12, 540, 880], tr: "desliza" }),
+  K(5, "pôs as mãos entre as mãos do bispo", nave(ALVO), (t) => g(540, 830, 1.25, maosNasMaos(t, ease(t / 0.9))), { z: [1, 1.12, 540, 880], tr: "luz", som: [[0.3, "coro"]] }),
+  K(5, "e prometeu respeito e obediência.", nave(ALVO), (t) => ordinando(540, 1420, 3.6, t, { fala: 1, cara: "feliz", olhar: 0.2, cima: 0.5 }), { z: [1, 1.12, 540, 900], tr: "funde" }),
+  K(6, "Então, enquanto você dorme ou trabalha,", quartoDaNoite, (t) => g(540, 1180, 1.25, cama(deitado("homem2", t, { cara: "dorme", manta: "#5f9a8a" }))), { z: [1, 1.12, 540, 1000], tr: "funde" }),
+  K(6, "tem um padre rezando por você.", capelaDeNoite, (t) => confessor(320, 1290, 2.6, t, { roupa: PADRE_NOVO, cara: "reza", pose: "maos", mao: g(-40, 30, 0.42, biblia(1)) }) + g(780, 1290, 1.7, vela(t)) + coracao(780, 800 - t * 40, 1.5, t), { z: [1, 1.12, 540, 880], tr: "luz" }),
+  K(7, "No domingo, pergunte a ele:", nave(VERDE), (t) => casula(VERDE, 780, 1290, 2.6, t, { roupa: PADRE_NOVO, dir: -1, cara: "riso", olhar: 0.6, cima: -0.4, pose: "maos" }) + P("menina2", 290, 1340, 3.1, t, { fala: 1, cara: "riso", olhar: 0.6, cima: 0.5, pose: "acena" }), { z: [1, 1.12, 540, 900], tr: "desliza" }),
+  K(7, "“Padre, em que dia o senhor foi ordenado?”", nave(VERDE), (t) => casula(VERDE, 540, 1500, 3.6, t, { roupa: PADRE_NOVO, cara: [[0, "surpresa"], [1, "riso"]], olhar: S(t * 2) * 0.3, cima: -0.1, pose: "peito" }) + coracao(850, 640 - t * 30, 1.2, t), { z: [1, 1.12, 540, 860], tr: "luz" }),
+  { f: 8, ...fecho((t) => ceuLuz("ouro", 760, 1000)([540, 820, 1.06], t) + casula(ALVO, 540, 1480, 3.2, t, { roupa: PADRE_NOVO, cara: "riso", cima: 0.4, pose: "abre" }), "A Missa, parte por parte, no app."), t: "Senhor, guardai os nossos padres!" },
+];

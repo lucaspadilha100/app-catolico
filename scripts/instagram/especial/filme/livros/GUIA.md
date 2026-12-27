@@ -61,3 +61,13 @@ Mesmas regras. Capa `capaDeAtos(N, CENA)`, narrada "Atos dos Apóstolos. Capítu
 - **Batismo** com água (rio, tanque, água derramada na cabeça), **imposição das mãos** e **fração do pão** com reverência, sem piada. Pedro tem o primeiro lugar entre os apóstolos quando o texto o mostra falando ou decidindo.
 - **Discursos longos** (Pedro em At 2, Estêvão em At 7, Paulo em At 13, 17, 20, 22, 26): mostrar o que se conta. Abraão, José, Moisés e Davi já têm rosto em `mt/1-*`, `jo/8-*`, `ss/*-antigo.js` e nos roteiros: procurar com `grep` e reaproveitar.
 - Viagens: o mapa antigo com o barquinho ou os passos na linha serve de respiro entre uma cidade e outra, sem escrever nome que o texto não diz.
+
+## Gênesis (`gn/`)
+Mesmas regras. Capa `cartaz("LIVRO DO", "GÊNESIS", "Capítulo N", CENA)`, narrada "Livro do Gênesis. Capítulo N."; `ref: "Gn 3,15"`; legenda `gn/N.txt` no molde de `gn/2.txt`.
+- **Elenco e cenário em `gn/elenco.js`** (bichos em `gn/bichos.js`): `adaoG`, `evaG`, a serpente, `querubimG`, `edenG` (paraíso), `ermoG` (fora dele), `mataG`, `vozG`. Todo `gn/N-pecas.js` começa com `// inclui: elenco.js`. Nome de peça nova termina em `G`, para não bater com o motor.
+- **Deus nunca tem corpo, rosto, mão nem sombra de gente:** é luz e voz (`vozG`). O Espírito é vento e pomba de luz sobre as águas.
+- **Adão e Eva sempre com pudor e dignidade.** Antes da queda, do peito para cima, atrás de `folhagemG(t, peitoG(y, s), ...)`; depois, folhas; de Gn 3,21 em diante, túnicas de pele. Eva não usa véu, e o manto azul é só de Nossa Senhora. Para tristeza, `cara: "triste"`; a cara `serio` parece raiva.
+- **Criação é linguagem de imagem** (CIC 337, 362, 390): sem dinossauro, explosão, conta de anos nem nada que tome partido. Os animais comem erva (Gn 1,30). Sem arco-íris antes de Noé.
+- **O fruto não é maçã:** dourado e roxo, sem nome. **A serpente** é bicho que fala, com sombra grande e estranha; sem chifre, sem tridente, sem graça.
+- **Gn 3,15** é o centro do capítulo: Nossa Senhora com o Menino na luz da promessa, a cabeça da serpente debaixo do pé (CIC 410-411). Gn 3,16 é consequência do pecado: distância e tristeza, nunca violência. Gn 3,21 é ternura; a saída do paraíso é triste, não cruel.
+- Humor só de bicho e de gente, nunca no pecado, na dor nem no que é sagrado.
