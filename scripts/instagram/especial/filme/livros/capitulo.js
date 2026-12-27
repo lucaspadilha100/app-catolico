@@ -21,6 +21,7 @@ const cartaz = (sobre, grande, linha, cena) => (t, d) => {
     + g(x, y + 300, s, `<rect x="${n1(-meia)}" y="-82" width="${n1(meia * 2)}" height="164" rx="82" fill="${OURO}" stroke="#2a1608" stroke-width="12"/><text y="34" text-anchor="middle" font-family="Literata" font-weight="700" font-size="${tam}" fill="#2a1608">${linha}</text>`);
 };
 const capa = (livro, n, cena) => cartaz("EVANGELHO DE", livro, `Capítulo ${n}`, cena);
+const capaDeAtos = (n, cena) => cartaz("LIVRO DOS", "ATOS", `Capítulo ${n}`, cena);
 const fimDoCapitulo = (cena, linha) => ({
   f: "fim", t: "", mudo: 5.2, limpo: 1, claro: 2.6, tr: "funde", som: [[0.3, "coro"]],
   d: (t, d) => cena(t, d) + op(ease((t - 2.5) / 0.7), `<rect width="1080" height="1920" fill="#FBF0DD"/><image href="SIMBOLO" x="430" y="430" width="220" height="220"/><text x="540" y="760" text-anchor="middle" font-family="Literata" font-weight="600" font-size="84" fill="#341E0D">Minha Igrejinha</text><text x="540" y="890" text-anchor="middle" font-family="Literata" font-weight="600" font-size="58" fill="#A9792A">${linha}</text><text x="540" y="990" text-anchor="middle" font-family="Inter" font-weight="500" font-size="42" fill="#5a4330">A Bíblia inteira, grátis, no app.</text>`),

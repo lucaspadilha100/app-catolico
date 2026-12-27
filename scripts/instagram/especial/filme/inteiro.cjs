@@ -2,7 +2,7 @@
 const fs = require("fs"), os = require("os"), path = require("path"), { execFileSync } = require("child_process");
 const filtro = process.argv.slice(2);
 const js = (d, ok = () => true) => fs.readdirSync(path.join(__dirname, d)).filter((n) => n.endsWith(".js") && ok(n)).map((n) => `${d}/${n}`);
-const lista = [...js("roteiros"), ...["mc", "mt", "lc", "jo"].flatMap((l) => js(`livros/${l}`, (n) => /^\d+\.js$/.test(n))), ...js("livros/ss", (n) => /^[a-z]+\.js$/.test(n))].filter((n) => !filtro.length || filtro.some((f) => n.includes(f)));
+const lista = [...js("roteiros"), ...["mc", "mt", "lc", "jo", "at"].flatMap((l) => js(`livros/${l}`, (n) => /^\d+\.js$/.test(n))), ...js("livros/ss", (n) => /^[a-z]+\.js$/.test(n))].filter((n) => !filtro.length || filtro.some((f) => n.includes(f)));
 const pasta = fs.mkdtempSync(path.join(os.tmpdir(), "inteiro-"));
 const erros = [];
 for (const n of lista) {

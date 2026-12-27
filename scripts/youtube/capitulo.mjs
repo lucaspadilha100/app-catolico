@@ -9,7 +9,7 @@ const FILA = "docs/marca/filmes/fila.json";
 const CONFIG = "docs/marca/filmes/youtube.json";
 const SAIDA = "/tmp/capitulo-youtube";
 const DIAS_ANTES = 4;
-const LIVROS = { mt: "Evangelho de Mateus", mc: "Evangelho de Marcos", lc: "Evangelho de Lucas", jo: "Evangelho de João" };
+const LIVROS = { mt: "Evangelho de Mateus", mc: "Evangelho de Marcos", lc: "Evangelho de Lucas", jo: "Evangelho de João", at: "Atos dos Apóstolos" };
 const SEMANA_SANTA = {
   ramos: "Domingo de Ramos: a entrada em Jerusalém",
   segunda: "Segunda-feira Santa: o perfume de Betânia",
