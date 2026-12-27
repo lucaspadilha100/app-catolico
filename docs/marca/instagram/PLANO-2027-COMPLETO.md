@@ -20,6 +20,7 @@ Pedido do dono (27/12/2026): "deixar o ano todo completo e depois só ver se sur
 |---|---|---|---|
 | Marcos | 16 | 28/12/2026 | 27/1 |
 | João | 21 | 29/1 | 10/3 |
+| Pausa, com a Via-Sacra às 17:40 (o dono confirmou em 27/12/2026) | | 11/3 | 20/3 |
 | Semana Santa | 8 | 21/3 | 28/3 |
 | Lucas | 24 | 30/3 | 15/5 |
 | Mateus | 28 | 17/5 | 10/7 |
