@@ -22,7 +22,8 @@ BUSCAS = {
     "bento": ["Pope Benedict XVI mass", "Pope Benedict XVI World Youth Day"],
 }
 saida = sys.argv[1]
-so = [n for n in os.environ.get("OBRAS", "").split(",") if n]
+so = open(os.path.join(os.path.dirname(__file__), "pedido.txt")).read().replace("\n", ",").split(",")
+so = [n for n in so if n]
 if so:
     BUSCAS = {}
 

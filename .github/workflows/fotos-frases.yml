@@ -1,11 +1,9 @@
 name: Fotos para as frases (Wikimedia Commons)
 
 on:
-  workflow_dispatch:
-    inputs:
-      obras:
-        description: Só estas pinturas do obras.json, separadas por vírgula (vazio faz tudo)
-        default: ''
+  push:
+    branches: [main]
+    paths: ['scripts/instagram/frases/pedido.txt']
 
 jobs:
   baixar:
@@ -16,8 +14,6 @@ jobs:
         with:
           sparse-checkout: scripts/instagram/frases
       - run: python3 scripts/instagram/frases/candidatas.py saida
-        env:
-          OBRAS: ${{ inputs.obras }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
