@@ -19,7 +19,7 @@ const planos = [
   }, { tr: "funde", som: [[0.3, "batida"], [0.9, "batida"], [1.5, "batida"]] }),
   M4(2, 2, "e quarenta noites,", (t, d) => {
     const c = vem(t, d, 1.02, 1.1, 540, 780), k = t / d, x = lerp(150, 950, k), y = 560 - 250 * S(k * PI);
-    return ret("#1b2150") + estrelas(t, 120, 900) + `<path d="M${n1(200 + t * 420)} ${n1(330 + t * 90)} l-130 -36" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="${(1 - cl(t / 0.9)).toFixed(2)}"/>` + clarao(x, y, 340, 0.7) + luaFase(n1(x), n1(y), 66, lerp(-1, 1, k) * 0.9) + cam(c, `<path d="M-900 1040 Q100 960 760 1040 T2400 1010 V2400 H-900Z" fill="#33386a"/><path d="M-900 1160 Q300 1110 1100 1160 T2400 1140 V2400 H-900Z" fill="#454a80"/>` + clarao(430, 950, 420, 0.55) + P("jesus", 400, 1225, 2.25, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.6 }) + g(820, 1230, 1.45, leao(t)) + g(150, 1290, 1.05, raposa(t, { dorme: 1 })));
+    return ret("#1b2150") + estrelas(t, 120, 900) + `<path d="M${n1(200 + t * 420)} ${n1(330 + t * 90)} l-130 -36" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity="${(1 - cl(t / 0.9)).toFixed(2)}"/>` + clarao(x, y, 340, 0.7) + luaFase(x, y, 66, lerp(-1, 1, k) * 0.9) + cam(c, `<path d="M-900 1040 Q100 960 760 1040 T2400 1010 V2400 H-900Z" fill="#33386a"/><path d="M-900 1160 Q300 1110 1100 1160 T2400 1140 V2400 H-900Z" fill="#454a80"/>` + clarao(430, 950, 420, 0.55) + P("jesus", 400, 1225, 2.25, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.6 }) + g(820, 1230, 1.45, leao(t)) + g(150, 1290, 1.05, raposa(t, { dorme: 1 })));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
   M4(2, 2, "teve fome.", (t, d) => {
     const c = vem(t, d, 1, 1.16, 500, 860);

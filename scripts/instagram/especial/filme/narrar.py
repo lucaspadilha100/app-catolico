@@ -14,11 +14,11 @@ def limpa(t):
     return LETRAS.sub("", t).lower()
 
 
-async def ouvir(texto, mp3):
+async def ouvir(texto, mp3, ritmo=None):
     import edge_tts
 
     marcas = []
-    c = edge_tts.Communicate(texto, VOZ_NEURAL, rate=RITMO_NEURAL, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY") or None)
+    c = edge_tts.Communicate(texto, VOZ_NEURAL, rate=ritmo or RITMO_NEURAL, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY") or None)
     with open(mp3, "wb") as f:
         async for x in c.stream():
             if x["type"] == "audio":
@@ -38,7 +38,7 @@ def da_guarda(texto, wav):
             return f["marcas"]
 
 
-def narrar(texto, wav):
+def narrar(texto, wav, ritmo=None):
     guardado = wav + ".json"
     if os.path.exists(wav) and os.path.exists(guardado):
         marcas = json.load(open(guardado))
@@ -53,7 +53,7 @@ def narrar(texto, wav):
     for tentativa in range(3):
         try:
             mp3 = wav + ".mp3"
-            marcas = asyncio.run(ouvir(texto, mp3))
+            marcas = asyncio.run(ouvir(texto, mp3, ritmo))
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", mp3, "-ac", "1", "-ar", "24000", wav], check=True)
             os.remove(mp3)
             break
@@ -93,6 +93,7 @@ def main():
     planos, pasta = json.load(open(sys.argv[1])), sys.argv[2]
     os.makedirs(pasta, exist_ok=True)
     falas, agora = [], 0.15
+    ritmo, respiro = planos[0].get("ritmo"), planos[0].get("respiro", ENTRE_FALAS)
     i = 0
     while i < len(planos):
         j = i
@@ -107,7 +108,7 @@ def main():
             continue
         texto = " ".join(p["t"] for p in grupo)
         wav = os.path.join(pasta, f"fala{len(falas)}.wav")
-        marcas = narrar(texto, wav)
+        marcas = narrar(texto, wav, ritmo)
         fim = duracao(wav)
         if marcas:
             fim = min(fim, marcas[-1][0] + marcas[-1][1] + 0.25)
@@ -119,7 +120,7 @@ def main():
             p["palavras"] = [[w, round(agora + t, 3)] for w, t in zip(palavras[k:k + n], ts[k:k + n])]
             k += n
         falas.append({"wav": wav, "em": round(agora, 3)})
-        agora += fim + max(ENTRE_FALAS, grupo[-1].get("pausa", 0))
+        agora += fim + max(respiro, grupo[-1].get("pausa", 0))
         i = j
     for n, p in enumerate(planos):
         p["ini"] = 0 if n == 0 else p["ini"] if p.get("mudo") else round(max(0, p["palavras"][0][1] - 0.12), 3)

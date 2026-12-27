@@ -15,7 +15,7 @@ const planos = [
   }, { tr: "luz", musica: "caminho", pausa: 0.5 }),
   Q15(2, 19, "Se fôsseis do mundo,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, Y);
-    return palacio(c, t) + cam(c, clarao(540, 900, 520, 0.7) + g(540, 1235, 1, vezes(3, (i) => g(-300 + i * 300, 20, 1.25, bolsa())) + vezes(16, (i) => g(-330 + (i * 97) % 660, 24 + (i % 3) * 14, 0.55, moeda(0)))) + ap("andre", 330, 1235, 2.15, t, { pose: "peito", cara: "surpresa", cima: -0.5, olhar: 0.5, mao: "" }) + ap("tome", 760, 1235, 2.15, t, { dir: -1, pose: "maos", cara: "serio", cima: -0.5 }) + [330, 760].map((x, i) => g(x, 640 + S(t * 3 + i) * 10, 1.1, `<path d="M-60 30 L-72 -40 L-32 -8 L0 -58 L32 -8 L72 -40 L60 30Z" fill="${OURO}" stroke="#a8762a" stroke-width="6" stroke-linejoin="round"/><circle cy="8" r="9" fill="#d9483f"/>`)).join(""));
+    return palacio(c, t) + cam(c, clarao(540, 900, 520, 0.7) + g(540, 1235, 1, vezes(3, (i) => g(-300 + i * 300, 20, 1.25, bolsa())) + vezes(16, (i) => g(-330 + (i * 97) % 660, 24 + (i % 3) * 14, 0.55, moeda(0, 0)))) + ap("andre", 330, 1235, 2.15, t, { pose: "peito", cara: "surpresa", cima: -0.5, olhar: 0.5, mao: "" }) + ap("tome", 760, 1235, 2.15, t, { dir: -1, pose: "maos", cara: "serio", cima: -0.5 }) + [330, 760].map((x, i) => g(x, 640 + S(t * 3 + i) * 10, 1.1, `<path d="M-60 30 L-72 -40 L-32 -8 L0 -58 L32 -8 L72 -40 L60 30Z" fill="${OURO}" stroke="#a8762a" stroke-width="6" stroke-linejoin="round"/><circle cy="8" r="9" fill="#d9483f"/>`)).join(""));
   }, { tr: "funde", musica: "sereno" }),
   Q15(2, 19, "o mundo amaria o que é seu;", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, Y), p = (k) => Math.abs(S(t * 5 + k)) * 22;
@@ -27,7 +27,7 @@ const planos = [
   }, { tr: "desliza", som: [[0, "passos"]] }),
   Q15(2, 19, "e eu vos escolhi do mundo,", (t, d) => {
     const c = zum(t, d, 1.03, 1.14, 540, Y);
-    return rua(c, t, "dia") + cam(c, clarao(420, 880, 560, 0.8) + ap("mateus", 780, 1190, 2.15, t, { dir: -1, pose: "peito", cara: [[0, "surpresa"], [0.8, "riso"]], olhar: 0.7 }) + g(800, 1150, 1, mesa(230)) + vezes(9, (i) => g(650 + i * 38, 1112 - (i % 3) * 10, 0.5, moeda(0))) + J(350, 1235, 2.35, t, { pose: "estende", fala: 1, cara: "feliz", olhar: 0.7 }));
+    return rua(c, t, "dia") + cam(c, clarao(420, 880, 560, 0.8) + ap("mateus", 780, 1190, 2.15, t, { dir: -1, pose: "peito", cara: [[0, "surpresa"], [0.8, "riso"]], olhar: 0.7 }) + g(800, 1150, 1, mesa(230)) + vezes(9, (i) => g(650 + i * 38, 1112 - (i % 3) * 10, 0.5, moeda(0, 0))) + J(350, 1235, 2.35, t, { pose: "estende", fala: 1, cara: "feliz", olhar: 0.7 }));
   }, { tr: "luz" }),
   Q15(2, 19, "é por isso que o mundo vos odeia.", (t, d) => {
     const c = [540 + t * 16, Y, 1.06], x = 540 + t * 26;

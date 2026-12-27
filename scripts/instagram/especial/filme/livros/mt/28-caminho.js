@@ -30,7 +30,7 @@ const planos = [
   }, { tr: "funde" }),
   N28(10, 10, "Ide, levai a notícia aos meus irmãos,", (t, d) => {
     const c = zum(t, d, 1, 1.06);
-    return caminhoDoHorto(c, t) + cam(c, g(1330, 1130, 1.5, cidadinha) + jesus(330, 1225, 2.45, t, { pose: "aponta", fala: 1, cara: "riso", olhar: 0.7 }) + dama(0, 680, 1250, 2.15, t, { dir: [[0, -1], [1.4, 1]], pose: "noPeito", cara: "riso", olhar: 0.7, cima: 0.2 }) + dama(1, 940, 1240, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7, cima: 0.2 }));
+    return caminhoDoHorto(c, t) + cam(c, g(1330, 1130, 1.5, cidadinha) + jesus(330, 1225, 2.45, t, { pose: "aponta", fala: 1, cara: "riso", olhar: 0.7 }) + dama(0, 680, 1250, 2.15, t, { dir: t < 1.4 ? -1 : 1, pose: "noPeito", cara: "riso", olhar: 0.7, cima: 0.2 }) + dama(1, 940, 1240, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7, cima: 0.2 }));
   }),
   N28(10, 10, "para que vão à Galileia; lá me verão.”", (t, d) => {
     const c = zum(t, d, 1.08, 1);

@@ -124,7 +124,7 @@ const planos = [
   J18(20, 39, "Mas é costume entre vós", (t, d) => pretorio([540, 720, 1.5], t, "dia") + sombrear(0.1) + pilatos(540, 1470, lerp(3, 3.1, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "acolhe1"]], fala: 1, olhar: [[0, -0.5], [d, 0.5]], cima: -0.2 }), { tr: "funde" }),
   J18(20, 39, "que eu vos solte alguém pela Páscoa.", (t, d) => {
     const c = zum(t, d, 1.02, 1.09), u = ease((t - 0.7) / 0.9);
-    return cela(c, t) + op(u, clarao(900, 640, 900, 0.7)) + cam(c, `<path d="M-900 1130 H2100" stroke="#000" stroke-opacity=".15" stroke-width="14"/>` + um(3, 400, 1235, 2.2, t, { pose: [[0, "maos"], [1, "olhaMao18"]], cara: [[0, "triste"], [1.2, "feliz"]], olhar: [[0, 0], [0.8, 0.7]], cima: [[0, -0.5], [0.8, 0.3]] }) + g(400, 1235, 1.6, `<path d="M-46 ${n1(-60 + 60 * u)} q46 26 92 0" stroke="#7d8390" stroke-width="13" fill="none" stroke-dasharray="16 9" opacity="${n1(1 - u)}"/>`) + sold(1, 830, 1225, 2.1, t, { dir: -1, pose: "estende", olhar: 0.7 }));
+    return cela(c, t, "") + op(u, clarao(900, 640, 900, 0.7)) + cam(c, `<path d="M-900 1130 H2100" stroke="#000" stroke-opacity=".15" stroke-width="14"/>` + um(3, 400, 1235, 2.2, t, { pose: [[0, "maos"], [1, "olhaMao18"]], cara: [[0, "triste"], [1.2, "feliz"]], olhar: [[0, 0], [0.8, 0.7]], cima: [[0, -0.5], [0.8, 0.3]] }) + g(400, 1235, 1.6, `<path d="M-46 ${n1(-60 + 60 * u)} q46 26 92 0" stroke="#7d8390" stroke-width="13" fill="none" stroke-dasharray="16 9" opacity="${n1(1 - u)}"/>`) + sold(1, 830, 1225, 2.1, t, { dir: -1, pose: "estende", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.9, "porta"]] }),
   J18(20, 39, "Quereis, então, que vos solte o rei dos judeus?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
