@@ -101,8 +101,8 @@ function itensDoHorario(s) {
       .map((i) => ({ ...i, feed: i.feed.map((f) => join(pastaDoDia, f)), stories: i.stories.map((f) => join(pastaDoDia, f)), video: i.video && existsSync(join(pastaDoDia, i.video)) ? join(pastaDoDia, i.video) : null }));
   const dir = join(PASTAS[s], pasta);
   const laminas = readdirSync(dir).filter((f) => /^\d+\.jpg$/.test(f)).sort();
-  const video = existsSync(join(dir, "reel.mp4")) ? join(dir, "reel.mp4") : null;
-  return [{ slot: s, nome: pasta, feed: laminas.map((f) => join(dir, f)), stories: [], video, legenda: readFileSync(join(dir, "legenda.txt"), "utf8").trim() }];
+  const video = [join(dir, "reel.mp4"), join(pastaDoDia, `reel-${s}.mp4`)].find((v) => existsSync(v)) ?? null;
+  return [{ slot: s, nome: pasta, feed: (laminas.length || !existsSync(join(dir, "capa.jpg")) ? laminas : ["capa.jpg"]).map((f) => join(dir, f)), stories: [], video, legenda: readFileSync(join(dir, "legenda.txt"), "utf8").trim() }];
 }
 
 let falhas = 0;
@@ -135,6 +135,7 @@ for (const s of [...atrasados, slot]) {
         console.log("Teste: nada foi publicado.");
         continue;
       }
+      if (!item.video && !feed.length && !stories.length) throw new Error("não há vídeo nem imagem para publicar");
       const video = item.video ? urlDoVideo(item.video) : null;
       if (video) await conferir([video], 15);
       let reel = null;

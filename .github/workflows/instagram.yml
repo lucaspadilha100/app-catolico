@@ -134,6 +134,13 @@ jobs:
             git -C .ig push origin HEAD:refs/heads/instagram
           fi
 
+      - name: Reels das 17h40 (na hora)
+        if: ${{ !cancelled() }}
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in curiosidade|extra4|terco|"40 20 * * *"|"10 23 * * *") bash scripts/instagram/gravar-reels.sh "$D" ;; esac
+
       - name: Publicar
         if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '50 20 * * *' }}
         env:
@@ -144,6 +151,13 @@ jobs:
           if [ -n "${{ steps.h.outputs.slot }}" ]; then a+=(--slot "${{ steps.h.outputs.slot }}"); else a+=(--cron "${{ steps.h.outputs.cron }}"); fi
           [ "${{ steps.h.outputs.teste }}" = "true" ] && a+=(--teste)
           node scripts/instagram/publicar.mjs "${a[@]}"
+
+      - name: Reels das 17h40 (adiantado)
+        if: ${{ !cancelled() }}
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in conheca|extra2|misericordia|extra3|"40 15 * * *"|"50 17 * * *") bash scripts/instagram/gravar-reels.sh "$D" ;; esac
 
       - name: Desenho do dia (evangelho)
         if: ${{ !cancelled() }}

@@ -20,6 +20,9 @@ Ordem combinada com o dono em 15/11/2026: primeiro a apresentação do app, em s
 ## Rotina diária (decisão do dono, 18/11/2026): tudo automático
 O dono não publica à mão. A grade de cada dia está em "Publicação automática", abaixo.
 
+## Reels das 17h40 gravados pelo robô (julho de 2027 em diante)
+Até junho o vídeo está pronto na pasta (`reel.mp4`). Depois disso o repositório guarda só o roteiro (`scripts/instagram/especial/filme/curtas/<tema>.js`), a `legenda.txt` e o `fontes.md`, e o GitHub grava o vídeo no próprio dia (`scripts/instagram/gravar-reels.sh`, que chama `reels-do-dia.py`), a partir das 12h40: se uma tentativa falha, a execução seguinte tenta de novo, e às 17h40 grava na hora se ainda faltar. O vídeo fica em `<data>/reel-curiosidade.mp4` no ramo `instagram`. Sem vídeo, nada é publicado nem marcado como publicado: as execuções seguintes do dia tentam outra vez. O nome da pasta depois da data tem de ser igual ao nome do roteiro.
+
 ## Posts do fim da tarde até 31/01/2027: `curiosidades/<AAAA-MM-DD>-<tema>/`
 Um post por noite, de 19/11 a 31/12 (43), cada um com as lâminas em JPG (01.jpg...), `legenda.txt` e `fontes.md`, escritos e revisados por especialistas (doutrina e texto) com fonte conferida. Plano e temas: `curiosidades-plano.md` (até dezembro) e `curiosidades-plano-janeiro.md` (janeiro de 2027, aprovado pelo dono em 18/11/2026, com o especial de São Mateus Moreira em 29/1). Todos passaram por revisão doutrinal independente (quatro revisores, Catecismo e documentos conferidos no vatican.va) em 18/11/2026. Na pasta `curiosidades/reserva/` fica pronto "O que quer dizer Amém" ("De onde vem a Ave-Maria" saiu em 18/11) (saíram de 21/11 e 26/11 para Nossa Senhora da Apresentação, padroeira de Natal, e a árvore de Natal).
 Gerador das lâminas (marca no topo de toda lâmina): `scratchpad/posts/script/compor.cjs` (fora do repositório); padrão: capa com pintura, lâminas de texto e uma tela real do app, fecho.
@@ -38,7 +41,7 @@ O dono não publica nada à mão. Horário de Brasília (o GitHub costuma atrasa
 | 18:40 | **Capítulo da Bíblia em desenho**, dia sim, dia não, pela `docs/marca/filmes/fila.json` (`scripts/instagram/capitulo.mjs`; plano em `docs/marca/filmes/PLANO.md`) | |
 | 12:40 | **Conheça o app** em Reels narrado (o vídeo do dia desta pasta `conheca/`, pela data no nome); dia sem vídeo na pasta (desde 14/12): **Reels do santo do dia** | |
 | 14:50 | | Hora da Misericórdia |
-| 17:40 | O post do dia desta pasta `curiosidades/` (pela data no nome) | |
+| 17:40 | O post do dia desta pasta `curiosidades/` (pela data no nome); de julho de 2027 em diante a pasta só tem o texto e o robô grava o Reels no dia | |
 | 20:10 | Terço de hoje (mistérios do dia) | Terço, com os 5 mistérios |
 | 21:40 | | Oração da noite |
 

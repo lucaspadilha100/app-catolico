@@ -12,7 +12,11 @@ const ate = process.argv[3] ?? "2027-12-31";
 const mais = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
 
 const fila = ler(join(RAIZ, "docs/marca/filmes/fila.json"));
-const curtos = new Set(readdirSync(join(IG, "curiosidades")).map((p) => p.slice(0, 10)));
+const curtos = new Set(
+  readdirSync(join(IG, "curiosidades"))
+    .filter((p) => existsSync(join(IG, "curiosidades", p, "legenda.txt")) && (existsSync(join(IG, "curiosidades", p, "reel.mp4")) || existsSync(join("scripts/instagram/especial/filme/curtas", `${p.slice(11)}.js`)) || readdirSync(join(IG, "curiosidades", p)).some((f) => /^\d+\.jpg$/.test(f))))
+    .map((p) => p.slice(0, 10)),
+);
 const especial = (d) => {
   const pasta = join(IG, "especiais", d);
   const arq = join(pasta, "especial.json");

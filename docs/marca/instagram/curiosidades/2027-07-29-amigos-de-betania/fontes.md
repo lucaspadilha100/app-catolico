@@ -1,0 +1,7 @@
+# Fontes: A casa dos amigos de Jesus (Reels de 29/07/2027)
+
+- **Os três irmãos juntos no calendário em 29/07, por decisão do Papa Francisco; a casa de Betânia como lugar de família e amizade para Jesus; Marta que hospeda, Maria que escuta, Lázaro que sai do túmulo:** decreto da Congregação para o Culto Divino, 26/01/2021 (em inglês). https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20210126_decreto-santi_en.html Conferido em 27/12/2026. Em português, a notícia do Vatican News: https://www.vaticannews.va/pt/vaticano/news/2021-02/marta-maria-lazaro-irmaos-betania-jesus.html Conferido em 27/12/2026.
+- **Bíblia do app:** Lc 10,38-42 (Marta serve, Maria escuta, a resposta de Jesus); Jo 11,5 (Jesus amava os três); Jo 11,27 ("eu creio que tu és o Cristo, o Filho de Deus vivo", a tela traz só o fim, "Tu és o Cristo, o Filho de Deus vivo", sem mudar palavra); Jo 11,35 (Jesus chorou); Jo 11,43-44 (Lázaro volta à vida); Jo 12,1-2 (a ceia).
+- "Primeiro, escutar" resume Lc 10,42. O vídeo não diminui o serviço de Marta: o decreto põe os três como exemplo.
+- **Desenho:** Marta de véu claro e manto alaranjado, Maria de Betânia de verde, com as mesmas cores do desenho de Lucas 10; nenhuma das duas é confundida com Madalena. Auréola só na cena da festa. Lázaro volta à vida já em pé, de branco, sem túmulo nem faixas. O ano da mudança (2021) está só na legenda.
+- Roteiro: `scripts/instagram/especial/filme/curtas/amigos-de-betania.js`.
