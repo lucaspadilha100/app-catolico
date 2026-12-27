@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
+        timeout-minutes: 5
       - name: Esperar o próximo horário
         id: p
         run: |
