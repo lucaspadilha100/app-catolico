@@ -1,5 +1,5 @@
 # python voz.py mc/1 <pasta gravada>: guarda a narração do capítulo em <livro>/voz/<cap>.zip, para o robô gravar sem narrar de novo
-import json, os, subprocess, sys, zipfile
+import json, os, shutil, subprocess, sys, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 livro, cap = sys.argv[1].split("/")
@@ -17,7 +17,8 @@ for p in planos:
 destino = os.path.join(AQUI, livro, "voz", cap + ".zip")
 os.makedirs(os.path.dirname(destino), exist_ok=True)
 falas = {}
-with zipfile.ZipFile(destino, "w", zipfile.ZIP_STORED) as z:
+provisorio = os.path.join(pasta, "voz.zip")
+with zipfile.ZipFile(provisorio, "w", zipfile.ZIP_STORED) as z:
     for i, g in enumerate(grupos):
         wav = os.path.join(pasta, f"fala{i}.wav")
         marcas = json.load(open(wav + ".json"))
@@ -26,4 +27,7 @@ with zipfile.ZipFile(destino, "w", zipfile.ZIP_STORED) as z:
         z.writestr(zipfile.ZipInfo(f"{i}.mp3"), subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-b:a", "64k", "-f", "mp3", "pipe:1"], capture_output=True, check=True).stdout)
         falas[" ".join(g)] = {"arquivo": f"{i}.mp3", "marcas": marcas}
     z.writestr(zipfile.ZipInfo("falas.json"), json.dumps(falas, ensure_ascii=False))
+shutil.copyfile(provisorio, destino + ".tmp")
+os.replace(destino + ".tmp", destino)
+os.remove(provisorio)
 print(destino, len(falas), "falas", round(os.path.getsize(destino) / 1e6, 1), "MB")
