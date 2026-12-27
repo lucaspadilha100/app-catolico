@@ -22,7 +22,7 @@ const viajante_ = (n, x, y, s, t, o = {}) => quem(n, x, y, s, t, { anda: "anda",
 const planos = [
   gancho_("Eles tinham a chave. E a porta continuou fechada.", "Tinham", "a chave.", (t, d) => {
     const c = vira_(t, d, [600, 900, 1.14], [520, 880, 1.03]);
-    return liso_("#6a5a80", 700, 860, 800)(c, t) + cam(c, `<path d="M-900 1290 H2100 V2700 H-900Z" fill="#4a3f60"/>` + porta_(720, 1290, 1.2, t, 0) + farC9(330, 1360, 2.4, t, { dir: -1, pose: "abraco", cara: "serio", olhar: 0.6 }) + g(300, 1130, 1.5, chaveCiencia11(1, 30 + S(t * 3) * 6)) + quem("menina", 880, 1380, 1.6, t, { dir: -1, pose: "oferece", cara: "triste", olhar: 0.8 }) + quem("menino2", 1010, 1380, 1.6, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.8 }));
+    return liso_("#6a5a80", 700, 860, 800)(c, t) + cam(c, `<path d="M-900 1290 H2100 V2700 H-900Z" fill="#4a3f60"/>` + porta_(720, 1290, 1.2, t, 0) + farC9(320, 1400, 2.2, t, { dir: -1, pose: "abraco", cara: "serio", olhar: 0.6 }) + g(320, 1200, 1.25, chaveCiencia11(1, 72 + S(t * 3) * 6)) + quem("menina", 880, 1380, 1.6, t, { dir: -1, pose: "oferece", cara: "triste", olhar: 0.8 }) + quem("menino2", 1010, 1380, 1.6, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.8 }));
   }, { musica: "tenso", som: [[0.3, "batida"], [1.4, "porta"]] }),
 
   N_(1, 47, "“Ai de vós, que construís", (t, d) => { const u = cl(t / (d * 0.95)), c = soco_(t, d, 540, 900, 1.04, 1.14); return ermo(c, t, "dia") + cam(c, g(640, 1290, 1, tumba_(u * 0.98, 1)) + quem("moco", 230, 1340, 2.4, t, { pose: "ergue7", cara: "serio", olhar: 0.7, tomba: S(t * 8) * 5 }) + g(330, lerp(1040, 900, S(t * 5)), 1, `<rect x="-57" y="-40" width="114" height="80" rx="8" fill="#e8dcc6"/>`)); }, { tr: "luz", som: [[0.2, "batida"], [0.6, "batida"], [1, "batida"]] }),
