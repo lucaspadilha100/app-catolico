@@ -123,7 +123,7 @@ try {
         x.font = '600 34px "Inter Variable"';
         x.fillText("Minha Igrejinha", W / 2, H - 150);
       };
-      const frases = texto.replace(/\s+/g, " ").match(/[^.!?]+[.!?]+["”’']*\s*/g) ?? [texto];
+      const frases = texto.replace(/\s+/g, " ").match(/[^.!?]+(?:[.!?]+["”’']*\s*|$)/g) ?? [texto];
       const blocos = [];
       let atual = "";
       const MAXIMO = 60;
