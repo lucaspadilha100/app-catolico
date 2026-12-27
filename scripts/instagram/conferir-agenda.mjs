@@ -42,9 +42,8 @@ for (let d = de; d <= ate; d = mais(d, 1)) {
   if (!curtos.has(d)) trecho("17:40 sem Reels", d);
   if (!fila.some((c) => c.aprovado && (c.data === d || c.data === mais(d, 1) || c.data === mais(d, -1)))) trecho("18:40 sem capítulo (três dias seguidos)", d);
 }
-for (let d = de; mais(d, 6) <= ate; d = mais(d, 7)) {
-  const frases = [0, 1, 2, 3, 4, 5, 6].filter((n) => itensDe[mais(d, n)].some((i) => /frase/i.test(i.nome)));
-  if (!frases.length) for (let n = 0; n < 7; n++) trecho("13:40 semana sem frase", mais(d, n));
+for (let d = de; d <= ate; d = mais(d, 1)) {
+  if (!itensDe[d].some((i) => i.slot === "extra2" || /frase/i.test(i.nome))) trecho("13:40 sem frase", d);
 }
 
 const PEDE = { 1: 4, 2: 2, 3: 0 };

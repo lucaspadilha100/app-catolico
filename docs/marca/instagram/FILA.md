@@ -66,3 +66,7 @@ Padrão: capa com pintura do acervo + telas reais do app (Playwright, 390 px, mo
 
 ## Horários extras (`extra1` 09:25, `extra2` 13:40, `extra3` 16:10, `extra4` 19:20)
 Só existem no dia em que `docs/marca/instagram/especiais/<data>/especial.json` tem um item com esse `slot`; nos outros dias o relógio nem passa por eles. Servem para posts ALÉM da grade (frases da Semana Santa, vídeos das datas grandes) sem tirar nada do ar. Atrasou, recupera em até 4 horas.
+
+O `extra2` (13:40) leva a **frase do dia**, todos os dias de 2027 (pedido do dono, 27/12/2026): textos e fontes em `frases-2027/diaria-*.json`, artes em `frases-2027/<data>/`; `node scripts/instagram/frases/programar-2027.mjs --ver diaria-1` confere um lote.
+
+`node scripts/instagram/conferir-agenda.mjs` aponta todo horário sem post até o fim de 2027 e toda festa sem o que ela pede. `scripts/instagram/numeros.mjs` lê os resultados toda semana (guardados cifrados).
