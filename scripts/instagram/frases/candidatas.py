@@ -22,6 +22,9 @@ BUSCAS = {
     "bento": ["Pope Benedict XVI mass", "Pope Benedict XVI World Youth Day"],
 }
 saida = sys.argv[1]
+so = [n for n in os.environ.get("OBRAS", "").split(",") if n]
+if so:
+    BUSCAS = {}
 
 
 def pedir(url):
@@ -63,6 +66,8 @@ for quem, buscas in BUSCAS.items():
             time.sleep(1.5)
     print(quem, len(vistos), flush=True)
 for a in json.load(open(os.path.join(os.path.dirname(__file__), "obras.json"))):
+    if so and a["nome"] not in so:
+        continue
     f = a["pagina"].split("File:")[1]
     q = urllib.parse.urlencode({"action": "query", "format": "json", "titles": "File:" + urllib.parse.unquote(f), "prop": "imageinfo", "iiprop": "url|size", "iiurlwidth": "1280"})
     p = list(json.loads(pedir(f"{API}?{q}") or "{}").get("query", {}).get("pages", {}).values())
