@@ -50,11 +50,23 @@ jobs:
         uses: actions/checkout@v4
         timeout-minutes: 5
         continue-on-error: true
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/docs/marca/instagram/curiosidades/**/*.jpg
+            !/docs/marca/instagram/curiosidades/**/*.mp4
+            !/docs/marca/instagram/especiais/**/*.jpg
+            !/docs/marca/instagram/especiais/**/*.mp4
+            !/docs/marca/instagram/conheca/**/*.jpg
+            !/docs/marca/instagram/conheca/**/*.mp4
+            !/docs/marca/instagram/frases-2027/**/*.jpg
+            !/docs/marca/instagram/frases-semana-santa/**/*.jpg
 
       - name: Baixar o repositório (de novo)
         if: steps.baixar.outcome != 'success'
         uses: actions/checkout@v4
-        timeout-minutes: 8
+        timeout-minutes: 15
 
       - name: O que e quando
         id: h
@@ -70,6 +82,18 @@ jobs:
           [ -z "$d" ] && d=$(TZ=America/Sao_Paulo date +%F)
           { echo "slot=$s"; echo "cron=$c"; echo "data=$d"; echo "teste=$t"; } >> "$GITHUB_OUTPUT"
           echo "Slot: ${s:-pelo horário ($c)} · Data: $d · Teste: $t"
+
+      - name: Imagens e vídeos deste dia
+        timeout-minutes: 15
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          [ "$(git config core.sparseCheckout)" = "true" ] || exit 0
+          for p in curiosidades especiais conheca frases-2027 frases-semana-santa; do
+            for e in jpg mp4; do echo "/docs/marca/instagram/$p/$D*/**/*.$e"; done
+          done >> "$(git rev-parse --git-path info/sparse-checkout)"
+          git config core.sparseCheckoutCone false
+          timeout 240 git sparse-checkout reapply || timeout 240 git sparse-checkout reapply || git sparse-checkout disable
 
       - uses: actions/setup-node@v4
         with:

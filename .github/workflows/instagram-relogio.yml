@@ -21,6 +21,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         timeout-minutes: 5
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/instagram/*.mjs
+            /docs/marca/filmes/fila.json
+            /docs/marca/instagram/especiais/**/*.json
       - name: Esperar o próximo horário
         id: p
         run: |
