@@ -45,8 +45,8 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 1:40-45": {
       paragrafos: [
-        "Um leproso vem até Jesus e, de joelhos, faz um pedido cheio de confiança: “Se quiseres, tens poder para me deixar limpo.” Pela lei antiga, o leproso vivia afastado de todos, e quem o tocasse ficava impuro. Ninguém se aproximava dele.",
-        "Jesus, “cheio de compaixão”, estende a mão e toca nele. Diz: “Quero, fica limpo.” O toque vem antes da cura. Jesus não tem medo da miséria do outro: é a pureza dele que passa ao doente, e não a doença que passa a ele. Depois manda o homem apresentar-se ao sacerdote, para voltar à vida do povo. Mas o homem não consegue se calar e espalha a notícia por toda parte.",
+        "Um leproso vem até Jesus e, de joelhos, faz um pedido cheio de confiança: “Se quiseres, podes me deixar limpo.” Pela lei antiga, o leproso vivia afastado de todos, e quem o tocasse ficava impuro. Ninguém se aproximava dele.",
+        "Jesus, “cheio de compaixão”, estende a mão e toca nele. Diz: “Eu quero: fica limpo.” O toque vem antes da cura. Jesus não tem medo da miséria do outro: é a pureza dele que passa ao doente, e não a doença que passa a ele. Depois manda o homem apresentar-se ao sacerdote, para voltar à vida do povo. Mas o homem não consegue se calar e espalha a notícia por toda parte.",
         "Há uma lepra que não aparece no corpo: o pecado que nos isola, nos envergonha e nos afasta dos outros. Jesus continua estendendo a mão, de modo especial no sacramento da Confissão, que nos devolve à comunhão da Igreja. Basta chegar como o leproso, de joelhos e com confiança. E quem foi tocado pode, como ele, contar o que Deus fez.",
       ],
       pergunta: "Que parte da minha vida eu escondo e preciso apresentar a Jesus, dizendo: “Se quiseres”?",
@@ -494,7 +494,7 @@ const parte: ParteDasReflexoes = {
     "MRK 1:1-8": {
       paragrafos: [
         "Marcos começa assim: “Princípio do Evangelho de Jesus Cristo, Filho de Deus.” Desde a primeira linha diz quem é Jesus. E logo apresenta João Batista, a voz que clama no deserto: “Preparai o caminho do Senhor, endireitai as suas veredas.”",
-        "João prega um batismo de penitência para o perdão dos pecados, e o povo vai até ele no Jordão, confessando os pecados. Vive com simplicidade, vestido de peles de camelo, comendo gafanhotos e mel silvestre. Não aponta para si mesmo: “Depois de mim vem alguém mais forte do que eu.” Não se acha digno nem de desamarrar a correia dos seus sapatos. Ele batiza com água; o que vem batizará no Espírito Santo. João é o precursor que prepara o povo para o Senhor (CIC 523).",
+        "João prega um batismo de penitência para o perdão dos pecados, e o povo vai até ele no Jordão, confessando os pecados. Vive com simplicidade, vestido de peles de camelo, comendo gafanhotos e mel silvestre. Não aponta para si mesmo: “Depois de mim vem alguém mais forte do que eu.” Não se acha digno nem de desamarrar a correia das suas sandálias. Ele batiza com água; o que vem batizará no Espírito Santo. João é o precursor que prepara o povo para o Senhor (CIC 523).",
         "Preparar o caminho do Senhor é tirar o que atrapalha a sua chegada: endireitar o que está torto na nossa vida, deixar o orgulho e o pecado que fecham a porta. O Advento é tempo bom para uma Confissão bem feita, como fazia o povo que ia a João confessando os pecados. E, como ele, somos chamados a apontar para Jesus, e não para nós.",
       ],
       pergunta: "O que eu preciso endireitar na minha vida para que o Senhor encontre o caminho aberto?",

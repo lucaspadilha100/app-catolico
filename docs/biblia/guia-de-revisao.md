@@ -47,6 +47,10 @@ tradição textual, vale a Vulgata (é a Bíblia que o Figueiredo traduziu).
 - **Versículo que a edição de 1950 não imprimiu** (e as três réguas trazem) entra
   no fim do capítulo, com "cap,v" em `acrescentados.json` (ex.: 2Rs 14,29).
 
+- **Fácil de entender, mas com respeito** (dono, 28/12/2026): "não é para deixar
+  informal". Nada de tom de conversa ("olha", "todo mundo", "muita gente", "bem
+  sério"); "Cuidado, não contes isso a ninguém" (Mc 1,44) é o tom certo.
+
 ## Termos fixos
 - "nova aliança" (testamento do sangue: Mt 26,28; Mc 14,24; Lc 22,20; 1Cor 11,25);
   "aliança" sempre que "testamento/concerto/pacto" é a aliança de Deus com o povo
