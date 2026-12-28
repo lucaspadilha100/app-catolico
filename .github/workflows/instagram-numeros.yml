@@ -3,7 +3,7 @@ name: Instagram (números)
 on:
   push:
     branches: [main]
-    paths: [.github/workflows/instagram-numeros.yml, scripts/instagram/numeros.mjs]
+    paths: [.github/workflows/instagram-numeros.yml, scripts/instagram/numeros.mjs, scripts/instagram/medir.mjs]
   schedule:
     - cron: "25 12 * * 1"
   workflow_dispatch:
@@ -38,3 +38,11 @@ jobs:
           gzip -9 /tmp/n.json
           echo "CHAVE:$(openssl pkeyutl -encrypt -pubin -inkey scripts/instagram/numeros-publica.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/k | base64 -w0)"
           openssl enc -aes-256-cbc -pbkdf2 -pass file:/tmp/k -in /tmp/n.json.gz | base64 -w 2000 | sed 's/^/DADO:/'
+      - name: Medir a cópia que o Instagram guardou
+        if: ${{ !cancelled() }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          node scripts/instagram/medir.mjs
