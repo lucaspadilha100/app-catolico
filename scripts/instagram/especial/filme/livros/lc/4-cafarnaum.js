@@ -108,7 +108,7 @@ const planos = [
     const x = 380 + t * 120, c = [x + 150, 790, 1.03];
     return beiraLago(c, t, "madrugada", `<path d="M-1200 1160 Q540 1120 2400 1160 V1300 Q540 1260 -1200 1300Z" fill="#d9bca8"/>` + g(-60, 1140, 1.2, casa(300, 330, "#dcb99a", { luz: 1 })) + g(880, 1140, 1.4, arvore(t, 1)) + clarao(x, 860, 480, 0.7) + P("jesus", x, 1215, 2.25, t, { anda: "anda", cara: "sereno", olhar: 0.6 }));
   }, { som: [[0, "passos"], [0.6, "passos"]] }),
-  JA(15, 42, "e foi para um lugar deserto.", [S2, "e ali orava."], { tr: "funde", som: [[0.3, "coro"]] }),
+  JA(15, 42, "e foi para um lugar deserto.", [S2, "onde ficou em oração."], { tr: "funde", som: [[0.3, "coro"]] }),
   K4(16, 42, "As multidões o procuravam,", (t, d) => {
     const c = vem(t, d, 1, 1.06);
     return aldeia(c, t, "ouro") + cam(c, P("homem2", 130, 1200, 1.95, t, { pose: "procura", cara: "surpresa", olhar: S(t * 3) * 0.8, k: 1 }) + P("mulher", 380, 1190, 1.9, t, { pose: "maos", fala: 1, cara: "surpresa", olhar: S(t * 3 + 1) * 0.8, k: 3 }) + P("idoso", 940, 1200, 1.95, t, { dir: -1, pose: "procura", cara: "surpresa", olhar: S(t * 3 + 2) * 0.8, k: 5 }) + P("mulher2", 1190, 1195, 1.9, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7, k: 7 }) + P("menino", 670, 1330, 2, t, { pose: "alegria", cara: "surpresa", olhar: S(t * 4) * 0.9, k: 9, cima: 0.2 }) + g(670, 1290, 1.6, talhaK()));

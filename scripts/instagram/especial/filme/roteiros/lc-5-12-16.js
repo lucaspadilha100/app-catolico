@@ -1,4 +1,4 @@
-const TITULO = "Quero, fica limpo";
+const TITULO = "Eu quero: fica limpo";
 POSES.shh = (t) => ({ d: [14, -168 + S(t * 4) * 2], e: [-62, -76] });
 POSES.tapa = (t) => ({ d: [22, -186 + S(t * 20) * 2], e: [-22, -186 - S(t * 20) * 2] });
 POSES.prostra = (t) => ({ d: [96, -238 + S(t * 6) * 3], e: [-40, -262 - S(t * 6) * 3] });

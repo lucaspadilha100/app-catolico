@@ -259,7 +259,7 @@ const planos = [
   JA(22, 16, "mas virá alguém", ["mc-1-7-11", "“Depois de mim vem alguém"], { tr: "luz" }),
   JA(22, 16, "mais forte do que eu.", ["mc-1-7-11", "mais forte do que eu."], { som: [[0.2, "coro"]] }),
   JA(22, 16, "Não sou digno", ["mc-1-7-11", "Não sou digno nem de me abaixar"]),
-  JA(22, 16, "de desamarrar a correia das suas sandálias.", ["mc-1-7-11", "para desamarrar a correia dos seus sapatos."]),
+  JA(22, 16, "de desamarrar a correia das suas sandálias.", ["mc-1-7-11", "para desamarrar a correia das suas sandálias."]),
   JA(23, 16, "Ele vos batizará", ["mc-1-7-11", "mas ele vos batizará"], { tr: "luz" }),
   JA(23, 16, "no Espírito Santo", ["mc-1-7-11", "no Espírito Santo.”"], { tr: "funde", som: [[0.2, "vento"], [0.8, "coro"]] }),
   L3(23, 16, "e no fogo.", (t, d) => {
