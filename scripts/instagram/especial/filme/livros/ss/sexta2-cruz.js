@@ -100,11 +100,11 @@ const planos = comPausas([
     return calvario(c, t, "tempestade", { luz: [540, 480, 950] }) + cam(c, cruz2(540, 1000, 1.12, t, { cabeca: lerp(-4, -12, ease(t / d)) }) + vulto(passante2(1, 285, 1240, 1.25, t, { pose: "apontaAlto" }) + passante2(3, 800, 1240, 1.25, t, { dir: -1, pose: "abre" }), "#262338"));
   }, { tr: "funde", pausa: 1, som: [[0.5, "vento"]] }),
 
-  V2("Sb 2,18", "Porque, se é verdadeiro Filho de Deus,", profecia("sabedoria", (t, d) => [
+  V2("Sb 2,18", "Porque, se ele é verdadeiro Filho de Deus,", profecia("sabedoria", (t, d) => [
     CHAO_CLARO + [[180, 1], [330, 1], [800, -1], [940, -1]].map(([x, l], i) => passante2(i, x, 1000 + (i % 2) * 14, 1.4, t, { dir: l, pose: ["aponta", "cruzados", "queixo", "aponta"][i], olhar: 0.6, cima: 0.5 })).join(""),
     clarao(560, 560, 460, 0.8) + cruz2(560, 985, 0.95, t, {}),
   ], { abre: 1 }), { tr: "funde" }),
-  V2("Sb 2,18", "ele o amparará e o livrará das mãos dos seus adversários.", profecia("sabedoria", (t, d) => {
+  V2("Sb 2,18", "Deus o amparará e o livrará das mãos dos seus adversários.", profecia("sabedoria", (t, d) => {
     const u = ease((t - 1) / (d * 0.5));
     return [CHAO_CLARO + op(1 - 0.75 * u, maos2(u)), doAlto2(560, 985, 0.3 + 0.7 * ease(t / 1), t) + clarao(560, 560, 480 + 420 * u, 0.9) + raios(560, 560, 820 * u, t, 26, 0.5) + cruz2(560, 985, lerp(0.95, 1.05, t / d), t, { cabeca: lerp(-8, 2, ease(t / 1.4)) })];
   }), { pausa: 1, som: [[0.4, "coro"]] }),

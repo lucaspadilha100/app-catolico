@@ -4,7 +4,7 @@ const Z = [1.0, 1.06, 540, 860];
 const mesa10 = (svg, z = 0.06, F = TRAB10, fo = {}) => (t, d) => { const k = [540, 860, 1 + z * t / d]; return F(fo)(k, t) + cam(k, svg(t, d)); };
 const TC = vG(34, 60);
 const planos = [
-  q(26, "Farás também travessas de madeira de setim:", OFIC10, { h: 0.36, k: 1 }, Z, (t) => [DEFS_EX10, g(vG(540, 540), 1246, 1.4, bancadaEx10(vG(560, 760))), kG("carpEx10", vG(420, 380) + S(t * 3) * 90, 1200, 1.5, t, { pose: "aplainaEx10", cara: "feliz" }), g(vG(540, 540), 1246, 1.4, bancadaEx10(vG(560, 760))), g(540, 1078, 1, varalEx10(vG(-470, -760), vG(470, 760), 0, 0, 44)), medindoEx10(t, vG(900, 1080), 1270, 1.5, { dir: -1, cara: "serio" })], { tr: "luz", musica: "sereno", som: [[0.3, "papel"], [1.1, "papel"]] }),
+  q(26, "Farás também travessas de madeira de acácia:", OFIC10, { h: 0.36, k: 1 }, Z, (t) => [DEFS_EX10, g(vG(540, 540), 1246, 1.4, bancadaEx10(vG(560, 760))), kG("carpEx10", vG(420, 380) + S(t * 3) * 90, 1200, 1.5, t, { pose: "aplainaEx10", cara: "feliz" }), g(vG(540, 540), 1246, 1.4, bancadaEx10(vG(560, 760))), g(540, 1078, 1, varalEx10(vG(-470, -760), vG(470, 760), 0, 0, 44)), medindoEx10(t, vG(900, 1080), 1270, 1.5, { dir: -1, cara: "serio" })], { tr: "luz", musica: "sereno", som: [[0.3, "papel"], [1.1, "papel"]] }),
   f(26, "cinco para segurar as tábuas", mesa10((t) => DEFS_EX10 + vezes(5, (i) => chegaEx10(t, i * 0.25, 540, 420 + i * 150, 1, varalEx10(vG(-480, -900), vG(480, 900), 0, 0, 66), [i % 2 ? 600 : -600, 0]))), { som: [[0.3, "batida"], [0.6, "batida"], [0.9, "batida"], [1.2, "batida"], [1.5, "batida"]] }),
   q(26, "de um lado do tabernáculo,", DUN, { h: 0.5 }, Z, (t) => [g(540, 1210, 1, paredeEx10(t, TC, { ouro: 0, trav: t * 3.2 }))], { som: [[0.3, "passos"], [1.0, "batida"]] }),
 

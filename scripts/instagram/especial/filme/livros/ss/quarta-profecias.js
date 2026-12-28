@@ -87,12 +87,12 @@ const planos = [
     const c = zum(t, d, 1, 1.06), u = ease(t / 0.9);
     return olivais(c, t, "madrugada", { semArvore: 1, cidade: 540, astros: 1 }) + cam(c, doAlto(t, 540, u, 1.1) + clarao(540, 880, 300 + 380 * u, 0.9) + J(540, 1230, 2.4, t, { pose: [[0, "maos"], [0.5, "ora"]], cara: "feliz", cima: 0.8 })) + poeira(t, 26, "#ffe9ae");
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  Q(44, "Is 50,7", "por isso não fui confundido.", (t, d) => {
+  Q(44, "Is 50,7", "por isso não fui humilhado.", (t, d) => {
     const c = zum(t, d, 1.06, 1), u = ease((t - 0.2) / 1);
     return olivais([540, 760, 1.1], t, "madrugada", { semArvore: 1, cidade: 540, astros: 1 - u, sol: [540, lerp(960, 860, u), 300 + 400 * u] }) + `<g opacity="${n1(0.75 * (1 - u) + 0.15)}">${[-1, 1].map((l) => `<path d="M${540 + l * (330 + 260 * u)} 300 Q${540 + l * (240 + 300 * u)} 800 ${540 + l * (360 + 260 * u)} 1400 H${540 + l * 1700} V300Z" fill="#1d1a3f"/>`).join("")}</g>` + cam(c, clarao(540, 860, 520, 0.8) + J(540, 1300, 2.6, t, { pose: [[0, "peito"], [0.5, "acolhe"]], cara: "sereno", cima: 0.1 }));
   }),
   Q(46, "Is 50,7", "Por isso pus o meu rosto como uma pedra duríssima,", emDois(0.36, (t, d) => cam([540, 780, lerp(1.02, 1.1, t / d)], ceu("tempestade"), 0.06) + nuvens15(t * 3, "#4a5368") + cam([540, 780, lerp(1.02, 1.1, t / d)], falha(540, 1140, 1.35, t) + `<path d="M-900 1330 H2100 V2400 H-900Z" fill="#474c68"/>`) + rajada(t, 12) + chuva(t, 26), (t, d) => cam([540, 740, 1.3], ceu("madrugada"), 0.08) + cam([540, 740, 1.3], g(560, 1000, 1, cidade15("#6a5f8a", "#5a5280", 0.7)), 0.4) + rajada(t, 6) + clarao(560, 780, 720, 0.75) + J(540, 1510, lerp(3.4, 3.65, ease(t / d)), t, { pose: "peito", cara: "sereno", olhar: [[0, 0.5], [0.7, 0]], cima: 0 })), { tr: "funde", som: [[0.1, "vento"], [0.4, "trovao"]] }),
-  Q(46, "Is 50,7", "e sei que não serei envergonhado.", (t, d) => {
+  Q(46, "Is 50,7", "e sei que não ficarei envergonhado.", (t, d) => {
     const u = ease(t / d), c = [540, lerp(820, 780, u), lerp(1.08, 1, u)];
     return olivais(c, t, "ouro", { sol: [540, lerp(900, 800, u), 760], cidade: 540 }) + cam(c, clarao(540, 900, 480, 0.8) + J(540, 1240, 2.2, t, { anda: t < d * 0.6 ? "anda" : 0, pose: t < d * 0.6 ? "parado" : "peito", cara: "feliz", cima: 0.3 })) + bando(300 + t * 90, 420, t, 6, "#fff6dc") + poeira(t, 16, "#fff0c0");
   }, { tr: "luz", som: [[0.3, "passaros"]] }),

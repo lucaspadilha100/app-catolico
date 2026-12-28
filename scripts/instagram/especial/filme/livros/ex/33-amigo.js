@@ -3,9 +3,9 @@ const { f, q } = livroEx(33);
 const M = MX7;
 const planos = [
   q(12, "Moisés disse ao Senhor:", TAB8, { h: 0.4 }, [1.0, 1.07, 540, 840], (t) => [clarao(vG(800, 1040), 900, 480, 0.5), costasEx(M, vG(430, 500), 1290, 1.7, t)], { tr: "luz", som: [[0.3, "coro"]] }),
-  q(12, "“Tu me mandas conduzir este povo", DUN, { h: 0.42 }, [1.06, 1.0, 540, 850], (t) => [marchaPovoEx5(t, vG(540, 760), 1262, 1.0, 34, { n: vG(4, 9), k: 5 }), kG(M, vG(790, 1010) + 34 * t, 1256, 1.3, t, { anda: "anda", pose: "cajadoG", ...VX7, cara: "sereno", olhar: 0.6 })], { som: [[0.2, "passos"], [0.9, "passos"]] }),
-  q(12, "e não me dizes quem enviarás comigo,", TAB8, { h: 0.42 }, [1.02, 1.1, 540, 830], (t) => [kG(M, vG(400, 440), 1330, 2.0, t, { pose: "abre", cara: "triste", fala: 1, olhar: 0.7, cima: 0.3 })], { som: [[0.3, "vento"]] }),
-  q(12, "ainda mais tendo-me dito:", ENC7, { h: 0.34 }, [1.0, 1.07, 560, 820], (t) => [nuvemNoAltoEx7(t, 1), naEncostaEx7(t, vG(430, 480), 0.95)], { som: [[0.3, "coro"]] }),
+  q(12, "“Tu me mandas conduzir este povo,", DUN, { h: 0.42 }, [1.06, 1.0, 540, 850], (t) => [marchaPovoEx5(t, vG(540, 760), 1262, 1.0, 34, { n: vG(4, 9), k: 5 }), kG(M, vG(790, 1010) + 34 * t, 1256, 1.3, t, { anda: "anda", pose: "cajadoG", ...VX7, cara: "sereno", olhar: 0.6 })], { som: [[0.2, "passos"], [0.9, "passos"]] }),
+  q(12, "mas não me dizes quem enviarás comigo.", TAB8, { h: 0.42 }, [1.02, 1.1, 540, 830], (t) => [kG(M, vG(400, 440), 1330, 2.0, t, { pose: "abre", cara: "triste", fala: 1, olhar: 0.7, cima: 0.3 })], { som: [[0.3, "vento"]] }),
+  q(12, "E, no entanto, me disseste:", ENC7, { h: 0.34 }, [1.0, 1.07, 560, 820], (t) => [nuvemNoAltoEx7(t, 1), naEncostaEx7(t, vG(430, 480), 0.95)], { som: [[0.3, "coro"]] }),
   f(12, "‘Eu te conheço pelo teu nome,", (t, d) => { const k = [540, 800, 1.0 + 0.06 * t / d]; return NUV7({ x: 540, y: vG(520, 520), esc: 0.3 })(k, t) + cam(k, clarao(540, 540, 560, 0.7) + costasEx(M, 540, vG(1240, 1180), 1.1, t, { ajoelha: 1 })) + nomeEx(t, ["Moisés"], { tam: vG(150, 140), ini: 0.4 }); }, { musica: "gloria", som: [[0.3, "coro"]] }),
   q(12, "e achaste graça diante de mim.’", CUME7, { h: 0.4, luz: [540, 330, 1], esc: 0, nub: 0.8 }, [1.0, 1.08, 540, 820], (t) => [luzRezaEx3(t, 540, 1260, 0.9), kG(M, 540, 1290, 1.9, t, { pose: "coracaoEx7", cara: "feliz", cima: 0.6 })], { som: [[0.4, "coro"]] }),
 

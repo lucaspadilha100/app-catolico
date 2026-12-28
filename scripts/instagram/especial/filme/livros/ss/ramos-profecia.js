@@ -1,10 +1,10 @@
 // inclui: ramos-antigo.js
 const planos = [
-  cena("Zc 9,9", "zc1", "Exulta de imensa alegria, filha de Sião,", (t, d) => {
+  cena("Zc 9,9", "zc1", "Exulta de imensa alegria, filha de Sião!", (t, d) => {
     const c = zum(t, d, 1.08, 1), a = sai((t - 0.25) / 0.9);
     return noiteAntiga(c, t, { estrela: [860, 470] }) + cam(c, clarao(540, 980, 620 * a, 0.8) + autor("zacarias", 540, 1235, 2.6, t, { pose: "segura", fala: [[0, 0], [0.5, 1]], cara: [[0, "feliz"], [0.6, "riso"]], olhar: [[0, 0], [1.2, 0.4], [d, -0.3]], cima: [[0, -0.5], [0.7, 0.2]] }) + clarao(540, 990, 330 * a, 0.75) + g(540, 990, 1, rolo(t, 0.98, lerp(0.14, 1, a), 5))) + placa("Zacarias", 540, 330, t, 0.3);
   }, { tr: "luz", som: [[0.3, "vento"], [0.9, "coro"]] }),
-  cena("Zc 9,9", "zc1", "enche-te de júbilo, filha de Jerusalém!", profecia("zacarias", (t, d) => {
+  cena("Zc 9,9", "zc1", "Enche-te de júbilo, filha de Jerusalém!", profecia("zacarias", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), pulo = (k, q) => salto((t + k) % q, 0, 46, q);
     return [cam(c, vezes(10, (i) => g(-380 + i * 205, 905 - 46 * S(PI * (i / 9)), 0.7, casa(200, 220 + (i % 3) * 66, i % 2 ? "#e8cfa6" : "#f1dcb8"))) + terraNua(900) + P("mulher", 560, 1150 + pulo(0, 0.62), 2.1, t, { pose: "alegria", cara: "riso", olhar: S(t * 4) * 0.5, tomba: S(t * 5) * 6 }) + P("menina", 270, 1170 + pulo(0.2, 0.55), 1.95, t, { pose: "alegria", cara: "riso", olhar: 0.6 }) + P("menina2", 850, 1170 + pulo(0.4, 0.55), 1.95, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, k: 4 }) + P("mulher2", -40, 1140, 1.95, t, { pose: "toca", cara: "riso", olhar: 0.6, k: 7 }) + P("idosa", 1180, 1140, 1.95, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, k: 9 })), clarao(560, 330, 420, 0.5)];
   }, { abre: 1 }), { tr: "funde", som: [[0.3, "risada"]] }),
@@ -17,11 +17,11 @@ const planos = [
     const s = lerp(2.75, 2.95, ease(t / d));
     return [monte(900, 60, 1.2, "#cfc0a0") + terraNua(1010), clarao(560, 760, 720, 0.95) + raios(560, 740, 900, t, 28, 0.35) + P("jesus", 560, 1360, s, t, { pose: [[0, "peito"], [0.45, "acolhe"]], cara: "riso", olhar: [[0, -0.3], [1, 0.2]] })];
   }), { tr: "luz" }),
-  cena("Zc 9,9", "zc3", "Ele é pobre e vem montado sobre uma jumenta,", profecia("zacarias", (t, d) => {
+  cena("Zc 9,9", "zc3", "Ele é pobre e vem montado numa jumenta", profecia("zacarias", (t, d) => {
     const x = lerp(440, 660, t / d), y = 1130, s = 2, sobe = -Math.abs(S(t * 8)) * 8;
     return [monte(930, 60, 0.6, "#cfc0a0") + monte(990, 40, 2.4, "#c2ae86") + [-260, 1010, 1300].map((q, i) => g(q, 1040, 1.2, arvore(t, i))).join("") + terraNua(1060) + g(x, y, s, jumento(t, 1)), clarao(x, 760, 420, 0.8) + g(x - 28, y - 140 + sobe, s * 0.95, boneco({ tipo: "jesus", pose: "maos", cara: "feliz", olhar: 0.4, voa: 1 }, t))];
   }), { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"]] }),
-  cena("Zc 9,9", "zc3", "sobre o jumentinho, filho da jumenta.", profecia("zacarias", (t, d) => {
+  cena("Zc 9,9", "zc3", "e num jumentinho, filho da jumenta.", profecia("zacarias", (t, d) => {
     const c = chaves(t, [[0, 500, 800, 1.02], [d, 600, 820, 1.12]]);
     return [cam(c, monte(930, 50, 1.6, "#cfc0a0") + terraNua(1040) + vezes(12, (i) => g(-420 + i * 170, 1090 + (i % 3) * 46, 0.7, flor(t, i, "#fff"))) + g(380, 1150, 2.2, jumento(t * 0.7)) + g(800 - 26 * S(t * 2), 1165 + salto(t, 0.9, 60, 0.45), 1.35, virado(jumento(t * 1.2)))), cam(c, clarao(720, 960, 360, 0.75))];
   }), { som: [[0.4, "passaros"]] }),

@@ -112,7 +112,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "Para quem ele escreveu" },
         {
           texto:
-            "Lucas escreve ao excelentíssimo Teófilo, que já tinha sido instruído na fé (Lc 1,3-4); o nome quer dizer amigo de Deus. Faz a genealogia de Jesus subir até Adão (Lc 3,38), e no Templo Simeão chama o Menino de luz para ser revelada aos gentios (Lc 2,32). Nos Atos, o caminho da salvação parte de Jerusalém e chega aos confins da terra (At 1,8).",
+            "Lucas escreve ao excelentíssimo Teófilo, que já tinha sido instruído na fé (Lc 1,3-4); o nome quer dizer amigo de Deus. Faz a genealogia de Jesus subir até Adão (Lc 3,38), e no Templo Simeão chama o Menino de luz que se revela aos gentios (Lc 2,32). Nos Atos, o caminho da salvação parte de Jerusalém e chega aos confins da terra (At 1,8).",
         },
         { titulo: "Os traços do texto" },
         {

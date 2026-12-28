@@ -388,7 +388,7 @@ const prima = (t: Tempo) =>
     t,
     0,
     [salmo("PSA 54:3-9", "Salmo 53"), salmo("PSA 85:2-14", "Salmo 84"), salmo("PSA 117:1-2", "Salmo 116", "Louvai o Senhor, todas as nações")],
-    { comum: capitulo("SNG 6:10", undefined, "em campo?"), advento: A_VIRGEM_CONCEBERA },
+    { comum: capitulo("SNG 6:10", undefined, "de batalha?"), advento: A_VIRGEM_CONCEBERA },
     { linhas: [{ v: "Permiti que eu vos louve, Virgem sagrada.", r: "Dai-me força contra os vossos inimigos." }] },
     "Oremos. Ó Deus, que vos dignastes escolher para vossa morada o seio virginal da bem-aventurada Maria, concedei-nos, vos pedimos, que, protegidos pela sua defesa, tomemos parte com alegria na sua memória. Vós que viveis e reinais com Deus Pai, na unidade do Espírito Santo, por todos os séculos dos séculos. Amém.",
   );
