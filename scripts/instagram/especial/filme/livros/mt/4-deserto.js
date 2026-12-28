@@ -64,7 +64,7 @@ const planos = [
     const u = ease(t / d), c = [lerp(480, 600, u), 780, lerp(1, 1.08, u)];
     return jeru(c, t, "tarde", clarao(560, 860, 620, 0.8) + g(560, 1100, 1.15, temploAlto()) + `<path d="M-1200 1160 Q540 1120 2400 1170 V2400 H-1200Z" fill="#c9a56a"/>` + P("jesus", 250, 1290, 2.2, t, { anda: t < d * 0.7 ? "anda" : 0, pose: t < d * 0.7 ? undefined : "calma4", cara: "sereno", olhar: 0.6, cima: 0.3 })) + fumaca(lerp(1200, 860, u), 560, 1.7, t, 0.85, -0.8) + fumaca(lerp(1400, 1010, u), 760, 1.4, t + 3, 0.7, -0.8) + multiplica("#6a5aa0", 0.3 * u) + letreiro("Jerusalém", 540, 300, 110, t, 0.3, OURO);
   }, { tr: "funde", musica: "tenso", som: [[0, "vento"], [0.8, "sombra"]] }),
-  M4(5, 5, "e o colocou sobre o pináculo do templo,", (t, d) => {
+  M4(5, 5, "e o colocou na parte mais alta do templo,", (t, d) => {
     const u = ease(t / (d * 0.85)), y = lerp(-600, 60, u);
     return ceu("tarde") + nuvem(80 + t * 14, 420, 1.1) + nuvem(860 - t * 14, 330, 0.9) + `<g transform="translate(0 ${n1(y)})"><rect x="-1400" y="900" width="3900" height="2600" fill="#fbf1d8"/>${vezes(20, (i) => `<rect x="${-1300 + i * 190}" y="960" width="60" height="2500" fill="#e9d9b2"/>`)}<rect x="-1400" y="880" width="3900" height="60" fill="${OURO}"/><rect x="-1400" y="770" width="3900" height="120" fill="#ead3a0"/>${vezes(22, (i) => `<rect x="${-1400 + i * 178}" y="712" width="104" height="66" fill="#ead3a0"/><rect x="${-1408 + i * 178}" y="702" width="120" height="18" rx="6" fill="${OURO}"/>`)}</g>` + `<g transform="translate(0 ${n1(y)})">${sombra(800, 750, 1.15, t, 0.85)}${clarao(400, 560, 420, 0.9)}${P("jesus", 400, 800, 1.85, t, { pose: "calma4", cara: "sereno", olhar: 0.5 })}<rect x="-1400" y="770" width="3900" height="120" fill="#ead3a0"/>${vezes(22, (i) => `<rect x="${-1400 + i * 178}" y="712" width="104" height="66" fill="#ead3a0"/><rect x="${-1408 + i * 178}" y="702" width="120" height="18" rx="6" fill="${OURO}"/>`)}<rect x="-1400" y="880" width="3900" height="30" fill="${OURO}"/></g>` + bando(-60 + t * 60, lerp(760, 420, u), t, 5, "#fff") + rajada(t, 5);
   }, { tr: "sobe", som: [[0, "vento"], [1.1, "passaros"]] }),
@@ -122,11 +122,11 @@ const planos = [
     const c = [lerp(420, 700, t / d), 780, 1.06];
     return ret("#3a2f58") + cam(c, `<rect x="-900" y="-300" width="3200" height="1450" fill="#5b4a80"/>${vezes(9, (i) => `<rect x="${-560 + i * 300}" y="-300" width="80" height="1450" fill="#7a66a4"/><path d="M${-560 + i * 300 + 110} -60 V${n1(420 + S(t * 2 + i) * 16)} l45 -50 l45 50 V-60Z" fill="${i % 2 ? "#a8323f" : "#c98a2a"}"/>`)}`, 0.7) + cam(c, `<rect x="-900" y="1120" width="3200" height="1300" fill="#8a3a44"/>` + clarao(620, 800, 620, 0.55) + g(620, 1140, 1.5, trono) + [[200, 1170], [1040, 1170], [-140, 1170], [1370, 1170]].map(([x, y], k) => g(x, y, 1, `<path d="M-120 0 Q-60 -150 0 -160 Q60 -150 120 0Z" fill="${OURO}"/>${vezes(9, (i) => g(-90 + i * 22, -22 - (i % 3) * 38, 0.9, moeda4))}`) + g(x, y - 190 + S(t * 3 + k) * 6, 0.85, coroa4())).join("")) + vezes(16, (i) => estrelinha(60 + sem(i) * 960, 300 + sem(i + 5) * 700, 0.6 + 0.6 * S(t * 4 + i), t * 70)) + fumaca(120, 1240, 1.4, t, 0.8) + fumaca(980, 1240, 1.4, t + 3, 0.8);
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
-  M4(10, 9, "E lhe disse: “Tudo isto te darei", (t, d) => {
+  M4(10, 9, "E lhe disse: “Eu te darei", (t, d) => {
     const c = vem(t, d, 1.02, 1.1, 540, 780), u = ease(t / d);
     return cume(c, t, "tarde", { u: () => 1, larg: 1.1, quem: op(0.85, fumaca(700, 1010, 1.7, t, 0.9) + fumaca(880, 940, 1.7, t + 3, 0.9)) + [[640, 880, 1.2, coroa4()], [860, 760, 1.4, coroa4()], [1010, 930, 1.1, coroa4()]].map(([x, y, s, q], i) => g(x - 40 * u, y + S(t * 3 + i) * 10, s, q, S(t * 2 + i) * 6)).join("") + multiplica("#5a4a90", 0.32) + clarao(280, 900, 480, 0.9) + P("jesus", 280, 1225, 2.3, t, { pose: "calma4", cara: "sereno", olhar: [[0, 0.7], [d * 0.6, -0.3]] }) });
   }, { som: [[0.2, "sombra"]] }),
-  M4(10, 9, "se, prostrado, me adorares.”", (t, d) => {
+  M4(10, 9, "tudo isto, se te ajoelhares e me adorares.”", (t, d) => {
     const c = vem(t, d, 1.06, 1, 540, 780), u = ease(t / d);
     return ret("#453a78") + clarao(300, 900, 760, 0.55) + cam(c, op(0.55, clarao(760, 620, 620, 0.4)) + sombra(780, 1230, 1.6 + 1.7 * u, t, 1) + `<path d="M-900 1200 Q540 1160 2400 1210 V2400 H-900Z" fill="#3a3158"/>` + clarao(270, 940, 520, 1) + raios(270, 900, 560, t, 18, 0.35) + P("jesus", 270, 1260, 2.2, t, { pose: "calma4", cara: "sereno", olhar: 0.6, cima: 0.5 })) + rajada(t, 6);
   }, { tr: "funde", som: [[0.1, "sombra"], [0.9, "vento"]] }),

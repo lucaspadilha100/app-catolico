@@ -126,12 +126,12 @@ const planos = [
     const u = ease((t - 0.3) / 0.6), c = [540, 790, lerp(1.02, 1.12, t / d)];
     return colinas(c, t, "ouro") + clarao(540, 700, 900, 0.8) + cam(c, op(u, cruzes(540, 1090, 1.75, "#c98f3a")) + ap("tiago", 310, 1210, 2.35, t, { pose: "alto", cara: "feliz", olhar: 0.4, cima: 0.7, mao: g(0, 20, 0.62, palma(1, S(t * 2) * 5)) }) + ap("joao", 770, 1215, 2.3, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: 0.4, cima: 0.7 }) + g(770, 1010, 0.62, calice(1, 1))) + faiscas(540, 640, t, 0.6, 20, 460);
   }, { tr: "luz" }),
-  V10(15, 40, "Mas o lugar à minha direita ou à minha esquerda", (t, d) => {
+  V10(15, 40, "Mas não cabe a mim conceder-vos o lugar", (t, d) => {
     const h = d * 0.5, c = chaves(t, [[0, 460, 790, 1.1], [h, 460, 790, 1.14], [h + 0.5, 620, 790, 1.14]]);
     return reino(c, t) + cam(c, g(540, 1180, 1.4, trono) + clarao(540, 940, 460, 0.8) + lugar(210, 1190, 1.15, t, 0.45 + 0.55 * pop(t, 0.6, 0.5)) + lugar(870, 1190, 1.15, t, 0.45 + 0.55 * pop(t, h + 0.1, 0.5)) + ap("tiago", 400, 1260, 1.75, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.8, cima: 0.3 }) + ap("joao", 680, 1260, 1.7, t, { pose: "maos", cara: "surpresa", olhar: 0.8, cima: 0.3 }));
   }, { tr: "luz", som: [[0.6, "batida"], [2, "batida"]] }),
-  V10(15, 40, "não cabe a mim conceder;", (t, d) => estrada([540, 730, 1.45], t, "ouro") + clarao(540, 720, 700, 0.6) + P("jesus", 540, 1520, lerp(3.3, 3.6, t / d), t, { pose: [[0, "maos"], [0.6, "peito"]], fala: 1, cara: "feliz", olhar: [[0, -0.6], [0.8, 0.5]], cima: [[0, 0], [1, 0.6]] }), { tr: "funde" }),
-  V10(15, 40, "ele é daqueles para quem foi preparado.”", (t, d) => {
+  V10(15, 40, "à minha direita ou à minha esquerda;", (t, d) => estrada([540, 730, 1.45], t, "ouro") + clarao(540, 720, 700, 0.6) + P("jesus", 540, 1520, lerp(3.3, 3.6, t / d), t, { pose: [[0, "maos"], [0.6, "peito"]], fala: 1, cara: "feliz", olhar: [[0, -0.6], [0.8, 0.5]], cima: [[0, 0], [1, 0.6]] }), { tr: "funde" }),
+  V10(15, 40, "esse lugar é daqueles para quem foi preparado.”", (t, d) => {
     const u = sai(t / 0.9), c = chaves(t, [[0, 540, 560, 1.18], [d, 540, 770, 1]]);
     return reino(c, t) + cam(c, feixe(540, -300, 540, 1200, 100, 480 * u, 0.9) + clarao(540, 200, 900, 1) + raios(540, 200, 1100, t, 26, 0.6) + [-1, 1].map((l, i) => lugar(540 + l * 290, 1180, 1.4, t, pop(t, 0.35 + i * 0.35, 0.5))).join("")) + faiscas(540, 900, t, 0.8, 30, 560);
   }, { tr: "luz", som: [[0.3, "coro"]] }),
@@ -188,7 +188,7 @@ const planos = [
     const c = [540, 800, lerp(1.04, 1.14, t / d)], v = S(t * 6);
     return casaDentro(c, t) + cam(c, clarao(420, 940, 560, 0.85) + `<rect x="620" y="1110" width="330" height="130" rx="18" fill="#8a5a34"/>` + ap("pedro", 760, 1150, 2.1, t, { dir: -1, pose: "maos", cara: [[0, "surpresa"], [1, "feliz"]], olhar: 0.7, cima: -0.4 }) + ap("andre", 1010, 1200, 1.9, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7 }) + P("jesus", 350, 1215, 2.4, t, { ajoelha: 1, pose: "oferece", cara: "feliz", olhar: 0.7, cima: -0.3 }) + g(610, 1240, 1.25, bacia(t)) + g(600 + v * 22, 1160, 1, `<path d="M-56 -30 Q0 -50 56 -26 L46 40 Q0 24 -50 42Z" fill="#fff"/>`, v * 8));
   }, { tr: "luz", som: [[0.2, "agua"], [0.9, "agua"]] }),
-  V10(21, 45, "e dar a sua vida para a redenção de muitos.”", (t, d) => {
+  V10(21, 45, "e dar a sua vida como redenção por muitos.”", (t, d) => {
     const u = ease(t / (d * 0.7)), c = chaves(t, [[0, 540, 700, 1.24], [d, 540, 780, 1]]);
     return cam(c, ceu("tempestade"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, 560, 900 * u, 1) + raios(540, 560, 1200 * u, t, 28, 0.65) + cam(c, `<path d="M-900 1160 Q540 1010 2000 1160 V2400 H-900Z" fill="#a8864a"/>` + cruzes(540, 1085, 1.95, "#6b4426") + [["idosa", 60, 1], ["menino2", 215, 1], ["homem2", 350, 1], ["mulher", 730, -1], ["menina", 865, -1], ["idoso", 1010, -1], ["pastor", -110, 1], ["mulher2", 1190, -1], ["soldado", -290, 1], ["mago1", 1370, -1]].map(([n, x, e], i) => P(n, lerp(x - e * 180, x, u), 1210 + (i % 2) * 26, (TIPOS[n].crianca ? 1.95 : 1.7), t, { dir: e, pose: i % 2 ? "ora" : "peito", cara: [[0, "feliz"], [d * 0.5, "riso"]], olhar: 0.6, cima: 0.8, k: i * 2 })).join("")) + faiscas(540, 640, t, d * 0.4, 30, 560);
   }, { tr: "luz", som: [[0.3, "coro"], [1.8, "coro"]] }),

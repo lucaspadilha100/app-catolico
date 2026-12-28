@@ -12,7 +12,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return jerusalem([540, 760, 1.25], t, "tarde", { semArvore: 1 }) + cam(c, ap("pedro", 90, 1330, 2.35, t, { pose: "peito", olhar: 0.7, cima: 0.2 }) + ap("joao", 985, 1330, 2.3, t, { dir: -1, pose: "maos", olhar: 0.7, cima: 0.2 }) + ap("tiago", -260, 1300, 2.1, t, { pose: "maos", olhar: 0.7 }) + judas(1310, 1300, 2.15, t, { dir: -1, pose: "esconde", olhar: 0.1, cima: -0.6 }) + clarao(540, 820, 520, 0.7) + J(540, 1330, 2.65, t, { pose: [[0, "maos"], [0.4, "acolhe"]], fala: [[0, 0], [0.3, 1]], cara: "sereno", olhar: [[0, -0.7], [0.9, 0.7]] }));
   }),
-  Q(2, "Mt 26,2", "“Sabeis que daqui a dois dias se celebrará a Páscoa,", (t, d) => {
+  Q(2, "Mt 26,2", "“Sabeis que daqui a dois dias será a Páscoa,", (t, d) => {
     const c = zum(t, d, 1, 1.05), v = cl(t / (d * 0.92)) * 2, noite = Math.pow(S(PI * (v % 1)), 2), arco = (q, cor, r) => { const a = PI * q; return q < 0 || q > 1 ? "" : `<circle cx="${n1(-C(a) * 270)}" cy="${n1(40 - S(a) * 200)}" r="${r}" fill="${cor}"/>`; }, f = v % 1;
     return jerusalem([540, 760, 1.25], t, "tarde", { semArvore: 1 }) + cam(c, clarao(300, 950, 480, 0.75) + J(300, 1400, 2.55, t, { pose: [[0, "maos"], [0.5, "leva"]], fala: 1, cara: "sereno", olhar: 0.7, cima: 0.4 })) + sonho(715, 545, 1.02 * pop(t, 0.05, 0.45), "sq2", `<rect x="-300" y="-220" width="600" height="440" fill="#9ad4ee"/><rect x="-300" y="-220" width="600" height="440" fill="#17214f" opacity="${noite.toFixed(2)}"/>${op(noite, vezes(12, (i) => `<circle cx="${n1(-260 + sem(i) * 520)}" cy="${n1(-190 + sem(i + 4) * 220)}" r="3.5" fill="#fff5d6"/>`))}${arco(f < 0.5 ? f + 0.5 : f - 0.5, "#ffe08a", f > 0.25 && f < 0.75 ? 0 : 34)}${arco(f, "#fdf3cf", f > 0.2 && f < 0.8 ? 30 : 0)}<path d="M-300 110 Q0 70 300 110 V230 H-300Z" fill="#c9a56a"/>${g(-165, 140, 0.62, casa(190, 260, "#f1dcb8", { luz: noite }))}${g(165, 140, 0.62, casa(190, 220, "#e8cfa6", { luz: noite }))}${g(0, 150, 0.72, casa(230, 300, "#f6e6c6", { luz: 0.4 + 0.6 * noite }))}`);
   }, { tr: "funde" }),
@@ -33,11 +33,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, 860), u = ease(t / (d * 0.85)), q = 1 + 0.03 * S(t * 5);
     return conselho(c, t, { semLuz: 1 }) + multiplica("#4a4a80", 0.35) + cam(c, clarao(540, 820, 760 * q, 0.95) + clarao(540, 700, 240, 0.8) + vulto(540, 990, 1.5, t, { pose: "ora", cor: "#3d3560" }) + op(0.88, recorte([[1, -60, 1], [4, 1140, -1]].map(([i, x, e]) => chefe(i, x + e * 130 * u, 1330, 3, t, { dir: e, tomba: 5 + 7 * u, pose: "maos" })).join(""), "#2b2b57")) + g(540, 1200, 1, mesa(220, g(0, -24, 1.4, vela(t, 1)))));
   }, { som: [[0.4, "sombra"], [1.8, "vento"]] }),
-  Q(5, "Mt 26,5", "Mas diziam: “Não durante a festa,", (t, d) => {
+  Q(5, "Mt 26,5", "Mas diziam: “Não façamos isso durante a festa,", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return patio(c, t, { acesa: 0 }) + cam(c, clarao(540, 1190, 760, 0.7) + chefe(6, -190, 1240, 2.1, t, { pose: "maos", olhar: 0.7 }) + chefe(3, 1270, 1240, 2.1, t, { dir: -1, pose: "maos", olhar: 0.7 }) + chefe(1, 150, 1300, 2.35, t, { pose: "queixo", olhar: 0.7 }) + chefe(4, 935, 1300, 2.35, t, { dir: -1, pose: [[0, "maos"], [1.3, "peito"]], olhar: 0.7 }) + caifas(540, 1330, 2.65, t, { pose: [[0, "maos"], [0.7, "nega"]], fala: [[0, 0], [0.7, 1]], olhar: [[0, -0.7], [1.1, 0.7], [1.9, 0]] }));
   }),
-  Q(5, "Mt 26,5", "para que não haja algum tumulto no povo.”", (t, d) => {
+  Q(5, "Mt 26,5", "para que não haja algum tumulto no meio do povo.”", (t, d) => {
     const c = zum(t, d, 1.06, 1), xs = [-420, -300, -180, -60, 60, 180, 300, 780, 900, 1020, 1140, 1260, 1380, 1500];
     return rua(c, t, "tarde") + cam(c, multidao(t, xs, 990, 1.05, ["homem", "mulher2", "idoso", "mulher", "homem2", "idosa"], (i) => ({ pose: ["alegria", "maos", "acena", "peito"][i % 4], cara: i % 2 ? "riso" : "feliz", olhar: xs[i] < 540 ? 0.7 : -0.7 })) + clarao(540, 850, 380, 0.85) + J(540, 1035, 1.45, t, { pose: "acolhe", cara: "feliz", olhar: S(t * 2) * 0.6 }) + multidao(t + 1, [-360, -210, 60, 210, 360, 720, 870, 1010, 1300, 1450], 1100, 1.15, ["menina2", "homem2", "mulher", "menino", "idosa", "homem"], (i) => ({ pose: ["alegria", "acena", "ergue", "maos"][i % 4], cara: "riso", olhar: i < 5 ? 0.6 : -0.6, cima: 0.3 }))) + multiplica("#6a5a8a", 0.12) + `<rect x="-900" y="1205" width="2900" height="1300" fill="#5b4a66"/><rect x="-900" y="1180" width="2900" height="40" rx="10" fill="#7d6a88"/>` + cam(c, chefe(1, 70, 1430, 2.4, t, { pose: "queixo", olhar: [[0, 0.7], [1.3, 0.1]], cima: 0.1 }) + caifas(1010, 1430, 2.45, t, { dir: -1, pose: "peito", olhar: [[0, 0.7], [1.4, 0.1]] }));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "risada"]] }),
@@ -49,23 +49,23 @@ const planos = [
     const u = ease(t / (d * 0.85)), x = lerp(250, 610, u), y = lerp(1260, 1180, u), c = [lerp(480, 580, t / d), 780, 1.04];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 70, 700), 0.1) + cam(c, vezes(7, (i) => g(-520 + i * 300, 960, 1, casa(260, 320 + (i % 3) * 80, TONS.noite[i % 4]))), 0.6) + cam(c, `<rect x="560" y="330" width="1400" height="800" fill="#4c4f7c"/><rect x="530" y="300" width="1500" height="44" fill="#63659a"/>${vezes(4, (i) => `<rect x="${1130 + i * 210}" y="480" width="80" height="130" rx="38" fill="#ffd27a" opacity=".8"/>`)}<path d="M680 1130 V790 Q815 650 950 790 V1130Z" fill="#ffcf78"/><path d="M680 1130 V790 Q815 650 950 790 V1130" fill="none" stroke="#7d6a78" stroke-width="22"/>` + clarao(815, 960, 420, 0.8) + recorte(chefe(0, 860, 1125, 1.35, t, { dir: -1, pose: "maos" }), "#4a3448") + `<path d="M-900 1130 H2100 V2400 H-900Z" fill="#3b4070"/><path d="M680 1130 H950 L760 1420 H60Z" fill="#ffd27a" opacity=".32"/><path d="M${n1(x - 30)} ${n1(y)} L${n1(x - 440)} ${n1(y + 130)} L${n1(x - 300)} ${n1(y + 150)} L${n1(x + 40)} ${n1(y + 8)}Z" fill="#14183a" opacity=".5"/>` + judas(x, y, lerp(2.15, 1.9, u), t, { anda: u < 0.97 ? "anda" : 0, pose: "esconde", olhar: [[0, 0.6], [d * 0.45, 0.6], [d * 0.62, -0.8], [d * 0.85, 0.4]], cima: -0.2 }));
   }, { tr: "funde", som: [[0.2, "passos"], [1, "passos"], [1.8, "passos"]] }),
-  Q(7, "Mt 26,15", "e lhes disse: “Que me quereis dar,", (t, d) => {
+  Q(7, "Mt 26,15", "e lhes disse: “Quanto me dais,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return conselho(c, t, { semLuz: 1 }) + multiplica("#4a4a80", 0.3) + cam(c, clarao(560, 1010, 700, 0.75) + chefe(4, 1230, 1240, 2.2, t, { dir: -1, pose: "maos", olhar: 0.7 }) + judas(240, 1290, 2.45, t, { pose: [[0, "esconde"], [0.7, "oferece"]], fala: [[0, 0], [0.6, 1]], olhar: [[0, 0.2], [0.8, 0.7]], cima: -0.1 }) + chefe(1, 990, 1290, 2.3, t, { dir: -1, pose: "queixo", olhar: 0.7 }) + caifas(735, 1300, 2.45, t, { dir: -1, pose: "maos", olhar: 0.7 }) + g(480, 1290, 1.2, vela(t)));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
-  Q(7, "Mt 26,15", "e eu o entregarei a vós?”", (t, d) => {
+  Q(7, "Mt 26,15", "se eu vos entregar Jesus?”", (t, d) => {
     const u = ease((t - 0.25) / 0.6);
     return conselho([540, 700, 1.45], t, { semLuz: 1 }) + multiplica("#3a3a70", 0.45) + clarao(120, 960, 700, 0.55) + op(0.5 * u, clarao(850, 560, 420, 0.9) + J(850, 960, 1.75, t, { pose: "acolhe", cara: "feliz", olhar: -0.5 })) + judas(430, 1500, lerp(3.25, 3.4, ease(t / d)), t, { pose: "peito", fala: [[0, 1], [d - 0.35, 0]], olhar: [[0, -0.6], [d * 0.6, -0.4], [d * 0.9, 0.5]], cima: [[0, 0], [d * 0.6, -0.1], [d * 0.9, -0.8]] });
   }),
-  Q(8, "Mt 26,15", "E eles lhe fixaram trinta moedas de prata.", (t, d) => {
+  Q(8, "Mt 26,15", "E eles combinaram com ele trinta moedas de prata.", (t, d) => {
     const n = 30 * cl((t - 0.15) / (d * 0.78)), i = Math.min(29, Math.floor(n)), hx = 135 + (n >= 30 ? 9 : i % 10) * 90, hy = 560 + Math.floor(i / 10) * 150;
     return cam(zum(t, d, 1, 1.06, 540, 720), madeira(t, 540, 700) + tresFileiras(n) + maozona(lerp(80, 250, ease(t / 0.8)), 1110, -16, 1.1, "#6f6c56", PELE[0]) + (n < 30 ? maozona(hx + 118, hy + 16, 186, 0.82, "#3f5f8a", PELE[0], { polegarBaixo: 1 }) : maozona(lerp(hx + 118, 1500, ease((t - d * 0.8) / 0.5)), hy + 16, 186, 0.82, "#3f5f8a", PELE[0], { polegarBaixo: 1 })));
   }, { som: [[0.3, "batida"], [1.1, "batida"], [1.9, "batida"]] }),
-  Q(9, "Mt 26,16", "Desde então, ele procurava", (t, d) => {
+  Q(9, "Mt 26,16", "Desde então,", (t, d) => {
     const c = chaves(t, [[0, 640, 800, 1.08], [d, 520, 790, 1.03]]);
     return colinas(c, t, "tarde") + cam(c, `<path d="M-900 1140 Q300 1100 2300 1140 V1300 Q1100 1280 -900 1310Z" fill="#efd9a0"/>` + clarao(800, 880, 460, 0.8) + P("idosa", 1080, 1180, 1.6, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7 }) + J(810, 1185, 1.75, t, { pose: "acolhe", cara: [[0, "feliz"], [d * 0.55, "triste"]], olhar: [[0, 0.5], [d * 0.45, 0.5], [d * 0.62, -0.9]] }) + P("menina", 690, 1220, 1.6, t, { pose: "maos", cara: "riso", olhar: 0.7, cima: 0.5 }) + P("menino2", 950, 1225, 1.6, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.5 }) + g(-90, 1270, 3.6, oliveira(t, 1)) + `<path d="M-520 700 H520 V1400 H-520Z" fill="url(#treva)" opacity=".5"/>` + judas(265, 1340, 2.6, t, { pose: "bolsaNaMao", mao: comBolsa(0.7), olhar: [[0, 0.8], [d * 0.6, 0.8], [d * 0.75, -0.2]], cima: [[0, 0], [d * 0.6, 0], [d * 0.78, -0.8]] }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  Q(9, "Mt 26,16", "uma oportunidade para entregá-lo.", (t, d) => {
+  Q(9, "Mt 26,16", "Judas procurava uma oportunidade para entregar Jesus.", (t, d) => {
     const u = ease(t / d);
     return cam([540, 720, 1.35], ceu("tarde"), 0.06) + cam([540, 720, 1.35], monte(1010, 50, 1.2, "#8a5a5a"), 0.3) + clarao(900, 760, 620, 0.8) + g(930, 1010, 0.62, J(0, 0, 1.7, t, { pose: "acolhe", cara: "triste", olhar: -0.8 }) + P("menina", -170, 30, 1.4, t, { pose: "maos", cara: "riso", olhar: 0.7, cima: 0.5 }) + P("menino2", 170, 30, 1.4, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.5 })) + g(-160, 1290, 4.6, oliveira(t, 1)) + noitinha(0.18) + judas(390, 1500, lerp(3.2, 3.4, u), t, { pose: "esconde", olhar: [[0, 0.8], [d * 0.45, 0.8], [d * 0.7, -0.3]], cima: [[0, 0], [d * 0.45, 0], [d * 0.72, -0.8]] });
   }, { som: [[0.5, "vento"]] }),

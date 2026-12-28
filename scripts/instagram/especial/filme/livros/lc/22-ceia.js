@@ -79,7 +79,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12);
     return salaPerto(t, { luz: 0.3 }) + multiplica("#5a4a78", 0.3) + clarao(330, 800, 760, 0.7) + cam(c, J(330, 1440, 2.95, t, { pose: [[0, "maos"], [0.6, "peito"]], fala: 1, cara: "triste", lagrima: 1, olhar: [[0, 0], [0.8, 0.7]] }) + ap("judas", 900, 1420, 2.5, t, { dir: -1, pose: "abraca", cara: "triste", olhar: [[0, 0.5], [0.9, -0.3]], cima: [[0, 0], [0.9, -0.7]] }));
   }, { tr: "funde" }),
-  L22(23, 22, "por quem ele será entregue!”", CEI("o Filho do Homem!")),
+  L22(23, 22, "por quem ele será entregue!”", CEI("o Filho do Homem será entregue!")),
   L22(24, 23, "Então começaram a perguntar entre si", (t, d) => {
     const c = zum(t, d, 1.14, 1.02, 540, 850);
     return ceia22(t, c, { pose: "maos", cara: "triste", olhar: 0, cima: -0.3 }, (n, i) => ({ ...aflitos(n, i), dir: i % 2 ? 1 : -1, olhar: 0.7, fala: n === "judas" ? 0 : [[0, 0], [0.4 + (i % 4) * 0.5, 1], [1 + (i % 4) * 0.5, 0]] }), {});

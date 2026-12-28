@@ -30,7 +30,7 @@ uma grande multidão, que tinha vindo para a festa, ouviu dizer que Jesus estava
 
 Então alguns fariseus que estavam no meio do povo lhe disseram: “Mestre, repreende os teus discípulos.” Ele lhes respondeu: “Eu vos digo: se eles se calarem, as próprias pedras gritarão.” Quando chegou perto e viu a cidade, Jesus chorou sobre ela, dizendo: “Ah, se ao menos neste dia que agora te foi dado também tu conhecesses o que te pode trazer a paz! Mas agora isso está escondido aos teus olhos.” (Lc 19,39-42)
 
-Quando ele entrou em Jerusalém, a cidade inteira ficou agitada, e perguntavam: “Quem é este?” E o povo respondia: “Este é Jesus, o profeta de Nazaré da Galileia.” [...] Cegos e coxos aproximaram-se dele no templo, e ele os curou. Quando os chefes dos sacerdotes e os escribas viram as maravilhas que ele tinha feito, e as crianças que gritavam no templo: “Hosana ao filho de Davi!”, ficaram indignados. E lhe disseram: “Ouves o que estes estão dizendo?” Jesus lhes respondeu: “Sim. Nunca lestes: ‘Da boca das crianças e dos que ainda mamam tiraste o louvor perfeito’?” (Mt 21,10-11.14-16)
+Quando ele entrou em Jerusalém, a cidade inteira ficou agitada, e perguntavam: “Quem é este?” E o povo respondia: “Este é Jesus, o profeta de Nazaré da Galileia.” [...] Cegos e coxos aproximaram-se dele no templo, e ele os curou. Os chefes dos sacerdotes e os escribas viram as maravilhas que Jesus fazia e ouviram as crianças gritando no templo: “Hosana ao Filho de Davi!” Ficaram indignados e lhe disseram: “Ouves o que essas crianças estão dizendo?” Jesus lhes respondeu: “Sim. Nunca lestes: ‘Da boca das crianças e dos bebês de peito tiraste o louvor perfeito’?” (Mt 21,10-11.14-16)
 
 Havia alguns gentios entre os que tinham vindo adorar a Deus no dia da festa. Eles se aproximaram de Filipe, que era de Betsaida da Galileia, e lhe fizeram este pedido: “Senhor, queríamos ver Jesus.” Filipe foi dizê-lo a André, e então André e Filipe o disseram a Jesus. Jesus lhes respondeu: “Chegou a hora em que o Filho do Homem será glorificado. Em verdade, em verdade vos digo: se o grão de trigo que cai na terra não morrer, fica sozinho; mas, se morrer, produz muito fruto.” (Jo 12,20-24)
 
@@ -75,19 +75,19 @@ Logo depois do bocado, Satanás entrou nele. Jesus então lhe disse: “O que fa
 
 O que se vai ver: O pátio de Caifás, as trinta moedas sobre a mesa, os amigos que caminhavam juntos, a sala sendo preparada e o rosto de Judas na última pergunta.
 
-Quando Jesus terminou todos esses discursos, disse aos seus discípulos: “Sabeis que daqui a dois dias se celebrará a Páscoa, e o Filho do Homem será entregue para ser crucificado.” Então os chefes dos sacerdotes e os magistrados do povo reuniram-se no pátio do sumo sacerdote, que se chamava Caifás, e combinaram prender Jesus com astúcia e matá-lo. Mas diziam: “Não durante a festa, para que não haja algum tumulto no povo.” (Mt 26,1-5)
+Quando Jesus terminou todos esses discursos, disse aos seus discípulos: “Sabeis que daqui a dois dias será a Páscoa, e o Filho do Homem será entregue para ser crucificado.” Então os chefes dos sacerdotes e os magistrados do povo reuniram-se no pátio do sumo sacerdote, que se chamava Caifás, e combinaram prender Jesus com astúcia e matá-lo. Mas diziam: “Não façamos isso durante a festa, para que não haja algum tumulto no meio do povo.” (Mt 26,1-5)
 
-Então um dos doze, chamado Judas Iscariotes, foi ter com os chefes dos sacerdotes e lhes disse: “Que me quereis dar, e eu vo-lo entregarei?” E eles lhe fixaram trinta moedas de prata. Desde então, ele procurava uma oportunidade para entregá-lo. (Mt 26,14-16)
+Então um dos doze, chamado Judas Iscariotes, foi ter com os chefes dos sacerdotes e lhes disse: “Quanto me dais, se eu vos entregar Jesus?” E eles combinaram com ele trinta moedas de prata. Desde então, Judas procurava uma oportunidade para entregar Jesus. (Mt 26,14-16)
 
 “Se vos parece bem, dai-me o salário que me é devido; se não, deixai isso.” Então me pagaram como salário trinta moedas de prata. (Zc 11,12)
 
 Se o meu inimigo tivesse falado mal de mim, eu certamente o teria suportado. Mas eras tu, homem de um só coração comigo, meu guia e meu conhecido, que comias comigo doces alimentos; na casa do Senhor andávamos em harmonia. (Sl 54(55),13-15)
 
-No primeiro dia dos pães ázimos, os discípulos foram até Jesus e perguntaram: “Onde queres que te preparemos o que se há de comer na Páscoa?” Jesus respondeu: “Ide à cidade, à casa de um certo homem, e dizei-lhe: ‘O Mestre diz: O meu tempo está próximo; em tua casa quero celebrar a Páscoa com os meus discípulos.’” Os discípulos fizeram como Jesus lhes tinha ordenado e prepararam a Páscoa. (Mt 26,17-19)
+No primeiro dia dos pães ázimos, os discípulos foram até Jesus e perguntaram: “Onde queres que preparemos a ceia da Páscoa para ti?” Jesus respondeu: “Ide à cidade, à casa de um certo homem, e dizei: ‘O Mestre manda dizer: O meu tempo está próximo. Em tua casa quero celebrar a Páscoa com os meus discípulos.’” Os discípulos fizeram como Jesus lhes tinha ordenado e prepararam a Páscoa. (Mt 26,17-19)
 
 O Senhor me deu uma língua instruída, para que eu saiba sustentar com a palavra quem está cansado. Ele me desperta de manhã; de manhã desperta o meu ouvido, para que eu o ouça como a um mestre. O Senhor Deus abriu-me o ouvido, e eu não o contradigo; não recuei. [...] O Senhor Deus é o meu auxílio; por isso não fui confundido. Por isso pus o meu rosto como uma pedra duríssima, e sei que não serei envergonhado. (Is 50,4-5.7)
 
-Ao cair da tarde, Jesus pôs-se à mesa com os doze discípulos. Enquanto comiam, disse-lhes: “Em verdade vos afirmo: um de vós me há de entregar.” Eles ficaram muito tristes, e cada um começou a perguntar: “Porventura sou eu, Senhor?” Ele respondeu: “Aquele que põe comigo a mão no prato, esse é o que me há de entregar. O Filho do Homem vai, como está escrito a seu respeito; mas ai daquele homem por meio de quem o Filho do Homem será entregue!” Judas, o que o entregou, perguntou: “Porventura sou eu, Mestre?” Jesus lhe respondeu: “Tu o disseste.” (Mt 26,20-25)
+Ao cair da tarde, Jesus pôs-se à mesa com os doze discípulos. Enquanto comiam, Jesus disse: “Em verdade vos afirmo: um de vós vai me entregar.” Eles ficaram muito tristes, e cada um começou a perguntar: “Por acaso sou eu, Senhor?” Ele respondeu: “Quem põe comigo a mão no prato, esse vai me entregar. O Filho do Homem vai partir, conforme está escrito a seu respeito. Mas ai daquele por quem o Filho do Homem será entregue!” Judas, o traidor, perguntou: “Por acaso sou eu, Mestre?” Jesus lhe respondeu: “Tu o disseste.” (Mt 26,20-25)
 
 ## Quinta-feira Santa, 25 de março
 **A Ceia, o lava-pés e o Getsêmani** · cerca de 8 min
@@ -120,13 +120,13 @@ Depois de cantarem o hino, saíram para o monte das Oliveiras. Então Jesus lhes
 
 Pedro lhe respondeu: “Senhor, estou pronto a ir contigo tanto para a prisão como para a morte.” Mas Jesus lhe disse: “Eu te digo, Pedro: o galo não cantará hoje sem que três vezes tenhas negado que me conheces.” (Lc 22,33-34)
 
-Então Jesus foi com eles a uma propriedade chamada Getsêmani e disse aos discípulos: “Sentai-vos aqui, enquanto eu vou ali orar.” Levou consigo Pedro e os dois filhos de Zebedeu, e começou a entristecer-se e a angustiar-se. Então lhes disse: “A minha alma está numa tristeza mortal. Ficai aqui e vigiai comigo.” Adiantou-se alguns passos, prostrou-se com o rosto em terra e orava, dizendo: “Meu Pai, se é possível, afaste-se de mim este cálice. Contudo, não se faça nisto a minha vontade, mas a tua.” Depois voltou aos discípulos, encontrou-os dormindo e disse a Pedro: “Então não pudestes vigiar uma hora comigo? Vigiai e orai, para que não entreis em tentação. O espírito, na verdade, está pronto, mas a carne é fraca.” Retirou-se de novo, pela segunda vez, e orou, dizendo: “Meu Pai, se este cálice não pode passar sem que eu o beba, faça-se a tua vontade.” (Mt 26,36-42)
+Jesus foi com eles a uma propriedade chamada Getsêmani e disse aos discípulos: “Sentai-vos aqui, enquanto eu vou ali orar.” Levou consigo Pedro e os dois filhos de Zebedeu, e começou a sentir tristeza e angústia. Então lhes disse: “A minha alma está numa tristeza de morte. Ficai aqui e vigiai comigo.” Jesus avançou um pouco, prostrou-se com o rosto em terra e orava, dizendo: “Meu Pai, se é possível, que este cálice se afaste de mim. Contudo, não se faça o que eu quero, mas o que tu queres.” Depois voltou aos discípulos e os encontrou dormindo. Disse então a Pedro: “Não pudestes vigiar comigo nem uma hora? Vigiai e orai, para não entrardes em tentação. O espírito está pronto, mas a carne é fraca.” Jesus se afastou pela segunda vez e orou, dizendo: “Meu Pai, se este cálice não pode se afastar de mim sem que eu o beba, faça-se a tua vontade.” (Mt 26,36-42)
 
 Então lhe apareceu um anjo do céu, que o confortava. E, estando em agonia, Jesus orava com mais insistência. Veio-lhe um suor como de gotas de sangue, que escorria até a terra. (Lc 22,43-44)
 
 E, embora fosse Filho de Deus, aprendeu a obediência por meio das coisas que padeceu. (Hb 5,8)
 
-Então voltou aos discípulos e lhes disse: “Dormi agora e descansai. Eis que chegou a hora em que o Filho do Homem será entregue nas mãos dos pecadores. Levantai-vos, vamos! Eis que está chegando aquele que me há de entregar.” (Mt 26,45-46)
+Então voltou aos discípulos e lhes disse: “Podeis dormir agora e descansar. Chegou a hora: o Filho do Homem vai ser entregue nas mãos dos pecadores. Levantai-vos, vamos! Já vem chegando aquele que vai me entregar.” (Mt 26,45-46)
 
 Judas, então, tomou um destacamento de soldados e os guardas enviados pelos chefes dos sacerdotes e pelos fariseus, e chegou ali com lanternas, tochas e armas. (Jo 18,3)
 
@@ -142,7 +142,7 @@ Então os outros se aproximaram, lançaram as mãos sobre Jesus e o prenderam. (
 
 “Estando eu todos os dias convosco no templo, nunca estendestes as mãos contra mim. Mas esta é a vossa hora e o poder das trevas.” (Lc 22,53)
 
-Então todos os discípulos o abandonaram e fugiram. (Mt 26,56)
+Então todos os discípulos abandonaram Jesus e fugiram. (Mt 26,56)
 
 ## Sexta-feira Santa, 26 de março
 **A Paixão do Senhor** · cerca de 13 min e meio
@@ -159,7 +159,7 @@ Os chefes dos sacerdotes e todo o conselho procuravam algum testemunho contra Je
 
 Então o sumo sacerdote se levantou no meio do conselho e perguntou a Jesus: “Não respondes nada ao que estes testemunham contra ti?” Mas ele ficou em silêncio e nada respondeu. O sumo sacerdote o interrogou de novo: “És tu o Cristo, o Filho de Deus bendito?” Jesus disse: “Eu o sou. E vereis o Filho do Homem sentado à direita do poder de Deus, vindo sobre as nuvens do céu.” (Mc 14,60-62)
 
-Então o sumo sacerdote rasgou as suas vestes, dizendo: “Blasfemou! Que necessidade temos ainda de testemunhas? Eis que acabais de ouvir a blasfêmia. Que vos parece?” Eles responderam: “É réu de morte.” (Mt 26,65-66)
+Então o sumo sacerdote rasgou as suas vestes e disse: “Blasfemou! Que necessidade temos ainda de testemunhas? Acabais de ouvir a blasfêmia. Que vos parece?” Eles responderam: “Merece a morte.” (Mt 26,65-66)
 
 Enquanto isso, os que tinham prendido Jesus zombavam dele e o espancavam. Vendavam-lhe os olhos, batiam-lhe no rosto e lhe perguntavam: “Adivinha quem foi que te bateu?” (Lc 22,63-64)
 
@@ -167,7 +167,7 @@ Não desviei o rosto dos que me afrontavam e cuspiam em mim. (Is 50,6)
 
 Acenderam uma fogueira no meio do pátio e sentaram-se todos em volta, e Pedro estava no meio deles. Uma criada, vendo-o sentado junto ao fogo, olhou bem para ele e disse: “Este também estava com aquele homem.” Mas Pedro negou, dizendo: “Mulher, eu não o conheço.” Pouco depois, um outro o viu e disse: “Tu também és um deles.” Pedro respondeu: “Homem, não sou.” Passada mais ou menos uma hora, outro afirmava o mesmo, dizendo: “Certamente este também estava com ele, pois também é galileu.” Pedro respondeu: “Homem, não sei o que estás dizendo.” E no mesmo instante, enquanto ele ainda falava, o galo cantou. O Senhor se voltou e olhou para Pedro. E Pedro se lembrou da palavra que o Senhor lhe tinha dito: “Antes que o galo cante, tu me negarás três vezes.” E, saindo para fora, Pedro chorou amargamente. (Lc 22,55-62)
 
-Quando amanheceu, todos os chefes dos sacerdotes e os anciãos do povo reuniram-se em conselho contra Jesus, para o condenarem à morte. Levaram-no preso e o entregaram ao governador Pôncio Pilatos. Então Judas, que o tinha traído, vendo que Jesus fora condenado, tocado de arrependimento, devolveu as trinta moedas de prata aos chefes dos sacerdotes e aos anciãos, dizendo: “Pequei, entregando sangue inocente.” Mas eles responderam: “Que nos importa?” Ele atirou as moedas no templo e retirou-se; (Mt 27,1-5)
+Quando amanheceu, todos os chefes dos sacerdotes e os anciãos do povo se reuniram em conselho contra Jesus, para condená-lo à morte. Amarraram Jesus, levaram-no e o entregaram ao governador Pôncio Pilatos. Judas, o traidor, viu que Jesus tinha sido condenado e ficou arrependido. Devolveu as trinta moedas de prata aos chefes dos sacerdotes e aos anciãos, dizendo: “Pequei, porque entreguei sangue inocente.” Mas eles responderam: “Que nos importa?” Judas jogou as moedas no templo e saiu. (Mt 27,1-5)
 
 Tomei as trinta moedas de prata e as lancei na casa do Senhor, (Zc 11,13)
 
@@ -177,7 +177,7 @@ Pilatos entrou de novo no pretório, chamou Jesus e lhe disse: “Tu és o rei d
 
 Então Pilatos disse aos chefes dos sacerdotes e ao povo: “Não encontro neste homem crime algum.” [...] Quando soube que era da jurisdição de Herodes, enviou-o a Herodes, que naqueles dias também se encontrava em Jerusalém. [...] Fez-lhe, então, muitas perguntas, mas Jesus não respondeu a nenhuma. [...] Herodes, com os seus soldados, o tratou com desprezo e zombou dele. Mandou vesti-lo com uma roupa branca e o enviou de volta a Pilatos. (Lc 23,4.7.9.11)
 
-Por ocasião da festa, o governador costumava soltar o preso que o povo quisesse. Naquela ocasião, tinha ele um preso famoso, chamado Barrabás. Estando, pois, todos reunidos, Pilatos lhes perguntou: “Qual quereis que eu vos solte: Barrabás ou Jesus, que se chama Cristo?” [...] Enquanto ele estava sentado no tribunal, sua mulher lhe mandou dizer: “Não te envolvas com a causa desse justo, porque hoje, em sonho, sofri muito por causa dele.” Mas os chefes dos sacerdotes e os anciãos convenceram o povo a pedir Barrabás e a fazer morrer Jesus. [...] Pilatos lhes disse: “Então, que farei de Jesus, que se chama Cristo?” Todos responderam: “Seja crucificado!” O governador disse: “Mas que mal ele fez?” Eles, porém, gritavam ainda mais: “Seja crucificado!” (Mt 27,15-17.19-20.22-23)
+No dia da festa, o governador costumava soltar um preso, aquele que o povo quisesse. Naquela ocasião, havia um preso famoso, chamado Barrabás. Quando todos estavam reunidos, Pilatos lhes perguntou: “Quem quereis que eu vos solte: Barrabás ou Jesus, que é chamado Cristo?” [...] Enquanto Pilatos estava sentado no tribunal, sua mulher lhe mandou dizer: “Não te envolvas com esse justo, porque hoje, em sonho, sofri muito por causa dele.” Mas os chefes dos sacerdotes e os anciãos convenceram o povo a pedir Barrabás e a pedir a morte de Jesus. [...] Pilatos lhes disse: “Então, que farei de Jesus, que é chamado Cristo?” Todos responderam: “Seja crucificado!” O governador disse: “Mas que mal ele fez?” Eles, porém, gritavam ainda mais: “Seja crucificado!” (Mt 27,15-17.19-20.22-23)
 
 Então Pilatos tomou Jesus e o mandou açoitar. (Jo 19,1)
 
@@ -189,7 +189,7 @@ Era objeto de desprezo e o último dos homens, um varão de dores, experimentado
 
 Quando os chefes dos sacerdotes e os guardas o viram, gritaram: “Crucifica-o! Crucifica-o!” Pilatos lhes disse: “Tomai-o vós mesmos e crucificai-o, porque eu não encontro nele crime algum.” [...] Entrou outra vez no pretório e disse a Jesus: “De onde és tu?” Mas Jesus não lhe deu resposta alguma. Pilatos então lhe disse: “Não me falas? Não sabes que tenho poder para te crucificar e poder para te soltar?” Jesus respondeu: “Não terias poder algum sobre mim, se não te fosse dado do alto.” [...] Pilatos lhes disse: “Hei de crucificar o vosso rei?” Os chefes dos sacerdotes responderam: “Não temos outro rei senão César.” (Jo 19,6.9-11.15)
 
-Pilatos, vendo que nada conseguia e que o tumulto aumentava cada vez mais, mandou trazer água e lavou as mãos diante do povo, dizendo: “Sou inocente do sangue deste justo.” [...] Então soltou-lhes Barrabás; e, depois de mandar açoitar Jesus, entregou-o para ser crucificado. (Mt 27,24.26)
+Pilatos viu que não conseguia nada e que o tumulto aumentava cada vez mais. Então mandou trazer água e lavou as mãos diante do povo, dizendo: “Eu sou inocente do sangue deste justo.” [...] Então Pilatos soltou-lhes Barrabás e, depois de mandar açoitar Jesus, entregou-o para ser crucificado. (Mt 27,24.26)
 
 Carregando a sua cruz, ele saiu para o lugar chamado Calvário, em hebraico Gólgota, (Jo 19,17)
 
@@ -211,7 +211,7 @@ Pilatos escreveu também um letreiro e o pôs sobre a cruz. Nele estava escrito:
 
 Repartiram entre si as minhas vestes e lançaram sorte sobre a minha túnica. (Sl 21(22),19)
 
-Os que passavam blasfemavam contra ele, balançando a cabeça e dizendo: “Ah, tu que destróis o templo de Deus e o reconstróis em três dias, salva-te a ti mesmo! Se és Filho de Deus, desce da cruz!” (Mt 27,39-40)
+Os que passavam blasfemavam contra ele, balançando a cabeça e dizendo: “Ah! Tu que destróis o templo de Deus e o reconstróis em três dias, salva-te a ti mesmo! Se és Filho de Deus, desce da cruz!” (Mt 27,39-40)
 
 Porque, se é verdadeiro Filho de Deus, ele o amparará e o livrará das mãos dos seus adversários. (Sb 2,18)
 
@@ -219,7 +219,7 @@ Um dos ladrões que estavam pendurados na cruz blasfemava contra ele, dizendo: �
 
 Junto à cruz de Jesus estavam de pé a sua mãe, a irmã de sua mãe, Maria, mulher de Cléofas, e Maria Madalena. Jesus, vendo a sua mãe e, ali presente, o discípulo que ele amava, disse à sua mãe: “Mulher, eis aí o teu filho.” Depois disse ao discípulo: “Eis aí a tua mãe.” E desde aquela hora o discípulo a recebeu em sua casa. (Jo 19,25-27)
 
-Desde a hora sexta até a hora nona, houve trevas sobre toda a terra. Por volta da hora nona, Jesus deu um grande grito, dizendo: “Eli, Eli, lamma sabachthani?”, isto é: “Meu Deus, meu Deus, por que me abandonaste?” (Mt 27,45-46)
+Desde a hora sexta, toda a terra ficou coberta de trevas até a hora nona. Por volta da hora nona, Jesus deu um grande grito: “Eli, Eli, lamma sabacthani?”, que quer dizer: “Meu Deus, meu Deus, por que me abandonaste?” (Mt 27,45-46)
 
 Eu me derramei como água, e todos os meus ossos se desconjuntaram. O meu vigor secou como barro cozido, e a minha língua se colou à minha garganta; (Sl 21(22),15-16)
 
@@ -256,11 +256,11 @@ Veio também Nicodemos, aquele que antes tinha ido de noite procurar Jesus, traz
 
 Depois de descê-lo da cruz, envolveu-o num lençol e o colocou num sepulcro cavado na rocha, onde ninguém ainda tinha sido posto. (Lc 23,53)
 
-Depois rolou uma grande pedra até a entrada do sepulcro e retirou-se. (Mt 27,60)
+Rolou uma grande pedra para a entrada do sepulcro e foi embora. (Mt 27,60)
 
 As mulheres que tinham vindo com Jesus da Galileia acompanharam José e observaram o sepulcro e como o corpo de Jesus tinha sido colocado nele. Depois voltaram e prepararam aromas e bálsamos. E no sábado ficaram sem fazer coisa alguma, segundo a Lei. (Lc 23,55-56)
 
-No dia seguinte, o que vem depois da Parasceve, os chefes dos sacerdotes e os fariseus foram juntos à casa de Pilatos e disseram: “Senhor, lembramo-nos de que aquele impostor, quando ainda vivia, disse: ‘Depois de três dias ressuscitarei.’ Manda, pois, guardar o sepulcro até o terceiro dia, para que os seus discípulos não venham roubá-lo e digam ao povo: ‘Ressuscitou dos mortos.’” Pilatos lhes respondeu: “Tendes aí guardas; ide e guardai-o como achardes melhor.” Eles foram e trataram de deixar o sepulcro seguro, selando a pedra e colocando guardas. (Mt 27,62-66)
+No dia seguinte, que era o sábado, os chefes dos sacerdotes e os fariseus foram juntos à casa de Pilatos e disseram: “Senhor, nós nos lembramos de que aquele impostor, quando ainda vivia, disse: ‘Depois de três dias ressuscitarei.’ Manda guardar o sepulcro até o terceiro dia, para que os discípulos dele não venham roubar o corpo e dizer ao povo: ‘Ele ressuscitou dos mortos.’” Pilatos lhes respondeu: “Aí tendes os guardas. Ide e guardai o sepulcro como achardes melhor.” Eles foram e trataram de deixar o sepulcro seguro, selando a pedra e colocando guardas. (Mt 27,62-66)
 
 Porque também Cristo morreu uma vez pelos nossos pecados, o justo pelos injustos, para nos oferecer a Deus. Foi morto na carne, mas ressuscitado pelo espírito. Nele também foi pregar aos espíritos que estavam na prisão, (1Pd 3,18-19)
 
@@ -271,7 +271,7 @@ Por isso o meu coração se alegrou e a minha língua exultou; além disso, tamb
 
 O que se vai ver: A pedra removida, as mulheres com os aromas, Pedro e João correndo, Maria Madalena que ouve o seu nome, o caminho e o pão em Emaús, Jesus vivo no meio dos seus.
 
-E eis que houve um grande terremoto, porque um anjo do Senhor desceu do céu, aproximou-se, removeu a pedra e sentou-se sobre ela. O seu aspecto era como um relâmpago, e a sua veste, como a neve. De medo dele, os guardas ficaram aterrorizados e como mortos. (Mt 28,2-4)
+De repente, houve um grande terremoto: um anjo do Senhor desceu do céu, aproximou-se, removeu a pedra e sentou-se sobre ela. Ele brilhava como um relâmpago, e a sua roupa era branca como a neve. Os guardas tremeram de medo e ficaram como mortos. (Mt 28,2-4)
 
 No primeiro dia da semana, muito cedo, elas foram ao sepulcro, levando os aromas que tinham preparado. Encontraram a pedra do sepulcro removida. Depois entraram, mas não encontraram o corpo do Senhor Jesus. Estando elas consternadas com isso, apareceram junto delas dois homens com roupas brilhantes. Como elas estavam com medo e com os olhos voltados para o chão, eles lhes disseram: “Por que procurais entre os mortos aquele que vive? Ele não está aqui, mas ressuscitou.” [...] Voltando do sepulcro, contaram todas essas coisas aos onze e a todos os outros. [...] Mas o que as mulheres diziam lhes pareceu um delírio, e não acreditaram nelas. (Lc 24,1-6.9.11)
 

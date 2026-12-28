@@ -74,7 +74,7 @@ const planos = [
     const u = ease((t - 0.4) / 0.3), v = cl((t - 0.7) / 1.2), c = chaves(t, [[0, 540, 830, 1.1], [d, 540, 810, 1.1]]);
     return casaDentro(c, t) + cam(c, P("andre", 310, 1210, 2.5, t, { pose: [[0, "maos"], [0.4, "abre"], [1.3, "peito"]], cara: [[0, "riso"], [0.8, "surpresa"], [1.5, "triste"]], olhar: 0.7, cima: [[0, -0.6], [0.8, 0.3], [1.5, -0.6]] }) + g(740, 1230, 1.35, bau(u)) + (t > 0.6 ? g(lerp(740, 620, v) + S(t * 6) * 50, lerp(1010, 560, v), 1.6, borboleta(t)) : ""));
   } },
-  { f: 8, ref: "Mt 5,46", t: "Os publicanos não fazem também o mesmo?", tr: "desliza", som: [[0.3, "batida"], [1, "risada"]], d: (t, d) => {
+  { f: 8, ref: "Mt 5,46", t: "Até os publicanos fazem isso.", tr: "desliza", som: [[0.3, "batida"], [1, "risada"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1.02], [d, 540, 830, 1.14]]), v = (t * 0.9) % 2, u = v < 1 ? ease(v) : ease(2 - v), rp = { tunica: "#5b7a3a", manto: "#d9a03a", turbante: "#f4e4bd", faixa: "#8a2f3a" };
     return rua(c, t, "tarde") + cam(c, P("tiago", 250, 1190, 2.4, t, { pose: "oferece", cara: "riso", olhar: 0.7, roupa: rp }) + P("homem2", 830, 1190, 2.4, t, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.7, roupa: { ...rp, tunica: "#8a2f3a", faixa: "#5b7a3a" } }) + g(540, 1085, 1.5, mesa(560)) + vezes(9, (i) => `<ellipse cx="${250 + (i % 3) * 8}" cy="${1066 - i * 12}" rx="34" ry="11" fill="${OURO}" stroke="#b5822a" stroke-width="4"/><ellipse cx="${830 - (i % 3) * 8}" cy="${1066 - i * 12}" rx="34" ry="11" fill="${OURO}" stroke="#b5822a" stroke-width="4"/>`)) + coracao(lerp(380, 700, u), 800 - 200 * S(PI * u), 1.3, t);
   } },
@@ -86,7 +86,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 780, 1], [d, 540, 740, 1.08]]);
     return rua(c, t, "ouro") + cam(c, clarao(420, 700, 700, 0.6) + P("jesus", 370, 1430, 3.3, t, { pose: [[0, "peito"], [0.4, "maos"]], fala: 1, cara: "feliz", olhar: [[0, 0], [0.7, 0.7]], cima: [[0, 0], [0.7, -0.2]], tomba: 4 }) + P("andre", 880, 1430, 2.4, t, { dir: -1, pose: [[0, "peito"], [0.7, "cobre"]], cara: [[0, "feliz"], [0.6, "surpresa"]], olhar: 0.6, cima: 0.6 }));
   } },
-  { f: 10, ref: "Mt 5,47", t: "Os gentios não fazem também assim?", tr: "desliza", som: [[0.3, "passos"], [1, "risada"]], d: (t, d) => {
+  { f: 10, ref: "Mt 5,47", t: "Até os gentios fazem isso.", tr: "desliza", som: [[0.3, "passos"], [1, "risada"]], d: (t, d) => {
     const a = 11 * S(cl((t - 0.3) / 0.7) * PI) + 11 * S(cl((t - 1.2) / 0.7) * PI), c = chaves(t, [[0, 540, 780, 1], [d, 540, 820, 1.1]]);
     return deserto(c, t, "dia") + cam(c, g(400, 1150, 1.9, girafa(t)) + g(980, 1160, 1.7, `<g transform="scale(-1 1)">${elefante(t)}</g>`) + P("mago1", 300, 1220, 2.3, t, { roupa: { coroa: 0, turbante: "#e0b04a" }, pose: "maos", tomba: a, cara: "riso", olhar: 0.7 }) + P("mago3", 790, 1220, 2.3, t, { roupa: { coroa: 0, turbante: "#d98a4a" }, dir: -1, pose: "maos", tomba: a, cara: "riso", olhar: 0.7 }));
   } },

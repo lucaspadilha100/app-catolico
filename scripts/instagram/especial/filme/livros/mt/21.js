@@ -29,10 +29,10 @@ const MUSICA = {
   "Jesus lhes respondeu: “Em verdade vos digo:": "sereno",
   "os chefes dos sacerdotes e os anciãos do povo": "tenso",
   "Mas que vos parece?": "sereno",
-  "Ouvi outra parábola:": "caminho",
+  "Escutai outra parábola:": "caminho",
   "Mas os lavradores agarraram os servos dele,": "tenso",
   "Pois bem: quando vier o senhor da vinha,": "sereno",
-  "tornou-se a pedra angular.": "gloria",
+  "tornou-se a pedra angular;": "gloria",
   "Os chefes dos sacerdotes e os fariseus,": "tenso",
 };
 for (const p of planos) if (p.f) { delete p.musica; if (MUSICA[p.t]) p.musica = MUSICA[p.t]; }

@@ -63,7 +63,7 @@ const planos = [
     const h = d * 0.45, u = ease(t / h), a = pop(t, h, 0.35), c = [540, 790, 1.12];
     return aldeia(c, t, "noite", 0.3, ...NOTURNAS) + cam(c, clarao(500, 940, 420, 0.8) + clarao(720, 960, 420 * a, 0.8) + jo(lerp(250, 340, u), 1210, 2.4, t, { pose: [[0, "lampada"], [h * 0.4, "estende"], [h + 0.5, "lampada"]], cara: [[0, "feliz"], [h, "riso"]], olhar: 0.7, tomba: 8 * u, mao: g(0, 10, 0.75, vela(t)) }) + P("menina", 800, 1230, 2.5, t, { dir: -1, pose: "lampada", cara: [[0, "triste"], [h, "surpresa"], [h + 0.35, "riso"]], olhar: 0.7, mao: g(0, 10, 0.95, vela(t + 1, a)) }));
   }, { tr: "desliza", som: [[0.8, "coro"]] }),
-  V8(2, 35, "por causa de mim e do Evangelho", (t, d) => {
+  V8(2, 35, "por amor de mim e do Evangelho", (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.2], [d, 540, 780, 0.98]]), gente = [["idoso", 110, 1170, 0.7], ["mulher", 300, 1200, 0.3], ["homem", 780, 1200, 0.3], ["mulher2", 970, 1170, 0.7], ["menino2", 200, 1290, 1], ["menina2", 880, 1290, 1]];
     return aldeia(c, t, "noite", cl(t / d), ...NOTURNAS) + cam(c, gente.map(([p, x, y, q], i) => { const a = pop(t, q, 0.35), e = x > 540 ? -1 : 1, s = TIPOS[p].crianca ? 2.1 : 1.85; return clarao(x + e * 150, y - 300, 300 * a, 0.8) + P(p, x, y, s, t, { dir: e, pose: "lampada", cara: a > 0.5 ? "riso" : "feliz", olhar: 0.5, k: i * 2, mao: g(0, 10, 0.8, vela(t + i, a)) }); }).join("") + clarao(540, 900, 460, 0.9) + jo(540, 1220, 2.2, t, { pose: "oferece", fala: 1, cara: "riso", olhar: S(t * 3) * 0.5 }) + g(560, 1040, 0.95, rolo(t, 0.95, lerp(0.3, 1, sai(t / 0.6)), 4)));
   }, { som: [[0.2, "coro"]] }),

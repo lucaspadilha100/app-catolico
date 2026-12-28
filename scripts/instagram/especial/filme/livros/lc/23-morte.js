@@ -1,7 +1,7 @@
 // inclui: 23-monte-pecas.js
 const planos = [
-  L23(70, 44, "Era já quase a hora sexta,", MOR("Desde a hora sexta até a hora nona,"), { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
-  L23(70, 44, "e a terra inteira ficou coberta de trevas", MOR("houve trevas sobre toda a terra."), { tr: "funde", som: [[0.3, "sombra"]] }),
+  L23(70, 44, "Era já quase a hora sexta,", MOR("Desde a hora sexta, toda a terra"), { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
+  L23(70, 44, "e a terra inteira ficou coberta de trevas", MOR("ficou coberta de trevas até a hora nona."), { tr: "funde", som: [[0.3, "sombra"]] }),
   L23(70, 44, "até a hora nona.", MOR("Por volta da hora nona,"), { tr: "funde", pausa: 0.6 }),
   L23(71, 45, "O sol se escureceu,", (t, d) => {
     const u = ease(t / (d * 0.85)), c = [540, 780, lerp(1.02, 1.07, t / d)];

@@ -20,17 +20,17 @@ const planos = [
 const MUSICA = {
   "Jesus tomou de novo a palavra": "sereno",
   "Mandou os seus servos chamar os convidados": "caminho",
-  "Outros agarraram os servos que ele tinha enviado": "tenso",
+  "Outros agarraram os servos do rei,": "tenso",
   "Então disse aos seus servos:": "caminho",
-  "e a sala do banquete das bodas": "gloria",
+  "e a sala da festa": "gloria",
   "e viu ali um homem": "noite",
   "Porque muitos são os chamados,": "sereno",
-  "Então os fariseus se retiraram": "tenso",
+  "Então os fariseus foram combinar": "tenso",
   "Então Jesus lhes disse:": "gloria",
-  "Naquele dia vieram até ele os saduceus,": "caminho",
-  "Jesus lhes respondeu: “Errais,": "sereno",
+  "Naquele mesmo dia, vieram até ele os saduceus,": "caminho",
+  "Jesus lhes respondeu: “Estais enganados,": "sereno",
   "Os fariseus, quando souberam que Jesus": "tenso",
   "Jesus lhe disse:": "gloria",
-  "Estando os fariseus reunidos,": "sereno",
+  "Como os fariseus estavam reunidos,": "sereno",
 };
 for (const p of planos) if (p.f) { delete p.musica; if (MUSICA[p.t]) p.musica = MUSICA[p.t]; }

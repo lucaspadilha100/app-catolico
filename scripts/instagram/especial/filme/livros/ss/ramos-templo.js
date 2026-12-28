@@ -28,27 +28,27 @@ const planos = [
     const h = 0.55, c = zum(t, d, 1.04, 1.12);
     return atrio(c, t, "ouro") + cam(c, clarao(540, 820, 900 * ease((t - 0.2) / 0.5), 1) + raios(540, 800, 1100, t, 28, 0.45) + cego(190, 1250, 2.3, t, { pose: [[0, "maos"], [h + 0.3, "cobre11"]], cara: [[0, "dorme"], [h, "surpresa"], [h + 0.6, "riso"]], olhar: 0.7, cima: 0.3 }) + coxo(890, 1250 + salto(t, h + 0.1, 130, 0.5) + salto(t, h + 0.7, 90, 0.5), 2.2, t, { dir: -1, pose: [[0, "maos"], [h, "alegria"]], cara: [[0, "surpresa"], [h, "riso"]], olhar: 0.5 }) + g(1090, 1240, 1.3, muleta, 82) + P("jesus", 540, 1230, 2.45, t, { pose: "acolhe11", cara: "riso", olhar: [[0, -0.6], [0.9, 0.6]] })) + faiscas(540, 800, t, h - 0.1, 22, 480);
   }, { tr: "luz", som: [[0.3, "coro"], [1, "risada"]] }),
-  cena("Mt 21,15", "mt15a", "Quando os chefes dos sacerdotes e os escribas", (t, d) => {
+  cena("Mt 21,15", "mt15a", "Os chefes dos sacerdotes e os escribas", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), l = [[0, 200, 0], [3, 480, 0.25], [2, 760, 0.5]];
     return galeria(c, t, "ouro") + cam(c, colunaT(1040, 1240, 1080, 1.35, "ouro") + l.map(([i, x, q]) => { const u = sai((t - q) / 0.9); return chefeC(i, lerp(x - 620, x, u), 1240, 2.15, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : ["maos", "cruzados", "queixo"][i % 3], olhar: 0.7 }); }).join(""));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
-  cena("Mt 21,15", "mt15a", "viram as maravilhas que ele tinha feito,", (t, d) => {
+  cena("Mt 21,15", "mt15a", "viram as maravilhas que Jesus fazia", (t, d) => {
     const c = zum(t, d, 1.1, 1);
     return atrio(c, t, "ouro") + cam(c, clarao(560, 860, 640, 0.8) + P("jesus", 560, 1180, 1.95, t, { pose: "abre", cara: "riso", olhar: S(t * 2) * 0.6 }) + cego(290, 1205 + salto(t % 0.7, 0, 50, 0.7), 1.85, t, { pose: "alegria", cara: "riso", olhar: S(t * 4), cima: 0.6 }) + coxo(830, 1205 + salto((t + 0.3) % 0.6, 0, 110, 0.6), 1.85, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.4 }) + P("idosa", 40, 1215, 1.7, t, { pose: "ora", cara: "riso", olhar: 0.6 }) + P("menina", 1040, 1235, 1.75, t, { dir: -1, pose: "alegria", cara: "riso" })) + chefeC(0, -30, 1560, 3, t, { pose: "queixo", olhar: 0.8, cara: "surpresa" }) + chefeC(2, 1130, 1580, 3, t, { dir: -1, pose: "queixo", olhar: 0.8 });
   }, { som: [[0.3, "risada"], [1.2, "passaros"]] }),
-  cena("Mt 21,15", "mt15b", "e as crianças que gritavam no templo:", (t, d) => {
+  cena("Mt 21,15", "mt15b", "e ouviram as crianças gritando no templo:", (t, d) => {
     const u = t / d, c = [540, 800, 1.03];
     return atrio(c, t, "ouro") + cam(c, plateia(t, 1080, 1095, 1, 0.85, 0.85, { bracos: 0 }) + [["menino", 0], ["menina2", 1], ["menino2", 2], ["menina", 3], ["menino", 4]].map(([n, i]) => comRamo(n, lerp(-520, 1000, ease(u * 0.75 + 0.12)) - i * 215 + 130, 1240 + (i % 2) * 34 + salto((t + i * 0.13) % 0.5, 0, 50, 0.5), 2.2, t, { anda: "corre", fala: 2, k: i * 1.9 + 1, olhar: 0.4 })).join("") + vezes(5, (i) => { const v = Math.max(0, t - 0.4 - i * 0.12); return g(300 + i * 130 + v * 160, 1130 - v * 420, 0.9, v > 0 ? ave(t, "#fff", i) : ""); }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.3, "risada"]] }),
-  cena("Mt 21,15", "mt15b", "“Hosana ao filho de Davi!”,", (t, d) => {
+  cena("Mt 21,15", "mt15b", "“Hosana ao Filho de Davi!”", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return atrio([540, 790, 1.15], t, "ouro") + clarao(540, 620, 900, 0.8) + raios(540, 640, 1300, t, 28, 0.4) + cam(c, [["menina", 150, 1], ["menino2", 420, 1], ["menina2", 680, -1], ["menino", 940, -1]].map(([n, x, e], i) => comRamo(n, x, 1290 + salto((t + i * 0.14) % 0.5, 0, 90, 0.5), 2.4, t, { dir: e, fala: 2, k: i * 2 })).join("")) + letreiro("Hosana!", 540, 420, 190, t, 0.05, OURO, 0.045);
   }, { tr: "luz", som: [[0, "coro"], [0.4, "risada"]] }),
-  cena("Mt 21,15", "mt15b", "ficaram indignados.", (t, d) => {
+  cena("Mt 21,15", "mt15b", "Ficaram indignados", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, 540, 800);
     return galeria([540, 770, 1.2], t, "tarde", { semLuz: 1 }) + cam(c, chefeC(3, 230, 1330, 2.5, t, { pose: [[0, "maos"], [0.3, "cruzados"]], cara: [[0, "surpresa"], [0.35, "bravo"]], olhar: 0.7 }) + chefeC(2, 870, 1330, 2.5, t, { dir: -1, pose: [[0, "maos"], [0.7, "ombros"]], cara: [[0, "surpresa"], [0.6, "bravo"]], fala: [[0, 0], [0.8, 1]], olhar: 0.7 }) + chefeC(0, 550, 1360, 2.75, t, { pose: [[0, "maos"], [0.5, "cruzados"]], cara: [[0, "surpresa"], [0.5, "bravo"]], olhar: [[0, 0.7], [0.9, -0.5]] }));
   }, { som: [[0.3, "batida"]] }),
-  cena("Mt 21,16", "mt16a", "E lhe disseram: “Ouves o que estes estão dizendo?”", (t, d) => {
+  cena("Mt 21,16", "mt16a", "e lhe disseram: “Ouves o que essas crianças estão dizendo?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return atrio(c, t, "ouro") + cam(c, clarao(850, 860, 520, 0.7) + chefeC(2, -40, 1215, 2, t, { pose: "cruzados", olhar: 0.7 }) + chefeC(0, 230, 1240, 2.3, t, { pose: [[0, "maos"], [0.7, "aponta"]], fala: [[0, 0], [0.6, 1]], cara: "bravo", olhar: 0.7 }) + P("jesus", 850, 1230, 2.4, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }) + P("menina", 560, 1290 + salto(t % 0.6, 0, 40, 0.6), 1.95, t, { pose: "alegria", fala: 1, cara: "riso", olhar: 0.6, cima: 0.5 }) + P("menino2", 1130, 1290 + salto((t + 0.3) % 0.6, 0, 40, 0.6), 1.95, t, { dir: -1, pose: "alegria", fala: 1, cara: "riso", olhar: 0.6, cima: 0.5, k: 4 }));
   }, { tr: "funde", som: [[0.6, "batida"]] }),

@@ -7,8 +7,8 @@ const outra26 = (x, y, s, t, o = {}) => P("mulher", x, y, s, t, { k: 7.1, ...o, 
 POSES.ouve26 = (t) => ({ d: [84, -214 + S(t * 5) * 3], e: [-60, -84], frente: 1 });
 POSES.jura26 = (t) => ({ d: [92, -246 + S(t * 4) * 6], e: [-20, -120], frente: 1 });
 const planos = [
-  M26("a", 69, "Pedro, enquanto isso, estava sentado", 0, { usa: [N14, "Enquanto Pedro estava embaixo, no pátio,"], tr: "funde", som: [[0.3, "vento"]] }),
-  M26("a", 69, "lá fora, no pátio.", 0, { usa: ["14-sinedrio", "e ali se aquecia."] }),
+  M26("a", 69, "Pedro estava sentado", 0, { usa: [N14, "Enquanto Pedro estava embaixo, no pátio,"], tr: "funde", som: [[0.3, "vento"]] }),
+  M26("a", 69, "fora da casa, no pátio.", 0, { usa: ["14-sinedrio", "e ali se aquecia."] }),
   M26("a", 69, "Uma criada se aproximou dele e disse:", 0, { usa: [N14, "chegou uma das criadas do sumo sacerdote."], som: [[0.1, "passos"], [0.7, "passos"]] }),
   M26("a", 69, "“Tu também estavas com Jesus, o Galileu.”", 0, { usa: [N14, "“Tu também estavas com Jesus Nazareno.”"] }),
   M26("b", 70, "Mas ele negou diante de todos, dizendo:", 0, { usa: [N14, "Mas ele negou, dizendo:"], tr: "funde" }),
@@ -30,21 +30,21 @@ const planos = [
   M26("d", 72, "“Juro que não conheço esse homem.”", (t, d) => portico([540, 740, 1.35], t, { semTocha: 1, lua: [250, 430, 70] }) + multiplica("#5a5490", 0.3) + clarao(540, 820, 600, 0.45) + ap("pedro", 520, 1490, lerp(3.2, 3.35, ease(t / d)), t, { pose: [[0, "peito"], [0.3, "jura26"], [1.5, "abraca"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.5], [1, -0.5], [1.7, 0]], cima: [[0, 0], [1.6, -0.7]] }), {}),
   M26("e", 73, "Pouco depois, os que estavam ali", 0, { usa: [N14, "Pouco depois, os que estavam ali"], tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
   M26("e", 73, "se aproximaram e disseram a Pedro:", 0, { usa: [N14, "disseram outra vez a Pedro:"] }),
-  M26("e", 73, "“Certamente tu também és um deles,", 0, { usa: [N14, "“Na verdade, tu és um deles,"] }),
+  M26("e", 73, "“Com certeza tu também és um deles,", 0, { usa: [N14, "“Na verdade, tu és um deles,"] }),
   M26("e", 73, "pois até o teu modo de falar te denuncia.”", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return patio([540, 740, 1.2], t) + brasa(t, 540, 1100, 0.4) + cam(c, ap("pedro", 300, 1370, 2.45, t, { dir: 1, pose: [[0, "maos"], [1, "boca"]], cara: "surpresa", fala: [[0, 1], [0.9, 0]], olhar: [[0, 0.6], [1.3, -0.4]] }) + (t < 1.2 ? op(1 - ease((t - 0.8) / 0.4), ondas(440, 860, t, 4, 1)) : "") + guarda(1, 850, 1370, 2.4, t, { dir: -1, pose: "ouve26", fala: [[0, 0], [0.3, 1]], cara: "firme", olhar: 0.7 }));
   }),
-  M26("f", 74, "Então ele começou a rogar pragas", 0, { usa: [N14, "Ele começou então a rogar pragas contra si mesmo"], tr: "funde" }),
-  M26("f", 74, "e a jurar que não conhecia esse homem.", 0, { usa: [N14, "e a jurar: “Não conheço esse homem de quem falais.”"], som: [[1.2, "sombra"]] }),
-  M26("f", 74, "E imediatamente o galo cantou.", 0, { usa: [N14, "No mesmo instante o galo cantou pela segunda vez."], tr: "luz", som: [[0.5, "vento"], [0.9, "coro"]], silencio: 0.8 }),
-  M26("g", 75, "Pedro se lembrou da palavra", 0, { usa: [N14, "Pedro se lembrou da palavra"], tr: "funde", musica: "sereno" }),
-  M26("g", 75, "que Jesus lhe tinha dito:", 0, { usa: [N14, "que Jesus lhe tinha dito:"], tr: "luz" }),
+  M26("f", 74, "Ele começou então a rogar pragas", 0, { usa: [N14, "Ele começou então a rogar pragas contra si mesmo"], tr: "funde" }),
+  M26("f", 74, "e a jurar: “Não conheço esse homem.”", 0, { usa: [N14, "e a jurar: “Não conheço esse homem de quem falais.”"], som: [[1.2, "sombra"]] }),
+  M26("f", 74, "Na mesma hora, o galo cantou.", 0, { usa: [N14, "No mesmo instante o galo cantou pela segunda vez."], tr: "luz", som: [[0.5, "vento"], [0.9, "coro"]], silencio: 0.8 }),
+  M26("g", 75, "Pedro se lembrou", 0, { usa: [N14, "Pedro se lembrou da palavra"], tr: "funde", musica: "sereno" }),
+  M26("g", 75, "do que Jesus lhe tinha dito:", 0, { usa: [N14, "que Jesus lhe tinha dito:"], tr: "luz" }),
   M26("g", 75, "“Antes que o galo cante,", 0, { usa: [N14, "“Antes que o galo cante duas vezes,"], tr: "funde" }),
   M26("g", 75, "tu me negarás três vezes.”", 0, { usa: [N14, "tu me negarás três vezes.”"], tr: "funde", som: [[0.8, "vento"]] }),
-  M26("h", 75, "E, saindo dali,", (t, d) => {
+  M26("h", 75, "Então saiu dali", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = t / d;
     return portico(c, t, { ceu: "madrugada", lua: [540, 700, 1], semTocha: 1 }) + cam(c, clarao(540, 820, 460, 0.85) + ap("pedro", lerp(330, 530, u), lerp(1262, 1215, u), lerp(2.15, 1.85, u), t, { dir: 1, anda: "anda", pose: "cobre", cara: "triste", lagrima: 1, olhar: 0.3, cima: -0.7, inclina: 7 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
-  M26("h", 75, "chorou amargamente.", 0, { usa: [N14, "E começou a chorar."], tr: "funde", som: [[0.6, "coro"]] }),
+  M26("h", 75, "e chorou amargamente.", 0, { usa: [N14, "E começou a chorar."], tr: "funde", som: [[0.6, "coro"]] }),
 ];

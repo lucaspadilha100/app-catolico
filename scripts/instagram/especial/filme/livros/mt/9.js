@@ -19,13 +19,13 @@ const planos = [
 ];
 const MUSICA = {
   "Jesus entrou num barco,": "caminho",
-  "Logo alguns escribas disseram dentro de si:": "tenso",
+  "Alguns escribas pensaram:": "tenso",
   "Pois, para que saibais que o Filho do Homem": "gloria",
-  "Estando Jesus à mesa numa casa,": "sereno",
+  "Jesus estava à mesa numa casa,": "sereno",
   "“Senhor, minha filha acaba de morrer.": "noite",
-  "Jesus se voltou, viu-a e disse:": "sereno",
-  "Depois que a multidão saiu,": "gloria",
-  "os cegos se aproximaram dele.": "sereno",
+  "Jesus se voltou, viu a mulher e disse:": "sereno",
+  "Depois que fizeram a multidão sair,": "gloria",
+  "os cegos se aproximaram,": "sereno",
   "Quando o demônio foi expulso,": "gloria",
   "Jesus percorria todas as cidades e aldeias,": "caminho",
   "“A colheita é de fato grande,": "gloria",

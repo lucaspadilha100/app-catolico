@@ -24,9 +24,9 @@ const planos = [
     return noJardim(c, t, { luar: 0.34, lua: [840, 380, 70] }) + cam(c, doCeu(520, 1230, t, 0.7 * ease(t / 0.8)) + g(960, 1225, 1.3, rocha()) + clarao(520, 1040, 480, 0.6) + grave22(rezando(500, 1235, 2.35, t, { cara: "reza", cima: 0.3 })));
   }, { som: [[0.3, "vento"]] }),
   L22(45, 42, "dizendo: “Pai, se é do teu agrado,", HOR("“Meu Pai, se é possível,"), { tr: "luz", som: [[0.2, "coro"]] }),
-  L22(45, 42, "afasta de mim este cálice.", HOR("afaste-se de mim este cálice."), { tr: "luz", silencio: 0.6, som: [[0.3, "vento"]] }),
-  L22(45, 42, "Contudo, não se faça a minha vontade,", HOR("Contudo, não se faça nisto a minha vontade,"), { tr: "funde" }),
-  L22(45, 42, "mas a tua.”", HOR("mas a tua.”"), { tr: "luz", silencio: 1.1, som: [[0.1, "coro"]] }),
+  L22(45, 42, "afasta de mim este cálice.", HOR("que este cálice se afaste de mim."), { tr: "luz", silencio: 0.6, som: [[0.3, "vento"]] }),
+  L22(45, 42, "Contudo, não se faça a minha vontade,", HOR("Contudo, não se faça o que eu quero,"), { tr: "funde" }),
+  L22(45, 42, "mas a tua.”", HOR("mas o que tu queres.”"), { tr: "luz", silencio: 1.1, som: [[0.1, "coro"]] }),
   L22(46, 43, "Então lhe apareceu um anjo do céu, que o confortava.", HOR("Então lhe apareceu um anjo do céu, que o confortava."), { tr: "luz", som: [[0, "coro"]] }),
   L22(47, 43, "E, estando em agonia,", HOR("E, estando em agonia,"), { tr: "funde", som: [[0.2, "vento"]] }),
   L22(47, 43, "Jesus orava com mais insistência.", HOR("Jesus orava com mais insistência.")),

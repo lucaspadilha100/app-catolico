@@ -13,7 +13,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 4:12-17.23-25": {
       paragrafos: [
-        "João foi preso, e Jesus se retira para a Galileia. Vai morar em Cafarnaum, numa região de gente misturada, que Isaías chamava “Galileia dos gentios”. Ali se cumpre a profecia: o povo que estava sentado nas trevas viu uma grande luz. E Jesus começa a pregar com as mesmas palavras de João: “Fazei penitência, porque está perto o Reino dos Céus.”",
+        "João foi preso, e Jesus se retira para a Galileia. Vai morar em Cafarnaum, numa região de gente misturada, que Isaías chamava “Galileia dos gentios”. Ali se cumpre a profecia: o povo que vivia nas trevas viu uma grande luz. E Jesus começa a pregar com as mesmas palavras de João: “Fazei penitência, porque está perto o Reino dos Céus.”",
         "A pregação vem junto com as obras. Jesus ensina nas sinagogas, anuncia o Evangelho do Reino e cura toda espécie de doenças. A fama corre, e trazem até ele os doentes, os atormentados, os possessos, os paralíticos. Ninguém fica de fora: a multidão vem de todos os lados.",
         "A luz que apareceu na Galileia não ficou presa àquele tempo. Ela chega a nós onde estamos, também nas partes escuras da vida, que preferimos esconder. Fazer penitência é voltar o rosto para essa luz e deixar que ela entre. E podemos levar a Jesus, na oração, as pessoas que sofrem perto de nós, como faziam os que traziam os doentes até ele.",
       ],
@@ -29,7 +29,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 9:14-15": {
       paragrafos: [
-        "Os discípulos de João estranham: eles e os fariseus jejuam com frequência, e os discípulos de Jesus não. A resposta de Jesus é uma imagem de festa de casamento. Enquanto o esposo está presente, os convidados não ficam tristes. “Mas virão dias em que o esposo lhes será tirado, e então eles jejuarão.”",
+        "Os discípulos de João estranham: eles e os fariseus jejuam com frequência, e os discípulos de Jesus não. A resposta de Jesus é uma imagem de festa de casamento. Enquanto o esposo está presente, os convidados não ficam tristes. “Mas virão dias em que o Esposo será tirado deles, e então eles jejuarão.”",
         "O esposo é o próprio Jesus. Com ele chegou a alegria que Deus tinha prometido ao seu povo. O jejum cristão não nasce da tristeza de quem não espera nada, mas da saudade de quem ama e aguarda. Os dias em que o esposo foi tirado lembram a Paixão, e por isso a Igreja guarda tempos de penitência, como a Quaresma e cada sexta-feira, em memória da morte do Senhor (CIC 1438).",
         "Jejuar, então, não é castigo imposto ao corpo. É um modo de dizer a Deus que ele nos faz falta, que temos fome dele mais do que de pão. Um pequeno jejum, feito com simplicidade, abre espaço no coração para o Senhor.",
       ],
@@ -47,7 +47,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Jesus insiste três vezes: pedi, buscai, batei. E promete que quem pede recebe, quem busca acha, a quem bate será aberto. Para explicar, usa a imagem mais simples: nenhum pai dá uma pedra ao filho que pede pão, nem uma serpente ao que pede peixe. “Quanto mais o vosso Pai, que está nos céus, dará bens aos que lhe pedirem!”",
         "A oração de pedido não é falta de fé, é confiança de filho. Às vezes Deus não dá exatamente o que pedimos, porque sabe melhor do que nós o que é bom. Mas nunca nos dá pedra no lugar de pão. Quem persevera na oração aprende, com o tempo, a pedir o que Deus quer dar.",
-        "Logo depois Jesus diz: “tudo o que quereis que os homens vos façam, fazei-o também vós a eles.” Quem conhece a bondade do Pai aprende a ser bom com os outros. A regra é simples e serve para cada dia: tratar as pessoas como gostaríamos de ser tratados, em casa, no trabalho, na fila do posto de saúde.",
+        "Logo depois Jesus diz: “tudo o que quereis que os outros vos façam, fazei também a eles.” Quem conhece a bondade do Pai aprende a ser bom com os outros. A regra é simples e serve para cada dia: tratar as pessoas como gostaríamos de ser tratados, em casa, no trabalho, na fila do posto de saúde.",
       ],
       pergunta: "O que venho pedindo a Deus, e tenho pedido com a confiança de um filho?",
     },
@@ -142,7 +142,7 @@ const parte: ParteDasReflexoes = {
     "MAT 6:24-34": {
       paragrafos: [
         "“Ninguém pode servir a dois senhores.” Jesus põe diante de nós uma escolha: Deus ou as riquezas. Depois fala a gente preocupada com comida e roupa, e manda olhar as aves do céu e os lírios do campo. As aves não semeiam, e o Pai as alimenta; os lírios não fiam, e nem Salomão se vestiu como eles.",
-        "Jesus não condena o trabalho nem o cuidado com o futuro. Condena a aflição que toma conta do coração, como se tudo dependesse só de nós. O Pai sabe do que precisamos. Por isso a palavra central: “Buscai, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas vos serão acrescentadas.” A confiança na Providência é fé posta em prática (CIC 305).",
+        "Jesus não condena o trabalho nem o cuidado com o futuro. Condena a aflição que toma conta do coração, como se tudo dependesse só de nós. O Pai sabe do que precisamos. Por isso a palavra central: “Buscai em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas vos serão acrescentadas.” A confiança na Providência é fé posta em prática (CIC 305).",
         "Muita gente vive de coração apertado: contas atrasadas, doença na família, medo do amanhã. Jesus não diz que essas coisas não importam. Diz que “a cada dia basta a sua aflição”. Podemos fazer hoje a nossa parte e entregar o resto ao Pai, na oração, sem carregar sozinhos o peso de amanhã.",
       ],
       pergunta: "Que preocupação posso entregar hoje nas mãos do Pai?",
@@ -157,7 +157,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 7:15-20": {
       paragrafos: [
-        "Jesus avisa sobre os falsos profetas, que vêm vestidos de ovelha, mas por dentro são lobos. Como reconhecê-los? “Pelos seus frutos os conhecereis.” Não se colhem uvas dos espinheiros, nem figos dos abrolhos. A árvore boa dá bons frutos; a má, maus frutos.",
+        "Jesus avisa sobre os falsos profetas, que vêm vestidos de ovelha, mas por dentro são lobos. Como reconhecê-los? “Pelos seus frutos os conhecereis.” Não se colhem uvas de um espinheiro, nem figos de uma planta espinhosa. A árvore boa dá bons frutos; a má, maus frutos.",
         "Palavras bonitas enganam; os frutos, não. Quem fala em nome de Deus e semeia orgulho, divisão ou desprezo pelos pequenos mostra de que árvore vem. Cristo deu aos pastores da sua Igreja a missão de guardar a fé e de proteger o povo de Deus dos desvios (CIC 890).",
         "A mesma regra vale para nós. Que frutos a minha fé tem dado em casa, no trabalho, na comunidade? Paciência, honestidade, caridade, paz? Não basta parecer cristão; é preciso que a vida mostre. E se a árvore anda fraca, Deus pode curá-la, se deixarmos que ele cuide dela.",
       ],
@@ -173,8 +173,8 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:5-17": {
       paragrafos: [
-        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado será salvo.” Jesus se admira: não encontrou tamanha fé em Israel.",
-        "Depois Jesus entra na casa de Pedro e toca a mão da sogra dele, que está com febre. Ela se levanta e começa a servi-los. Ao entardecer, cura muitos doentes e expulsa os demônios com a sua palavra. Mateus vê ali cumprida a profecia de Isaías: “Ele mesmo tomou as nossas enfermidades e carregou as nossas doenças.”",
+        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado ficará curado.” Jesus se admira: não encontrou tamanha fé em Israel.",
+        "Depois Jesus entra na casa de Pedro e toca a mão da sogra dele, que está com febre. Ela se levanta e começa a servi-los. Ao entardecer, cura muitos doentes e expulsa os demônios com a sua palavra. Mateus vê ali cumprida a profecia de Isaías: “Ele mesmo tomou sobre si as nossas enfermidades e carregou as nossas doenças.”",
         "As palavras do centurião passaram para a Missa: nós as repetimos, de modo parecido, antes de comungar (CIC 1386). É a humildade de quem sabe que não merece e a confiança de quem sabe que a palavra de Jesus basta. A sogra de Pedro mostra o que vem depois da cura: levantar-se para servir.",
       ],
       pergunta: "Creio que uma palavra de Jesus basta para curar o que há de doente em mim?",
@@ -189,7 +189,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:23-27": {
       paragrafos: [
-        "Jesus entra no barco, e os discípulos o seguem. Vem uma grande tempestade, as ondas cobrem o barco, e Jesus dorme. Apavorados, eles o acordam: “Senhor, salva-nos, que estamos perecendo!” Jesus pergunta por que têm medo, depois dá ordens ao mar e aos ventos, e faz-se uma grande calmaria.",
+        "Jesus entra no barco, e os discípulos o seguem. Vem uma grande tempestade, as ondas cobrem o barco, e Jesus dorme. Apavorados, eles o acordam: “Senhor, salva-nos! Estamos morrendo!” Jesus pergunta por que têm medo, depois dá ordens ao mar e aos ventos, e faz-se uma grande calmaria.",
         "O barco lembra a Igreja, que o Catecismo compara a uma nau que navega neste mundo (CIC 845) e atravessa a história no meio de tempestades. Jesus está dentro dela, ainda que às vezes pareça dormir. Os discípulos fazem bem em gritar por ele; o que lhes falta é confiar que, com ele no barco, não estão perdidos. E a pergunta deles fica para nós: “Quem é este, a quem até os ventos e o mar obedecem?”",
         "Todos atravessamos tempestades: doença, luto, crise em casa, medo do futuro. Nessas horas a oração pode ser curta como a dos discípulos: Senhor, salva-nos. Jesus não promete que não haverá ondas, mas está no barco conosco.",
       ],
@@ -206,7 +206,7 @@ const parte: ParteDasReflexoes = {
     "MAT 9:9-13": {
       paragrafos: [
         "Jesus passa e vê Mateus sentado na banca de cobrança de impostos. Os cobradores eram malvistos pelo povo e tidos como pecadores. Jesus diz uma palavra só, “Segue-me”, e Mateus se levanta e o segue. Depois Jesus se senta à mesa com publicanos e pecadores, e os fariseus se escandalizam.",
-        "A resposta de Jesus mostra o coração de Deus: “Os sãos não precisam de médico, mas sim os doentes.” E repete a palavra do profeta Oseias: “Misericórdia quero, e não sacrifício.” Jesus não aprova o pecado; veio justamente para curá-lo. Mas vai até o pecador, senta à sua mesa, chama-o pelo nome. Foi assim que Mateus, o cobrador de impostos, se tornou apóstolo e evangelista.",
+        "A resposta de Jesus mostra o coração de Deus: “Não são os que têm saúde que precisam de médico, mas os doentes.” E repete a palavra do profeta Oseias: “Eu quero misericórdia, e não sacrifício.” Jesus não aprova o pecado; veio justamente para curá-lo. Mas vai até o pecador, senta à sua mesa, chama-o pelo nome. Foi assim que Mateus, o cobrador de impostos, se tornou apóstolo e evangelista.",
         "Ninguém está longe demais para ser chamado. E ninguém é justo o bastante para dispensar o médico. Quando nos reconhecemos doentes, Jesus nos encontra no sacramento da Reconciliação e nos convida à sua mesa na Eucaristia. E, quando olhamos com desprezo para quem erra, esquecemos que também nós fomos chamados por pura misericórdia.",
       ],
       pergunta: "Reconheço que preciso do médico, ou me ponho entre os que não precisam?",
@@ -230,7 +230,7 @@ const parte: ParteDasReflexoes = {
     "MAT 9:32-38": {
       paragrafos: [
         "Trazem a Jesus um homem mudo, possuído pelo demônio. Quando o demônio é expulso, o mudo fala, e a multidão se admira. Os fariseus, porém, dizem que é pelo príncipe dos demônios. O mesmo fato provoca louvor em uns e acusação em outros.",
-        "Jesus segue o seu caminho pelas cidades e aldeias, ensinando, pregando e curando. Ao ver as multidões, tem compaixão, porque estão cansadas e abatidas, como ovelhas sem pastor. E diz aos discípulos: “A colheita é de fato grande, mas os trabalhadores são poucos.” O que ele pede primeiro é oração: “Rogai, pois, ao Senhor da colheita.”",
+        "Jesus segue o seu caminho pelas cidades e aldeias, ensinando, pregando e curando. Ao ver as multidões, tem compaixão, porque estão cansadas e abatidas, como ovelhas sem pastor. E diz aos discípulos: “A colheita é de fato grande, mas os trabalhadores são poucos.” O que ele pede primeiro é oração: “Pedi ao Senhor da colheita que mande trabalhadores para a sua colheita.”",
         "O olhar de Jesus sobre o povo é de compaixão, não de cansaço nem de julgamento. Muita gente hoje vive assim, abatida e sem rumo. A Igreja precisa de padres, religiosos, catequistas, famílias que testemunhem. Rezar pelas vocações é um pedido do próprio Senhor, e pode ser também o começo de uma resposta pessoal.",
       ],
       pergunta: "Rezo pelas vocações, e estou disposto a ser trabalhador nessa colheita?",
@@ -245,7 +245,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 10:7-15": {
       paragrafos: [
-        "Os Doze são enviados para anunciar que o Reino dos Céus está perto, curar, limpar os leprosos, expulsar demônios, e tudo de graça. Vão sem dinheiro, sem alforje, sem duas túnicas, confiando que “o trabalhador é digno do seu sustento”. Ao entrar numa casa, desejam a paz.",
+        "Os Doze são enviados para anunciar que o Reino dos Céus está perto, curar, limpar os leprosos, expulsar demônios, e tudo de graça. Vão sem dinheiro, sem alforje, sem duas túnicas, confiando que “o trabalhador merece o seu sustento”. Ao entrar numa casa, desejam a paz.",
         "Jesus prevê também a recusa. Se uma casa ou cidade não os receber, devem sacudir o pó dos pés e seguir adiante. O anúncio é sério: quem rejeita a visita de Deus assume uma responsabilidade grande, e Jesus diz que Sodoma e Gomorra serão tratadas com menos rigor. A missão não força ninguém, mas também não é coisa sem importância.",
         "O discípulo de hoje também anuncia com simplicidade e desprendimento, e nem sempre será bem recebido. Jesus ensina a não se amargurar com a recusa, nem desistir: sacudir o pó, continuar a caminhada, deixar o resto com Deus. A paz oferecida nunca se perde; se não fica na casa, volta para quem a deu.",
       ],
@@ -293,7 +293,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 11:28-30": {
       paragrafos: [
-        "São só três versículos, mas estão entre os mais consoladores do Evangelho. Jesus chama: “Vinde a mim, todos os que andais cansados de trabalho e carregados, e eu vos aliviarei.” Não chama os fortes nem os que têm tudo resolvido; chama os cansados.",
+        "São só três versículos, mas estão entre os mais consoladores do Evangelho. Jesus chama: “Vinde a mim, todos vós que estais cansados e carregados de fardos, e eu vos aliviarei.” Não chama os fortes nem os que têm tudo resolvido; chama os cansados.",
         "E oferece um jugo. O jugo era a peça de madeira que unia os bois para o trabalho. Jesus não promete uma vida sem carga, mas uma carga levada com ele, que é “manso e humilde de coração”. O seu jugo é suave porque ele o carrega conosco, e o seu fardo é leve porque é feito de amor.",
         "Há cansaços do corpo e cansaços da alma: anos de luta, preocupação com os filhos, doença, solidão, culpa. Jesus não pede que cheguemos descansados; pede que cheguemos. Podemos parar alguns minutos diante dele, numa igreja ou em casa, e deixar com ele o que pesa. Aprender dele a mansidão também alivia, porque muita carga vem da pressa e da raiva.",
       ],
@@ -302,7 +302,7 @@ const parte: ParteDasReflexoes = {
     "MAT 12:1-8": {
       paragrafos: [
         "Num sábado, os discípulos de Jesus têm fome e colhem espigas para comer. Os fariseus acusam: isso não é permitido no sábado. Jesus lembra Davi, que comeu os pães reservados aos sacerdotes, e os próprios sacerdotes, que trabalham no templo em dia de sábado sem pecar.",
-        "E diz duas coisas grandes. Primeiro: “aqui está o que é maior que o templo.” Ele mesmo é a presença de Deus no meio do povo. Depois repete a palavra do profeta: “Misericórdia quero, e não sacrifício.” A lei de Deus foi dada para a vida, não para pesar sobre os pequenos. E conclui: “o Filho do Homem é Senhor até do sábado.”",
+        "E diz duas coisas grandes. Primeiro: “aqui está quem é maior que o templo.” Ele mesmo é a presença de Deus no meio do povo. Depois repete a palavra do profeta: “Eu quero misericórdia, e não sacrifício.” A lei de Deus foi dada para a vida, não para pesar sobre os pequenos. E conclui: “o Filho do Homem é Senhor até do sábado.”",
         "O domingo, dia do Senhor, não é um peso, mas um presente: dia de Missa, de descanso, de família, de obras de caridade (CIC 2185). Guardá-lo bem não é ficar contando regras, mas dar o tempo a Deus e aos outros. E, quando julgamos os outros por miudezas, vale lembrar que Deus quer misericórdia.",
       ],
       pergunta: "Como posso fazer do domingo um dia de Deus, de descanso e de misericórdia?",
@@ -310,7 +310,7 @@ const parte: ParteDasReflexoes = {
     "MAT 12:14-21": {
       paragrafos: [
         "Depois de curar no sábado, Jesus sabe que os fariseus tramam a sua morte. Ele se retira, mas não deixa de fazer o bem: muitos o seguem, e ele cura a todos. E pede que não revelem quem ele é.",
-        "Mateus vê nisso a profecia de Isaías sobre o Servo escolhido de Deus. Ele não discute, não grita, ninguém ouve a sua voz nas praças. “Não quebrará a cana machucada, nem apagará o pavio que ainda fumega.” Jesus é o Messias manso, que não se impõe pela força e não descarta ninguém.",
+        "Mateus vê nisso a profecia de Isaías sobre o Servo escolhido de Deus. Ele não discute, não grita, ninguém ouve a sua voz nas praças. “Não quebrará o caniço vergado, nem apagará o pavio que ainda fumega.” Jesus é o Messias manso, que não se impõe pela força e não descarta ninguém.",
         "Todos nós já fomos cana machucada ou pavio quase apagado: fé fraca, pouca esperança, forças no fim. Jesus não nos despreza nessas horas. Ele cuida do que ainda resta e o faz crescer. E ensina um jeito de agir: fazer o bem sem barulho, tratar com delicadeza quem está ferido, não apagar a pouca luz que há no outro.",
       ],
       pergunta: "Quem ao meu redor é cana machucada e precisa da minha delicadeza?",
@@ -318,7 +318,7 @@ const parte: ParteDasReflexoes = {
     "MAT 12:38-42": {
       paragrafos: [
         "Alguns escribas e fariseus pedem a Jesus um prodígio. Já tinham visto curas e demônios expulsos, mas querem mais. Jesus responde que não lhes será dado outro sinal senão o de Jonas: assim como Jonas esteve três dias no ventre da baleia, o Filho do Homem estará três dias no coração da terra.",
-        "O sinal é a Ressurreição. Jesus aponta para a sua morte e para a vitória sobre ela. E lembra dois exemplos de gente de fora: os ninivitas, que fizeram penitência com a pregação de Jonas, e a rainha do Sul, que veio dos confins da terra para ouvir Salomão. “Aqui está quem é mais do que Jonas.” “Aqui está quem é mais do que Salomão.”",
+        "O sinal é a Ressurreição. Jesus aponta para a sua morte e para a vitória sobre ela. E lembra dois exemplos de gente de fora: os ninivitas, que fizeram penitência com a pregação de Jonas, e a rainha do Sul, que veio dos confins da terra para ouvir Salomão. “Aqui está quem é maior do que Jonas.” “Aqui está quem é maior do que Salomão.”",
         "Também nós podemos viver pedindo sinais, como se a fé dependesse de uma prova a mais. Deus já nos deu o maior de todos: Cristo morto e ressuscitado, presente na Eucaristia e na sua Igreja. O que falta não é sinal; é conversão.",
       ],
       pergunta: "Que sinal ainda espero de Deus, se ele já me deu o seu Filho?",
@@ -349,7 +349,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 13:31-35": {
       paragrafos: [
-        "Jesus compara o Reino dos Céus a duas coisas pequenas. Um grão de mostarda, a menor das sementes, que cresce até virar árvore, onde as aves do céu fazem ninho. E um pouco de fermento, que uma mulher esconde em três medidas de farinha, até que tudo fique fermentado.",
+        "Jesus compara o Reino dos Céus a duas coisas pequenas. Um grão de mostarda, a menor das sementes, que cresce até virar árvore, onde as aves do céu fazem ninho. E um pouco de fermento, que uma mulher mistura em três medidas de farinha, até que tudo fique fermentado.",
         "O Reino de Deus começa pequeno e escondido. Começou num menino nascido em Belém, num grupo de doze homens, num túmulo vazio. E cresceu até acolher povos de toda a terra. A força não está no tamanho, mas na vida que Deus põe dentro. O fermento não aparece, mas transforma a massa inteira.",
         "Isso consola quem acha que faz pouco. Uma oração em casa, uma criança na catequese, um gesto de bondade no bairro: são sementes e fermento. Não vemos o resultado logo, mas Deus faz crescer. A fé de muitos de nós começou com uma avó que rezava o terço.",
       ],
@@ -390,7 +390,7 @@ const parte: ParteDasReflexoes = {
     "MAT 13:54-58": {
       paragrafos: [
         "Jesus volta à sua terra e ensina na sinagoga. O povo se admira com a sabedoria e os milagres, mas logo pergunta: “Não é este o filho do carpinteiro?” Conhecem a mãe, conhecem os parentes. Acham que já sabem tudo sobre ele, e por isso se fecham.",
-        "Jesus responde que não há profeta sem honra, a não ser na sua pátria e na sua casa. E Mateus registra algo triste: ele não fez ali muitos milagres, por causa da incredulidade deles. Deus não força a porta; a falta de fé limita o que ele quer fazer em nós. Os chamados “irmãos” de Jesus eram parentes próximos, segundo o costume da época; a Igreja professa que Maria foi sempre virgem (CIC 500).",
+        "Jesus responde que um profeta é honrado em toda parte, menos na sua terra e na sua casa. E Mateus registra algo triste: ele não fez ali muitos milagres, por causa da incredulidade deles. Deus não força a porta; a falta de fé limita o que ele quer fazer em nós. Os chamados “irmãos” de Jesus eram parentes próximos, segundo o costume da época; a Igreja professa que Maria foi sempre virgem (CIC 500).",
         "Também nós podemos achar que já conhecemos Jesus demais: as orações de sempre, as histórias ouvidas desde criança. A familiaridade pode virar indiferença. Jesus quer ser descoberto de novo a cada dia. E pode vir até nós pelas pessoas mais próximas, aquelas que achamos que não têm nada a nos ensinar.",
       ],
       pergunta: "Tenho deixado Jesus me surpreender, ou acho que já sei tudo sobre ele?",
@@ -406,15 +406,15 @@ const parte: ParteDasReflexoes = {
     "MAT 11:25-30": {
       paragrafos: [
         "Jesus louva o Pai porque escondeu estas coisas “aos sábios e entendidos e as revelaste aos pequeninos”. Depois diz algo que só ele pode dizer: ninguém conhece o Pai senão o Filho, e aquele a quem o Filho o quiser revelar. Jesus nos abre a intimidade de Deus.",
-        "E então chama: “Vinde a mim, todos os que andais cansados de trabalho e carregados, e eu vos aliviarei.” Pede que tomemos o seu jugo e aprendamos dele, “que sou manso e humilde de coração”. Aqui Jesus mostra o próprio coração. A Igreja venera o Coração de Jesus como sinal do amor com que ele amou o Pai e cada um de nós (CIC 478).",
+        "E então chama: “Vinde a mim, todos vós que estais cansados e carregados de fardos, e eu vos aliviarei.” Pede que tomemos o seu jugo e aprendamos dele, “que sou manso e humilde de coração”. Aqui Jesus mostra o próprio coração. A Igreja venera o Coração de Jesus como sinal do amor com que ele amou o Pai e cada um de nós (CIC 478).",
         "Quem se faz pequeno entende o que os orgulhosos não alcançam. Os cansados, os doentes, os que perderam alguém querido, os que carregam culpas encontram nesse coração descanso para a alma. Confiamos também os que já partiram a esse coração, que prometeu o repouso. E podemos ir a ele como somos, com o peso que temos.",
       ],
       pergunta: "Que peso preciso entregar ao Coração manso e humilde de Jesus?",
     },
     "MAT 8:5-11": {
       paragrafos: [
-        "Um centurião romano vem pedir a Jesus pelo seu criado, paralítico e sofrendo muito. Jesus se oferece para ir, mas o centurião diz: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado será salvo.” Ele sabe o que é mandar e ser obedecido, e reconhece em Jesus uma autoridade maior.",
-        "Jesus se admira e anuncia que muitos virão do Oriente e do Ocidente e terão lugar com Abraão, Isaac e Jacó no Reino dos Céus. O homem de fora tem mais fé do que muitos de dentro. A mesa do Reino está aberta a todos os povos.",
+        "Um centurião romano vem pedir a Jesus pelo seu criado, paralítico e sofrendo muito. Jesus se oferece para ir, mas o centurião diz: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado ficará curado.” Ele sabe o que é mandar e ser obedecido, e reconhece em Jesus uma autoridade maior.",
+        "Jesus se admira e anuncia que muitos virão do Oriente e do Ocidente e se sentarão à mesa com Abraão, Isaac e Jacó no Reino dos Céus. O homem de fora tem mais fé do que muitos de dentro. A mesa do Reino está aberta a todos os povos.",
         "Repetimos palavras parecidas com as do centurião em cada Missa, antes da Comunhão (CIC 1386). São palavras de humildade e de confiança. Elas nos preparam para receber Jesus que vem: não porque sejamos dignos, mas porque a sua palavra nos cura.",
       ],
       pergunta: "Com que humildade e confiança me aproximo da Comunhão?",
@@ -422,7 +422,7 @@ const parte: ParteDasReflexoes = {
     "MAT 7:21.24-27": {
       paragrafos: [
         "Jesus diz que não basta chamá-lo “Senhor, Senhor”: entra no Reino quem faz a vontade do Pai. E conta a comparação de dois homens que construíram casas. Um, sábio, construiu sobre a rocha; o outro, insensato, sobre a areia. Chuva, rios e ventos vieram sobre as duas.",
-        "A casa da rocha não caiu, “porque estava fundada sobre a rocha”. A da areia caiu, e foi grande a sua ruína. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
+        "A casa da rocha não caiu, “porque estava fundada sobre a rocha”. A da areia caiu, e a sua queda foi grande. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
         "Esperar o Senhor que vem é também examinar os alicerces. Sobre o que estou construindo a vida: sobre a opinião dos outros, o dinheiro, a saúde que um dia passa? Ou sobre a fidelidade a Deus nas pequenas coisas? Cada dia é uma nova chance de pôr uma pedra firme.",
       ],
       pergunta: "Que palavra de Jesus posso pôr em prática hoje para firmar a minha casa?",
@@ -430,7 +430,7 @@ const parte: ParteDasReflexoes = {
     "MAT 9:27-31": {
       paragrafos: [
         "Dois cegos seguem Jesus gritando: “Tem misericórdia de nós, Filho de Davi!” Chamam-no pelo título do Messias esperado. Jesus os deixa chegar até a casa e lhes pergunta: “Credes que eu posso fazer isso por vós?” Eles respondem: “Sim, Senhor.”",
-        "Jesus lhes toca os olhos e diz: “Faça-se convosco segundo a vossa fé.” E os olhos se abrem. A fé deles foi insistente: gritaram pelo caminho, seguiram até a casa, confessaram que ele podia. Jesus pede segredo, mas eles não se contêm e espalham o seu nome por toda a região.",
+        "Jesus lhes toca os olhos e diz: “Que vos seja feito conforme a vossa fé.” E os olhos se abrem. A fé deles foi insistente: gritaram pelo caminho, seguiram até a casa, confessaram que ele podia. Jesus pede segredo, mas eles não se contêm e espalham o seu nome por toda a região.",
         "O grito dos cegos é uma das orações mais antigas da Igreja: Senhor, tende piedade. Também nós temos as nossas cegueiras: não vemos a mão de Deus na nossa história, não enxergamos a necessidade do outro, não reconhecemos os próprios erros. Jesus nos faz a mesma pergunta que fez a eles: “Credes que eu posso fazer isso por vós?”",
       ],
       pergunta: "Que cegueira minha posso pedir hoje a Jesus que cure?",
@@ -446,22 +446,22 @@ const parte: ParteDasReflexoes = {
     "MAT 3:1-12": {
       paragrafos: [
         "João Batista aparece no deserto da Judeia pregando: “Fazei penitência, porque está perto o Reino dos Céus.” Veste pele de camelo, come gafanhotos e mel silvestre. É a voz que Isaías anunciou: “Preparai o caminho do Senhor.” Gente de toda a região vai até ele, confessa os pecados e é batizada no Jordão.",
-        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão por pai”; é preciso dar “frutos dignos de penitência”. O machado já está posto à raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
+        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão por pai”; é preciso dar “frutos dignos de penitência”. O machado já está encostado na raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
         "Preparar o caminho do Senhor é endireitar o que está torto na nossa vida. A confissão dos pecados, que o povo fazia junto ao Jordão, a Igreja nos oferece no sacramento da Reconciliação. Não basta ter sido batizado ou vir de família católica: a conversão se mostra em frutos concretos, como reconciliar-se, ajudar quem precisa, mudar um hábito ruim.",
       ],
       pergunta: "Que caminho torto na minha vida preciso endireitar para receber o Senhor?",
     },
     "MAT 11:11-15": {
       paragrafos: [
-        "Jesus faz um elogio enorme a João Batista: entre os nascidos de mulher, não surgiu outro maior. E logo acrescenta: o menor no Reino dos Céus é maior do que ele. João é o último e o maior dos profetas, aquele que fecha o tempo da espera; com Jesus começa o tempo do Reino.",
-        "Jesus diz também que o Reino sofre violência e que são os violentos que o arrebatam. Não fala de força bruta. São Jerônimo explica que é grande violência, para quem nasceu na terra, buscar o céu e alcançar pela virtude o que não tem por natureza. E Jesus revela que João é o Elias que havia de vir, o que prepara a chegada do Messias.",
+        "Jesus faz um elogio enorme a João Batista: entre os nascidos de mulher, não surgiu outro maior. E logo acrescenta: o menor no Reino dos Céus é maior do que João. Ele é o último e o maior dos profetas, aquele que fecha o tempo da espera; com Jesus começa o tempo do Reino.",
+        "Jesus diz também que o Reino sofre violência e que são os violentos que o tomam à força. Não fala de força bruta. São Jerônimo explica que é grande violência, para quem nasceu na terra, buscar o céu e alcançar pela virtude o que não tem por natureza. E Jesus revela que João é o Elias que havia de vir, o que prepara a chegada do Messias.",
         "Ser pequeno no Reino é graça maior do que qualquer grandeza humana. Pelo Batismo somos filhos de Deus e participamos da vida de Cristo. Isso pede de nós uma resposta corajosa, sem meias medidas. “Quem tem ouvidos para ouvir, ouça.”",
       ],
       pergunta: "Com que decisão tenho buscado o Reino de Deus, contra a preguiça e o pecado?",
     },
     "MAT 11:2-11": {
       paragrafos: [
-        "João está no cárcere e ouve falar das obras de Cristo. Manda perguntar: “És tu aquele que há de vir, ou é outro que esperamos?” Jesus não responde com um simples sim. Manda contar o que estão vendo: cegos que veem, mancos que andam, leprosos limpos, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres.",
+        "João está no cárcere e ouve falar das obras de Cristo. Manda perguntar: “És tu aquele que há de vir, ou devemos esperar outro?” Jesus não responde com um simples sim. Manda contar o que estão vendo: cegos que veem, mancos que andam, leprosos limpos, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres.",
         "São os sinais que os profetas tinham anunciado para o tempo do Messias. Jesus deixa que os fatos falem. Depois elogia João diante da multidão: não era uma cana agitada pelo vento nem um homem de roupas finas; era profeta, e mais do que profeta, o mensageiro que prepara o caminho. Entre os nascidos de mulher, ninguém foi maior do que ele.",
         "São João Crisóstomo explica que João mandou os discípulos para que eles mesmos vissem as obras e cressem em Jesus. Também nós, nas horas escuras, podemos levar a ele as nossas perguntas. E a resposta continua a mesma: olhar as obras de Deus. A alegria do Advento nasce daí: o Senhor está perto e já age no meio de nós, sobretudo entre os pobres e os que sofrem.",
       ],
@@ -517,7 +517,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 4:12-23": {
       paragrafos: [
-        "Quando João é preso, Jesus vai para a Galileia e passa a morar em Cafarnaum. Cumpre-se a palavra de Isaías: o povo que estava sentado nas trevas viu uma grande luz. E Jesus começa a pregar: “Fazei penitência, porque está perto o Reino dos Céus.”",
+        "Quando João é preso, Jesus vai para a Galileia e passa a morar em Cafarnaum. Cumpre-se a palavra de Isaías: o povo que vivia nas trevas viu uma grande luz. E Jesus começa a pregar: “Fazei penitência, porque está perto o Reino dos Céus.”",
         "Caminhando à beira do mar, chama Pedro e André, depois Tiago e João. Eram pescadores, no meio do trabalho. “Vinde comigo, e eu farei de vós pescadores de homens.” Eles deixam imediatamente as redes, e os dois últimos deixam também o pai no barco. Depois Jesus percorre a Galileia ensinando, anunciando o Reino e curando o povo.",
         "O chamado de Deus nos encontra onde estamos: no trabalho, em casa, na rotina. Nem todos deixam a profissão, mas todos são chamados a seguir Jesus e a levar outros até ele. A luz que brilhou na Galileia quer chegar também às trevas do nosso tempo, e precisa de discípulos que a levem.",
       ],
@@ -557,7 +557,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 7:6.12-14": {
       paragrafos: [
-        "Três ditos curtos. Primeiro: não dar aos cães o que é santo, nem lançar pérolas aos porcos. Depois, a regra de ouro: fazer aos outros o que queremos que nos façam, “Pois esta é a lei e os profetas”. Por fim, a porta estreita e o caminho apertado que levam à vida.",
+        "Três ditos curtos. Primeiro: não dar aos cães o que é santo, nem lançar pérolas aos porcos. Depois, a regra de ouro: fazer aos outros o que queremos que nos façam, “Isto é o que ensinam a lei e os profetas”. Por fim, a porta estreita e o caminho apertado que levam à vida.",
         "O que é santo pede respeito. A Igreja sempre cuidou das coisas sagradas, sobretudo da Eucaristia, para que não sejam tratadas com descaso. A regra de ouro resume a lei de um modo que todos entendem. E a porta estreita lembra que a vida cristã pede esforço: não é o caminho largo de fazer tudo o que se quer.",
         "Passar pela porta estreita não é viver triste nem apertado. É escolher todos os dias o bem, mesmo quando custa: perdoar, ser honesto, cumprir o dever, renunciar ao que faz mal. Muitos vão pelo caminho largo; o discípulo vai atrás de Jesus, que passou primeiro pela porta da cruz e abriu a passagem para a vida.",
       ],
@@ -565,7 +565,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:1-4": {
       paragrafos: [
-        "Jesus desce do monte, e um leproso se aproxima. Naquele tempo, o leproso vivia afastado de todos, considerado impuro. Ele se prostra e diz: “Senhor, se quiseres, tens poder para me limpar.” Não exige, não duvida do poder de Jesus; deixa tudo à vontade dele.",
+        "Jesus desce do monte, e um leproso se aproxima. Naquele tempo, o leproso vivia afastado de todos, considerado impuro. Ele se prostra e diz: “Senhor, se quiseres, podes me deixar limpo.” Não exige, não duvida do poder de Jesus; deixa tudo à vontade dele.",
         "Jesus estende a mão e toca nele, coisa que ninguém fazia com um leproso. E diz: “Eu quero, fica limpo.” Na mesma hora a lepra desaparece. Depois Jesus o manda ao sacerdote, como mandava a lei de Moisés, para que a cura fosse reconhecida e o homem pudesse voltar à vida do povo.",
         "A oração do leproso é um modelo: humilde, confiante, entregue. E a resposta de Jesus mostra o seu coração: ele quer nos curar. Há em nós lepras que nos afastam de Deus e dos outros, e a pior delas é o pecado. Na confissão, Jesus estende a mão e diz de novo que quer. E quis que esse perdão chegasse a nós pelo ministério da Igreja (CIC 1442).",
       ],
@@ -573,8 +573,8 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 9:1-8": {
       paragrafos: [
-        "Trazem a Jesus um paralítico deitado num leito. Vendo a fé deles, Jesus diz primeiro: “Filho, tem confiança; os teus pecados te são perdoados.” Alguns escribas pensam que ele blasfema, porque só Deus perdoa pecados.",
-        "Jesus mostra que tem esse poder. Manda o paralítico levantar-se, tomar o leito e ir para casa, e ele vai. A cura do corpo é sinal de uma cura maior, a do pecado. A multidão glorifica a Deus, “que deu tal poder aos homens”. A Igreja vê aqui o poder de perdoar que Cristo confiou aos apóstolos e aos seus sucessores, e que chega a nós no sacramento da Penitência (CIC 1441-1442).",
+        "Trazem a Jesus um paralítico deitado numa cama. Vendo a fé deles, Jesus diz primeiro: “Filho, tem confiança: os teus pecados te são perdoados.” Alguns escribas pensam que ele blasfema, porque só Deus perdoa pecados.",
+        "Jesus mostra que tem esse poder. Manda o paralítico levantar-se, tomar o leito e ir para casa, e ele vai. A cura do corpo é sinal de uma cura maior, a do pecado. A multidão glorifica a Deus, “que deu um poder assim aos homens”. A Igreja vê aqui o poder de perdoar que Cristo confiou aos apóstolos e aos seus sucessores, e que chega a nós no sacramento da Penitência (CIC 1441-1442).",
         "O paralítico não chegou sozinho: foi levado pela fé de outros. Também nós podemos carregar alguém até Jesus com a nossa oração, e deixar-nos carregar quando estamos paralisados. A palavra “tem confiança” vale para quem tem medo de se confessar: o Senhor quer perdoar.",
       ],
       pergunta: "Quem posso levar a Jesus com a minha oração, como levaram o paralítico?",
@@ -582,7 +582,7 @@ const parte: ParteDasReflexoes = {
     "MAT 13:1-23": {
       paragrafos: [
         "Jesus fala à multidão sentado num barco e conta a parábola do semeador. A semente cai à beira do caminho, no terreno pedregoso, entre os espinhos e em boa terra. Depois, a sós com os discípulos, explica por que fala em parábolas e o sentido de cada terreno.",
-        "A semente é “a palavra do Reino”. À beira do caminho, ela é arrancada pelo Maligno antes de entrar no coração. No terreno pedregoso, é recebida com alegria, mas não tem raiz, e a primeira dificuldade a seca. Entre os espinhos, as preocupações deste mundo e o engano das riquezas a sufocam. Na boa terra, é ouvida, entendida e dá fruto. O semeador é generoso e lança a semente em todo lugar.",
+        "A semente é “a palavra do Reino”. À beira do caminho, ela é arrancada pelo Maligno antes de entrar no coração. No terreno pedregoso, é recebida com alegria, mas não tem raiz, e a primeira dificuldade a seca. Entre os espinhos, as preocupações deste mundo e a ilusão das riquezas a sufocam. Na boa terra, é ouvida, entendida e dá fruto. O semeador é generoso e lança a semente em todo lugar.",
         "Todos temos um pouco de cada terreno. A Palavra que ouvimos na Missa pode se perder no caminho de volta para casa. Para que crie raiz, é preciso guardá-la, voltar a ela durante a semana, rezar com ela. E arrancar os espinhos: a ansiedade e o apego ao dinheiro, que não deixam a Palavra respirar.",
       ],
       pergunta: "O que pode ajudar a Palavra de Deus a criar raiz em mim nesta semana?",
@@ -590,7 +590,7 @@ const parte: ParteDasReflexoes = {
     "MAT 11:25-27": {
       paragrafos: [
         "Jesus louva o Pai, Senhor do céu e da terra, “porque escondeste estas coisas aos sábios e entendidos e as revelaste aos pequeninos”. Os doutores da lei não aceitavam a sua palavra, mas pescadores, pobres e pecadores a recebiam.",
-        "Depois Jesus revela algo único: tudo lhe foi entregue pelo Pai; ninguém conhece o Filho senão o Pai, e ninguém conhece o Pai senão o Filho e aquele a quem o Filho o quiser revelar. Só Jesus nos dá a conhecer Deus como Pai. É por ele que podemos dizer “Pai nosso” de verdade.",
+        "Depois Jesus revela algo único: tudo lhe foi entregue pelo Pai; ninguém conhece o Filho, a não ser o Pai, e ninguém conhece o Pai, a não ser o Filho e aquele a quem o Filho quiser revelar o Pai. Só Jesus nos dá a conhecer Deus como Pai. É por ele que podemos dizer “Pai nosso” de verdade.",
         "Ser pequenino não é ser ignorante. É ter o coração simples, que não se acha dono da verdade e se deixa ensinar por Deus. Muitas pessoas simples, sem estudo, conhecem Deus mais profundamente do que muitos sábios, porque rezam e confiam. Estudar a fé é bom, mas só a humildade abre a porta do mistério.",
       ],
       pergunta: "Tenho o coração simples, para que Deus possa me revelar o seu amor?",
@@ -614,7 +614,7 @@ const parte: ParteDasReflexoes = {
     "MAT 13:44-52": {
       paragrafos: [
         "Jesus conta três parábolas curtas. Um homem acha um tesouro escondido no campo e, de tanta alegria, vende tudo para comprar o campo. Um negociante encontra uma pérola de grande valor e vende tudo para comprá-la. Uma rede lançada ao mar apanha peixes de toda espécie, que depois são separados na praia.",
-        "As duas primeiras falam do valor do Reino, que vale mais do que tudo, e de uma alegria que torna leve a renúncia. A terceira fala do fim do mundo, quando os anjos separarão os maus do meio dos justos. No fim, Jesus pergunta: “Compreendestes bem tudo isto?” E compara o discípulo a um pai de família que tira do seu tesouro coisas novas e velhas.",
+        "As duas primeiras falam do valor do Reino, que vale mais do que tudo, e de uma alegria que torna leve a renúncia. A terceira fala do fim do mundo, quando os anjos separarão os maus do meio dos justos. No fim, Jesus pergunta: “Compreendestes bem tudo isto?” E compara o discípulo a um dono de casa que tira do seu tesouro coisas novas e velhas.",
         "Quem encontrou Jesus não perde nada ao deixar o que o afasta dele; ganha tudo. É a experiência dos santos e de tantos fiéis que deram a vida a Deus. E a rede lembra que o tempo é precioso: a escolha que fazemos hoje conta para sempre. Vale perguntar o que ainda nos impede de vender tudo pelo Reino.",
       ],
       pergunta: "Jesus é para mim o tesouro que vale mais do que tudo?",
@@ -653,7 +653,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 10:37-42": {
       paragrafos: [
-        "Jesus faz pedidos fortes: quem ama pai ou mãe, filho ou filha, mais do que a ele, não é digno dele. Quem não toma a sua cruz e não o segue também não. E diz: “Quem acha a sua vida a perderá; e quem perder a sua vida por mim a achará.”",
+        "Jesus faz pedidos fortes: quem ama pai ou mãe, filho ou filha, mais do que a ele, não é digno dele. Quem não toma a sua cruz e não o segue também não. E diz: “Quem acha a sua vida vai perdê-la, e quem perde a sua vida por amor de mim vai encontrá-la.”",
         "Jesus pede o primeiro lugar, e só Deus pode pedir isso. Amar Jesus acima de todos não tira o amor à família; põe esse amor em ordem. Depois o Evangelho fala de acolhida: quem recebe os enviados recebe Jesus, e quem recebe Jesus recebe o Pai. Nenhum gesto se perde, nem um copo de água fria dado a um pequenino por ser discípulo.",
         "A cruz de cada dia muitas vezes está dentro de casa: cuidar de um doente, ter paciência com quem é difícil, renunciar ao próprio gosto. A acolhida também: abrir a porta, servir um café, ouvir quem precisa. Jesus promete que tudo isso tem recompensa diante do Pai.",
       ],

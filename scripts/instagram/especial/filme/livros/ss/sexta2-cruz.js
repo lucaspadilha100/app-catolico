@@ -86,7 +86,7 @@ const planos = comPausas([
     const b = (k) => S(t * 5 + k), c = [540, 790, 1.05];
     return calvario(c, t, "tempestade", { luz: [540, 460, 800], semCidade: 1 }) + cam(c, cruz2(540, 880, 0.6, t, {}) + passante2(3, 215, 1290, 2.55, t, { pose: "cruzados", olhar: b(0) * 0.7, inclina: b(0) * 8 }) + passante2(1, 865, 1290, 2.55, t, { dir: -1, pose: "cruzados", olhar: b(1.3) * 0.7, inclina: b(1.3) * 8 }));
   }, { pausa: 0.2 }),
-  V2("Mt 27,40", "e dizendo: “Ah, tu que destróis o templo de Deus", (t, d) => {
+  V2("Mt 27,40", "e dizendo: “Ah! Tu que destróis o templo de Deus", (t, d) => {
     const u = ease((t - 0.9) / (d * 0.5)), c = [540, 780, lerp(1.04, 1, t / d)];
     return cam(c, ceu("tempestade"), 0.08) + cam(c, nuvens15(t, "#4a5368", 0.9), 0.2) + cam(c, clarao(540, 700, 760, 0.5) + templo2(u) + `<path d="M-1200 1110 H2300 V2400 H-1200Z" fill="#6b6a80"/>`) + pó2(540, 1090, t, 1, 12, 2.2);
   }, { tr: "funde", som: [[1, "trovao"]] }),

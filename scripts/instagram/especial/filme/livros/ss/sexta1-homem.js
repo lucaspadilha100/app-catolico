@@ -99,27 +99,27 @@ const planos = [
     return pretorio([540, 740, 1.3], t, "tempestade") + multiplica("#5a5a88", 0.2) + cam(c, chefe(1, 170, 1240, 2.2, t, { pose: "maos", olhar: 0.5 }) + chefe(2, 900, 1240, 2.2, t, { dir: -1, pose: "cochicha", olhar: 0.6 }) + chefe(0, 540, 1270, 2.45, t, { pose: [[0, "queixo"], [1.4, "cruzados"]], fala: [[0, 0], [1.7, 1]], olhar: [[0, 0.6], [1.4, 0]] }));
   }, { tr: "funde" }),
   S1(171, 170, "Jo 19,15", "“Não temos outro rei senão César.”", (t, d) => pretorio([540, 730, 1.45], t, "tempestade") + multiplica("#5a5a88", 0.25) + g(VISTA[0] ? 1060 : 880, 640, 2.6, `<path d="M0 340 V-60" stroke="#6b4426" stroke-width="13"/><circle r="52" cy="-60" fill="#c9954a"/><circle r="40" cy="-60" fill="none" stroke="#8a5f24" stroke-width="5" stroke-dasharray="12 8"/><path d="M-60 24 H60 V96 L0 82 L-60 96Z" fill="#a5303a"/><path d="M-60 24 H60" stroke="${OURO}" stroke-width="9"/>`) + chefe(0, 470, 1450, lerp(2.85, 2.95, t / d), t, { pose: "abre", fala: 1, olhar: 0.2, cima: 0.2 }), { pausa: 0.8, som: [[0.4, "sombra"]] }),
-  S1(172, 172, "Mt 27,24", "Pilatos, vendo que nada conseguia", (t, d) => {
+  S1(172, 172, "Mt 27,24", "Pilatos viu que não conseguia nada", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.12, t / d)];
     return pretorio(c, t, "tempestade") + cam(c, pilatosSentado(540, 975, 2.1, t, { pose: [[0, "maos"], [1.2, "queixo"]], cara: "triste", olhar: [[0, -0.6], [0.8, 0.6], [1.5, 0]], cima: [[0, 0], [1.4, -0.6]] }) + clarao(850, 800, 320, 0.7) + coroado(860, 1062, 1.85, t, { dir: -1, olhar: 0.2 }) + sold(1, 200, 1062, 1.75, t, { pose: "cruzados" }) + plateia(t, FILAS, { k: 9, bracos: 0.2 }));
   }, { tr: "funde", musica: "noite" }),
-  S1(173, 172, "Mt 27,24", "e que o tumulto aumentava cada vez mais,", (t, d) => {
+  S1(173, 172, "Mt 27,24", "e que o tumulto aumentava cada vez mais.", (t, d) => {
     const c = chaves(t, [[0, 540, 830, 1.12], [d, 540, 790, 1]]);
     return pretorio(c, t, "tempestade") + multiplica("#5a5a88", 0.3) + cam(c, clarao(540, 740, 480, 0.85) + coroado(540, 1064, 2.05, t, { olhar: 0 }) + pilatos(230, 1062, 1.9, t, { pose: "maos", cara: "surpresa", olhar: -0.2, cima: -0.4 }) + plateia(t * 1.6, FILAS, { k: 9, bracos: lerp(0.2, 0.7, t / d) }));
   }, { som: [[0.2, "trovao"]] }),
-  S1(174, 172, "Mt 27,24", "mandou trazer água e lavou as mãos diante do povo,", emDois(0.42, (t, d) => {
+  S1(174, 172, "Mt 27,24", "Então mandou trazer água e lavou as mãos diante do povo,", emDois(0.42, (t, d) => {
     const c = zum(t, d, 1.04, 1.08);
     return pretorio([540, 740, 1.25], t, "tempestade") + cam(c, pilatos(320, 1230, 2.3, t, { pose: "leva", olhar: 0.7, cima: -0.5, cara: "triste" }) + servo1(840, 1230, 2.2, t, { dir: -1, pose: "segura", olhar: 0.6, cima: -0.4 }) + g(590, 850, 1.05, bacia(t)));
   }, (t, d) => {
     const c = zum(t, d, 1, 1.08), q = t * 900;
     return parede(t, "tempestade") + multiplica("#7a7a98", 0.25) + cam(c, clarao(540, 820, 640, 0.6) + g(540, 1010, 2.7, bacia(t)) + g(760, 330, [-1.9, 1.9], jarra, 62) + `<path d="M612 392 Q548 420 540 860" stroke="#bfe2f0" stroke-width="30" fill="none" stroke-linecap="round" opacity=".9"/><path d="M600 398 Q540 430 534 860" stroke="#fff" stroke-width="7" fill="none" stroke-dasharray="70 50" stroke-dashoffset="${n1(-q)}" opacity=".7"/>` + g(540, 700, 1, lavando(t)) + vezes(7, (i) => { const u = (t * 1.5 + i / 7) % 1; return `<ellipse cx="${n1(540 + (i - 3) * 50)}" cy="${n1(lerp(860, 890, u))}" rx="8" ry="${n1(12 * (1 - u) + 3)}" fill="#dff2fa"/>`; }));
   }), { som: [[1.5, "agua"]] }),
-  S1(175, 172, "Mt 27,24", "dizendo: “Sou inocente do sangue deste justo.”", (t, d) => pretorio([540, 740, 1.4], t, "tempestade") + multiplica("#5a5a88", 0.2) + clarao(VISTA[0] ? 960 : 860, 760, 420, 0.8) + coroado(VISTA[0] ? 960 : 890, 1330, 2.1, t, { dir: -1, olhar: 0.5 }) + pilatos(VISTA[0] ? 440 : 380, 1450, 2.85, t, { pose: [[0, "maos"], [0.7, "oferece"], [2.6, "maos"]], fala: [[0, 0], [0.9, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, -0.3], [2.4, 0.7]], cima: [[0, 0], [2.6, -0.4]] }), { pausa: 0.5 }),
+  S1(175, 172, "Mt 27,24", "dizendo: “Eu sou inocente do sangue deste justo.”", (t, d) => pretorio([540, 740, 1.4], t, "tempestade") + multiplica("#5a5a88", 0.2) + clarao(VISTA[0] ? 960 : 860, 760, 420, 0.8) + coroado(VISTA[0] ? 960 : 890, 1330, 2.1, t, { dir: -1, olhar: 0.5 }) + pilatos(VISTA[0] ? 440 : 380, 1450, 2.85, t, { pose: [[0, "maos"], [0.7, "oferece"], [2.6, "maos"]], fala: [[0, 0], [0.9, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, -0.3], [2.4, 0.7]], cima: [[0, 0], [2.6, -0.4]] }), { pausa: 0.5 }),
   mudo1(175.5, "Mt 27,24", 2.7, (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 820), u = ease((t - 0.3) / 1.6), id = "ref1";
     return parede(t, "tempestade") + multiplica("#5a5a80", 0.4) + cam(c, clarao(540, 820, 700, 0.6) + g(540, 830, 1, `<ellipse cy="16" rx="452" ry="330" fill="#a87632"/><ellipse rx="452" ry="322" fill="#e6bd6c"/><ellipse rx="404" ry="282" fill="#5f8fb0"/><clipPath id="${id}"><ellipse rx="400" ry="278"/></clipPath><g clip-path="url(#${id})">${op(0.8 * u, g(S(t * 2.4) * 7 * (1.4 - u), 0, [1, 1 + 0.03 * S(t * 3)], clarao(0, -10, 420, 0.8) + coroado(0, 610, 2.75, t, { olhar: 0, cima: 0 })))}</g>${vezes(3, (i) => { const q = (t * 0.45 + i / 3) % 1; return `<ellipse rx="${n1(390 * q)}" ry="${n1(270 * q)}" fill="none" stroke="#fff" stroke-width="6" opacity="${(0.45 * (1 - q)).toFixed(2)}"/>`; })}`));
   }, { som: [[0.3, "agua"]] }),
-  S1(176, 176, "Mt 27,26", "Então soltou-lhes Barrabás;", (t, d) => {
+  S1(176, 176, "Mt 27,26", "Então Pilatos soltou-lhes Barrabás", (t, d) => {
     const u = ease(t / d), c = [540, 790, 1.06];
     return pretorio(c, t, "tarde", { semCortina: 1 }) + cam(c, clarao(760, 740, 460, 0.8) + coroado(770, 1064, 2.15, t, { dir: -1, olhar: 0.7 }) + sold(0, 1000, 1062, 1.8, t, { dir: -1 }) + barrabas(lerp(480, 250, u), 1090, 2.1, t, { dir: t < d * 0.45 ? -1 : 1, anda: t < d * 0.6 ? "anda" : 0, pose: "maos", cara: [[0, "surpresa"], [d * 0.45, "triste"]], olhar: t < d * 0.45 ? 0.4 : 0.8 }) + g(520, lerp(960, 1110, cl(t / 0.4)), 1.2, cordaNoChao) + plateia(t, [[1260, 1.6]], { k: 9 }));
   }, { tr: "funde", pausa: 0.5, som: [[0.3, "batida"]] }),

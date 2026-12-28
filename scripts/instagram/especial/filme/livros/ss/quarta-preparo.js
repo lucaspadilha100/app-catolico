@@ -12,11 +12,11 @@ const planos = [
     const c = zum(t, d, 1, 1.07), u = ease(t / (d * 0.5));
     return jerusalem(c, t, "dia", { semArvore: 1 }) + cam(c, g(870, 1180, 3.1, oliveira(t, 2)) + clarao(770, 930, 420, 0.6) + J(770, 1200, 2.15, t, { ajoelha: 1, dir: -1, pose: [[0, "peito"], [d * 0.45, "maos"]], cara: "feliz", olhar: 0.7, cima: 0.2 }) + [["tadeu", -330, 1185, 1.7], ["andre", -170, 1190, 1.75], ["tiago", 20, 1200, 1.8], ["joao", 330, 1235, 2], ["pedro", 160, 1245, 2.05]].map(([n, x, y, s]) => ap(n, x - 170 * (1 - u), y, s, t, { anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "maos", cara: "feliz", olhar: 0.7, fala: n === "pedro" && u > 0.95 ? 1 : 0 })).join("") + judas(1210, 1200, 1.75, t, { dir: -1, pose: "esconde", olhar: 0.3, cima: -0.5 }));
   }, { tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
-  Q(28, "Mt 26,17", "“Onde queres que te preparemos", (t, d) => {
+  Q(28, "Mt 26,17", "“Onde queres que preparemos", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return jerusalem([540, 740, 1.2], t, "dia", { semArvore: 1 }) + cam(c, ap("tiago", 1010, 1320, 2.3, t, { dir: -1, pose: "maos", olhar: 0.7 }) + ap("tadeu", 70, 1320, 2.25, t, { pose: "maos", olhar: 0.7 }) + ap("andre", -190, 1290, 2.1, t, { pose: "peito", olhar: 0.7 }) + ap("filipe", 1270, 1290, 2.1, t, { dir: -1, pose: "peito", olhar: 0.7 }) + ap("pedro", 540, 1400, 2.85, t, { pose: [[0, "maos"], [0.4, "abre"]], fala: 1, cara: "feliz", olhar: [[0, 0.7], [0.8, -0.5], [1.4, 0.5]], cima: 0.2 }));
   }),
-  Q(28, "Mt 26,17", "o que se há de comer na Páscoa?”", (t, d) => {
+  Q(28, "Mt 26,17", "a ceia da Páscoa para ti?”", (t, d) => {
     const c = zum(t, d, 1.08, 1.02);
     return jerusalem([540, 740, 1.2], t, "dia", { semArvore: 1 }) + cam(c, clarao(540, 900, 560, 0.4) + ap("joao", 380, 1390, 2.8, t, { pose: "abraca", cara: "riso", fala: [[0, 1], [d - 0.3, 0]], olhar: [[0, 0.5], [1, 0.8]], cima: [[0, -0.3], [1, 0.3]] }) + g(530, 1100, 1.7, cesto(1, compras)) + P("menino", 850, 1360, 2.3, t, { dir: -1, pose: "carrega", cara: "riso", olhar: 0.6, cima: 0.4 }) + g(850, 1180, 1.05, ovelha(t * 0.5)));
   }),
@@ -27,11 +27,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 850, 1.14]]);
     return rua(c, t, "dia") + cam(c, sobradinho(t, 540, 1130, 1.2, ease(t / 0.6)) + clarao(540, 1010, 330, 0.75) + dono(540, 1165, 1.65, t, { pose: [[0, "maos"], [0.6, "acena"]], cara: "riso" }) + g(210, 1180, 1.2, ovelha(t)) + P("menina2", 900, 1210, 1.6, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.5 }));
   }), { tr: "luz", som: [[1.8, "porta"]] }),
-  Q(30, "Mt 26,18", "e dizei-lhe: ‘O Mestre diz: O meu tempo está próximo;", emDois(0.4, (t, d) => {
+  Q(30, "Mt 26,18", "e dizei: ‘O Mestre manda dizer: O meu tempo está próximo.", emDois(0.4, (t, d) => {
     const c = zum(t, d, 1.04, 1.1);
     return rua([540, 740, 1.2], t, "dia") + cam(c, ap("joao", 60, 1300, 2.2, t, { pose: "maos", olhar: 0.7 }) + ap("pedro", 320, 1340, 2.5, t, { pose: [[0, "peito"], [0.3, "oferece"]], fala: 1, cara: "feliz", olhar: 0.7 }) + dono(830, 1340, 2.45, t, { dir: -1, pose: "queixo", cara: "feliz", olhar: 0.7 }));
   }, (t, d) => cam([540, 740, 1.2], ceu("tarde"), 0.06) + clarao(830, lerp(560, 700, t / d), 760, 0.95) + `<circle cx="830" cy="${n1(lerp(560, 700, t / d))}" r="96" fill="#ffe9ae"/>` + cam([540, 740, 1.15], monte(1000, 40, 1.2, "#a8644a"), 0.4) + clarao(480, 800, 620, 0.5) + J(450, 1500, lerp(3.2, 3.4, ease(t / d)), t, { pose: "peito", fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.7, cima: 0.3 })), { tr: "funde", som: [[2, "vento"]] }),
-  Q(30, "Mt 26,18", "em tua casa quero celebrar a Páscoa", (t, d) => {
+  Q(30, "Mt 26,18", "Em tua casa quero celebrar a Páscoa", (t, d) => {
     const u = ease((t - 0.2) / 0.9), c = zum(t, d, 1, 1.08);
     return cenaculo(c, t, { janela: "tarde", luz: 0.3 + 0.4 * u }) + clarao(540, 760, 700 * u, 0.7) + cam(c, dono(300, 1200, 2.1, t, { pose: [[0, "maos"], [0.3, "abre"]], cara: "riso", olhar: 0.6, cima: 0.2 }) + ap("joao", 1010, 1195, 1.9, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }) + ap("pedro", 800, 1205, 2, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.6, cima: 0.4 }) + toalha(1090, ""));
   }, { tr: "luz", som: [[0.2, "porta"]] }),

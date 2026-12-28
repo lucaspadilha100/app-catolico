@@ -25,14 +25,14 @@ const planos = [
 const MUSICA = {
   "Naquele dia, Jesus saiu de casa": "caminho",
   "Os discípulos se aproximaram": "sereno",
-  "Ouvi, pois, vós,": "caminho",
-  "Propôs-lhes outra parábola, dizendo:": "sereno",
-  "Propôs-lhes ainda outra parábola, dizendo:": "caminho",
+  "Escutai, então, o que quer dizer": "caminho",
+  "Jesus lhes contou outra parábola:": "sereno",
+  "Jesus lhes contou ainda outra parábola:": "caminho",
   "Então, depois de despedir a multidão,": "noite",
   "o Filho do Homem enviará os seus anjos,": "tenso",
   "Então os justos resplandecerão como o sol": "gloria",
-  "O Reino dos Céus é semelhante": "sereno",
+  "O Reino dos Céus é como": "sereno",
   "Assim será no fim do mundo:": "noite",
-  "Ele lhes disse: “Por isso, todo escriba instruído": "caminho",
+  "Ele lhes disse: “Por isso, todo escriba que aprendeu as coisas": "caminho",
 };
 for (const p of planos) if (p.f) { delete p.musica; if (MUSICA[p.t]) p.musica = MUSICA[p.t]; }

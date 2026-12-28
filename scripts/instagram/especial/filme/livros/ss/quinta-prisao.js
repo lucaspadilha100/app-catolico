@@ -13,8 +13,8 @@ const planos = [
     const u = ease(t / (d * 0.55)), c = chao(t, d, 1, 1.08);
     return getsemani(c, t, { lua: [800, 400, 66] }) + luar(0.34) + cam(c, dormindo2("tiago", 610, 1215, 1.75, t, -14) + dormindo2("joao", 790, 1235, 1.8, t, 15) + dormindo2("pedro", 970, 1215, 1.85, t, -12) + halo(lerp(-60, 290, u), 1220, 2.2, 0.75) + J(lerp(-60, 290, u), 1225, 2.2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "peito", fala: [[0, 0], [d * 0.7, 1]], cara: "serio", olhar: 0.7, cima: -0.2 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
-  L(2, "Mt 26,45", "“Dormi agora e descansai. Eis que chegou a hora", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 820, 0.65) + fogo(1300, 0.6 * ease((t - 1.4) / 0.8), 700) + J(540, 1450, lerp(3.05, 3.25, ease(t / d)), t, { pose: [[0, "acolhe"], [1.5, "peito"]], fala: 1, cara: [[0, "feliz"], [1.5, "serio"]], olhar: [[0, -0.5], [1.6, 0.8]], cima: [[0, -0.4], [1.6, 0.2]] }), { som: [[1.6, "batida"]] }),
-  L(2, "Mt 26,45", "em que o Filho do Homem será entregue", (t, d) => {
+  L(2, "Mt 26,45", "“Podeis dormir agora e descansar.", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 820, 0.65) + fogo(1300, 0.6 * ease((t - 1.4) / 0.8), 700) + J(540, 1450, lerp(3.05, 3.25, ease(t / d)), t, { pose: [[0, "acolhe"], [1.5, "peito"]], fala: 1, cara: [[0, "feliz"], [1.5, "serio"]], olhar: [[0, -0.5], [1.6, 0.8]], cima: [[0, -0.4], [1.6, 0.2]] }), { som: [[1.6, "batida"]] }),
+  L(2, "Mt 26,45", "Chegou a hora: o Filho do Homem vai ser entregue", (t, d) => {
     const c = zum(t, d, 1, 1.08), u = t / d;
     return jerusalem(c, t, "noite", { lua: [800, 400, 66], semTrilha: 1 }) + luar(0.2) + cam(c, vezes(13, (i) => { const v = cl(u * 0.7 + 0.35 - i * 0.05); return v <= 0.02 ? "" : g(lerp(560, 300, v) + 80 * S(v * 6), lerp(900, 1120, v), lerp(0.18, 0.55, v), chama(t + i)); }) + halo(800, 1320, 2.4, 0.6) + J(800, 1320, 2.4, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.4, "passos"], [1.2, "passos"]] }),
@@ -26,7 +26,7 @@ const planos = [
     const c = chao(t, d, 1.05, 1.12), v = (i) => t > 0.25 + i * 0.18, e = (n, x, y, s, l, i) => (v(i) ? ap(n, x, y, s, t, { dir: l, pose: "maos", cara: "surpresa", olhar: 0.7 }) : dormindo2(n, x, y, s, t, 12 * l));
     return noJardim(c, t, { luar: 0.3 }) + cam(c, halo(560, 1225, 2.3, 0.7) + e("tiago", 40, 1215, 1.85, 1, 2) + e("pedro", 250, 1235, 1.95, 1, 0) + e("joao", 890, 1230, 1.95, -1, 1) + J(560, 1225, 2.25, t, { pose: [[0, "maos"], [0.15, "bencao"], [1, "acolhe"]], fala: 1, cara: "serio", olhar: [[0, -0.6], [0.8, 0.6]] }));
   }, { tr: "funde", som: [[0.4, "passos"]] }),
-  L(3, "Mt 26,46", "Eis que está chegando aquele que me há de entregar.”", (t, d) => {
+  L(3, "Mt 26,46", "Já vem chegando aquele que vai me entregar.”", (t, d) => {
     const c = zum(t, d, 1, 1.14, 540, 800), k = lerp(0.75, 0.95, t / d);
     return getsemani(c, t, { lua: [240, 400, 60] }) + luar(0.3) + fogo(840, 0.4) + cam(c, tropa2(t, vezes2(7, (i) => [560 + i * 105 - t * 12, ["l", "", "t", "p"][i % 4]]), 1080, k, () => ({ anda: "anda", dir: -1, olhar: 0.3 })) + halo(230, 1300, 2.4, 0.8) + J(210, 1300, 2.4, t, { pose: [[0, "maos"], [0.5, "aponta"]], fala: [[0, 1], [d - 0.5, 0]], cara: "serio", olhar: 0.8 }));
   }, { som: [[0.1, "passos"], [0.8, "passos"], [1.6, "passos"]] }),
@@ -46,11 +46,11 @@ const planos = [
     const c = chaves(t, [[0, 380, 780, 1.02], [d, 660, 780, 1.1]]), x = t * 34;
     return noJardim(c, t, { luar: 0.35 }) + cam(c, tropa2(t, vezes2(8, (i) => [-520 + i * 240 + x, ["rt", "p", "r", "l"][i % 4]]), 1090, 1.35, () => ({ anda: "anda", olhar: 0.5 })) + tropa2(t + 2, [[-440 + x, "l"], [-200 + x, "e"], [40 + x, "t"], [290 + x, "p"], [780 + x, "l"], [1020 + x, "e"], [1260 + x, "t"]], 1240, 1.85, () => ({ anda: "anda", olhar: 0.5 })) + ap("judas", 530 + x, 1250, 2.05, t, { anda: "anda", cara: "triste", olhar: 0.5, cima: -0.4 }));
   }, { silencio: 0.4, som: [[0.1, "passos"], [0.8, "passos"], [1.5, "passos"]] }),
-  L(5, "Mt 26,49", "Logo se aproximou de Jesus e disse:", (t, d) => {
+  L(5, "Mt 26,49", "Judas foi logo até Jesus e disse:", (t, d) => {
     const c = zum(t, d, 1, 1.1), u = ease(t / (d * 0.75));
     return noJardim(c, t, { luar: 0.35 }) + fogo(0, 0.4) + cam(c, tropa2(t, [[-360, "l"], [-170, "t"], [20, "p"]], 1150, 1.5, () => ({ olhar: 0.7 })) + halo(790, 1225, 2.3, 0.85) + ap("pedro", 1060, 1210, 1.9, t, { dir: -1, pose: "abraca", cara: "surpresa", olhar: 0.8 }) + ap("tiago", 1260, 1200, 1.8, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.8 }) + J(790, 1225, 2.3, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + ap("judas", lerp(140, 450, u), 1235, 2.15, t, { anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? undefined : "maos", cara: "triste", olhar: 0.6, cima: -0.3 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"], [1.1, "passos"]] }),
-  L(6, "Mt 26,49", "“Salve, Mestre.”", (t, d) => {
+  L(6, "Mt 26,49", "“Salve, Mestre!”", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return jardimPerto(t, 640) + luar(0.35) + cam(c, halo(770, 1360, 2.7, 0.8) + J(780, 1360, 2.7, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7, cima: -0.2 }) + ap("judas", 310, 1360, 2.5, t, { pose: "maos", fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.6], [1, 0.3]], cima: [[0, 0.1], [1, -0.5]] }));
   }, { tr: "funde" }),
@@ -133,7 +133,7 @@ const planos = [
     const u = ease(t / (d * 0.8));
     return jardimPerto(t, 640) + luar(0.4) + multiplica("#10142e", 0.35 + 0.45 * u) + clarao(540, 820, lerp(900, 620, u), 0.95) + preso(540, 1440, lerp(3, 3.12, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "serio", olhar: [[0, 0.5], [1.4, 0]], cima: 0.1 }) + vezes(6, (i) => { const l = i % 2 ? 1 : -1, x = 540 + l * lerp(980, 640, u) + 40 * S(t * 1.1 + i); return `<ellipse cx="${n1(x + l * i * 20)}" cy="${430 + i * 130}" rx="420" ry="230" fill="url(#treva)" opacity=".8"/>`; });
   }, { silencio: 0.8, som: [[0.3, "sombra"], [1.4, "vento"]] }),
-  L(19, "Mt 26,56", "Então todos os discípulos o abandonaram", (t, d) => {
+  L(19, "Mt 26,56", "Então todos os discípulos abandonaram Jesus", (t, d) => {
     const c = zum(t, d, 1.1, 1), v = ease((t - 0.5) / 2.1) * 760, l = ["andre", "tome", "tiago", "mateus", "joao", "filipe", "pedro", "tadeu"];
     return noJardim(c, t, { luar: 0.38 }) + cam(c, l.map((n, i) => { const e = i % 2 ? 1 : -1, x = 540 + e * (250 + (i >> 1) * 110 + v * (0.75 + (i >> 1) * 0.16)); return ap(n, x, 1130 + (i >> 1) * 22, 1.6, t, { dir: e, anda: "corre", cara: "surpresa", olhar: -0.8 }); }).join("") + halo(540, 1235, 2.2, 0.95) + preso(540, 1235, 2.2, t, { cara: "triste", olhar: [[0, -0.6], [1.2, 0.6], [2.4, 0]], cima: [[0, 0], [2.4, -0.5]] }));
   }, { tr: "funde", som: [[0.4, "passos"], [1, "passos"]] }),

@@ -18,16 +18,16 @@ const planos = [
   fimDoCapitulo((t, d) => R[0].d(t + 2, d + 2, 540), "Continua no capítulo 11"),
 ];
 const MUSICA = {
-  "Então Jesus chamou os seus doze discípulos": "caminho",
+  "Jesus chamou os seus doze discípulos": "caminho",
   "Pelo caminho, pregai, dizendo:": "gloria",
-  "Não possuais ouro, nem prata,": "sereno",
+  "Não leveis ouro, nem prata,": "sereno",
   "Eis que eu vos envio como ovelhas": "tenso",
   "porque naquela hora vos será inspirado": "gloria",
-  "O irmão entregará à morte o irmão,": "noite",
+  "O irmão entregará à morte o próprio irmão,": "noite",
   "Mas aquele que perseverar até o fim,": "sereno",
-  "Todo aquele, pois, que se declarar por mim": "gloria",
+  "Quem se declarar por mim": "gloria",
   "Não penseis que vim trazer paz à terra.": "tenso",
   "Quem ama o pai ou a mãe mais do que a mim": "sereno",
-  "a achará.": "gloria",
+  "vai encontrá-la.": "gloria",
 };
 for (const p of planos) if (p.f) { delete p.musica; if (MUSICA[p.t]) p.musica = MUSICA[p.t]; }

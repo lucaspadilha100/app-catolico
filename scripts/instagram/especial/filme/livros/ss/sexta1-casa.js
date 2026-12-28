@@ -105,7 +105,7 @@ const planos = [
     const u = ease(t / d);
     return sessao(t, [540, 740, 1.12], () => ({ cara: "surpresa", olhar: 0.5 }), { vao: [700, 150] }) + contra(0.25) + clarao(800, 760, 700 * (1 - 0.35 * u), 0.9) + PR(800, 1310, 2.4, t, { dir: -1, olhar: 0.5 }) + chefe(0, lerp(330, 250, u), 1320, 2.45, t, { pose: [[0, "maos"], [0.5, "peito"]], cara: "surpresa", olhar: 0.7 });
   }, { tr: "funde", musica: "tenso" }),
-  S1(32.5, 32, "Mt 26,65", "rasgou as suas vestes, dizendo:", (t, d) => {
+  S1(32.5, 32, "Mt 26,65", "rasgou as suas vestes e disse:", (t, d) => {
     const c = zum(t, d, 1.03, 1.1), u = ease((t - 0.2) / 0.6);
     return sessao(t, [540, 740, 1.05], () => ({ olhar: 0.5, cara: "surpresa" }), { vao: [540, 10] }) + cam(c, chefe(0, 540, 1290, 2.6, t, { pose: "rasga", cara: [[0, "surpresa"], [0.4, "bravo"]], fala: [[0, 0], [d - 0.6, 1]], olhar: 0.4 }) + g(540, 1290, 2.6, `<path d="M${n1(-26 * u)} -148 L-8 -122 L${n1(-18 * u)} -104 L0 ${n1(-104 + 34 * u)} L${n1(18 * u)} -108 L8 -124 L${n1(26 * u)} -148Z" fill="#f6ead2" stroke="#8a7a5a" stroke-width="3" stroke-linejoin="round"/>`));
   }, { som: [[0.2, "batida"]] }),
@@ -114,7 +114,7 @@ const planos = [
     const c = chaves(t, [[0, 460, 780, 1.06], [d, 620, 780, 1.06]]);
     return sessao(t, c, () => ({ olhar: 0.7 }), { vao: [540, 10] }) + cam(c, chefe(0, 560, 1250, 2.25, t, { pose: "acolhe", fala: 1, olhar: [[0, -0.7], [1.6, 0.7]] }) + teste(0, 80, 1270, 1.95, t, { pose: "maos", cara: "surpresa", olhar: 0.7 }) + teste(2, 1010, 1270, 1.95, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }));
   }),
-  S1(34, 34, "Mt 26,65", "Eis que acabais de ouvir a blasfêmia.", (t, d) => {
+  S1(34, 34, "Mt 26,65", "Acabais de ouvir a blasfêmia.", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return conselho([540, 740, 1.25], t) + contra(0.2) + cam(c, halo(780, 1360, 2.6, 0.9) + PR(800, 1360, 2.6, t, { dir: -1, olhar: 0.4 }) + chefe(0, 260, 1350, 2.45, t, { dir: -1, pose: "alto", fala: 1, olhar: -0.3 }));
   }),
@@ -122,7 +122,7 @@ const planos = [
     const c = zum(t, d, 1.08, 1);
     return sessao(t, c, (i) => ({ pose: "queixo", olhar: S(t * 2 + i * 2) * 0.8 })) + cam(c, chefe(0, 540, 1245, 2.15, t, { pose: [[0, "maos"], [0.3, "acolhe"]], fala: 1, olhar: S(t * 3) * 0.8 }));
   }),
-  S1(36, 36, "Mt 26,66", "Eles responderam: “É réu de morte.”", (t, d) => {
+  S1(36, 36, "Mt 26,66", "Eles responderam: “Merece a morte.”", (t, d) => {
     const c = zum(t, d, 1, 1.1), u = (i) => cl((t - 0.2 - i * 0.12) * 3), xs = vezes2(9, (i) => -330 + i * 217);
     return conselho(c, t, { semLuz: 1 }) + cam(c, chefe(1, xs[6], 1120, 1.55, t, { pose: "cobre", cara: "triste", cima: -0.7, olhar: 0 })) + contra(0.6) + cam(c, op(0.88, recorte(xs.map((x, i) => (i === 6 ? "" : chefe(i + 1, x, 1120, 1.55, t, { pose: u(i) > 0.5 ? "alto" : "maos" }))).join(""), ESCURO1)) + feixe(540, -200, 540, 1240, 90, 330, 0.5) + halo(540, 1245, 2.1, 1) + PR(540, 1245, 2.1, t, { cara: "triste", olhar: 0, cima: [[0, 0], [1.2, 0.6]] }));
   }, { tr: "funde", pausa: 0.9, som: [[0.4, "sombra"]] }),

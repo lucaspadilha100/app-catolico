@@ -35,7 +35,7 @@ const planos = [
     const x = 520 + t * 120, c = [x - 60, 790, 1.02], pp = x - 640;
     return cesareia(c, t) + cam(c, ap("andre", x - 440, 1210, 1.85, t, { anda: "anda", cara: "feliz", olhar: 0.5 }) + ap("joao", x - 235, 1225, 1.85, t, { anda: "anda", cara: "riso", pose: "apontaAlto", olhar: 0.6, cima: 0.7 }) + P("jesus", x + 50, 1210, 2.05, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + g(x + 290, 1235, 1.3, ovelha(t * 3)) + ap("pedro", pp, 1200, 1.9, t, { anda: "corre", cara: "surpresa", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0.2, "passos"], [1.6, "agua"]] }),
-  V(1, "Mt 16,13", "e fez esta pergunta aos discípulos:", (t, d) => {
+  V(1, "Mt 16,13", "e perguntou aos discípulos:", (t, d) => {
     const c = chaves(t, [[0, 400, 800, 1.05], [d, 560, 800, 1.12]]), h = (i) => 0.35 + i * 0.13, um = (n, i, x) => { const b = t - h(i); return ap(n, b < 0 ? x - 160 + 160 * cl(t / h(i)) : x + 14 * S(cl(b * 5) * PI), 1210 + (i % 2) * 20, 1.9, t, { anda: b < 0 ? "anda" : 0, pose: b < 0 ? undefined : i === 3 ? "ergue" : "maos", cara: b < 0 ? "feliz" : "surpresa", tomba: b > 0 ? 15 * Math.exp(-b * 2.2) : 0, olhar: 0.7 }); };
     return cesareia(c, t) + cam(c, um("andre", 3, 60) + um("joao", 2, 240) + um("tiago", 1, 420) + um("pedro", 0, 600) + P("jesus", 870, 1210, 2.1, t, { dir: t < 0.3 ? 1 : -1, pose: [[0, "parado"], [0.7, "oferece"]], cara: "riso", fala: [[0, 0], [0.9, 1]], olhar: 0.6 }));
   }, { som: [[0.35, "batida"], [0.6, "batida"]] }),
@@ -120,11 +120,11 @@ const planos = [
     const u = ease(t / (d * 0.6)), y = lerp(1500, 640, u);
     return ret("#f6c776") + g(0, lerp(-500, 0, u), 1, ceu("ouro")) + clarao(540, 640, 1100 * u, 1) + raios(540, 640, 1200 * u, t, 30, 0.7) + vezes(8, (i) => nuvem(-260 + (i % 4) * 360 + S(t + i) * 24, lerp(1200, 900, u) + Math.floor(i / 4) * 170, 1.9, 0.96, i % 2 ? "#fff" : "#fff1cf")) + corda(`M-60 ${n1(y + 20)} Q200 ${n1(y + 90)} 400 ${n1(y)}`, OURO2) + corda(`M1140 ${n1(y + 20)} Q880 ${n1(y + 90)} 680 ${n1(y)}`, OURO2) + no(540, y, 1.9 + 0.06 * S(t * 6), OURO2) + faiscas(540, 640, t, d * 0.5, 28, 520) + P("anjo", 170, 1140, 1.7, t, { voa: 1, pose: "abre", cara: "riso", olhar: 0.7, cima: 0.8 }) + P("anjo", 910, 1140, 1.7, t, { voa: 1, dir: -1, pose: "ora", cara: "riso", olhar: 0.7, cima: 0.8, k: 5 });
   }, { tr: "sobe", som: [[0.2, "coro"]] }),
-  V(9, "Mt 16,19", "e tudo o que desatares na terra", (t, d) => {
+  V(9, "Mt 16,19", "e tudo o que desligares na terra", (t, d) => {
     const h = d * 0.55, v = cl((t - h) / 0.4), pe = P("homem", 700, 1240, 2.35, t, { dir: -1, pose: [[0, "peito"], [h, "abre"]], cara: [[0, "triste"], [h + 0.15, "surpresa"], [h + 0.45, "riso"]], ajoelha: [[0, 0.7], [h, 0.7], [h + 0.4, 0]], tomba: 12 * (1 - v), olhar: 0.6, roupa: { tunica: "#a59a82", manto: "#7f7466" } });
     return colinas([540, 780, 1.15], t, "tarde") + g(lerp(840, 960, v), lerp(930, 1200, v * v), 1.5, `<path d="M-90 60 Q-120 -60 -40 -96 H40 Q120 -60 90 60 Q0 90 -90 60Z" fill="#6b6455"/><path d="M-44 -96 H44" stroke="#4a4438" stroke-width="16" stroke-linecap="round"/><path d="M40 -90 Q110 -50 84 62 Q40 78 20 76 Q80 0 40 -90Z" fill="#000" opacity=".12"/>`, 30 * v) + pe + (v < 1 ? op(1 - v, corda("M560 1030 Q700 1100 850 1020")) : "") + P("pedro", 320, 1250, 2.4, t, { pose: [[0, "oferece"], [h, "alegria"]], cara: [[0, "serio"], [h, "riso"]], olhar: 0.7, cima: -0.1, tomba: t < h ? S(t * 14) * 4 : 0 }) + (t < h ? no(560, 1000, 0.75, "#d9a05a") : corda(`M${n1(500 - 60 * v)} ${n1(960 + 240 * v * v)} q60 40 130 -10`));
   }, { tr: "desliza", som: [[1.2, "batida"]] }),
-  V(9, "Mt 16,19", "será desatado também nos céus.”", (t, d) => {
+  V(9, "Mt 16,19", "será desligado também nos céus.”", (t, d) => {
     const u = ease(t / (d * 0.55)), q = 1 - u;
     return ceu("ouro") + clarao(540, 560, 1200, 1) + raios(540, 560, 1300, t, 30, 0.7) + vezes(8, (i) => nuvem(-300 - 260 * u * (i % 4 < 2 ? 1 : -1) + (i % 4) * 360, 900 + Math.floor(i / 4) * 150, 1.9, 0.96, i % 2 ? "#fff" : "#fff1cf")) + (q > 0.35 ? no(540, 520, 1.8 * (0.6 + 0.4 * q), OURO2) : "") + corda(`M${n1(lerp(400, 120, u))} ${n1(520 - 60 * u)} q${n1(-70 + S(t * 5) * 30)} 90 0 180 t-10 160`, OURO2) + corda(`M${n1(lerp(680, 960, u))} ${n1(520 - 60 * u)} q${n1(70 + S(t * 5) * 30)} 90 0 180 t10 160`, OURO2) + P("homem", 540, 1210 + salto(t % 0.75, 0.05, 130, 0.6), 2.2, t, { pose: "alegria", cara: "riso", cima: 0.7, roupa: { tunica: "#fbf3df", manto: "#e9c98a" } }) + bando(200 + t * 300, 330, t, 4, "#fff");
   }, { tr: "luz", som: [[0.1, "coro"], [0.7, "risada"]] }),

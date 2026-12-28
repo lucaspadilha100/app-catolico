@@ -60,12 +60,12 @@ const planos = [
     const c = chaves(t, [[0, 640, 800, 1.12], [d, 790, 830, 1]]);
     return dentro(c, t, { semPanos: 1, luz: 0.45 }) + multiplica("#6a5f9a", 0.55) + cam(c, clarao(920, 940, 640, 0.9) + g(920, 960, 1.5, envolto()) + g(540, 975, 1.1, lanterna(t)) + clarao(540, 960, 240, 0.7) + nicodemos(300, 1240, 1.9, t, { pose: "ora", cara: "triste", olhar: 0.6, inclina: 9 }) + jose(530, 1260, 1.95, t, { ajoelha: 1, pose: "ora", cara: "reza", olhar: 0.6, inclina: 8 }));
   }, { tr: "funde" }),
-  Q(14, "Mt 27,60", "Depois rolou uma grande pedra", (t, d) => {
+  Q(14, "Mt 27,60", "Rolou uma grande pedra", (t, d) => {
     const u = ease(t / (d * 1.05)), px = lerp(1180, 660, u);
     const c = [540, 780, lerp(1.04, 1.1, t / d)];
     return ret("#191430") + cam(c, `<clipPath id="porta-s"><path d="M240 1200 V640 Q250 380 540 380 Q830 380 840 640 V1200Z"/></clipPath><g clip-path="url(#porta-s)">` + horto([540, 780, 1], t, "tarde", { flor: 0.6 }) + jose(px + 330, 1235, 2, t, { dir: -1, anda: "anda", pose: "empurra", cara: "triste", tomba: 8, olhar: 0.6 }) + g(px, 850, 2.75, rochedo(1, -px * 0.3)) + `</g><path d="M240 1200 V640 Q250 380 540 380 Q830 380 840 640 V1200" fill="none" stroke="#40355c" stroke-width="44"/>` + `<path d="M260 1200 H820 L${n1(1050)} 1700 H30Z" fill="#ffd9a0" opacity="${n1(0.34 * (1 - u))}"/>` + vezes(7, (i) => `<path d="M${i % 2 ? 930 + (i % 3) * 170 : -60 - (i % 3) * 160} ${430 + i * 100} q50 -30 110 0" stroke="#2c2549" stroke-width="16" fill="none" stroke-linecap="round"/>`)) + clarao(540, 820, 620 * (1 - 0.75 * u), 0.5);
   }, { tr: "funde", som: [[0.2, "batida"], [1.2, "batida"]] }),
-  Q(14, "Mt 27,60", "até a entrada do sepulcro e retirou-se.", (t, d) => {
+  Q(14, "Mt 27,60", "para a entrada do sepulcro e foi embora.", (t, d) => {
     const u = ease((t - 0.5) / (d - 0.5)), c = [540, 790, lerp(1.1, 1, t / d)];
     return horto(c, t, "madrugada", { tumulo: [430, 1165, 1.5, 0, 0], semCruz: 0, flor: 0.7 }) + noiteFunda(0.35) + cam(c, clarao(860, 940, 420, 0.5) + estrelinha(250, 330, 1.6 + 0.2 * S(t * 3), 0, 0.9) + nicodemos(lerp(1010, 1210, u), 1230, 1.7, t, { anda: "anda", pose: "lampada", mao: lanterna(t, 0.8), olhar: 0.4, cima: -0.4 }) + jose(lerp(800, 1010, u), 1240, 1.75, t, { anda: t > 0.5 ? "anda" : 0, cara: "triste", olhar: [[0, -0.8], [1, -0.8], [1.6, 0.4]], cima: -0.3 }));
   }, { tr: "funde", som: [[0.3, "batida"], [1.4, "passos"]] }),

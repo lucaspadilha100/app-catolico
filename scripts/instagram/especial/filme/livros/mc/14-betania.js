@@ -93,7 +93,7 @@ const planos = [
     return casaDentro(c, t) + cam(c, clarao(500, 860, 620, 0.7) + ela(230, 1250, 2.05, t, { pose: "abraca", cara: [[0, "triste"], [1.3, "surpresa"]], olhar: 0.6, cima: 0.3 }) + P("homem", 1030, 1240, 2.15, t, { dir: -1, pose: [[0, "prega"], [0.8, "peito"]], cara: [[0, "bravo"], [0.9, "surpresa"]], olhar: 0.7, roupa: { tunica: "#7a6a9a", manto: "#c9a062", turbante: "#e9dcc0" } }) + J(lerp(420, 560, u), 1240, 2.4, t, { pose: [[0, "maos"], [0.5, "estende"]], fala: [[0, 0], [1, 1]], cara: "serio", olhar: 0.6 }));
   }, { tr: "luz" }),
   V(6, 6, "Por que a incomodais?", (t, d) => casaDentro([540, 740, 1.4], t) + clarao(540, 780, 860, 0.7) + J(540, 1500, lerp(3.4, 3.65, ease(t / d)), t, { pose: "maos", fala: 1, cara: "serio", olhar: [[0, 0.7], [0.8, 0.7], [1.3, -0.4]], cima: 0.1 })),
-  V(6, 6, "Ela praticou uma boa ação para comigo.", (t, d) => {
+  V(6, 6, "Ela fez para mim uma boa obra.", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return casaDentro([540, 740, 1.2], t) + cam(c, clarao(470, 860, 720, 0.85) + raios(470, 860, 800, t, 20, 0.25) + ela(290, 1290, 2.4, t, { pose: "ora", cara: [[0, "triste"], [0.8, "feliz"], [1.6, "riso"]], olhar: 0.7, cima: 0.4 }) + J(720, 1290, 2.6, t, { dir: -1, pose: [[0, "peito"], [0.6, "estende"]], fala: 1, cara: "riso", olhar: 0.7 })) + petalas(t, 12, "#f0d58a");
   }, { tr: "funde" }),

@@ -7,11 +7,11 @@ const espigas2 = (x, y, s, u) => g(x, y, s, [-1, 1].map((l) => `<path d="M0 0 Q$
 const lado2 = (x, y, s, t, u, o = {}) => cruz2(x, y, s, t, { cabeca: -16, quieto: 1, ...o }) + `<g stroke-linecap="round"><path d="M${n1(x - 26 * s)} ${n1(y - 300 * s)} L${n1(x - 26 * s - 330 * s * u)} ${n1(y - 300 * s + 300 * s * u)}" stroke="#ff6b5e" stroke-width="${n1(46 * s)}" opacity="${n1(0.28 * u)}"/><path d="M${n1(x - 26 * s)} ${n1(y - 300 * s)} L${n1(x - 26 * s - 330 * s * u)} ${n1(y - 300 * s + 300 * s * u)}" stroke="#ff8a78" stroke-width="${n1(17 * s)}" opacity="${n1(0.9 * u)}"/><path d="M${n1(x - 26 * s)} ${n1(y - 288 * s)} L${n1(x - 26 * s - 250 * s * u)} ${n1(y - 288 * s + 370 * s * u)}" stroke="#ffffff" stroke-width="${n1(46 * s)}" opacity="${n1(0.32 * u)}"/><path d="M${n1(x - 26 * s)} ${n1(y - 288 * s)} L${n1(x - 26 * s - 250 * s * u)} ${n1(y - 288 * s + 370 * s * u)}" stroke="#ffffff" stroke-width="${n1(17 * s)}" opacity="${n1(0.95 * u)}"/></g>` + clarao(x - 26 * s, y - 294 * s, 150 * s * u, 0.95 * u);
 
 const planos = comPausas([
-  V2("Mt 27,45", "Desde a hora sexta até a hora nona,", (t, d) => {
+  V2("Mt 27,45", "Desde a hora sexta, toda a terra", (t, d) => {
     const u = ease(t / d), c = [540, 760, lerp(1.05, 1.13, t / d)];
     return calvario([540, 900, 1.3], t, "tarde", { semCidade: 1, luz: [540, 560, 800] }) + op(u, calvario([540, 900, 1.3], t, "breu", { semCidade: 1, treva: 0.4, luzTreva: [540, 640, 700, 0.6] })) + cam(c, g(480, 1150, 1.7, relogioDeSol(lerp(PI * 0.5, PI * 0.22, u)))) + multiplica("#5a5a90", 0.55 * u);
   }, { musica: "noite", tr: "funde", som: [[0.4, "sombra"]] }),
-  V2("Mt 27,45", "houve trevas sobre toda a terra.", (t, d) => {
+  V2("Mt 27,45", "ficou coberta de trevas até a hora nona.", (t, d) => {
     const u = ease(t / (d * 0.7)), c = [540, 790, 1.03];
     return viela(c, t, "noite") + multiplica("#4a4a80", 0.3 + 0.45 * u) + cam(c, [["idoso", 150], ["mulher", 390], ["menino2", 590], ["homem", 800], ["idosa", 1010], ["mulher2", -110], ["homem2", 1230]].map(([n, x], i) => P(n, x, 1215 + (i % 2) * 20, 1.85, t, { k: i * 1.7, cara: "triste", olhar: S(t + i) * 0.4, cima: 0.8, pose: i % 2 ? "noPeito" : "maos" })).join("")) + multiplica("#5a5a90", 0.6 * u) + cam(c, clarao(500, 1010, 360, 0.75 * u) + g(500, 1035, 1, lamparina(t, 1)));
   }, { tr: "funde", som: [[0.5, "vento"]] }),
@@ -19,11 +19,11 @@ const planos = comPausas([
     const c = [540, 780, lerp(1.02, 1.1, t / d)];
     return calvario(c, t, "breu", TREVA2) + cam(c, tres2(540, 1000, 0.95, t, { ...MADE, cabeca: 6, ladroes: MADE }));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  V2("Mt 27,46", "Jesus deu um grande grito, dizendo:", (t, d) => {
+  V2("Mt 27,46", "Jesus deu um grande grito:", (t, d) => {
     const c = chaves(t, [[0, 540, 740, 1.02], [d, 540, 640, 1.18]]);
     return calvario(c, t, "breu", TREVA2) + cam(c, clarao(540, 540, 700 * ease(t / d), 0.6) + onda2(540, 560, 640, t / d) + cruz2(540, 1000, 1.12, t, { ...MADE, cabeca: lerp(6, -2, ease(t / d)) }) + vulto(sold(0, 190, 1175, 0.95, t) + P("homem", 50, 1190, 0.95, t) + P("homem2", 890, 1185, 0.95, t, { dir: -1 }), "#0b0d20")) + bando(200 - t * 70, 520 - t * 40, t, 4, "#0b0d20");
   }, { tr: "funde", som: [[0.2, "trovao"]] }),
-  V2("Mt 27,46", "“Eli, Eli, lamma sabacthani?”, isto é:", (t, d) => {
+  V2("Mt 27,46", "“Eli, Eli, lamma sabacthani?”, que quer dizer:", (t, d) => {
     const u = ease(t / d), c = [540, lerp(620, 580, u), lerp(1.5, 1.65, u)];
     return calvario(c, t, "breu", { ...TREVA2, semCidade: 1 }) + cam(c, feixe(540, -120, 540, 1050, 50, 200, 0.18 + 0.2 * u) + cruz2(540, 1000, 1.05, t, { ...MADE, cabeca: lerp(8, -2, u) }));
   }, { tr: "funde", som: [[0.3, "coro"]] }),

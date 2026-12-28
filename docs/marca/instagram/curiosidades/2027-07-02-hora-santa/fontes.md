@@ -1,6 +1,6 @@
 # Fontes: Uma hora com Jesus (Reels de 02/07/2027)
 
-- Bíblia do app: Mt 26,36-41. As duas falas entre aspas são do texto, sem mudar letra: "Ficai aqui e vigiai comigo" (v. 38, segunda parte da fala) e "Então não pudestes vigiar uma hora comigo?" (v. 40). Os três são Pedro, Tiago e João (v. 37).
+- Bíblia do app: Mt 26,36-41. As duas falas entre aspas são do texto, sem mudar letra: "Ficai aqui e vigiai comigo" (v. 38, segunda parte da fala) e "Não pudestes vigiar comigo nem uma hora?" (v. 40). Os três são Pedro, Tiago e João (v. 37).
 - Papa Francisco, encíclica Dilexit nos, 84 e 85 (as primeiras sextas-feiras; ninguém deve sentir-se obrigado à hora de adoração, "mas como não o recomendar?"). https://www.vatican.va/content/francesco/pt/encyclicals/documents/20241024-enciclica-dilexit-nos.html Conferido em 27/12/2026.
 - Pio XI, encíclica Miserentissimus Redemptor, 12 e 13 (o tempo de oração de uma hora chama-se com razão "Hora Santa", e a Igreja aprovou essa prática; a companhia a Jesus na agonia). Texto em inglês: https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_19280508_miserentissimus-redemptor.html Conferido em 27/12/2026.
 - Diretório sobre a Piedade Popular e a Liturgia, 164 e 165 (a visita ao Santíssimo e a adoração; durante a exposição, ler a Sagrada Escritura, guardar silêncio, e o terço como ajuda). Texto em inglês: https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html Conferido em 27/12/2026.

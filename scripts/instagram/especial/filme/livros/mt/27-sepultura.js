@@ -20,23 +20,23 @@ const planos = [
     const c = z27(t, d, 1.02, 1.08);
     return sala([660, 780, 1.2], t, "tarde", { vista: "tarde" }) + cam(c, pilatosSentado(330, 1090, 2.25, t, { pose: [[0, "queixo"], [0.6, "leva"]], cara: "triste", fala: [[0, 0], [0.7, 1]], olhar: 0.7 }) + centuriao(810, 1230, 2.2, t, { dir: -1, pose: "noPeito", cara: "triste", olhar: 0.6, inclina: [[0.9, 0], [1.4, 8]] }));
   }),
-  M27(58, 58, "que lhe entregassem o corpo.", (t, d) => {
+  M27(58, 58, "entregar o corpo a José.", (t, d) => {
     const u = ease(t / d), c = [540, 785, 1.05];
     return pretorio([380, 780, 1.15], t, "tarde") + TARDE27(0.2) + cam(c, clarao(600, 860, 460, 0.6) + centuriao(lerp(230, 330, u), 1225, 2.1, t, { anda: "anda", cara: "triste", olhar: 0.5 }) + arimateia(lerp(560, 680, u), 1235, 2.15, t, { anda: "anda", pose: "noPeito", cara: "triste", olhar: 0.5, cima: 0.2 }));
   }, { pausa: 0.5, som: [[0.3, "passos"]] }),
   M27(59, 59, "José tomou o corpo", 0, { usa: ["15-sepultura", "tirou Jesus da cruz,", { v: 1, z: 1.06 }], tr: "funde", som: [[0.3, "vento"]] }),
   M27(59, 59, "e o envolveu num lençol limpo.", 0, { usa: ["15-sepultura", "envolveu-o no lençol", { v: 1, z: 1.08 }], som: [[0.4, "coro"]], pausa: 0.8 }),
-  M27("60a", 60, "Depositou-o no seu sepulcro,", 0, { usa: ["15-sepultura", "e o colocou num sepulcro", { v: 1, z: 1.05 }], tr: "funde", som: [[0.3, "passos"]] }),
-  M27("60a", 60, "ainda não usado,", (t, d) => {
+  M27("60a", 60, "Depois o colocou num sepulcro novo,", 0, { usa: ["15-sepultura", "e o colocou num sepulcro", { v: 1, z: 1.05 }], tr: "funde", som: [[0.3, "passos"]] }),
+  M27("60a", 60, "que ele tinha mandado escavar na rocha", (t, d) => {
     const c = z27(t, d, 1.08, 1);
     return dentro(c, t, { semPanos: 1, luz: 0.8 }) + multiplica("#7a6aa0", 0.35) + cam(c, clarao(900, 920, 420, 0.6)) + poeira(t, 24, "#ffe9ae");
   }),
-  M27("60a", 60, "que ele tinha mandado abrir na rocha.", (t, d) => {
+  M27("60a", 60, "para si mesmo.", (t, d) => {
     const c = z27(t, d, 1, 1.07), b = Math.max(0, S(t * 7));
     return memoria(horto27(c, t, "dia", { semCruz: 1 }) + cam(c, `<path d="M280 1190 Q270 700 620 600 Q1040 560 1260 760 Q1420 940 1420 1190Z" fill="#b3a0a6"/><path d="M280 1190 Q270 700 620 600 Q700 590 760 588 Q460 740 430 1190Z" fill="#fff" opacity=".16"/><path d="M620 1180 V960 Q630 800 790 800 Q950 800 960 960 V1180Z" fill="#5a4c66"/><path d="M620 1180 V960 Q630 800 790 800 Q950 800 960 960 V1180" fill="none" stroke="#85727c" stroke-width="18"/>` + P("homem", 500, 1225, 1.95, t, { k: 3, pose: "guarda27", mao: g(0, 0, 0.8, enxada2(1, 20 + 26 * b)), cara: "sereno", olhar: 0.6, roupa: OLEIRO }) + vezes(4, (i) => { const q = (t * 0.9 + i / 4) % 1; return `<circle cx="${n1(650 - q * 70 - i * 9)}" cy="${n1(960 + q * 200)}" r="${n1(9 - 4 * q)}" fill="#d8c8c8"/>`; }) + [[300, 1236, 0.3], [640, 1246, 0.34], [700, 1236, 0.24]].map(([x, y, s]) => g(x, y, s, pedra())).join("") + arimateia(170, 1235, 2, t, { pose: "leva", cara: "sereno", olhar: 0.6 })));
   }, { tr: "luz", som: [[0.3, "batida"], [1.1, "batida"]] }),
-  M27("60b", 60, "Depois rolou uma grande pedra", 0, { usa: ["sabado-sepultura", "Depois rolou uma grande pedra", { v: 1, z: 1.05 }], tr: "funde", som: [[0.2, "batida"]] }),
-  M27("60b", 60, "até a entrada do sepulcro e retirou-se.", 0, { usa: ["sabado-sepultura", "até a entrada do sepulcro e retirou-se.", { v: 1, z: 1.05 }], pausa: 0.8, som: [[0.5, "batida"]] }),
+  M27("60b", 60, "Rolou uma grande pedra", 0, { usa: ["sabado-sepultura", "Rolou uma grande pedra", { v: 1, z: 1.05 }], tr: "funde", som: [[0.2, "batida"]] }),
+  M27("60b", 60, "para a entrada do sepulcro e foi embora.", 0, { usa: ["sabado-sepultura", "para a entrada do sepulcro e foi embora.", { v: 1, z: 1.05 }], pausa: 0.8, som: [[0.5, "batida"]] }),
   M27(61, 61, "Maria Madalena e a outra Maria estavam ali,", (t, d) => {
     const c = z27(t, d, 1.02, 1.09);
     return horto27([300, 790, 1.2], t, "tarde") + TARDE27(0.45) + cam(c, clarao(540, 900, 600, 0.65) + dama(0, 350, 1235, 2.4, t, { cara: "triste", pose: "noPeito", olhar: 0.6, cima: 0.1 }) + dama(1, 710, 1240, 2.35, t, { dir: -1, cara: "triste", pose: "ora", olhar: -0.4, cima: -0.2 }));
@@ -45,22 +45,22 @@ const planos = [
     const c = z27(t, d, 1, 1.05), base = (x) => g(x, 1246, 1, `<path d="M-96 0 Q-104 -60 -30 -70 H60 Q108 -54 98 0Z" fill="${PEDRA_ESCURA}"/>`), s = 1.65, q = (i, x) => { const m = MULHERES[i]; return base(x) + sentado(dama(i, x, 1150, s, t, { ajoelha: 1, cara: i ? "reza" : "triste", pose: i ? "ora" : "maos", olhar: 0.6, cima: i ? -0.3 : 0.1 }), x, 1150, s, m.tunica, m.faixa); };
     return horto27(c, t, "tarde", { tumulo: [770, 1165, 1.3, 0, 0], flor: 0.8 }) + TARDE27(0.55) + cam(c, clarao(250, 960, 480, 0.5) + q(0, 140) + q(1, 370)) + poeira(t, 16);
   }, { pausa: 1.2, som: [[0.4, "coro"]] }),
-  M27(62, 62, "No dia seguinte, o que vem depois do dia da preparação,", 0, { usa: ["sabado-guarda", "No dia seguinte, o que vem depois do dia da preparação,", { v: 1, z: 1.05 }], tr: "luz", musica: "caminho" }),
+  M27(62, 62, "No dia seguinte, que era o sábado,", 0, { usa: ["sabado-guarda", "No dia seguinte, que era o sábado,", { v: 1, z: 1.05 }], tr: "luz", musica: "caminho" }),
   M27(62, 62, "os chefes dos sacerdotes e os fariseus", (t, d) => {
     const x = t * 66, c = [540, 785, 1.04];
     return viela(c, t, "ouro") + cam(c, [[3, -70], [2, 150], [0, 370], [1, 590]].map(([i, k], j) => chefe(i, k + x, 1225 + (j % 2) * 12, 2, t, { anda: "anda", olhar: 0.4, cara: "sereno" })).join(""));
   }, { tr: "funde", som: [[0.1, "passos"], [0.9, "passos"]] }),
   M27(62, 62, "foram juntos à casa de Pilatos", 0, { usa: ["sabado-guarda", "foram juntos à casa de Pilatos", { v: 1, z: 1.05 }] }),
-  M27("63a", 63, "e disseram: “Senhor, lembramo-nos", (t, d) => {
+  M27("63a", 63, "e disseram: “Senhor, nós nos lembramos", (t, d) => {
     const c = z27(t, d, 1, 1.07);
     return sala(c, t, "dia", { vista: "dia" }) + cam(c, pilatosSentado(800, 1070, 2.1, t, { dir: -1, pose: "maos", olhar: 0.7 }) + chefe(0, 380, 1225, 2.25, t, { pose: "oferece", fala: 1, olhar: 0.7 }) + chefe(1, 130, 1215, 2.05, t, { pose: "maos", olhar: 0.7 }) + chefe(4, -90, 1210, 2, t, { pose: "queixo", olhar: 0.7 }));
   }, { tr: "funde" }),
   M27("63a", 63, "de que aquele impostor, quando ainda vivia, disse:", (t, d) => sala([420, 740, 1.45], t, "dia", { vista: "dia" }) + multiplica("#8a7a9a", 0.25) + chefe(0, 330, 1430, 2.75, t, { pose: [[0, "maos"], [0.8, "cochicha"]], fala: 1, olhar: 0.5 }) + chefe(3, 830, 1420, 2.6, t, { dir: -1, pose: "cruzados", olhar: [[0, 0.6], [1.2, -0.2]], cima: -0.2 })),
   M27("63b", 63, "‘Depois de três dias ressuscitarei.’", 0, { usa: ["sabado-guarda", "‘Depois de três dias ressuscitarei.’", { v: 1, z: 1.04 }], tr: "luz", pausa: 0.6, som: [[0.3, "coro"]] }),
-  M27("64a", 64, "Manda, pois, guardar o sepulcro até o terceiro dia,", 0, { usa: ["sabado-guarda", "Manda, pois, guardar o sepulcro até o terceiro dia,", { v: 1, z: 1.05 }], tr: "funde" }),
-  M27("64a", 64, "para que os seus discípulos não venham roubá-lo", 0, { usa: ["sabado-guarda", "para que os seus discípulos não venham roubá-lo", { v: 1, z: 1.05 }] }),
-  M27("64a", 64, "e digam ao povo: ‘Ressuscitou dos mortos.’", 0, { usa: ["sabado-guarda", "e digam ao povo: ‘Ressuscitou dos mortos.’”", { v: 1, z: 1.05 }] }),
-  M27("64b", 64, "E assim esta última mentira", (t, d) => {
+  M27("64a", 64, "Manda guardar o sepulcro até o terceiro dia,", 0, { usa: ["sabado-guarda", "Manda guardar o sepulcro até o terceiro dia,", { v: 1, z: 1.05 }], tr: "funde" }),
+  M27("64a", 64, "para que os discípulos dele não venham roubar o corpo", 0, { usa: ["sabado-guarda", "para que os discípulos dele não venham roubar o corpo", { v: 1, z: 1.05 }] }),
+  M27("64a", 64, "e dizer ao povo: ‘Ele ressuscitou dos mortos.’", 0, { usa: ["sabado-guarda", "e dizer ao povo: ‘Ele ressuscitou dos mortos.’”", { v: 1, z: 1.05 }] }),
+  M27("64b", 64, "Essa última mentira", (t, d) => {
     const c = z27(t, d, 1.02, 1.08);
     return sala([680, 780, 1.25], t, "dia", { vista: "dia" }) + cam(c, chefe(1, 330, 1330, 2.6, t, { pose: [[0, "maos"], [0.4, "abre"]], fala: 1, olhar: 0.6 }) + pilatos(850, 1330, 2.45, t, { dir: -1, pose: "queixo", olhar: 0.7, cima: 0 }));
   }, { tr: "funde" }),
@@ -68,8 +68,8 @@ const planos = [
     const c = z27(t, d, 1.08, 1);
     return sala(c, t, "dia", { vista: "dia" }) + multiplica("#7a7a98", 0.3) + cam(c, [[4, 60, 2], [2, 290, 2.1], [0, 540, 2.2], [3, 800, 2.1], [1, 1030, 2]].map(([i, x, s], k) => chefe(i, x, 1215 + (k === 2 ? 20 : 0), s, t, { dir: x > 540 ? -1 : 1, pose: ["cruzados", "queixo", "maos", "cochicha", "cruzados"][k], fala: k === 3 ? 1 : 0, olhar: k === 2 ? 0 : 0.5, cara: k === 2 ? "triste" : "serio" })).join(""));
   }, { pausa: 0.6 }),
-  M27(65, 65, "Pilatos lhes respondeu: “Tendes aí guardas;", 0, { usa: ["sabado-guarda", "Pilatos lhes respondeu: “Tendes aí guardas;", { v: 1, z: 1.05 }], tr: "funde" }),
-  M27(65, 65, "ide e guardai-o como achardes melhor.”", (t, d) => {
+  M27(65, 65, "Pilatos lhes respondeu: “Aí tendes os guardas.", 0, { usa: ["sabado-guarda", "Pilatos lhes respondeu: “Aí tendes os guardas.", { v: 1, z: 1.05 }], tr: "funde" }),
+  M27(65, 65, "Ide e guardai o sepulcro como achardes melhor.”", (t, d) => {
     const c = z27(t, d, 1, 1.07);
     return pretorio(c, t, "ouro") + cam(c, pilatos(610, 1062, 2.05, t, { pose: [[0, "maos"], [0.4, "aponta"]], fala: 1, olhar: 0.6 }) + vigia27(1, 20, 1235, 1.9, t, { olhar: 0.4 }) + vigia27(3, 235, 1245, 1.9, t, { olhar: 0.4 }) + chefe(0, 880, 1240, 2.1, t, { dir: -1, pose: "maos", olhar: 0.6, cima: 0.3 }));
   }, { pausa: 0.5 }),

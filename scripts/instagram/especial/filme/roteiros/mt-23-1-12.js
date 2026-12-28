@@ -34,7 +34,7 @@ const planos = [
     const x = 330 + t * 120, c = [x + 160, 790, 1.08];
     return sinagoga(c, t) + cam(c, vaidoso(x + 310, 1200, 2.15, t, { anda: "anda", pose: "peito", cima: 0.7, olhar: 0.3 }) + escriba(x + 40, 1210, 2.1, t, { anda: "anda", pose: "carrega", cima: 0.7, olhar: 0.3, mao: g(30, 10, 0.42, rolo(t, 1, 0.3), 90) }) + P("menino2", x - 230, 1225, 2.1, t, { anda: "anda", pose: "peito", cara: "serio", cima: 0.8, olhar: 0.3 }));
   }, { tr: "desliza", som: [[0.2, "passos"], [1.2, "passos"]] }),
-  V(2, "Mt 23,2", "sentaram-se na cadeira de Moisés.", (t, d) => {
+  V(2, "Mt 23,2", "se sentaram na cadeira de Moisés.", (t, d) => {
     const h = 0.6, y = t < h ? lerp(1230, 960, sai(t / h)) + salto(t, 0.1, 90, 0.5) : 960 + salto(t, h, 26, 0.3), c = chaves(t, [[0, 540, 780, 1.05], [d, 540, 760, 1.2]]), v = ease((t - 0.8) / 0.5);
     return sinagoga(c, t) + op(0.85 * v, clarao(850, 480, 460, 0.8) + moises(850, 640, 1.2, t, { pose: "ergue", cara: "serio", mao: g(-62, 0, 1, tabuas(0.8)) })) + cam(c, g(540, 1190, 1.35, cadeira()) + vaidoso(540, y, 1.65, t, { pose: [[0, "abre"], [h, "peito"]], cara: [[0, "surpresa"], [h + 0.2, "serio"]], cima: [[0, 0], [h, 0], [1.1, 0.6]], tomba: t < h ? -8 : 0 }) + g(540, 1190, 1.35, frenteCadeira()) + escriba(150, 1230, 2, t, { pose: "abre", olhar: 0.7, cara: "surpresa" }));
   }, { som: [[0.6, "batida"]] }),
@@ -51,19 +51,19 @@ const planos = [
     const h = d * 0.48, v = ease((t - h) / 0.35);
     return mercado([400, 770, 1.35], t) + vaidoso(620, 1430, 3, t, { dir: t < h ? -1 : 1, pose: [[0, "prega"], [h, "carrega"]], fala: t < h ? 1 : 0, cara: [[0, "feliz"], [h, "serio"]], olhar: [[0, 0.7], [h, 0.3]], cima: [[0, 0], [h + 0.3, 0.7]], mao: t > h ? g(40, 0, 1.1, pao()) : "" }) + (t < h ? balao(330, 420, 1.05 * pop(t, 0.08) * (1 - v), g(0, -30, 2, pao()), 0) : "") + P("leproso", 180, 1450, 2.5, t, { pose: [[0, "oferece"], [h + 0.3, "maos"]], cara: [[0, "feliz"], [h + 0.2, "triste"]], olhar: 0.8, cima: 0.3, roupa: { faixas: 0 } });
   }, { som: [[0.75, "sombra"]] }),
-  V(4, "Mt 23,4", "Atam fardos pesados e insuportáveis", (t, d) => {
+  V(4, "Mt 23,4", "Amarram fardos pesados e insuportáveis", (t, d) => {
     const p = S(t * 8), c = chaves(t, [[0, 540, 820, 1.2], [d, 540, 790, 1.04]]), q = 0.95 + 0.4 * ease(t / d);
     return mercado(c, t) + cam(c, g(540, 1200, [1.25 * q - p * 0.04, 1.3 * q + p * 0.04], fardo()) + `<path d="M${n1(540 - 200 * q)} ${n1(1200 - 120 * q)} Q240 ${n1(990 + p * 10)} 205 1000 M${n1(540 + 200 * q)} ${n1(1200 - 120 * q)} Q840 ${n1(990 + p * 10)} 880 1000" stroke="#5e3f22" stroke-width="16" fill="none" stroke-linecap="round"/>` + vaidoso(160 - p * 14, 1215, 2, t, { pose: "oferece", cara: "bravo", olhar: 0.7, tomba: -14 - p * 5 }) + escriba(920 + p * 14, 1215, 2, t, { dir: -1, pose: "oferece", cara: "bravo", olhar: 0.7, tomba: -14 - p * 5 }));
   }, { tr: "desliza", som: [[0.3, "batida"], [1.2, "batida"]] }),
-  V(4, "Mt 23,4", "e os põem sobre os ombros dos homens,", (t, d) => {
+  V(4, "Mt 23,4", "e os põem nos ombros dos outros,", (t, d) => {
     const c = [540, 780, 1.04], cai = (i) => cl((t - 0.2 - i * 0.6) / 0.25), n = [0, 1, 2].filter((i) => cai(i) >= 1).length, y = 1215 + salto(t, 0.45, -16, 0.2), alt = y - 218 * 2 + n * 26 - 110;
     return mercado(c, t) + cam(c, vaidoso(150, 1210, 2.05, t, { pose: "ergue", cara: "serio", olhar: 0.6, cima: 0.6 }) + escriba(930, 1210, 2.05, t, { dir: -1, pose: "ergue", cara: "serio", olhar: 0.6, cima: 0.6 }) + P("homem2", 540, y + n * 26, 2, t, { pose: "ergue", cara: [[0, "surpresa"], [0.5, "triste"]], ajoelha: Math.min(1, n * 0.4), tomba: S(t * 13) * n * 1.6, olhar: S(t * 3) * 0.5 }) + [0, 1, 2].map((i) => cai(i) > 0 ? g(540 + S(t * 6 + i) * n * 4, lerp(-200, alt - i * 185, cai(i) ** 2), [1.05 - i * 0.12, 0.95 - i * 0.06], fardo(1, ["#a87f4a", "#8f6f5a", "#b58a5f"][i]), S(t * 5 + i) * n * 1.5) : "").join(""));
   }, { som: [[0.4, "batida"], [1, "batida"], [1.6, "batida"]] }),
-  V(4, "Mt 23,4", "mas nem com o dedo os querem mover.", (t, d) => {
+  V(4, "Mt 23,4", "mas eles mesmos não querem movê-los nem com um dedo.", (t, d) => {
     const h = d * 0.5, p = S(t * 10);
     return mercado([540, 780, 1.25], t) + vaidoso(230, 1390, 2.8, t, { pose: [[0, "peito"], [0.35, "estende"], [h, "carrega"]], cara: "serio", olhar: [[0, 0.8], [h, 0.8], [h + 0.3, -0.5]], cima: [[0, 0], [h, 0], [h + 0.4, 0.8]] }) + P("homem2", 710, 1330, 2.3, t, { dir: -1, ajoelha: 1, pose: "ergue", cara: "triste", olhar: 0.7, tomba: S(t * 9) * 3 }) + g(710, 850 + p * 5, 1.4, fardo(), p * 1.5) + P("menina", 950, 1380, 2, t, { dir: -1, pose: "ergue", cara: "bravo", olhar: 0.6, cima: 0.8, tomba: 8 + p * 5 });
   }),
-  V(5, "Mt 23,5", "Fazem todas as suas obras", (t, d) => {
+  V(5, "Mt 23,5", "Tudo o que fazem é", (t, d) => {
     const h = d * 0.55, u = sai((t - h + 0.2) / 0.4);
     return templo([540, 770, 1.3], t) + vaidoso(440, 1400, 2.9, t, { pose: [[0, "parado"], [h, "ergue"]], cara: [[0, "dorme"], [0.35, "serio"], [h + 0.2, "reza"]], olhar: [[0, 0], [0.35, 0], [0.6, 0.9]], cima: [[0, -0.3], [h, 0.8]] }) + P("mulher", lerp(1300, 900, u), 1350, 2.3, t, { dir: -1, anda: u < 0.97 ? "anda" : 0, cara: "surpresa", olhar: 0.7 }) + (t < h ? `<g opacity="${cl(1.2 - t * 1.2).toFixed(2)}">${letreiro("z z z", 700, 560, 110, t, 0, "#fff", 0.08)}</g>` : "");
   }, { tr: "funde" }),
@@ -75,7 +75,7 @@ const planos = [
     const u = ease((t - 0.3) / 1.2), c = [540, 780, lerp(1.2, 1.05, t / d)];
     return casaDentro(c, t) + cam(c, vaidoso(540, 1210, 2.5, t, { pose: "abre", cara: [[0, "feliz"], [1.4, "serio"]], olhar: [[0, 0.7], [0.8, -0.7], [1.6, 0]], cima: [[0, 0], [1.4, 0.7]] }) + tira(178, 790, 400 * u, lerp(40, 150, u), t) + tira(902, 790, 400 * u, lerp(40, 150, u), t, 2) + P("menino", 780, 1250, 1.7, t, { dir: -1, pose: "procura", cara: "surpresa", olhar: 0.8, cima: 0.7 }));
   }, { tr: "desliza" }),
-  V(6, "Mt 23,5", "e grandes franjas.", (t, d) => {
+  V(6, "Mt 23,5", "e longas franjas na roupa.", (t, d) => {
     const h = d * 0.5, x = t < h ? lerp(300, 640, t / h) : 640 - 30 * S(cl((t - h) * 5) * PI);
     return mercado([540, 780, 1.12], t) + `<path d="M${n1(x - 60)} 1060 Q${n1(x - 200)} 1140 ${n1(t < h ? x - 420 : 250)} 1225 L${n1(t < h ? x - 400 : 270)} 1262 Q${n1(x - 100)} 1230 ${n1(x + 30)} 1190Z" fill="#46588a"/>` + franjas(t, t < h ? x - 380 : 290, 1245, 1.15, 14) + vaidoso(x, 1220, 2.5, t, { anda: t < h ? "anda" : 0, pose: t < h ? "peito" : "abre", cara: t < h ? "serio" : "surpresa", cima: t < h ? 0.8 : 0.2, tomba: t < h ? 0 : -16, olhar: [[0, 0.4], [h, 0.4], [h + 0.25, -0.8]] }) + g(t < h ? 190 - 50 + t * 20 : 250, 1262, 2, ovelha(t));
   }, { som: [[0.7, "estouro"]] }),
@@ -87,12 +87,12 @@ const planos = [
     const u = sai(t / 0.6), e = S(t * 11) * 16 * cl((t - 0.6) * 4) * cl((d - 0.7 - t) * 2), c = [540, 780, 1.1];
     return sinagoga(c, t) + cam(c, g(540, 1190, 1.35, cadeira()) + vaidoso(lerp(-100, 405, u) + e, 985, 1.6, t, { anda: u < 0.95 ? "corre" : 0, pose: u < 0.95 ? undefined : "peito", cara: [[0, "surpresa"], [0.6, "bravo"], [d - 0.7, "serio"]], olhar: [[0, 0.6], [0.7, 0.9], [d - 0.6, 0]], tomba: 6 }) + escriba(lerp(1180, 675, u) + e, 985, 1.6, t, { dir: -1, anda: u < 0.95 ? "corre" : 0, pose: u < 0.95 ? undefined : "peito", cara: [[0, "surpresa"], [0.6, "bravo"], [d - 0.7, "serio"]], olhar: [[0, 0.6], [0.7, 0.9], [d - 0.6, 0]], tomba: 6 }) + g(540, 1190, 1.35, frenteCadeira())) + P("menina2", 150, 1370, 2.4, t, { pose: "cobre", cara: "riso", olhar: 0.7, cima: 0.4, k: 4 });
   }, { som: [[0.6, "batida"]] }),
-  V(8, "Mt 23,7", "de ser saudados na praça", (t, d) => {
+  V(8, "Mt 23,7", "de ser cumprimentados na praça", (t, d) => {
     const x = lerp(280, 700, t / d), c = [540, 790, 1.1];
     return mercado(c, t) + cam(c, P("homem", 160, 1215, 2, t, { pose: "peito", cara: "serio", olhar: 0.7, tomba: 24 * S(cl(t * 1.3) * PI) }) + P("mulher", 940, 1215, 2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, tomba: 24 * S(cl((t - 0.7) * 1.3) * PI) }) + vaidoso(x, 1235, 2.3, t, { anda: "anda", pose: "acena", cara: "feliz", cima: 0.7, olhar: S(t * 4) * 0.7 }));
   }, { tr: "desliza", som: [[0.2, "passos"]] }),
-  V(8, "Mt 23,7", "e de que os homens os chamem mestres.", (t, d) => mercado([540, 740, 1.5], t) + P("homem", 120, 1470, 2.5, t, { pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + P("idosa", 980, 1470, 2.5, t, { dir: -1, pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + vaidoso(540, 1500 - 30 * sai(t / 1.2), 3.5, t, { pose: "peito", cara: [[0, "surpresa"], [0.6, "reza"]], cima: 0.5, tomba: S(t * 4) * 7 }) + [[260, 420, 0.5], [800, 360, 0.95], [420, 280, 1.4]].map(([x, y, q], i) => letreiro("mestre", x, y + S(t * 4 + i) * 12, [96, 116, 84][i], t, q, i === 1 ? OURO : "#fff", 0.03)).join("")),
-  V(9, "Mt 23,8", "Mas vós não queirais ser chamados mestres,", (t, d) => {
+  V(8, "Mt 23,7", "e de ser chamados de mestres.", (t, d) => mercado([540, 740, 1.5], t) + P("homem", 120, 1470, 2.5, t, { pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + P("idosa", 980, 1470, 2.5, t, { dir: -1, pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + vaidoso(540, 1500 - 30 * sai(t / 1.2), 3.5, t, { pose: "peito", cara: [[0, "surpresa"], [0.6, "reza"]], cima: 0.5, tomba: S(t * 4) * 7 }) + [[260, 420, 0.5], [800, 360, 0.95], [420, 280, 1.4]].map(([x, y, q], i) => letreiro("mestre", x, y + S(t * 4 + i) * 12, [96, 116, 84][i], t, q, i === 1 ? OURO : "#fff", 0.03)).join("")),
+  V(9, "Mt 23,8", "Mas vós não queirais ser chamados de mestres,", (t, d) => {
     const h = d * 0.55, v = ease((t - h) / 0.35);
     return colinas([540, 780, 1.12], t) + g(730, 1215, 1, pedra(1.05)) + P("tiago", 980, 1240, 2, t, { dir: -1, pose: [[0, "abre"], [h, "cobre"]], cara: "riso", olhar: 0.7, cima: 0.5 }) + P("pedro", lerp(730, 690, v), lerp(1100, 1250, v), 2.05, t, { dir: -1, pose: [[0, "abre"], [h, "cobre"]], cara: [[0, "serio"], [h, "surpresa"], [h + 0.4, "riso"]], cima: [[0, 0.9], [h, 0.9], [h + 0.3, -0.3]], olhar: [[0, 0], [h, 0.6]] }) + P("jesus", 270, 1240, 2.4, t, { pose: [[0, "maos"], [0.5, "nega"], [h + 0.6, "estende"]], fala: 1, cara: "riso", olhar: 0.8, cima: 0.2 });
   }, { tr: "luz" }),
@@ -100,11 +100,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 860, 1.35], [d, 540, 800, 1.1]]), ch = (de, x, y, n, q, e) => { const u = sai((t - q) / 0.5); return P(n, lerp(de, x, u), y, 1.9, t, { dir: e, anda: u < 0.96 ? "corre" : 0, pose: u < 0.96 ? undefined : "maos", cara: "riso", olhar: 0.6, cima: 0.5, k: x }); };
     return colinas(c, t, "ouro") + cam(c, clarao(540, 880, 700, 0.8) + raios(540, 860, 820, t, 22, 0.35) + g(540, 1200, 1.1, pedra(1)) + P("jesus", 540, 1150, 2.25, t, { ajoelha: 0.4, pose: [[0, "maos"], [0.7, "abre"]], fala: 1, cara: "riso", olhar: S(t * 2.4) * 0.6, cima: -0.2 }) + ch(-200, 190, 1240, "menina", 0, 1) + ch(1300, 900, 1240, "menino2", 0.15, -1) + ch(-300, 340, 1290, "menino", 0.35, 1) + ch(1400, 750, 1290, "menina2", 0.45, -1));
   }, { som: [[0.2, "risada"]] }),
-  V(9, "Mt 23,8", "e vós todos sois irmãos.", (t, d) => {
+  V(9, "Mt 23,8", "e todos vós sois irmãos.", (t, d) => {
     const ps = ["homem", "menina2", "mulher2", "fariseu", "menino", "idosa", "homem2", "mulher"].map((q, i) => { const a = t * 0.9 + (i / 8) * 2 * PI; return [S(a), q, 540 + C(a) * 400, 1130 + S(a) * 110, i]; }).sort((a, b) => a[0] - b[0]);
     return colinas([540, 800, 1], t) + clarao(540, 900, 600, 0.5) + ps.map(([z, q, x, y, i]) => P(q, x, y - Math.abs(S(t * 7 + i)) * 24, (1.55 + z * 0.3) * (TIPOS[q].crianca ? 1.15 : 1), t, { pose: "abre", cara: "riso", olhar: C(t + i) * 0.4, k: i * 2 })).join("") + petalas(t);
   }, { som: [[0.1, "risada"]] }),
-  V(10, "Mt 23,9", "E a ninguém na terra chameis vosso pai,", (t, d) => {
+  V(10, "Mt 23,9", "E não chameis a ninguém na terra de vosso pai,", (t, d) => {
     const c = [540, 780, 1.06];
     return palacio(c, t) + cam(c, g(700, 1140, 1.25, trono) + P("homem", 700, 1080, 1.85, t, { dir: -1, pose: [[0, "peito"], [0.6, "aponta"]], cara: "serio", olhar: 0.3, cima: 0.6, roupa: { tunica: "#a83a4a", manto: "#e0b04a", pele: 0, cabelo: "#3b2412" } }) + P("menino2", 170, 1230, 2, t, { pose: [[0, "peito"], [0.9, "abre"]], cara: [[0, "surpresa"], [0.9, "serio"]], olhar: [[0, 0.7], [0.9, 0.7], [1.3, 0]], tomba: t < 0.9 ? 14 : 0 }) + P("menina", 390, 1250, 2, t, { pose: [[0, "maos"], [1.1, "abre"]], cara: "surpresa", olhar: [[0, 0.7], [1, 0.7], [1.4, -0.8]], cima: 0.4 }));
   }, { tr: "desliza" }),

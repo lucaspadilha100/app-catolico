@@ -188,3 +188,22 @@ O dono aprovou 297 versículos reescritos porque quem ouve uma vez não entendia
 ## Marcos e Mateus 1, versículo a versículo (28/12/2026)
 
 A pedido do dono, comparados com a Ave-Maria só para achar onde o nosso texto trava quem ouve; 198 versículos reescritos a partir do Figueiredo e da Vulgata (antes e depois em `docs/biblia/releitura-nt/marcos.json`). Mc 15,3 passou ao plural ("os chefes dos sacerdotes o acusavam"), como a Vulgata, o grego e o v. 4. Mc 4,12 não mudou: encosta em ponto de fé.
+
+## Mateus 2 a 28, versículo a versículo (28/12/2026)
+
+Mesmo trabalho de Marcos, pedido pelo dono: a Ave-Maria serviu só para achar onde o nosso texto trava quem ouve, e cada versículo foi reescrito a partir do Figueiredo e conferido de novo com a Vulgata (antes e depois em `docs/biblia/releitura-nt/mateus.json`, que inclui 13 versículos de Marcos postos de acordo com Mateus).
+
+Escolhas que ficam registradas:
+
+- Mt 6,27: "um palmo" no lugar de "um côvado".
+- Mt 8,8: "o meu criado ficará curado" (Vulgata: *sanabitur puer meus*).
+- Mt 10,29: "sem que o vosso Pai o permita" (a Vulgata diz só *sine Patre vestro*; o Figueiredo, "sem o vosso Pai").
+- Mt 12,33: o conselho virou suposição ("Se a árvore é boa, o seu fruto é bom"), com o mesmo ensinamento.
+- Mt 13,38: "os filhos do Maligno".
+- Mt 15,5-6: a ajuda devida aos pais "já foi oferecida a Deus".
+- Mt 20: as horas do dia vão como se fala hoje (nove da manhã, meio-dia, três e cinco da tarde). Na Paixão continuam "hora sexta" e "hora nona".
+- Mt 20,19: "açoitado", como a Vulgata, o grego e a Douay-Rheims.
+- Mt 22,11-12: "roupa da festa".
+- Mt 23,32: "a medida dos crimes".
+
+Não mudaram, porque encostam na fé ou na oração: Mt 5,32; 5,39; 6,11-13 (Pai-Nosso); 8,22; 12,31; 12,46-50; 13,15; 16,20; 19,9; 19,11-12; 26,64; 27,11. Em 13,55; 23,9; 24,28; 25,1 e 28,19 só a frase ficou mais simples, com o mesmo sentido.

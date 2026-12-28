@@ -54,7 +54,7 @@ const parte: ParteDasReflexoes = {
     "MRK 2:1-12": {
       paragrafos: [
         "A casa está tão cheia que não há lugar nem à porta. Quatro homens trazem um paralítico e, sem conseguir passar, abrem o telhado e descem a cama diante de Jesus. O texto diz que Jesus viu “a fé que eles tinham”. A fé dos amigos abriu caminho para o doente.",
-        "A primeira palavra de Jesus surpreende: “Filho, os teus pecados estão perdoados.” Os escribas pensam que é blasfêmia, porque só Deus perdoa pecados, e nisso têm razão (CIC 1441). O que não percebem é que Deus está ali. Para mostrar que tem esse poder, Jesus cura também o corpo: o homem se levanta, toma a cama e sai diante de todos. A cura que se vê confirma a que não se vê.",
+        "A primeira palavra de Jesus surpreende: “Filho, os teus pecados te são perdoados.” Os escribas pensam que é blasfêmia, porque só Deus perdoa pecados, e nisso têm razão (CIC 1441). O que não percebem é que Deus está ali. Para mostrar que tem esse poder, Jesus cura também o corpo: o homem se levanta, toma a cama e sai diante de todos. A cura que se vê confirma a que não se vê.",
         "A cena fala de duas coisas. Primeiro, que a maior necessidade do homem é o perdão, mesmo quando pedimos outra coisa. Segundo, que podemos levar os outros a Jesus pela nossa fé e pela nossa oração: um filho afastado, um vizinho doente, um amigo sem esperança. Às vezes é preciso insistir e até abrir o telhado.",
       ],
       pergunta: "Quem eu posso carregar até Jesus com a minha oração nestes dias?",
@@ -62,7 +62,7 @@ const parte: ParteDasReflexoes = {
     "MRK 2:13-17": {
       paragrafos: [
         "Jesus passa e vê Levi sentado no posto de cobrança de impostos. Os cobradores de impostos eram malvistos: trabalhavam para os romanos e muitas vezes cobravam mais do que deviam. Jesus diz apenas: “Segue-me.” E Levi se levanta e o segue.",
-        "Depois, na casa de Levi, muitos publicanos e pecadores se sentam à mesa com Jesus e os discípulos. Os escribas e os fariseus se escandalizam. Jesus responde: “Quem precisa de médico não é quem tem saúde, são os doentes.” Ele não aprova o pecado, mas se aproxima do pecador para curá-lo. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846).",
+        "Depois, na casa de Levi, muitos publicanos e pecadores se sentam à mesa com Jesus e os discípulos. Os escribas e os fariseus se escandalizam. Jesus responde: “Não são os que têm saúde que precisam de médico, mas os doentes.” Ele não aprova o pecado, mas se aproxima do pecador para curá-lo. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846).",
         "É fácil nos colocarmos entre os justos que reparam nos outros. Mas a boa notícia só alcança quem se reconhece doente. Antes de julgar quem está longe da Igreja, lembremos que também nós fomos chamados quando ainda estávamos sentados no nosso posto. A mesa de Jesus continua aberta, e o médico continua passando.",
       ],
       pergunta: "Reconheço que preciso do médico, ou ainda me coloco entre os que não precisam?",
@@ -414,14 +414,14 @@ const parte: ParteDasReflexoes = {
     "MRK 10:32-45": {
       paragrafos: [
         "Jesus sobe para Jerusalém à frente dos discípulos, que o seguem com medo. Pela terceira vez anuncia o que vai acontecer: será entregue, condenado, insultado, açoitado e morto, e ao terceiro dia ressuscitará. Logo depois, Tiago e João pedem os primeiros lugares na sua glória.",
-        "Jesus pergunta se podem beber o cálice que ele vai beber. Eles dizem que sim, sem saber o que dizem, e Jesus confirma que participarão do seu sofrimento. Os outros dez ficam indignados, mostrando que pensavam igual. Jesus então reúne todos e ensina que entre os seus não deve ser como entre os poderosos que dominam: quem quiser ser o maior, sirva. E dá o motivo: “o próprio Filho do Homem não veio para ser servido, mas para servir e dar a sua vida para a redenção de muitos.”",
+        "Jesus pergunta se podem beber o cálice que ele vai beber. Eles dizem que sim, sem saber o que dizem, e Jesus confirma que participarão do seu sofrimento. Os outros dez ficam indignados, mostrando que pensavam igual. Jesus então reúne todos e ensina que entre os seus não deve ser como entre os poderosos que dominam: quem quiser ser o maior, sirva. E dá o motivo: “o próprio Filho do Homem não veio para ser servido, mas para servir e dar a sua vida como redenção por muitos.”",
         "A vontade de ser importante aparece em toda parte, até nas coisas da Igreja. Jesus não condena o desejo de grandeza, mas mostra onde ela está: no serviço. Ele mesmo, o Senhor, deu a vida por nós. Servir sem esperar reconhecimento é o modo mais seguro de nos parecermos com ele.",
       ],
       pergunta: "Onde eu busco ser servido, quando Jesus me chama a servir?",
     },
     "MRK 10:46-52": {
       paragrafos: [
-        "Saindo de Jericó, Jesus passa por um cego que pede esmola à beira do caminho, Bartimeu. Ao saber que é Jesus, ele começa a gritar: “Jesus, filho de Davi, tem misericórdia de mim!” Muitos mandam que se cale, mas ele grita ainda mais.",
+        "Saindo de Jericó, Jesus passa por um cego que pede esmola à beira do caminho, Bartimeu. Ao saber que é Jesus, ele começa a gritar: “Jesus, Filho de Davi, tem misericórdia de mim!” Muitos mandam que se cale, mas ele grita ainda mais.",
         "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu te faça?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te curou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
         "O grito de Bartimeu tornou-se oração da Igreja, repetida por muitos cristãos ao longo dos séculos: Senhor Jesus, tem misericórdia de mim (CIC 2616, 2667). Ele nos ensina a insistir mesmo quando os outros mandam calar, a largar a capa que nos prende e a pedir com clareza o que precisamos. E a cura verdadeira se mostra quando passamos a seguir Jesus.",
       ],
@@ -493,7 +493,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 1:1-8": {
       paragrafos: [
-        "Marcos começa assim: “Princípio do Evangelho de Jesus Cristo, Filho de Deus.” Desde a primeira linha diz quem é Jesus. E logo apresenta João Batista, a voz que clama no deserto: “Preparai o caminho do Senhor, endireitai as suas veredas.”",
+        "Marcos começa assim: “Princípio do Evangelho de Jesus Cristo, Filho de Deus.” Desde a primeira linha diz quem é Jesus. E logo apresenta João Batista, a voz que clama no deserto: “Preparai o caminho do Senhor, endireitai as suas estradas.”",
         "João prega um batismo de penitência para o perdão dos pecados, e o povo vai até ele no Jordão, confessando os pecados. Vive com simplicidade, vestido de peles de camelo, comendo gafanhotos e mel silvestre. Não aponta para si mesmo: “Depois de mim vem alguém mais forte do que eu.” Não se acha digno nem de desamarrar a correia das suas sandálias. Ele batiza com água; o que vem batizará no Espírito Santo. João é o precursor que prepara o povo para o Senhor (CIC 523).",
         "Preparar o caminho do Senhor é tirar o que atrapalha a sua chegada: endireitar o que está torto na nossa vida, deixar o orgulho e o pecado que fecham a porta. O Advento é tempo bom para uma Confissão bem feita, como fazia o povo que ia a João confessando os pecados. E, como ele, somos chamados a apontar para Jesus, e não para nós.",
       ],
@@ -606,7 +606,7 @@ const parte: ParteDasReflexoes = {
     "MRK 10:35-45": {
       paragrafos: [
         "Tiago e João pedem a Jesus os lugares de honra na sua glória, um à direita e outro à esquerda. Jesus responde: “Não sabeis o que pedis.” E pergunta se podem beber o cálice que ele vai beber e receber o batismo que ele vai receber. Fala da sua Paixão.",
-        "Os outros dez ficam indignados, porque no fundo queriam o mesmo. Jesus então ensina a todos: entre os poderosos deste mundo, quem manda domina, mas “entre vós não deve ser assim”. Quem quiser ser o maior, sirva; quem quiser ser o primeiro, seja servo de todos. E se apresenta como exemplo: veio para servir e “dar a sua vida para a redenção de muitos”. A sua glória passa pela cruz.",
+        "Os outros dez ficam indignados, porque no fundo queriam o mesmo. Jesus então ensina a todos: entre os poderosos deste mundo, quem manda domina, mas “entre vós não deve ser assim”. Quem quiser ser o maior, sirva; quem quiser ser o primeiro, seja servo de todos. E se apresenta como exemplo: veio para servir e “dar a sua vida como redenção por muitos”. A sua glória passa pela cruz.",
         "Esse ensinamento vale para pais e filhos, para chefes e empregados, para padres e leigos, para todos os que têm alguma autoridade. Na Igreja, o poder é serviço; um dos títulos do Papa é servo dos servos de Deus. Pedir a Deus os primeiros lugares é fácil. Pedir a graça de servir sem ser visto é o caminho de Jesus.",
       ],
       pergunta: "A quem Jesus me pede para servir sem esperar nada em troca?",

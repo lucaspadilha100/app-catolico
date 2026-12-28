@@ -22,7 +22,7 @@ const parte: ParteDasReflexoes = {
     "MAT 14:22-36": {
       paragrafos: [
         "Depois de alimentar a multidão, Jesus sobe sozinho ao monte para orar. Enquanto isso, o barco dos discípulos é agitado pelas ondas. De madrugada, Jesus vai até eles andando sobre o mar e diz: “Tende confiança, sou eu. Não temais.” Pedro pede para ir ao seu encontro, caminha sobre a água e começa a afundar quando repara na força do vento. Jesus estende a mão e o segura.",
-        "Ao chegarem a Genesaré, o povo reconhece Jesus e traz todos os doentes, que pedem para tocar ao menos a orla da sua veste. E todos os que a tocam ficam sãos. Nas duas cenas aparece a mesma verdade: a salvação vem do contato com Jesus. Pedro afunda quando tira os olhos dele; os doentes ficam curados quando se aproximam dele com fé.",
+        "Ao chegarem a Genesaré, o povo reconhece Jesus e traz todos os doentes, que pedem para tocar ao menos na barra da sua roupa. E todos os que tocam ficam curados. Nas duas cenas aparece a mesma verdade: a salvação vem do contato com Jesus. Pedro afunda quando tira os olhos dele; os doentes ficam curados quando se aproximam dele com fé.",
         "Na Igreja, tocamos Jesus sobretudo nos sacramentos, por onde a sua força continua a curar e a salvar (CIC 1116, 1504). Quando a vida parece um mar agitado, ele está mais perto do que imaginamos.",
       ],
       pergunta: "Em meio às minhas ondas, vou olhar hoje para Jesus e não para o vento?",
@@ -37,7 +37,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 15:1-2.10-14": {
       paragrafos: [
-        "Escribas e fariseus vindos de Jerusalém reclamam que os discípulos não lavam as mãos antes de comer, como mandava a tradição dos antigos. Jesus chama a multidão e ensina: “Não é o que entra pela boca que torna o homem impuro; o que sai da boca, isso é o que torna o homem impuro.” Quando os discípulos avisam que os fariseus ficaram escandalizados, ele fala de cegos que conduzem cegos.",
+        "Escribas e fariseus vindos de Jerusalém reclamam que os discípulos não lavam as mãos antes de comer, como mandava a tradição dos antigos. Jesus chama a multidão e ensina: “O que torna o homem impuro não é o que entra pela boca, mas o que sai da boca.” Quando os discípulos avisam que os fariseus ficaram escandalizados, ele fala de cegos que conduzem cegos.",
         "Jesus não despreza as práticas religiosas. O que ele denuncia é cuidar do lado de fora e esquecer o coração. Uma religião feita só de regras exteriores pode deixar a pessoa satisfeita consigo mesma e cega para o próprio pecado.",
         "Para nós, a pergunta é o que sai da nossa boca: palavras que constroem ou que ferem, verdade ou mentira, bênção ou fofoca. As práticas da fé, como o jejum, as devoções e os gestos na igreja, são boas e ajudam muito, desde que levem à conversão do coração. É ali que Deus quer morar.",
       ],
@@ -77,7 +77,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 16:13-23": {
       paragrafos: [
-        "Neste trecho, Pedro aparece em dois momentos que parecem não combinar. Primeiro, confessa: “Tu és o Cristo, o Filho de Deus vivo”, e Jesus o chama bem-aventurado, faz dele a pedra da Igreja e lhe promete as chaves do Reino. Pouco depois, quando Jesus anuncia que vai sofrer, morrer e ressuscitar, o mesmo Pedro o chama à parte e o repreende. E ouve a palavra mais dura: “Sai da minha frente, Satanás!”",
+        "Neste trecho, Pedro aparece em dois momentos que parecem não combinar. Primeiro, confessa: “Tu és o Cristo, o Filho de Deus vivo”, e Jesus o chama bem-aventurado, faz dele a pedra da Igreja e lhe promete as chaves do Reino. Pouco depois, quando Jesus anuncia que vai sofrer, morrer e ressuscitar, o mesmo Pedro o chama à parte e o repreende. E ouve a palavra mais dura: “Afasta-te de mim, Satanás!”",
         "Jesus não retira a missão de Pedro. Corrige o modo de pensar dele, que ainda tem gosto pelas coisas dos homens e não pelas de Deus. A fé que vem do Pai precisa aprender o caminho do Filho, que passa pela cruz.",
         "Nós também conhecemos esses dois momentos. Há dias em que confessamos a fé com alegria, e dias em que queremos um Deus que nos poupe de toda dor. Pedro não desistiu depois da correção. Continuou seguindo o Mestre, aprendeu com as próprias quedas e deu a vida por ele. A correção de Jesus é sinal de amor, não de rejeição.",
       ],
@@ -86,14 +86,14 @@ const parte: ParteDasReflexoes = {
     "MAT 16:21-27": {
       paragrafos: [
         "Logo depois de Pedro confessar que Jesus é o Cristo, o Senhor começa a explicar o que isso significa: ir a Jerusalém, sofrer muito, ser morto e ressuscitar ao terceiro dia. Pedro não aceita. Com boa intenção, quer afastar o Mestre do sofrimento. Jesus o chama de Satanás, porque aquela proposta repetia a tentação do deserto: um Messias sem cruz (CIC 540).",
-        "Em seguida, Jesus diz a todos as condições para segui-lo: negar-se a si mesmo, tomar a sua cruz e ir atrás dele. E faz uma conta que desmonta as nossas: “De que adianta ao homem ganhar o mundo inteiro, se vier a perder a sua alma?” Quem se agarra à própria vida acaba por perdê-la; quem a entrega por amor de Cristo a encontra.",
+        "Em seguida, Jesus diz a todos as condições para segui-lo: negar-se a si mesmo, tomar a sua cruz e ir atrás dele. E faz uma conta que desmonta as nossas: “De que adianta ao homem ganhar o mundo inteiro e perder a sua alma?” Quem se agarra à própria vida acaba por perdê-la; quem a entrega por amor de Cristo a encontra.",
         "A cruz não é procurar sofrimento por gosto. É aceitar com fé o peso de cada dia, o dever cumprido, a doença, o cuidado com quem precisa de nós, unindo tudo à cruz de Jesus (CIC 618, 1435). O Senhor lembra que virá na glória e dará a cada um segundo as suas obras. O que fazemos por amor não se perde.",
       ],
       pergunta: "Qual é a cruz de hoje que eu posso carregar com Jesus, sem reclamar e sem fugir?",
     },
     "MAT 16:24-28": {
       paragrafos: [
-        "Jesus acaba de anunciar a sua paixão, e agora diz aos discípulos que o caminho dele será também o deles: “Se alguém quer vir atrás de mim, negue-se a si mesmo, tome a sua cruz e siga-me.” Ele não promete uma vida fácil, mas uma vida verdadeira.",
+        "Jesus acaba de anunciar a sua paixão, e agora diz aos discípulos que o caminho dele será também o deles: “Se alguém quer vir atrás de mim, negue a si mesmo, tome a sua cruz e siga-me.” Ele não promete uma vida fácil, mas uma vida verdadeira.",
         "A palavra alma, aqui, quer dizer a própria vida, aquilo que somos diante de Deus. O mundo inteiro não paga o seu preço. Muitas vezes gastamos as forças em ganhar, guardar e aparecer, e esquecemos o que fica para sempre. Jesus lembra que virá na glória do Pai e retribuirá a cada um segundo as suas obras. A última frase, sobre os que veriam o Filho do Homem no seu reino, São João Crisóstomo e outros Padres da Igreja a ligaram à Transfiguração, que vem logo em seguida.",
         "Negar-se a si mesmo é deixar que Cristo, e não o nosso orgulho, seja o centro. Começa em coisas pequenas: perdoar, ceder, servir sem esperar aplauso.",
       ],
@@ -101,7 +101,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 17:1-9": {
       paragrafos: [
-        "Jesus leva Pedro, Tiago e João a um alto monte e se transfigura diante deles: o rosto resplandece como o sol e as vestes ficam brancas como a neve. Moisés e Elias, que representam a Lei e os Profetas, aparecem conversando com ele. Pedro quer fazer três tendas e ficar ali. Então uma nuvem luminosa os cobre, e a voz do Pai diz: “Este é o meu Filho muito amado, em quem tenho todo o meu agrado. Ouvi-o.”",
+        "Jesus leva Pedro, Tiago e João a um alto monte e se transfigura diante deles: o rosto resplandece como o sol e as vestes ficam brancas como a neve. Moisés e Elias, que representam a Lei e os Profetas, aparecem conversando com ele. Pedro quer fazer três tendas e ficar ali. Então uma nuvem luminosa os cobre, e a voz do Pai diz: “Este é o meu Filho muito amado, em quem tenho todo o meu agrado. Escutai-o!”",
         "A Transfiguração acontece pouco depois de Jesus anunciar a sua paixão. Ele mostra aos discípulos um pouco da sua glória para fortalecê-los diante do escândalo da cruz (CIC 555, 568). Os discípulos caem por terra com medo, e Jesus se aproxima, toca neles e diz: “Levantai-vos e não temais.” Quando levantam os olhos, veem somente Jesus.",
         "Não podemos ficar no monte para sempre. É preciso descer e voltar à vida de todo dia, onde nos esperam a cruz e a missão. Mas levamos a certeza de que a glória vem depois da cruz. A palavra do Pai mostra o caminho: ouvir Jesus. Na oração, na missa, na leitura do Evangelho, vamos aprendendo a ver somente a ele.",
       ],
@@ -149,7 +149,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 18:12-14": {
       paragrafos: [
-        "Jesus pergunta o que faria um homem que tem cem ovelhas e perde uma. Ele deixa as noventa e nove nos montes e vai procurar a que se extraviou. Quando a encontra, alegra-se mais por ela do que pelas outras. E o Senhor conclui: não é da vontade do Pai que se perca um só destes pequeninos.",
+        "Jesus pergunta o que faria um homem que tem cem ovelhas e perde uma. Ele deixa as noventa e nove nos montes e vai procurar a que se perdeu. Quando a encontra, alegra-se mais por ela do que pelas outras. E o Senhor conclui: não é da vontade do Pai que se perca um só destes pequeninos.",
         "Esta parábola mostra o coração de Deus. Ele não se conforma com a perda de ninguém. Não espera que a ovelha volte sozinha: sai à procura dela, pelos montes, até achá-la. O Filho de Deus veio ao mundo justamente para isso, para buscar e salvar o que estava perdido.",
         "No Advento, esta palavra consola quem se sente longe e anima quem está perto. Se nos afastamos, Deus vem atrás. Se estamos no rebanho, somos chamados a ter o mesmo cuidado com quem se perdeu: uma visita, um convite, uma oração insistente. E a confissão é o lugar onde o Pastor nos encontra e nos traz de volta.",
       ],
@@ -157,7 +157,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 18:15-20": {
       paragrafos: [
-        "Jesus ensina como agir quando um irmão peca contra nós. O primeiro passo é procurá-lo a sós e corrigi-lo com caridade. Se não ouvir, levam-se uma ou duas testemunhas. Se ainda assim recusar, o caso vai à Igreja. O objetivo de tudo está numa frase: “terás ganho o teu irmão”.",
+        "Jesus ensina como agir quando um irmão peca contra nós. O primeiro passo é procurá-lo a sós e corrigi-lo com caridade. Se não ouvir, levam-se uma ou duas testemunhas. Se ainda assim recusar, o caso vai à Igreja. O objetivo de tudo está numa frase: “terás ganhado o teu irmão”.",
         "Corrigir não é falar mal pelas costas, nem expor o outro diante de todos. É um gesto de amor que começa em segredo e busca o bem de quem errou. Jesus dá também à Igreja o poder de ligar e desligar, que ela exerce em nome dele, sobretudo no sacramento da Reconciliação (CIC 553, 1444-1445). E promete estar presente onde dois ou três se reúnem em seu nome.",
         "Esta palavra pede coragem e humildade. Coragem para falar com quem errou, em vez de guardar mágoa ou espalhar comentários. Humildade para ouvir quando somos nós os corrigidos. E fé na oração feita em comum, em família, no grupo, na missa: Cristo está no meio de nós, e o Pai escuta quem pede unido.",
       ],
@@ -221,7 +221,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 20:1-16a": {
       paragrafos: [
-        "Jesus compara o Reino a um pai de família que sai várias vezes ao dia para contratar trabalhadores para a sua vinha: de manhã cedo, na terceira hora, na sexta, na nona e até na décima primeira, quando o dia já está acabando. Os últimos dizem que estavam parados porque ninguém os tinha contratado. No fim da tarde, todos recebem o mesmo denário, a começar pelos últimos.",
+        "Jesus compara o Reino ao dono de uma vinha que sai várias vezes ao dia para contratar trabalhadores para a sua vinha: de manhã cedo, na terceira hora, na sexta, na nona e até na décima primeira, quando o dia já está acabando. Os últimos dizem que estavam parados porque ninguém os tinha contratado. No fim da tarde, todos recebem o mesmo denário, a começar pelos últimos.",
         "Os primeiros murmuram, porque acham que mereciam mais. O dono responde que não foi injusto: pagou o combinado. E acrescenta: “Ou tens inveja porque eu sou bom?” A parábola não ensina como pagar salários. Mostra que a salvação é dom, e que Deus quer dar a vida eterna a todos, até aos que chegam tarde.",
         "É fácil nos colocarmos entre os primeiros e achar que temos mais direitos diante de Deus. Mas trabalhar na vinha do Senhor desde cedo já é uma graça, não um peso. Quem entende isso se alegra quando alguém se converte no fim da vida, como o bom ladrão na cruz. O que estraga a alegria dos primeiros não é o salário, é a comparação.",
       ],
@@ -230,14 +230,14 @@ const parte: ParteDasReflexoes = {
     "MAT 20:17-28": {
       paragrafos: [
         "A caminho de Jerusalém, Jesus anuncia pela terceira vez a sua paixão: será entregue, condenado, escarnecido e crucificado, e ressuscitará ao terceiro dia. Logo em seguida, a mãe dos filhos de Zebedeu pede para eles os dois lugares de honra no reino. Os outros dez se indignam. Ninguém parece ter escutado o que Jesus acabou de dizer.",
-        "Jesus não humilha ninguém. Pergunta se são capazes de beber o seu cálice e depois explica a todos a lógica do Reino: entre os seus discípulos, o maior é o que serve, e o primeiro é o servo dos outros. Ele mesmo não veio para ser servido, mas para servir e dar a sua vida em redenção por muitos.",
+        "Jesus não humilha ninguém. Pergunta se são capazes de beber o seu cálice e depois explica a todos a lógica do Reino: entre os seus discípulos, o maior é o que serve, e o primeiro é o servo dos outros. Ele mesmo não veio para ser servido, mas para servir e dar a sua vida como redenção por muitos.",
         "Este Evangelho nos coloca diante da cruz e do nosso desejo de aparecer. Em casa, no trabalho, na comunidade, a tentação de ocupar os primeiros lugares é antiga. O remédio é olhar para Jesus, que subiu à cruz por nós, e procurar uma forma concreta de servir sem ser visto.",
       ],
       pergunta: "Que serviço escondido eu posso fazer hoje, sem esperar reconhecimento?",
     },
     "MAT 20:20-28": {
       paragrafos: [
-        "A mãe de Tiago e de João se aproxima de Jesus com os filhos e pede para eles os lugares à direita e à esquerda no reino. Jesus responde que não sabem o que pedem e pergunta se podem beber o cálice que ele há de beber. Eles dizem que podem. E Jesus confirma: “É verdade que bebereis o meu cálice.”",
+        "A mãe de Tiago e de João se aproxima de Jesus com os filhos e pede para eles os lugares à direita e à esquerda no reino. Jesus responde que não sabem o que pedem e pergunta se podem beber o cálice que ele há de beber. Eles dizem que podem. E Jesus confirma: “De fato, bebereis o meu cálice.”",
         "A palavra se cumpriu. Tiago foi o primeiro dos apóstolos a dar a vida por Cristo, morto à espada por ordem do rei Herodes, como contam os Atos dos Apóstolos (At 12,2). O lugar de honra que ele pedia, recebeu de outro modo: pelo serviço e pelo martírio. A ambição dos primeiros dias foi purificada pelo convívio com Jesus.",
         "Jesus ensina a todos que entre os seus não será como entre os poderosos deste mundo. O maior é o que serve, como o Filho do Homem, que veio para servir e dar a sua vida. A ambição não desaparece de um dia para o outro, mas pode ser transformada em desejo de amar mais.",
       ],
@@ -261,7 +261,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 21:33-43": {
       paragrafos: [
-        "Jesus conta a parábola de um pai de família que planta uma vinha com todo o cuidado: cerca, lagar, torre. Depois a arrenda a lavradores e parte. No tempo dos frutos, envia servos para recebê-los, mas os lavradores ferem, matam e apedrejam. Por último, envia o próprio filho, pensando que o respeitariam. Eles o lançam fora da vinha e o matam.",
+        "Jesus conta a parábola do dono de umas terras que planta uma vinha com todo o cuidado: cerca, lagar, torre. Depois a arrenda a lavradores e parte. No tempo dos frutos, envia servos para recebê-los, mas os lavradores ferem, matam e apedrejam. Por último, envia o próprio filho, pensando que o respeitariam. Eles o lançam fora da vinha e o matam.",
         "A história resume a paciência de Deus com o seu povo: os profetas enviados e rejeitados e, por fim, o Filho, morto fora da cidade. Jesus cita a Escritura: a pedra que os construtores rejeitaram tornou-se a pedra angular. A morte de Cristo não foi o fim. Deus fez dela o fundamento da Igreja, o povo chamado a produzir os frutos do Reino.",
         "Também nós recebemos uma vinha: a fé, os sacramentos, a família, os dons. Não somos donos, somos arrendatários. Deus não nos cobra com dureza, mas espera frutos: caridade, justiça, oração, perdão. A pergunta não é só o que fizeram os lavradores daquele tempo, mas o que fazemos com o que Deus nos confiou.",
       ],
@@ -285,7 +285,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 22:15-21": {
       paragrafos: [
-        "Os fariseus se unem aos herodianos para apanhar Jesus em alguma palavra. Primeiro o elogiam; depois perguntam se é lícito pagar o tributo a César. Se ele disser que sim, parecerá aliado do dominador romano; se disser que não, poderá ser acusado de rebelião. Jesus percebe a malícia e pede a moeda. Pergunta de quem é a imagem gravada nela. “De César”, respondem.",
+        "Os fariseus se unem aos herodianos para apanhar Jesus em alguma palavra. Primeiro o elogiam; depois perguntam se é permitido pagar o tributo a César. Se ele disser que sim, parecerá aliado do dominador romano; se disser que não, poderá ser acusado de rebelião. Jesus percebe a malícia e pede a moeda. Pergunta de quem é a imagem gravada nela. “De César”, respondem.",
         "Então Jesus diz: “dai a César o que é de César, e a Deus o que é de Deus.” O cristão é cidadão leal, paga os impostos, respeita as leis justas e colabora com o bem comum (CIC 2240). Mas César não é Deus. Quando uma lei contraria a lei de Deus, a consciência deve obedecer primeiro a Deus (CIC 2242).",
         "A moeda trazia a imagem de César. E nós trazemos a imagem de quem? Santo Agostinho, comentando o Evangelho de São João, lembra que nós somos a moeda de Deus, marcada com a luz do seu rosto, e que ele pede a sua moeda como César pedia a dele: a César o dinheiro, a Deus nós mesmos. A ele pertencemos inteiros: o tempo, o coração, o corpo, a vida.",
       ],
@@ -293,7 +293,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 22:34-40": {
       paragrafos: [
-        "Depois de Jesus fazer calar os saduceus, um doutor da lei, fariseu, faz outra pergunta para pô-lo à prova: qual é o grande mandamento da lei. Jesus responde com as próprias Escrituras: amar a Deus de todo o coração, de toda a alma e de todo o entendimento, e amar o próximo como a si mesmo.",
+        "Depois de Jesus fazer calar os saduceus, um doutor da lei, fariseu, faz outra pergunta para pô-lo à prova: qual é o maior mandamento da lei. Jesus responde com as próprias Escrituras: amar a Deus de todo o coração, de toda a alma e de todo o entendimento, e amar o próximo como a si mesmo.",
         "O primeiro mandamento vem antes, e Jesus o chama de maior. Mas o segundo é semelhante a ele, e os dois não se separam. Quem diz que ama a Deus e despreza o irmão engana a si mesmo; e o amor ao próximo encontra a sua raiz e a sua força no amor a Deus. Toda a lei e os profetas dependem destes dois mandamentos (CIC 2055).",
         "Este Evangelho é simples e exigente. Amar a Deus de todo o coração é dar-lhe o primeiro lugar: na oração, no domingo, nas decisões. Amar o próximo como a si mesmo é desejar e fazer pelo outro o bem que queremos para nós. O Catecismo lembra, com São João da Cruz, que no entardecer da vida seremos examinados sobre o amor (CIC 1022).",
       ],
@@ -333,15 +333,15 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 24:37-44": {
       paragrafos: [
-        "Jesus compara a sua vinda aos dias de Noé. Antes do dilúvio, as pessoas comiam, bebiam e se casavam, e não perceberam nada até que a água chegou. O problema não era comer nem casar, que são coisas boas da vida. Era viver distraído, como se Deus não existisse. De dois que estiverem no campo, um será tomado e o outro deixado.",
-        "Por isso Jesus insiste: “Vigiai, pois, porque não sabeis a que hora virá o vosso Senhor.” Ninguém sabe o dia. O dono da casa vigiaria se soubesse a hora do ladrão. Como não sabemos, a única maneira de estar prontos é estar sempre preparados.",
+        "Jesus compara a sua vinda aos dias de Noé. Antes do dilúvio, as pessoas comiam, bebiam e se casavam, e não perceberam nada até que a água chegou. O problema não era comer nem casar, que são coisas boas da vida. Era viver distraído, como se Deus não existisse. De dois que estiverem no campo, um será levado e o outro deixado.",
+        "Por isso Jesus insiste: “Vigiai, portanto, porque não sabeis a que hora virá o vosso Senhor.” Ninguém sabe o dia. O dono da casa vigiaria se soubesse a hora do ladrão. Como não sabemos, a única maneira de estar prontos é estar sempre preparados.",
         "O Advento começa com este chamado. Antes de preparar a festa do Natal, a Igreja nos lembra que Cristo veio na humildade de Belém, vem hoje na Palavra, nos sacramentos e nos irmãos, e virá na glória. Vigiar é acordar da rotina que nos faz esquecer Deus: voltar à oração, procurar a confissão, reconciliar-se, fazer o bem que estamos adiando.",
       ],
       pergunta: "Do que eu preciso acordar neste tempo para estar preparado para a vinda do Senhor?",
     },
     "MAT 24:42-51": {
       paragrafos: [
-        "Jesus pede vigilância: “Vigiai, pois, porque não sabeis a que hora virá o vosso Senhor.” Compara a sua vinda à de um ladrão, que não avisa a hora, e fala de dois servos a quem o senhor confiou a sua casa. O fiel cuida dos companheiros e lhes dá o alimento no tempo certo. O mau pensa que o senhor vai demorar e começa a maltratar os outros e a beber com os bêbados.",
+        "Jesus pede vigilância: “Vigiai, portanto, porque não sabeis a que hora virá o vosso Senhor.” Compara a sua vinda à de um ladrão, que não avisa a hora, e fala de dois servos a quem o senhor confiou a sua casa. O fiel cuida dos companheiros e lhes dá o alimento no tempo certo. O mau pensa que o senhor vai demorar e começa a maltratar os outros e a beber com os bêbados.",
         "Vigiar não é viver com medo do fim, nem fazer contas sobre datas. É estar ocupado com o que o Senhor nos confiou, cada dia, como se ele pudesse chegar a qualquer momento. O servo mau não se perdeu de uma vez: começou com um pensamento, “Meu senhor demora a vir”. O descuido com Deus abre caminho para o descuido com os irmãos.",
         "Cada um de nós recebeu uma casa para cuidar: a família, o trabalho, a comunidade. Ser fiel no pouco de cada dia é a melhor maneira de esperar o Senhor, que vem ao nosso encontro na hora da morte e virá no fim dos tempos (CIC 1021, 1040).",
       ],
@@ -357,7 +357,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 25:14-30": {
       paragrafos: [
-        "Um homem, antes de partir para longe, entrega os seus bens aos servos: a um, cinco talentos; a outro, dois; a outro, um, a cada um segundo a sua capacidade. Os dois primeiros trabalham e dobram o que receberam. O terceiro tem medo, cava na terra e esconde o dinheiro. Quando o senhor volta, os primeiros ouvem: “Muito bem, servo bom e fiel!” O terceiro é chamado de mau e preguiçoso.",
+        "Um homem, antes de partir para longe, entrega os seus bens aos servos: a um, cinco talentos; a outro, dois; a outro, um, conforme a capacidade de cada um. Os dois primeiros trabalham e dobram o que receberam. O terceiro tem medo, cava na terra e esconde o dinheiro. Quando o senhor volta, os primeiros ouvem: “Muito bem, servo bom e fiel!” O terceiro é chamado de mau e preguiçoso.",
         "Os talentos são os dons de Deus: a vida, a fé, as capacidades, o tempo, as oportunidades. Não recebemos todos o mesmo, e Deus não pede de todos o mesmo. Pede que façamos render o que recebemos. O servo que escondeu o talento não roubou nada; o seu erro foi não fazer nada, por medo e por uma ideia errada do seu senhor.",
         "Muitas vezes deixamos de fazer o bem por medo de errar ou por achar que temos pouco a oferecer. Mas quem é fiel nas coisas pequenas recebe as grandes. Uma visita, um conselho, um trabalho bem feito, a fé passada aos netos: tudo isso faz render o que Deus nos confiou. E o convite final é para todos: entrar na alegria do Senhor.",
       ],
@@ -373,23 +373,23 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 26:14-25": {
       paragrafos: [
-        "Judas vai aos chefes dos sacerdotes e pergunta quanto lhe dão para entregar Jesus. Combinam trinta moedas de prata. Enquanto isso, os discípulos preparam a Páscoa, e Jesus se põe à mesa com os doze. Durante a ceia, anuncia: “um de vós me há de entregar.” Cada um, triste, pergunta: “Porventura sou eu, Senhor?” Judas também pergunta, mas o chama de Mestre, e Jesus responde: “Tu o disseste.”",
+        "Judas vai aos chefes dos sacerdotes e pergunta quanto lhe dão para entregar Jesus. Combinam trinta moedas de prata. Enquanto isso, os discípulos preparam a Páscoa, e Jesus se põe à mesa com os doze. Durante a ceia, anuncia: “um de vós vai me entregar.” Cada um, triste, pergunta: “Por acaso sou eu, Senhor?” Judas também pergunta, mas o chama de Mestre, e Jesus responde: “Tu o disseste.”",
         "Jesus sabe tudo e não se esconde. Continua à mesa com quem o vai entregar, partilhando o mesmo prato. Até o fim, deixa aberta a porta para Judas voltar atrás. O caminho da traição passou pelo dinheiro e por um coração que se fechou ao Mestre.",
-        "A pergunta dos discípulos é uma boa oração para estes dias santos: “Porventura sou eu, Senhor?” Também nós podemos trair Jesus de muitos modos pequenos. Pedro também cairia naquela noite; mas chorou e confiou na misericórdia. Nenhuma queda é maior do que o perdão de Deus para quem se arrepende.",
+        "A pergunta dos discípulos é uma boa oração para estes dias santos: “Por acaso sou eu, Senhor?” Também nós podemos trair Jesus de muitos modos pequenos. Pedro também cairia naquela noite; mas chorou e confiou na misericórdia. Nenhuma queda é maior do que o perdão de Deus para quem se arrepende.",
       ],
       pergunta: "Que pequenas traições eu preciso levar a Jesus, confiando na sua misericórdia?",
     },
     "MAT 26:14-27:66": {
       paragrafos: [
-        "A Paixão segundo Mateus começa com a traição por trinta moedas e passa pela Última Ceia, onde Jesus entrega o pão e o cálice dizendo: “este é o meu corpo” e “este é o meu sangue da nova aliança”. Segue com o Getsêmani, a prisão, os julgamentos, as negações de Pedro e a cruz. Ao vê-lo morrer, o centurião confessa: “Na verdade, este homem era Filho de Deus.”",
-        "Em toda a narrativa, é Jesus quem se entrega. No horto, reza: “não se faça nisto a minha vontade, mas a tua.” Na cruz, reza o salmo do justo que sofre: “Meu Deus, meu Deus, por que me abandonaste?” Não é desespero: Jesus reza em nosso nome, tomando sobre si o afastamento do pecador em relação a Deus, e confia até o fim (CIC 603).",
+        "A Paixão segundo Mateus começa com a traição por trinta moedas e passa pela Última Ceia, onde Jesus entrega o pão e o cálice dizendo: “este é o meu corpo” e “este é o meu sangue da nova aliança”. Segue com o Getsêmani, a prisão, os julgamentos, as negações de Pedro e a cruz. Ao vê-lo morrer, o centurião confessa: “Verdadeiramente este homem era Filho de Deus.”",
+        "Em toda a narrativa, é Jesus quem se entrega. No horto, reza: “não se faça o que eu quero, mas o que tu queres.” Na cruz, reza o salmo do justo que sofre: “Meu Deus, meu Deus, por que me abandonaste?” Não é desespero: Jesus reza em nosso nome, tomando sobre si o afastamento do pecador em relação a Deus, e confia até o fim (CIC 603).",
         "A Igreja ensina que os autores da Paixão de Cristo foram todos os pecadores, e não um povo ou um grupo (CIC 597-598). Por isso não lemos este Evangelho como espectadores. Estamos nele: no sono dos discípulos, na negação de Pedro, na multidão que grita. Mas também podemos estar com as mulheres que ficaram perto e com Simão de Cirene, que carregou a cruz. O sangue de Cristo foi derramado por muitos, para a remissão dos pecados.",
       ],
       pergunta: "Em que lugar da Paixão eu me reconheço hoje, e o que Jesus me diz ali?",
     },
     "MAT 28:1-10": {
       paragrafos: [
-        "Ao amanhecer do primeiro dia da semana, Maria Madalena e a outra Maria vão ver o sepulcro. A terra treme, um anjo do Senhor remove a pedra e senta-se sobre ela. Os guardas ficam como mortos, mas o anjo diz às mulheres: “Vós não tenhais medo.” Jesus não está ali: ressuscitou, como tinha dito.",
+        "Ao amanhecer do primeiro dia da semana, Maria Madalena e a outra Maria vão ver o sepulcro. A terra treme, um anjo do Senhor remove a pedra e senta-se sobre ela. Os guardas ficam como mortos, mas o anjo diz às mulheres: “Não tenhais medo!” Jesus não está ali: ressuscitou, como tinha dito.",
         "As mulheres correm, com medo e grande alegria, para levar a notícia aos discípulos. No caminho, o próprio Jesus vem ao seu encontro. Elas abraçam os seus pés e o adoram. Não é um fantasma nem uma lembrança: é o mesmo Jesus crucificado, vivo, com um corpo verdadeiro e glorioso (CIC 645). Ele as envia: “Ide, levai a notícia aos meus irmãos.” E chama de irmãos aqueles que o tinham abandonado.",
         "A Ressurreição é o centro da nossa fé (CIC 638). A pedra que parecia fechar tudo foi removida. Jesus vai adiante dos discípulos para a Galileia, onde tudo tinha começado; também na nossa vida de todos os dias ele vai à frente, e é ali que o encontramos. Como as primeiras testemunhas, somos enviados a anunciar, com a vida e com a palavra, que Cristo ressuscitou.",
       ],
@@ -397,7 +397,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 28:8-15": {
       paragrafos: [
-        "As mulheres saem do sepulcro com medo e grande alegria e correm para avisar os discípulos. No caminho, Jesus lhes sai ao encontro e as saúda. Elas abraçam os seus pés e o adoram. Ele as tranquiliza e as envia: “Não temais. Ide, levai a notícia aos meus irmãos.”",
+        "As mulheres saem do sepulcro com medo e grande alegria e correm para avisar os discípulos. No caminho, Jesus lhes sai ao encontro e as saúda. Elas abraçam os seus pés e o adoram. Ele as tranquiliza e as envia: “Não tenhais medo. Ide avisar os meus irmãos.”",
         "Ao mesmo tempo, alguns guardas contam aos chefes dos sacerdotes o que aconteceu. Em vez de crer, eles pagam aos soldados para espalhar uma mentira: os discípulos teriam roubado o corpo enquanto eles dormiam. Desde o primeiro dia, a verdade da Ressurreição encontra quem queira abafá-la com dinheiro e boatos.",
         "Diante do túmulo vazio há dois caminhos: o das mulheres, que creem, adoram e anunciam, e o dos que preferem não ver. A alegria da Páscoa convive com a oposição, mas não se deixa calar. O anúncio daquelas mulheres chegou até nós, e a mentira não conseguiu deter a fé da Igreja. Também nós somos chamados a ser testemunhas, com alegria.",
       ],
@@ -405,7 +405,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 28:16-20": {
       paragrafos: [
-        "Os onze discípulos vão à Galileia, ao monte indicado por Jesus. Quando o veem, o adoram, embora alguns ainda tenham dúvida. Jesus se aproxima e diz: “Foi-me dado todo o poder no céu e na terra.” E os envia a ensinar todas as nações, batizando-as em nome do Pai, e do Filho, e do Espírito Santo.",
+        "Os onze discípulos vão à Galileia, ao monte indicado por Jesus. Quando o veem, o adoram, embora alguns ainda tenham dúvida. Jesus se aproxima e diz: “Todo o poder me foi dado no céu e na terra.” E os envia a ensinar todas as nações, batizando-as em nome do Pai, e do Filho, e do Espírito Santo.",
         "Estas últimas palavras do Evangelho de Mateus resumem a missão da Igreja. O Senhor ressuscitado, que volta ao Pai, não abandona os seus. O Batismo nos mergulha na vida da Santíssima Trindade, um só Deus em três Pessoas, em cujo nome fomos batizados (CIC 232-234). E a promessa final sustenta tudo: “eu estou convosco todos os dias, até o fim do mundo.”",
         "Jesus confiou a missão a homens que ainda duvidavam. Ele não espera que sejamos perfeitos para nos enviar. Cada batizado é chamado a anunciar o Evangelho onde vive: em casa, no trabalho, entre os vizinhos. E não vamos sozinhos. Ele está conosco nos sacramentos, na sua Palavra, na Igreja, todos os dias.",
       ],

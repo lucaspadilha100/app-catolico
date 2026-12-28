@@ -5,7 +5,7 @@ const planos = [
     const u = sai((t - 0.6) / 1.4), c = zum(t, d, 1.02, 1.08);
     return pretorio(c, t, "dia") + cam(c, pilatos(540, 1062, 2.1, t, { pose: "estende", fala: 1, olhar: 0.4, cima: -0.2 }) + sold(0, 240, 1060, 1.7, t, { pose: "cruzados" }) + sold(4, 850, 1060, 1.7, t, { dir: -1, pose: "cruzados" }) + chefe(0, lerp(-420, 170, u), 1300, 2, t, { anda: u < 0.95 ? "anda" : 0, olhar: 0.6, cima: 0.3 }) + chefe(1, lerp(-700, -180, u), 1290, 1.95, t, { anda: u < 0.95 ? "anda" : 0, olhar: 0.6, cima: 0.3 }) + chefe(2, lerp(1500, 910, u), 1300, 2, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, olhar: 0.6, cima: 0.3 }) + chefe(4, lerp(1780, 1270, u), 1290, 1.95, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, olhar: 0.6, cima: 0.3 }));
   }, { tr: "funde", musica: "caminho", som: [[0.4, "passos"]] }),
-  L23(20, 13, "os magistrados e o povo", POV("Estando, pois, todos reunidos,"), { som: [[0.1, "passos"]] }),
+  L23(20, 13, "os magistrados e o povo", POV("Quando todos estavam reunidos,"), { som: [[0.1, "passos"]] }),
   L23(21, 14, "e lhes disse: “Vós me apresentastes este homem", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return pretorio([540, 740, 1.3], t, "dia") + cam(c, clarao(720, 800, 540, 0.8) + preso(740, 1270, 2.55, t, { dir: -1, olhar: 0.1 }) + pilatos(330, 1265, 2.5, t, { pose: [[0, "maos"], [0.9, "leva"]], fala: 1, olhar: [[0, -0.4], [1, 0.6]] }) + sold(1, 1090, 1240, 2.1, t, { dir: -1, pose: "cruzados" }) + sold(0, -60, 1240, 2.1, t, { pose: "cruzados" }));
@@ -35,12 +35,12 @@ const planos = [
     const c = [540, 790, lerp(1.02, 1.08, t / d)];
     return pretorio(c, t, "dia") + cam(c, clarao(740, 740, 460, 0.8) + pilatos(400, 1062, 2.1, t, { pose: [[0, "maos"], [1, "pare"]], fala: 1, olhar: [[0, 0.6], [1, -0.4]], cima: -0.3 }) + preso(740, 1064, 2.15, t, { dir: -1, olhar: 0.2, cima: -0.2 }) + sold(1, 1010, 1062, 1.8, t, { dir: -1, pose: "cruzados" }) + sold(0, 100, 1062, 1.8, t, { pose: "cruzados" }) + plateia(t, FILAS, { k: 9 }));
   }, { tr: "funde", pausa: 0.6 }),
-  L23(25, 17, "Pilatos tinha a obrigação de lhes soltar um preso", POV("o governador costumava soltar o preso que o povo quisesse."), { tr: "funde", som: [[0.3, "porta"]] }),
-  L23(25, 17, "por ocasião da festa.", POV("Por ocasião da festa,"), { pausa: 0.5, som: [[0.2, "passos"]] }),
+  L23(25, 17, "Pilatos tinha a obrigação de lhes soltar um preso", POV("o governador costumava soltar um preso, aquele que o povo quisesse."), { tr: "funde", som: [[0.3, "porta"]] }),
+  L23(25, 17, "por ocasião da festa.", POV("No dia da festa,"), { pausa: 0.5, som: [[0.2, "passos"]] }),
   L23(26, 18, "Por isso todo o povo gritou a uma só voz:", POV("Todos responderam: “Seja crucificado!”"), { tr: "funde", musica: "tenso", som: [[1.3, "trovao"]] }),
-  L23(26, 18, "“Mata este,", POV("e a fazer morrer Jesus."), { som: [[0.2, "sombra"]] }),
+  L23(26, 18, "“Mata este,", POV("e a pedir a morte de Jesus."), { som: [[0.2, "sombra"]] }),
   L23(26, 18, "e solta-nos Barrabás!”", PIL15("a pedir que Pilatos soltasse Barrabás, e não Jesus."), { pausa: 0.5 }),
-  L23(27, 19, "Barrabás tinha sido preso", POV("Naquela ocasião, tinha ele um preso famoso,"), { tr: "funde", som: [[0.3, "sombra"]] }),
+  L23(27, 19, "Barrabás tinha sido preso", POV("Naquela ocasião, havia um preso famoso,"), { tr: "funde", som: [[0.3, "sombra"]] }),
   L23(27, 19, "por causa de uma revolta acontecida na cidade", PIL15("porque num motim tinha"), { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"]] }),
   L23(27, 19, "e por causa de um homicídio.", PIL15("cometido um assassinato."), { tr: "funde", pausa: 0.6, som: [[0.5, "vento"]] }),
   L23(28, 20, "Pilatos, que desejava soltar Jesus,", (t, d) => {

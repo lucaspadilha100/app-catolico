@@ -4,7 +4,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 830, 1.12], [d, 540, 780, 1]]), sobe = (q) => 46 * (1 - ease((t - q) / 0.7));
     return casaDentro(c, t) + cam(c, clarao(540, 700, 760, 0.6) + `<rect x="-900" y="1010" width="2900" height="46" rx="14" fill="#7d5230"/><rect x="-900" y="1050" width="2900" height="150" fill="#5a3a22"/>` + [[3, -210, 1, 0.6], [1, 150, 1, 0.3], [0, 400, 1, 0.1], [2, 680, -1, 0.35], [4, 930, -1, 0.55], [1, 1290, -1, 0.7]].map(([i, x, l, q], k) => chefe(i, x, 1210 + sobe(q) + (k % 2) * 16, 1.85, t, { dir: l, pose: k % 2 ? "maos" : "cruzados", olhar: 0.6, k: k * 1.7 })).join(""));
   }, { tr: "luz", som: [[0.3, "passos"]] }),
-  L23(1, 1, "e levaram Jesus a Pilatos.", JUD("e o entregaram ao governador Pôncio Pilatos."), { tr: "funde", som: [[0.2, "passos"]] }),
+  L23(1, 1, "e levaram Jesus a Pilatos.", JUD("levaram-no e o entregaram ao governador Pôncio Pilatos."), { tr: "funde", som: [[0.2, "passos"]] }),
   L23(2, 2, "Começaram a acusá-lo, dizendo:", (t, d) => pretorio([400, 720, 1.45], t, "dia") + sombrear(0.2) + chefe(4, 820, 1420, 2.7, t, { dir: -1, pose: "queixo", olhar: 0.7 }) + chefe(3, 330, 1440, 2.95, t, { pose: [[0, "maos"], [0.6, "acolhe1"]], fala: [[0, 0], [0.6, 1]], olhar: [[0, 0], [0.6, 0.7]] }), { tr: "funde", musica: "tenso" }),
   L23(3, 2, "“Encontramos este homem pervertendo a nossa nação,", PIL1("“Encontramos este homem pervertendo a nossa nação,"), { tr: "funde", som: [[0.3, "passos"]] }),
   L23(3, 2, "proibindo pagar o tributo a César", PIL1("proibindo pagar o tributo a César")),

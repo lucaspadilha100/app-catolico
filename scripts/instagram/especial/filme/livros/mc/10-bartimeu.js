@@ -35,7 +35,7 @@ const planos = [
     const u = sai((t - 0.15) / 0.3);
     return jerico([540, 740, 1.4], t) + clarao(540, 780, 700, 0.5) + sentado(540, 1420, lerp(3.1, 3.45, u), t, { pose: [[0, "maos"], [0.15, "grita"]], fala: [[0, 0], [0.2, 2]], cara: "reza", cima: 0.6 }) + vezes(3, (i) => { const v = (t * 1.3 + i / 3) % 1; return `<path d="M${n1(750 + v * 210)} ${n1(930 - 60 * (0.4 + v))} Q${n1(800 + v * 250)} 930 ${n1(750 + v * 210)} ${n1(930 + 60 * (0.4 + v))}" stroke="#fff" stroke-width="${n1(17 * (1 - v))}" fill="none" stroke-linecap="round"/>`; }) + estouro(540, 760, t, 0.15, 420);
   }, { som: [[0.15, "estouro"]] }),
-  V10(5, 47, "“Jesus, filho de Davi,", (t, d) => {
+  V10(5, 47, "“Jesus, Filho de Davi,", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.1, t / d)];
     return jerico(c, t, "ouro") + cam(c, clarao(860, 780, 480, 0.8) + passando(t, 430 + 40 * t, 1090, 1.3, [2, 5, 1]) + P("jesus", 900 + 40 * t, 1130, 1.65, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + pedraDele(300, 1255) + sentado(300, 1235, 2.7, t, { pose: "alto", fala: 2, cara: "reza", cima: 0.6 }));
   }, { tr: "funde", som: [[0.2, "coro"]] }),

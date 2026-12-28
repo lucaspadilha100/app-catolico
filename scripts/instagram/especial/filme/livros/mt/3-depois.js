@@ -21,7 +21,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.16, 540, 860);
     return margem(c, t, "ouro") + doAlto3(t, 200, 0.8, 380) + cam(c, areia3(1120, "#d9b878") + JOAO3(560, 1240, 2.6, t, { dir: -1, ajoelha: [[0.1, 0], [0.7, 1]], pose: [[0, "maos"], [0.4, "aoPeito3"]], fala: 1, cara: "sereno", olhar: 0.4, cima: [[0, 0.4], [0.8, -0.6]], inclina: -6 }) + vezes(5, (i) => g(120 + i * 220, 1330, 0.8, flor(t, i, ["#fff", "#ffd35c"][i % 2]))));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),
-  M3(2, 11, "de lhe levar o calçado.", (t, d) => {
+  M3(2, 11, "nem de carregar as suas sandálias.", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, 540, 900), h = d * 0.5;
     return margem([540, 740, 1.5], t, "ouro") + cam(c, areia3(1010, "#d9b878") + clarao(760, 1080, 420, 0.9) + JOAO3(330, 1200, 2.4, t, { ajoelha: 1, pose: [[0, "carrega"], [0.25, "ampara3"], [h, "aoPeito3"]], cara: [[0, "sereno"], [h + 0.2, "reza"]], olhar: [[0, 0.8], [h, 0.4]], cima: -0.6 }) + g(775, 1130, 0.92, `<ellipse cy="60" rx="330" ry="50" fill="#000" opacity=".12"/><path d="M-300 40 Q-320 -34 -210 -56 Q0 -86 210 -56 Q320 -34 300 40 Q200 84 0 84 Q-200 84 -300 40Z" fill="#b8ada3"/><path d="M-250 -10 Q0 -60 250 -10 Q200 44 0 48 Q-200 44 -250 -10Z" fill="#f3e6cc"/>`) + g(775, 1096, [1.15, 0.86], sandalias3(1)));
   }, { som: [[0.2, "passos"]] }),
@@ -34,12 +34,12 @@ const planos = [
     return ret("#2a1c44") + clarao(540, 180, 1000, 1) + raios(540, 140, 1400, t, 26, 0.45) + cam(c, `<path d="M-1200 1150 Q540 1110 2300 1150 V2500 H-1200Z" fill="#5a4668"/>` + g(540, 330 + S(t * 3) * 10, 1.7, ave(t * 0.7, "#fffdf5")) + q.map(([p, x, y, s], i) => { const v = sai((t - 0.1 - i * 0.06) / 0.55), topo = y - s * (p === "mulher2" ? 326 : 296); return clarao(x, y - 420, 300 * v, 0.8) + P(p, x, y, s, t, { dir: x < 540 ? 1 : -1, pose: "ora", cara: [[0, "reza"], [0.7, "feliz"]], cima: 0.7, olhar: 0.2, k: i * 2 }) + g(lerp(540, x, v), lerp(330, topo, v), 1.5 * cl(v * 1.4), chama(t + i)); }).join("")) + poeira(t, 18, "#ffd98a");
   }, { tr: "funde", som: [[0.1, "estouro"], [0.4, "coro"]] }),
 
-  M3(4, 12, "Ele tem na mão a sua pá", (t, d) => {
+  M3(4, 12, "Ele já tem a pá na mão", (t, d) => {
     const c = chaves(t, [[0, 730, 720, 1.5], [d, 540, 770, 1.02]]);
     return trigal(c, t) + clarao(480, 640, 760, 0.7) + cam(c, vezes(5, (i) => g(-330 + i * 440, 1240, 1.3, feixeT(t + i))) + P("jesus", 440, 1250, 2.55, t, { pose: "leva", cara: "sereno", olhar: 0.5, cima: 0.2, mao: pa(1, 5, vezes(9, (i) => `<ellipse cx="${-40 + i * 10}" cy="${-196 - (i % 3) * 13}" rx="8" ry="12" fill="#f0c659"/>`)) }));
   }, { tr: "luz", som: [[0.3, "vento"]] }),
-  M3(4, 12, "e limpará bem a sua eira.", ["../lc/3-pregacao", "e vai limpar a sua eira;"], { som: [[0.2, "vento"], [0.9, "vento"]] }),
-  M3(5, 12, "Recolherá o seu trigo no celeiro,", (t, d) => {
+  M3(4, 12, "e vai limpar bem o terreiro do trigo.", ["../lc/3-pregacao", "e vai limpar a sua eira;"], { som: [[0.2, "vento"], [0.9, "vento"]] }),
+  M3(5, 12, "Guardará o seu trigo no celeiro,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), h = 100 + 130 * ease(t / d);
     return ret("#6b3f24") + cam(c, `<rect x="-900" y="-400" width="2900" height="1560" fill="#8a5634"/>${vezes(20, (i) => `<rect x="${-900 + i * 150}" y="-400" width="10" height="1560" fill="#6b3f24"/>`)}<path d="M-900 330 L540 60 L1980 330" stroke="#5a3420" stroke-width="46" fill="none"/><path d="M360 1160 V620 Q540 470 720 620 V1160Z" fill="#fdeeb8"/>` + clarao(540, 820, 640, 0.95) + feixe(540, 600, 540, 1500, 170, 560, 0.4) + `<rect x="-900" y="1150" width="2900" height="1300" fill="#b07a45"/><path d="M640 1290 Q760 ${n1(1290 - h * 1.7)} 880 ${n1(1290 - h * 2)} Q1010 ${n1(1290 - h * 1.7)} 1150 1290Z" fill="#f0c659"/><path d="M-330 1290 Q-200 1010 -60 960 Q60 1010 150 1290Z" fill="#e6b53f"/>${vezes(26, (i) => `<ellipse cx="${n1(700 + sem(i) * 380)}" cy="${n1(1280 - sem(i + 9) * 70)}" rx="8" ry="12" fill="#d9a02f"/>`)}` + graos(880, 860, 1290 - h * 1.8, t, 22, 90) + P("jesus", 480, 1250, 2.35, t, { pose: "abre", cara: "feliz", olhar: 0.3 }) + g(880, 800, 1.1, `<path d="M-120 0 Q-130 -110 -40 -150 H60 Q130 -100 110 10 Q60 50 -20 44 Q-90 40 -120 0Z" fill="#d9b98a"/><path d="M-60 -148 Q10 -110 74 -146" stroke="#8a5a34" stroke-width="12" fill="none"/>`, 118) + g(330, 1330, 1.2, feixeT(t)) + P("mulher", 130, 1320, 1.95, t, { pose: "alegria", cara: "riso", olhar: 0.6, k: 2 }) + P("homem2", 1230, 1290, 1.95, t, { dir: -1, pose: "alegria", cara: "riso" }));
   }, { tr: "luz", som: [[0.2, "passos"], [0.8, "risada"]] }),
@@ -47,7 +47,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 820);
     return trigal(c, t, "tarde") + multiplica("#5a4a7a", 0.4) + cam(c, palha(-260, 940, t, 40, 1100) + fogueira(780, 1240, 1.7, t) + JOAO3(270, 1250, 2.1, t, { pose: "aoPeito3", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.1, "vento"], [0.7, "estouro"]] }),
-  M3(5, 12, "num fogo que nunca se apagará.”", (t, d) => {
+  M3(5, 12, "num fogo que nunca se apaga.”", (t, d) => {
     const h = d * 0.42, u = ease((t - h) / 0.8), c = zum(t, d, 1, 1.08);
     return ret("#170f2a") + estrelas(t, 40, 700) + clarao(860, 900, 520, 0.9) + cam(c, `<path d="M-1200 1000 Q540 940 2300 1000 V2400 H-1200Z" fill="#2c2038"/>` + fogueira(880, 985, 0.95, t) + clarao(330, 960, 480 * u, 0.85) + `<path d="M-1200 1130 Q540 1090 2300 1150 V2400 H-1200Z" fill="#4a3a50"/>` + P("mulher2", lerp(760, 640, u), 1250, 1.95, t, { dir: -1, anda: u > 0.03 && u < 0.97 ? "anda" : 0, pose: "aoPeito3", cara: [[0, "surpresa"], [h + 0.5, "feliz"]], olhar: [[0, -0.6], [h, 0.6]] }) + farise3(lerp(1000, 890, u), 1245, 1.95, t, { dir: -1, anda: u > 0.03 && u < 0.97 ? "anda" : 0, pose: "aoPeito3", cara: [[0, "surpresa"], [h + 0.5, "sereno"]], olhar: [[0, -0.5], [h, 0.6]] }) + JOAO3(205, 1245, 2.2, t, { pose: [[0, "aoPeito3"], [h - 0.1, "estende"]], cara: "sereno", olhar: 0.7 }));
   }, { som: [[0.2, "vento"], [1.4, "passos"]] }),
