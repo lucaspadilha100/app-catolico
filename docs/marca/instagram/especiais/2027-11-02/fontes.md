@@ -13,7 +13,7 @@
 
 Roteiro: `scripts/instagram/especial/filme/curtas/especial-finados.js`. Conferido em 27/12/2026.
 
-- “se morrer, produz muito fruto.”: Jo 12,24. O corpo semeado na fraqueza que “ressuscitará no vigor”, e a imagem da semente: 1Cor 15,36-38.42-44. A esperança e “estaremos para sempre com o Senhor.”: 1Ts 4,13.17. Texto da Bíblia do app.
+- “se morre, dá muito fruto.”: Jo 12,24. O corpo semeado na fraqueza que “ressuscitará no vigor”, e a imagem da semente: 1Cor 15,36-38.42-44. A esperança e “estaremos para sempre com o Senhor.”: 1Ts 4,13.17. Texto da Bíblia do app.
 - "A alma vai ao encontro de Deus, e o corpo espera": Catecismo, n. 997 (paráfrase); a semente, n. 999; no último dia, n. 1001 e 1016: https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html
 - "Cemitério quer dizer lugar de dormir": do grego koimeterion, https://aleteia.org/2020/11/06/cemeteries-and-the-spiritual-meaning-of-the-word
 - "Dai-lhes, Senhor, o descanso eterno": oração tradicional pelos falecidos.

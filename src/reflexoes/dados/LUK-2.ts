@@ -7,7 +7,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Pedro acaba de reconhecer em Jesus “o Cristo de Deus”, e Jesus anuncia o caminho que o espera: sofrer, ser rejeitado, ser morto e ressuscitar ao terceiro dia. Ele não guarda esse caminho só para si. Volta-se para todos e diz que quem quer segui-lo precisa renunciar a si mesmo e tomar a sua cruz “cada dia”.",
         "A cruz de cada dia raramente é um grande acontecimento. É a paciência com quem convive conosco, o dever cumprido sem aplauso, a doença aceita sem revolta, a tentação recusada. Renunciar a si mesmo não é desprezar a própria vida, mas deixar de fazer do próprio gosto a medida de tudo. Quem vive assim não perde nada: Jesus garante que quem perde a vida por amor dele a salva.",
-        "A pergunta final serve de exame para quem quer se converter: “Que adianta ao homem ganhar o mundo inteiro, se perde a si mesmo e se arruína?” Podemos juntar muitas coisas e, ao mesmo tempo, ir nos perdendo por dentro. O caminho da cruz parece perda, mas termina na Páscoa.",
+        "A pergunta final serve de exame para quem quer se converter: “De que adianta ao homem ganhar o mundo inteiro, se ele perde a si mesmo e se arruína?” Podemos juntar muitas coisas e, ao mesmo tempo, ir nos perdendo por dentro. O caminho da cruz parece perda, mas termina na Páscoa.",
       ],
       pergunta: "Qual é a cruz de cada dia que o Senhor me pede para carregar com mais amor?",
     },
@@ -29,7 +29,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 13:1-9": {
       paragrafos: [
-        "Contam a Jesus duas tragédias que tinham abalado o povo: galileus mortos por ordem de Pilatos e dezoito homens esmagados pela torre de Siloé. A pergunta escondida era: o que fizeram de mal para merecer isso? Jesus recusa essa conta. Não eram mais pecadores do que os outros. E devolve a questão a quem ouvia: “se vós não fizerdes penitência, todos acabareis do mesmo modo.”",
+        "Contam a Jesus duas tragédias que tinham abalado o povo: galileus mortos por ordem de Pilatos e dezoito homens esmagados pela torre de Siloé. A pergunta escondida era: o que fizeram de mal para merecer isso? Jesus recusa essa conta. Não eram mais pecadores do que os outros. E devolve a questão a quem ouvia: “se não fizerdes penitência, todos vós acabareis do mesmo modo.”",
         "Depois conta a parábola da figueira que, há três anos, não dá fruto. O dono quer cortá-la. O que cuida da vinha pede mais um ano e promete cavar ao redor e pôr adubo. Nessa figura está a paciência de Deus, que nos dá tempo, nos cerca de cuidados e espera. Mas a parábola fica aberta, como fica aberta a nossa resposta. O tempo da paciência é tempo de conversão, não de descuido.",
         "Diante das desgraças do mundo, é fácil apontar culpados ou perguntar onde está Deus. Jesus nos leva a outra pergunta, mais útil: o que eu estou fazendo com o tempo que recebi? Cada dia é esse “ainda este ano” que o vinhateiro pediu. A confissão, a oração e a caridade são o adubo que o Senhor põe ao redor de nós.",
       ],
@@ -37,7 +37,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 11:14-23": {
       paragrafos: [
-        "Jesus liberta um homem dominado por um demônio mudo, e ele volta a falar. Uns se admiram; outros dizem que é pelo poder de Belzebu; outros pedem mais um sinal. Jesus mostra o absurdo da acusação: um reino dividido contra si mesmo não fica de pé. E dá a verdadeira explicação: “se é pelo dedo de Deus que eu expulso os demônios, certamente o Reino de Deus chegou até vós.”",
+        "Jesus liberta um homem dominado por um demônio mudo, e ele volta a falar. Uns se admiram; outros dizem que é pelo poder de Belzebu; outros pedem mais um sinal. Jesus mostra o absurdo da acusação: um reino dividido contra si mesmo não fica de pé. E dá a verdadeira explicação: “se eu expulso os demônios pelo dedo de Deus, então o Reino de Deus chegou até vós.”",
         "Na comparação do homem forte e bem armado, Jesus é o mais forte, que o vence e lhe tira as armas em que confiava. O mal é real, mas não tem a última palavra. Por isso a frase final pede decisão: “Quem não está comigo está contra mim, e quem não recolhe comigo espalha.” Diante de Cristo não há lugar neutro.",
         "Cada um de nós é chamado a escolher de que lado está e a deixar que Jesus desamarre o que nos faz mudos: a vergonha de rezar, de pedir perdão, de falar de Deus. Quem recolhe com ele ajuda a construir; quem se afasta, mesmo sem querer, espalha.",
       ],
@@ -45,7 +45,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 9:11b-17": {
       paragrafos: [
-        "As multidões seguem Jesus até um lugar deserto, e ele as acolhe, fala do Reino de Deus e cura os que precisam. Ao cair da tarde, os doze sugerem despedir o povo. Jesus responde: “Dai-lhes vós de comer.” Eles têm apenas cinco pães e dois peixes para quase cinco mil homens. O pouco que têm parece não servir para nada.",
+        "As multidões seguem Jesus até um lugar deserto, e ele as acolhe, fala do Reino de Deus e cura os que precisam. Ao cair da tarde, os doze sugerem despedir o povo. Jesus responde: “Dai-lhes vós mesmos de comer.” Eles têm apenas cinco pães e dois peixes para quase cinco mil homens. O pouco que têm parece não servir para nada.",
         "Jesus toma os pães, ergue os olhos para o céu, abençoa, parte e dá aos discípulos para que sirvam o povo. São os gestos da Última Ceia e de cada Missa. A Igreja sempre viu nesta multiplicação um anúncio da Eucaristia (CIC 1335). Todos comem e ficam saciados, e ainda sobram doze cestos. Na Eucaristia, Cristo não nos dá apenas um sinal: dá a si mesmo, verdadeiramente presente com o seu Corpo e o seu Sangue, a sua alma e a sua divindade (CIC 1374).",
         "Repare que Jesus faz o pão chegar ao povo pelas mãos dos discípulos. Ele quer contar conosco. Quem comunga é enviado a repartir: tempo, atenção, ajuda concreta a quem tem fome de pão e de sentido. Diante do Santíssimo, podemos levar o pouco que somos. Nas mãos do Senhor, os nossos cinco pães bastam.",
       ],
@@ -61,7 +61,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 10:1-12.17-20": {
       paragrafos: [
-        "Além dos doze, Jesus envia outros setenta e dois, dois a dois, às cidades por onde ele mesmo vai passar. Antes de mandá-los, pede que rezem: “Pedi, pois, ao dono da messe que mande trabalhadores para a sua messe.” Depois dá instruções de pobreza e confiança: nada de bolsa nem sacola, levar a paz às casas, comer o que for servido, curar os enfermos e anunciar que o Reino de Deus está chegando.",
+        "Além dos doze, Jesus envia outros setenta e dois, dois a dois, às cidades por onde ele mesmo vai passar. Antes de mandá-los, pede que rezem: “Pedi, portanto, ao dono da colheita que mande trabalhadores para a sua colheita.” Depois dá instruções de pobreza e confiança: nada de bolsa nem sacola, levar a paz às casas, comer o que for servido, curar os enfermos e anunciar que o Reino de Deus está chegando.",
         "Eles voltam cheios de alegria, porque até os demônios se submetiam a eles. Jesus confirma a vitória sobre o mal, mas corrige o motivo da alegria: “alegrai-vos, antes, porque os vossos nomes estão escritos nos céus.” O êxito da missão é obra de Deus. A alegria mais firme do discípulo é pertencer a ele, e essa nenhum fracasso tira.",
         "A missão não é só de padres e religiosos. Todo batizado participa do envio da Igreja no lugar onde vive (CIC 863). Pode ser levar paz a uma casa dividida, visitar um doente, falar de Deus com simplicidade. E começa sempre pela oração pelas vocações, que o próprio Jesus mandou fazer.",
       ],
@@ -71,7 +71,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Um doutor da lei quer pôr Jesus à prova e pergunta o que deve fazer para ganhar a vida eterna. Ele mesmo sabe a resposta: amar a Deus de todo o coração e o próximo como a si mesmo. Mas, querendo justificar-se, faz outra pergunta: “E quem é o meu próximo?” Jesus responde com uma história.",
         "Um homem é assaltado e deixado quase morto na estrada. Passa um sacerdote, passa um levita, e os dois seguem ao largo. Quem para é um samaritano, alguém de quem os judeus desconfiavam. Ele se enche de compaixão, trata as feridas, leva o ferido à hospedaria, paga e promete voltar. No fim, Jesus vira a pergunta ao contrário: não importa saber quem merece ser meu próximo, mas de quem eu me faço próximo. Santo Ambrósio, no seu Comentário ao Evangelho de São Lucas, viu no samaritano o próprio Cristo, que se inclinou sobre a humanidade ferida.",
-        "Todos os dias passamos por alguém caído: um vizinho sozinho, um parente doente, um pobre na esquina. Sempre há motivos para passar ao largo: pressa, medo, falta de jeito. A palavra de Jesus é simples e não deixa saída: “Vai, e faze tu o mesmo.” A caridade começa com a decisão de parar.",
+        "Todos os dias passamos por alguém caído: um vizinho sozinho, um parente doente, um pobre na esquina. Sempre há motivos para passar ao largo: pressa, medo, falta de jeito. A palavra de Jesus é simples e não deixa saída: “Vai e faze o mesmo.” A caridade começa com a decisão de parar.",
       ],
       pergunta: "Por quem eu tenho passado ao largo e posso parar hoje?",
     },
@@ -93,7 +93,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 12:13-21": {
       paragrafos: [
-        "Um homem pede a Jesus que resolva uma briga de herança. Jesus não aceita ser juiz da partilha, mas aproveita para alertar contra a avareza: “a vida de alguém não consiste na abundância dos bens que possui.” Conta então a parábola do homem rico cuja colheita foi tão grande que ele resolve derrubar os celeiros e construir outros maiores.",
+        "Um homem pede a Jesus que resolva uma briga de herança. Jesus não aceita ser juiz da partilha, mas aproveita para alertar contra a avareza: “a vida de uma pessoa não está na abundância dos bens que ela tem.” Conta então a parábola do homem rico cuja colheita foi tão grande que ele resolve derrubar os celeiros e construir outros maiores.",
         "O rico conversa só consigo mesmo. Diz à própria alma que descanse, coma, beba e aproveite, como se a vida estivesse garantida pelos celeiros cheios. Deus o chama de insensato: naquela mesma noite a sua alma será pedida, e o que juntou ficará para outros. O problema não é ter colhido bem. É ter esquecido Deus e os outros, acumulando tesouros para si mesmo sem ser rico diante de Deus.",
         "Heranças, dinheiro e bens dividem famílias inteiras. Jesus nos convida a olhar mais longe: o que levaremos desta vida é o amor que praticamos, a esmola, o perdão, a fé. Ser rico diante de Deus é usar o que temos para o bem, sem deixar que as coisas tomem o lugar do coração.",
       ],
@@ -101,7 +101,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 12:32-48": {
       paragrafos: [
-        "Jesus começa com uma palavra de ternura: “Não temas, pequenino rebanho, porque foi do agrado do vosso Pai dar-vos o seu Reino.” Quem sabe que tem esse tesouro pode viver mais solto dos bens e partilhar, porque “onde está o vosso tesouro, aí estará também o vosso coração.” Depois vêm as imagens da vigilância: cinturas cingidas, tochas acesas, servos esperando o senhor voltar das bodas.",
+        "Jesus começa com uma palavra de ternura: “Não tenhais medo, pequeno rebanho, porque foi do agrado do vosso Pai dar-vos o seu Reino.” Quem sabe que tem esse tesouro pode viver mais solto dos bens e partilhar, porque “onde está o vosso tesouro, aí estará também o vosso coração.” Depois vêm as imagens da vigilância: cinturas cingidas, tochas acesas, servos esperando o senhor voltar das bodas.",
         "Há uma surpresa nessa espera. Quando o senhor encontra os servos vigiando, é ele que se cinge, os faz sentar à mesa e os serve. Assim é Cristo, que veio para servir e nos prepara o banquete do céu. Pedro pergunta se a parábola é só para eles, e Jesus fala do administrador fiel, que dá a cada um a sua porção no tempo certo. Quem recebeu mais prestará mais contas: “A quem muito foi dado, muito será pedido.”",
         "Vigiar não é viver com medo do fim, mas viver cada dia como quem espera alguém que ama. Cuidar bem do que nos foi confiado, a família, o trabalho, a fé, é a melhor forma de estar pronto. O Senhor virá no fim dos tempos e vem ao encontro de cada um na hora da morte.",
       ],
@@ -109,7 +109,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 11:27-28": {
       paragrafos: [
-        "Enquanto Jesus fala, uma mulher do meio da multidão levanta a voz e elogia a mãe dele: “Bem-aventurado o ventre que te trouxe e os seios que te amamentaram.” É um elogio sincero, de mulher do povo. Jesus responde: “Antes, bem-aventurados os que ouvem a palavra de Deus e a guardam.”",
+        "Enquanto Jesus fala, uma mulher do meio da multidão levanta a voz e elogia a mãe dele: “Bem-aventurado o ventre que te carregou e os seios que te amamentaram!” É um elogio sincero, de mulher do povo. Jesus responde: “Antes, bem-aventurados os que ouvem a palavra de Deus e a guardam.”",
         "A resposta não diminui Maria; mostra a raiz da sua grandeza. Ela é feliz não só por ter gerado Jesus, mas porque ouviu a palavra de Deus e a guardou como ninguém. Na Anunciação disse sim, e, como o próprio Lucas conta, conservava tudo no coração. Santo Agostinho, no livro Sobre a santa virgindade, ensina que Maria foi mais feliz por receber a fé em Cristo do que por conceber a carne de Cristo. Por isso a Igreja a honra como modelo da fé e da caridade (CIC 967).",
         "Essa bem-aventurança está aberta a todos nós. Não podemos ser mãe de Jesus como Maria, mas podemos ouvir a palavra de Deus e guardá-la, deixando que ela mude as nossas escolhas. Maria, elevada ao céu em corpo e alma, mostra aonde chega quem vive assim. Quem reza o terço com ela aprende a guardar a palavra no coração.",
       ],
@@ -117,7 +117,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 13:22-30": {
       paragrafos: [
-        "A caminho de Jerusalém, alguém pergunta a Jesus: “Senhor, são poucos os que se salvam?” Jesus não dá números. Responde com um convite urgente: “Esforçai-vos por entrar pela porta estreita.” E fala de pessoas que ficam do lado de fora, batendo, alegando que comeram e beberam na presença do dono da casa e o ouviram ensinar nas praças. A resposta é dura: “Não sei de onde sois.”",
+        "A caminho de Jerusalém, alguém pergunta a Jesus: “Senhor, são poucos os que se salvam?” Jesus não dá números. Responde com um convite urgente: “Esforçai-vos para entrar pela porta estreita.” E fala de pessoas que ficam do lado de fora, batendo, alegando que comeram e beberam na presença do dono da casa e o ouviram ensinar nas praças. A resposta é dura: “Não sei de onde sois.”",
         "Estar perto de Jesus, sentar à mesma mesa, ouvir a sua palavra, não basta se a vida não muda. A porta é estreita porque exige conversão, renúncia ao pecado, perseverança. Mas a mesa do Reino é larga: virão muitos do oriente e do ocidente, do norte e do sul, e se sentarão à mesa no Reino de Deus. E haverá surpresas: últimos que serão primeiros, primeiros que serão últimos.",
         "É uma palavra para nós que frequentamos a igreja. Missa, novenas e devoções são caminho, não garantia automática. O que o Senhor pergunta é se as nossas obras se parecem com ele. A porta estreita se atravessa um dia de cada vez, com a ajuda da graça, na confissão, no perdão, na fidelidade às pequenas coisas.",
       ],
@@ -125,7 +125,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 14:1.7-14": {
       paragrafos: [
-        "Num sábado, Jesus vai comer na casa de um chefe dos fariseus, e todos o observam. Mas ele também observa: vê os convidados escolhendo os primeiros lugares. Conta então uma parábola sobre a festa de casamento: quem se senta no primeiro lugar arrisca ser mandado para o último; quem escolhe o último pode ser chamado mais para cima. “Todo aquele que se exalta será humilhado, e todo aquele que se humilha será exaltado.”",
+        "Num sábado, Jesus vai comer na casa de um chefe dos fariseus, e todos o observam. Mas ele também observa: vê os convidados escolhendo os primeiros lugares. Conta então uma parábola sobre a festa de casamento: quem se senta no primeiro lugar arrisca ser mandado para o último; quem escolhe o último pode ser chamado mais para cima. “Todo aquele que se exalta será humilhado, e quem se humilha será exaltado.”",
         "Depois fala ao dono da casa: quando der um banquete, convide os pobres, os aleijados, os mancos e os cegos, que não têm como retribuir. A recompensa virá na ressurreição dos justos. Jesus ensina duas formas de humildade: a de quem não se põe acima dos outros e a de quem dá sem esperar volta. As duas nascem do mesmo lugar, de quem sabe que tudo é dom.",
         "Também nós disputamos lugares, às vezes sem perceber: a última palavra numa conversa, o reconhecimento no trabalho, a posição na família. E gostamos de favores que voltam. O Evangelho nos convida a escolher o último lugar com alegria e a abrir a mesa a quem não pode pagar. Foi o que Cristo fez, ao se fazer servo de todos.",
       ],
@@ -141,7 +141,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 7:1-10": {
       paragrafos: [
-        "Um centurião romano, um estrangeiro, tem um criado à beira da morte. Os anciãos dos judeus pedem por ele a Jesus, lembrando que ele ama o povo e construiu a sinagoga. Mas, quando Jesus já está perto da casa, o centurião manda dizer: “Senhor, não te incomodes, porque eu não sou digno de que entres em minha casa.” Basta uma palavra.",
+        "Um centurião romano, um estrangeiro, tem um criado à beira da morte. Os anciãos dos judeus pedem por ele a Jesus, lembrando que ele ama o povo e construiu a sinagoga. Mas, quando Jesus já está perto da casa, o centurião manda dizer: “Senhor, não te incomodes, porque eu não sou digno de que entres na minha casa.” Basta uma palavra.",
         "Ele entende de autoridade: diz a um soldado que vá, e ele vai. Por isso crê que a palavra de Jesus tem poder sobre a doença, mesmo de longe. Jesus fica admirado e diz que nem em Israel encontrou tamanha fé. Os enviados voltam e encontram o criado curado.",
         "As palavras desse homem humilde entraram na Missa. Antes da Comunhão, repetimos o seu gesto: reconhecemos que não somos dignos e confiamos na palavra do Senhor. Ele não vem porque merecemos, mas porque nos ama. E o centurião ensina mais uma coisa: ele pediu por outro, pelo seu criado. A fé verdadeira intercede.",
       ],
@@ -166,7 +166,7 @@ const parte: ParteDasReflexoes = {
     "LUK 7:36-50": {
       paragrafos: [
         "Jesus janta na casa de Simão, um fariseu. Uma mulher conhecida na cidade como pecadora entra, chora aos pés de Jesus, enxuga-os com os cabelos, beija-os e os unge com perfume. Simão pensa consigo que, se Jesus fosse profeta, saberia quem é aquela mulher. Jesus sabe, e conta a história de dois devedores que tiveram a dívida perdoada: qual deles amará mais?",
-        "Jesus mostra a Simão o que ele não fez: não deu água para os pés, nem o beijo, nem o perfume. A mulher fez tudo isso com lágrimas. “Os seus muitos pecados lhe são perdoados, porque ela amou muito.” O amor dela é sinal de quem se sabe perdoada, e o perdão vem da fé, como Jesus diz no fim: “A tua fé te salvou. Vai em paz.”",
+        "Jesus mostra a Simão o que ele não fez: não deu água para os pés, nem o beijo, nem o perfume. A mulher fez tudo isso com lágrimas. “Os muitos pecados dela são perdoados, porque ela amou muito.” O amor dela é sinal de quem se sabe perdoada, e o perdão vem da fé, como Jesus diz no fim: “A tua fé te salvou. Vai em paz.”",
         "Simão não se achava devedor e por isso amava pouco. A mulher conhecia o tamanho da sua dívida e por isso amou muito. Quem se aproxima da confissão reconhecendo de verdade os próprios pecados sai dela com o coração mais livre e mais agradecido. E aprende a não olhar os outros como Simão olhou.",
       ],
       pergunta: "Eu me reconheço perdoado por Deus, ou ainda me comparo com os outros como Simão?",
@@ -190,7 +190,7 @@ const parte: ParteDasReflexoes = {
     "LUK 8:16-18": {
       paragrafos: [
         "Jesus usa uma imagem de casa: ninguém acende uma lâmpada para cobri-la com uma vasilha ou escondê-la debaixo da cama. A lâmpada vai para o candelabro, para que os que entram vejam a luz. A palavra de Deus recebida não é para ficar escondida, e o que hoje está oculto um dia vai aparecer.",
-        "Então vem o aviso: “Vede, pois, como ouvis.” A quem tem, será dado mais; a quem não tem, até o que pensa ter será tirado. Quem ouve a palavra e a pratica cresce na fé, e a fé se torna cada vez mais luminosa. Quem ouve sem acolher vai perdendo até o pouco que imaginava possuir.",
+        "Então vem o aviso: “Prestai atenção, portanto, ao modo como ouvis.” A quem tem, será dado mais; a quem não tem, até o que pensa ter será tirado. Quem ouve a palavra e a pratica cresce na fé, e a fé se torna cada vez mais luminosa. Quem ouve sem acolher vai perdendo até o pouco que imaginava possuir.",
         "No Batismo recebemos uma vela acesa no círio pascal. Essa luz não se mostra com propaganda, mas com uma vida coerente: honestidade, bondade, paciência. Uma família que reza junta, um trabalhador justo, um idoso que espera com serenidade são lâmpadas postas no candelabro.",
       ],
       pergunta: "Como a luz da fé pode ser vista hoje nas minhas atitudes?",
@@ -213,7 +213,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 9:7-9": {
       paragrafos: [
-        "As notícias sobre Jesus chegam ao tetrarca Herodes. O povo dá explicações diferentes: João que ressuscitou, Elias que apareceu, algum profeta antigo. Herodes fica sem saber o que pensar. Ele tinha mandado degolar João Batista, e agora se pergunta: “Quem é, então, este de quem ouço tais coisas?” E procura ocasião de vê-lo.",
+        "As notícias sobre Jesus chegam ao tetrarca Herodes. O povo dá explicações diferentes: João que ressuscitou, Elias que apareceu, algum profeta antigo. Herodes fica sem saber o que pensar. Ele tinha mandado degolar João Batista, e agora se pergunta: “Quem é, então, este homem de quem ouço falar essas coisas?” E procura ocasião de vê-lo.",
         "A curiosidade de Herodes não é fé. Ele quer ver Jesus, mas não quer mudar de vida. A consciência o incomoda pelo que fez com João, mas ele não se arrepende. Mais adiante, na Paixão, Lucas conta que Herodes finalmente vê Jesus e só espera dele algum prodígio.",
         "Também se pode estar perto das coisas de Deus por curiosidade: gostar de ouvir falar de milagres e de novidades religiosas sem deixar que nada disso toque a vida. A pergunta de Herodes é boa: quem é Jesus? Mas ela só dá fruto quando é feita com o coração disposto a se converter.",
       ],
@@ -229,7 +229,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 9:43b-45": {
       paragrafos: [
-        "Jesus acaba de curar um menino atormentado por um espírito, e todos estão maravilhados com o grande poder de Deus. Justamente nessa hora de admiração, ele diz aos discípulos: “Guardai bem no coração estas palavras: o Filho do Homem há de ser entregue nas mãos dos homens.”",
+        "Jesus acaba de curar um menino atormentado por um espírito, e todos estão maravilhados com o grande poder de Deus. Justamente nessa hora de admiração, ele diz aos discípulos: “Guardai bem no coração estas palavras: o Filho do Homem vai ser entregue nas mãos dos homens.”",
         "Os discípulos não entendem. A palavra lhes parece obscura, e eles têm medo de perguntar. É compreensível: ninguém quer ouvir falar de sofrimento quando tudo parece dar certo. Mas Jesus não deixa que o sucesso esconda o caminho da Páscoa, que passa pela entrega.",
         "Também temos medo de perguntar a Deus sobre o que não entendemos, especialmente a dor. Preferimos não pensar. Jesus pede que guardemos as suas palavras no coração mesmo sem compreendê-las de todo, como fazia Maria. Com o tempo, à luz da cruz e da ressurreição, o que era obscuro se ilumina.",
       ],
@@ -237,7 +237,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 9:51-56": {
       paragrafos: [
-        "Lucas marca aqui uma virada: Jesus toma “com firmeza e decisão o caminho de Jerusalém”, onde vai entregar a vida. Envia mensageiros à frente, mas uma cidade de samaritanos não o recebe, porque ele está a caminho de Jerusalém. Tiago e João se indignam e propõem mandar descer fogo do céu sobre aquela gente.",
+        "Lucas marca aqui uma virada: Jesus toma “a firme decisão de ir para Jerusalém”, onde vai entregar a vida. Envia mensageiros à frente, mas uma cidade de samaritanos não o recebe, porque ele está a caminho de Jerusalém. Tiago e João se indignam e propõem mandar descer fogo do céu sobre aquela gente.",
         "Jesus se volta e os repreende. Ele não veio para perder ninguém, mas para salvar. A recusa não muda o seu rumo nem o seu coração: simplesmente seguem para outro povoado. E a história não termina ali. Os Atos dos Apóstolos contam que a Samaria recebeu depois a palavra de Deus, e que o próprio João foi enviado para lá com Pedro, desta vez para rezar pelos samaritanos.",
         "Quando somos rejeitados ou ofendidos, a vontade é revidar, ainda que só com palavras duras ou com frieza. O Evangelho pede outro caminho: manter a firmeza na missão e não deixar que a recusa vire raiva. Quem segue para Jerusalém com Jesus aprende a ser paciente com os que ainda não o acolhem.",
       ],
@@ -262,7 +262,7 @@ const parte: ParteDasReflexoes = {
     "LUK 10:13-16": {
       paragrafos: [
         "Jesus se lamenta por Corozaim, Betsaida e Cafarnaum, cidades onde fez muitos milagres e que, ainda assim, não se converteram. Diz que Tiro e Sidônia, cidades pagãs, teriam feito penitência se tivessem visto o mesmo. Quem recebeu mais tem mais responsabilidade.",
-        "No fim, Jesus diz aos discípulos: “Quem vos ouve a mim ouve, e quem vos despreza a mim despreza.” Ele se identifica com os que envia. Por isso os fiéis acolhem com docilidade o ensinamento que os pastores da Igreja transmitem em nome de Cristo (CIC 87). Através dessa palavra fiel ao Evangelho é o próprio Cristo que fala, e nele o Pai que o enviou.",
+        "No fim, Jesus diz aos discípulos: “Quem vos ouve, ouve a mim; e quem vos despreza, despreza a mim.” Ele se identifica com os que envia. Por isso os fiéis acolhem com docilidade o ensinamento que os pastores da Igreja transmitem em nome de Cristo (CIC 87). Através dessa palavra fiel ao Evangelho é o próprio Cristo que fala, e nele o Pai que o enviou.",
         "Também nós vivemos rodeados de graças: a Missa ao alcance, a Palavra, os sacramentos, o testemunho de tantos que deram a vida para não negar Cristo. Corozaim e Betsaida lembram que tanta graça pede resposta. Ouvir a Igreja com docilidade e mudar de vida é o modo de não desperdiçar o que recebemos.",
       ],
       pergunta: "Que graça eu tenho recebido sem lhe dar a resposta de uma vida convertida?",
@@ -302,7 +302,7 @@ const parte: ParteDasReflexoes = {
     "LUK 11:37-41": {
       paragrafos: [
         "Um fariseu convida Jesus para jantar e se espanta porque ele não se lavou antes de comer, como mandava o costume. Jesus aproveita para falar do que importa mais: os fariseus limpam o lado de fora do copo e do prato, mas o interior está cheio de roubo e de maldade.",
-        "“Quem fez o que está fora não fez também o que está dentro?” Deus criou o corpo e a alma e quer os dois limpos. As práticas exteriores têm o seu valor, mas não substituem a pureza do coração. E Jesus dá um caminho concreto: “Dai antes em esmola o que tendes, e eis que tudo ficará limpo para vós.” A caridade purifica.",
+        "“Quem fez o que está fora não fez também o que está dentro?” Deus criou o corpo e a alma e quer os dois limpos. As práticas exteriores têm o seu valor, mas não substituem a pureza do coração. E Jesus dá um caminho concreto: “Dai em esmola o que tendes, e então tudo ficará limpo para vós.” A caridade purifica.",
         "É fácil cuidar da aparência: a roupa para a Missa, os gestos certos, a imagem de boa pessoa. Mais difícil é olhar para dentro, para os rancores, as invejas, a falta de honestidade. O exame de consciência e a confissão limpam o interior, e a generosidade com os pobres mostra que a limpeza é verdadeira.",
       ],
       pergunta: "O que no meu interior precisa ser limpo, além do que os outros veem?",
@@ -310,7 +310,7 @@ const parte: ParteDasReflexoes = {
     "LUK 11:42-46": {
       paragrafos: [
         "Jesus dirige palavras duras aos fariseus e aos doutores da lei. Os fariseus pagam o dízimo de cada erva da horta, a hortelã, a arruda, e desprezam a justiça e o amor de Deus. Gostam dos primeiros lugares e das saudações em público. E os doutores carregam os outros de obrigações que eles mesmos não aliviam nem com um dedo.",
-        "Jesus não diz que o dízimo é inútil: “Estas eram as coisas que deveríeis praticar, sem deixar de lado aquelas outras.” O problema é a inversão. O detalhe ganha mais importância que o essencial, e a religião vira vitrine ou peso sobre os outros. Ele compara essa atitude a sepulcros que não aparecem, sobre os quais se caminha sem saber.",
+        "Jesus não diz que o dízimo é inútil: “Era isto que devíeis praticar, sem deixar de fazer o resto.” O problema é a inversão. O detalhe ganha mais importância que o essencial, e a religião vira vitrine ou peso sobre os outros. Ele compara essa atitude a sepulcros que não aparecem, sobre os quais se caminha sem saber.",
         "Essas palavras não são só para os fariseus daquele tempo. Todo cristão pode cair nisso: ser rigoroso com os outros e indulgente consigo, cuidar das regras e esquecer a misericórdia. A pergunta é se a nossa fé alivia ou pesa na vida dos que estão perto de nós.",
       ],
       pergunta: "Que peso eu tenho colocado nos ombros dos outros sem ajudá-los a carregar?",
@@ -325,15 +325,15 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 12:1-7": {
       paragrafos: [
-        "Uma multidão enorme se aperta ao redor de Jesus, e ele fala primeiro aos discípulos: “Guardai-vos do fermento dos fariseus, que é a hipocrisia.” Como o fermento, a hipocrisia é pequena, não se vê e vai tomando toda a massa. E não dura: o que está escondido será descoberto, e o que foi dito ao ouvido será proclamado sobre os telhados.",
-        "Depois Jesus fala do medo. Não devemos temer os que podem matar o corpo e nada mais. O temor verdadeiro é o de perder a alma. Mas logo vem o consolo: nem um pardal é esquecido diante de Deus, e até os cabelos da nossa cabeça estão contados. “Não temais, pois: valeis mais do que muitos pardais.”",
+        "Uma multidão enorme se aperta ao redor de Jesus, e ele fala primeiro aos discípulos: “Tomai cuidado com o fermento dos fariseus, que é a hipocrisia.” Como o fermento, a hipocrisia é pequena, não se vê e vai tomando toda a massa. E não dura: o que está escondido será descoberto, e o que foi dito ao ouvido será proclamado sobre os telhados.",
+        "Depois Jesus fala do medo. Não devemos temer os que podem matar o corpo e nada mais. O temor verdadeiro é o de perder a alma. Mas logo vem o consolo: nem um pardal é esquecido diante de Deus, e até os cabelos da nossa cabeça estão contados. “Não temais, pois: vós valeis mais do que muitos passarinhos.”",
         "O temor de Deus, dom do Espírito Santo, não é pavor; é o respeito de filho que não quer ofender um Pai tão bom. Quem vive diante de Deus não precisa de máscaras e perde o medo dos homens. Cada um de nós é conhecido e guardado por ele nos menores detalhes.",
       ],
       pergunta: "Em que situação eu tenho mais medo da opinião dos outros do que de ofender a Deus?",
     },
     "LUK 10:1-9": {
       paragrafos: [
-        "Jesus designa setenta e dois discípulos e os envia dois a dois à sua frente. Pede que rezem pelos trabalhadores da messe, avisa que vão como cordeiros no meio de lobos e os manda sem bolsa nem sacola. Em cada casa, devem dizer primeiro: “Paz a esta casa.” Devem curar os enfermos e anunciar que o Reino de Deus está chegando.",
+        "Jesus designa setenta e dois discípulos e os envia dois a dois à sua frente. Pede que rezem pelos trabalhadores da messe, avisa que vão como cordeiros no meio de lobos e os manda sem bolsa nem sacola. Em cada casa, devem dizer primeiro: “A paz esteja nesta casa.” Devem curar os enfermos e anunciar que o Reino de Deus está chegando.",
         "Os enviados vão “à sua frente”, a todos os lugares aonde ele havia de ir. Preparam a chegada de Jesus, mas quem de fato chega é ele. Foi assim com os evangelistas, que escreveram para que muitas gerações pudessem encontrar o Senhor. São Lucas nos deixou as parábolas da misericórdia e um olhar atento aos pobres, aos doentes e aos pecadores.",
         "Também somos mensageiros que vão à frente. Uma palavra de paz, uma visita a um doente, um convite para a Missa podem preparar o encontro de alguém com Cristo. Não precisamos de muita bagagem, só de confiança e de oração.",
       ],
@@ -342,14 +342,14 @@ const parte: ParteDasReflexoes = {
     "LUK 12:35-38": {
       paragrafos: [
         "Jesus pede aos discípulos que estejam com a cintura cingida e as tochas acesas, como servos que esperam o senhor voltar de uma festa de casamento. Não sabem a hora. Pode ser na segunda vigília, pode ser na terceira, no meio da noite. Querem abrir a porta assim que ele chegar e bater.",
-        "Então vem uma promessa surpreendente: “ele porá o avental, os fará sentar à mesa e, passando entre eles, os servirá.” O senhor que volta não vem cobrar, vem servir os que o esperavam. É uma imagem do que Cristo fez na Última Ceia, quando lavou os pés dos discípulos, e do banquete que nos prepara no céu.",
+        "Então vem uma promessa surpreendente: “o próprio senhor vai pôr o avental, mandar que se sentem à mesa e servir a cada um deles.” O senhor que volta não vem cobrar, vem servir os que o esperavam. É uma imagem do que Cristo fez na Última Ceia, quando lavou os pés dos discípulos, e do banquete que nos prepara no céu.",
         "Vigiar é manter a fé acesa nas noites da vida: no cansaço, na doença, na espera longa. A tocha se alimenta com a oração e os sacramentos. Quem espera assim não vive com medo da chegada do Senhor, mas com o desejo de abrir a porta para ele.",
       ],
       pergunta: "O que mantém acesa a minha fé nas horas de noite e de espera?",
     },
     "LUK 12:39-48": {
       paragrafos: [
-        "Jesus compara a sua vinda à de um ladrão: se o pai de família soubesse a hora, vigiaria. “Vós também estai preparados, porque o Filho do Homem virá na hora em que não pensais.” Pedro pergunta se a parábola é só para eles ou para todos, e Jesus responde falando do administrador fiel e prudente.",
+        "Jesus compara a sua vinda à de um ladrão: se o pai de família soubesse a hora, vigiaria. “Ficai preparados também vós, porque o Filho do Homem virá numa hora em que não pensais.” Pedro pergunta se a parábola é só para eles ou para todos, e Jesus responde falando do administrador fiel e prudente.",
         "O bom administrador cuida dos outros servos e dá a cada um a sua porção no tempo certo. O mau, pensando que o senhor vai tardar, começa a espancar os companheiros e a se embriagar. A diferença entre os dois não está no que sabem, mas no que fazem enquanto o senhor não vem. “A quem muito foi dado, muito será pedido.”",
         "Todos recebemos alguma responsabilidade: filhos, netos, pessoas que dependem de nós, um serviço na comunidade, a própria fé. Pensar que ainda há muito tempo é a tentação do mau servo. O Senhor nos pedirá contas, mas também quer nos confiar ainda mais, como promete ao servo fiel.",
       ],
@@ -357,7 +357,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 12:49-53": {
       paragrafos: [
-        "Jesus fala com uma intensidade rara: “Eu vim trazer fogo à terra, e que quero eu senão que ele se acenda?” E fala de um batismo que o angustia até que se cumpra. O fogo, ensina a Igreja, é imagem do Espírito Santo, que transforma tudo o que toca (CIC 696); o batismo é a Paixão, que ele está para viver em Jerusalém (CIC 1225).",
+        "Jesus fala com uma intensidade rara: “Eu vim trazer fogo à terra, e tudo o que quero é que ele se acenda!” E fala de um batismo que o angustia até que se cumpra. O fogo, ensina a Igreja, é imagem do Espírito Santo, que transforma tudo o que toca (CIC 696); o batismo é a Paixão, que ele está para viver em Jerusalém (CIC 1225).",
         "Depois diz algo que desconcerta: não veio trazer paz à terra, mas divisão, até dentro das famílias. Não porque goste de brigas, mas porque a sua palavra pede decisão. Diante dele, nem todos escolhem do mesmo modo, e a fé de um pode incomodar outro, mesmo dentro de casa.",
         "Muitos cristãos conhecem essa dor: um filho que se afastou da Igreja, um marido que não entende a fé da esposa. O Evangelho não manda brigar nem desistir. Pede fidelidade com mansidão e oração perseverante pelos de casa. O fogo de Cristo, quando é verdadeiro, aquece; não queima os outros.",
       ],
@@ -421,8 +421,8 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 9:46-50": {
       paragrafos: [
-        "Pouco depois de Jesus anunciar que seria entregue nas mãos dos homens, os discípulos começam a pensar qual deles seria o maior. Jesus, que vê o que pensam no coração, toma uma criança, coloca-a junto de si e diz que quem a recebe em seu nome recebe a ele, e quem o recebe recebe o Pai. “O menor dentre todos vós, esse é o maior.”",
-        "Em seguida, João conta que proibiram um homem de expulsar demônios em nome de Jesus porque ele não andava com o grupo. Jesus corrige: “Não o proibais, porque quem não é contra vós é a vosso favor.” O bem feito em nome de Cristo não é propriedade de um grupo.",
+        "Pouco depois de Jesus anunciar que seria entregue nas mãos dos homens, os discípulos começam a pensar qual deles seria o maior. Jesus, que vê o que pensam no coração, toma uma criança, coloca-a junto de si e diz que quem a recebe em seu nome recebe a ele, e quem o recebe recebe o Pai. “O menor entre todos vós, esse é o maior.”",
+        "Em seguida, João conta que proibiram um homem de expulsar demônios em nome de Jesus porque ele não andava com o grupo. Jesus corrige: “Não o proibais, porque quem não é contra vós está do vosso lado.” O bem feito em nome de Cristo não é propriedade de um grupo.",
         "As duas cenas falam da mesma tentação: querer ser importante e querer controlar. Na família, na paróquia, nos movimentos, podemos disputar posições e olhar com ciúme o bem que outros fazem. Jesus põe uma criança diante dos nossos olhos: grande é quem serve e se alegra com o bem, venha de onde vier.",
       ],
       pergunta: "Eu me alegro com o bem que os outros fazem, mesmo quando não sou eu quem faz?",
@@ -446,7 +446,7 @@ const parte: ParteDasReflexoes = {
     "LUK 14:1.7-11": {
       paragrafos: [
         "Num sábado, Jesus está à mesa na casa de um chefe dos fariseus e repara como os convidados escolhem os primeiros lugares. Conta então uma parábola: numa festa de casamento, não te sentes no primeiro lugar; pode chegar alguém mais importante, e terás de ir, envergonhado, para o último. Senta-te no último, e quem te convidou talvez te chame mais para cima.",
-        "Parece um conselho de boas maneiras, mas Jesus o leva mais longe: “todo aquele que se exalta será humilhado, e todo aquele que se humilha será exaltado.” Diante de Deus, não se ganha lugar por disputa. Quem dá os lugares no banquete do Reino é ele. A humildade é reconhecer a verdade: tudo o que temos é dom.",
+        "Parece um conselho de boas maneiras, mas Jesus o leva mais longe: “todo aquele que se exalta será humilhado, e quem se humilha será exaltado.” Diante de Deus, não se ganha lugar por disputa. Quem dá os lugares no banquete do Reino é ele. A humildade é reconhecer a verdade: tudo o que temos é dom.",
         "O próprio Jesus escolheu o último lugar, fazendo-se servo e morrendo na cruz, e o Pai o exaltou. Maria se chamou serva do Senhor e foi exaltada. Podemos imitá-los em coisas simples: não precisar ter razão sempre, ceder a vez, servir sem aparecer.",
       ],
       pergunta: "Em que situação eu posso escolher hoje o último lugar?",
@@ -454,7 +454,7 @@ const parte: ParteDasReflexoes = {
     "LUK 7:19-23": {
       paragrafos: [
         "João Batista, que estava na prisão, manda dois discípulos perguntarem a Jesus: “És tu aquele que há de vir, ou é outro que esperamos?” Jesus não responde com uma afirmação direta. Naquela mesma hora cura muitas pessoas, liberta dos espíritos malignos, dá a vista a cegos, e diz aos mensageiros que contem a João o que viram e ouviram.",
-        "Os sinais são os que os profetas tinham anunciado para o tempo do Messias: cegos que veem, mancos que andam, leprosos purificados, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres. Jesus deixa que os fatos falem. E acrescenta: “bem-aventurado é todo aquele que não perder a fé em mim.”",
+        "Os sinais são os que os profetas tinham anunciado para o tempo do Messias: cegos que veem, mancos que andam, leprosos purificados, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres. Jesus deixa que os fatos falem. E acrescenta: “bem-aventurado todo aquele que não perder a fé em mim.”",
         "São João Crisóstomo, nas Homilias sobre o Evangelho de São Mateus, explica que João mandou os discípulos para que eles mesmos vissem e cressem. Também nós podemos levar a Jesus as nossas dúvidas. Ele responde mostrando a sua ação, na nossa vida e na Igreja. A espera do Senhor se alimenta de olhar com fé para os sinais que ele já deu.",
       ],
       pergunta: "Que dúvida eu posso levar a Jesus, confiando que ele responde?",
@@ -470,7 +470,7 @@ const parte: ParteDasReflexoes = {
     "LUK 7:36-8:3": {
       paragrafos: [
         "Jesus aceita o convite de um fariseu chamado Simão. Durante a refeição, entra uma mulher conhecida como pecadora, que banha os pés de Jesus com lágrimas, os enxuga com os cabelos, os beija e os unge com perfume. Simão pensa que Jesus não é profeta, senão saberia quem ela é. Jesus responde com a história de dois devedores que tiveram a dívida perdoada.",
-        "A conclusão é clara: “os seus muitos pecados lhe são perdoados, porque ela amou muito.” O amor da mulher é sinal de que se sabe perdoada; Simão, que não se via devedor, amou pouco. Jesus diz a ela: “A tua fé te salvou. Vai em paz.” Os convidados se perguntam quem é este que até perdoa pecados. Só Deus perdoa pecados, e Jesus age com a autoridade de Deus e confiou à Igreja esse poder, que ela exerce no sacramento da Reconciliação (CIC 1441-1442).",
+        "A conclusão é clara: “os muitos pecados dela são perdoados, porque ela amou muito.” O amor da mulher é sinal de que se sabe perdoada; Simão, que não se via devedor, amou pouco. Jesus diz a ela: “A tua fé te salvou. Vai em paz.” Os convidados se perguntam quem é este que até perdoa pecados. Só Deus perdoa pecados, e Jesus age com a autoridade de Deus e confiou à Igreja esse poder, que ela exerce no sacramento da Reconciliação (CIC 1441-1442).",
         "Logo depois, Lucas mostra Jesus pelas cidades com os doze e com mulheres que ele tinha curado, como Maria Madalena, Joana e Susana, que o ajudavam com os seus bens. Quem foi perdoado e curado não volta à vida de antes: segue Jesus e serve. A gratidão vira caminho.",
       ],
       pergunta: "Como posso mostrar a Jesus, com gestos concretos, a gratidão pelo perdão que recebo?",

@@ -1,7 +1,7 @@
 # Fontes: Vídeo da Santíssima Trindade (23/05/2027)
 
 - Calendário (`src/liturgia`): domingo depois de Pentecostes, solenidade da Santíssima Trindade, ano B, branco. Leituras: Dt 4,32-34.39-40; Rm 8,14-17; Mt 28,16-20.
-- Falas entre aspas, letra da nossa Bíblia (`public/biblia/f1`): Mt 28,19 “em nome do Pai, e do Filho, e do Espírito Santo”; Mt 3,17 “Este é o meu Filho amado”; Jo 14,23 “nós viremos a ele e faremos nele morada.” A pomba: Mt 3,16.
+- Falas entre aspas, letra da nossa Bíblia (`public/biblia/f1`): Mt 28,19 “em nome do Pai, e do Filho, e do Espírito Santo”; Mt 3,17 “Este é o meu Filho amado”; Jo 14,23 “nós viremos a ele e faremos nele a nossa morada.” A pomba: Mt 3,16.
 - Catecismo da Igreja Católica. https://www.vatican.va/archive/cathechism_po/index_new/p1s2c1_198-421_po.html. Conferido em 26/12/2026.
   - 221: Deus é, desde sempre, troca de amor, e nos destinou a participar dele. 257, 260 e 265: a vida da Trindade e a graça do Batismo.
   - 232 e 233: batizados "em nome", no singular, e não "nos nomes". 234 e 237: mistério central, que só Deus podia revelar. 240 e 243: Jesus revela o Pai e anuncia o Espírito.

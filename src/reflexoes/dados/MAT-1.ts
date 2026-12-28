@@ -214,7 +214,7 @@ const parte: ParteDasReflexoes = {
     "MAT 9:14-17": {
       paragrafos: [
         "Os discípulos de João perguntam por que os discípulos de Jesus não jejuam. Jesus responde com a imagem do esposo: enquanto ele está presente, é tempo de festa; virão dias em que será tirado, e então haverá jejum. E acrescenta duas comparações: ninguém põe remendo de pano novo em roupa velha, nem vinho novo em odres velhos.",
-        "Com Jesus chega algo novo, que não cabe nas formas gastas. Não se trata de jogar fora o que Deus fez antes, mas de deixar que a novidade do Evangelho transforme tudo por dentro. Um remendo não basta: o vinho novo pede odres novos, “e assim os dois se conservam”.",
+        "Com Jesus chega algo novo, que não cabe nas formas gastas. Não se trata de jogar fora o que Deus fez antes, mas de deixar que a novidade do Evangelho transforme tudo por dentro. Um remendo não basta: o vinho novo pede odres novos, “e assim se conservam os dois, o vinho e os odres”.",
         "Às vezes queremos acrescentar Jesus à vida como quem põe um remendo: um pouco de oração aqui, uma Missa ali, sem mudar o resto. Ele pede mais: um coração renovado, capaz de receber a sua graça sem se romper. O jejum, a oração e os sacramentos são caminhos para preparar esses odres novos.",
       ],
       pergunta: "Que parte da minha vida ainda é odre velho, que não deixa o Evangelho entrar?",
@@ -422,7 +422,7 @@ const parte: ParteDasReflexoes = {
     "MAT 7:21.24-27": {
       paragrafos: [
         "Jesus diz que não basta chamá-lo “Senhor, Senhor”: entra no Reino quem faz a vontade do Pai. E conta a comparação de dois homens que construíram casas. Um, sábio, construiu sobre a rocha; o outro, insensato, sobre a areia. Chuva, rios e ventos vieram sobre as duas.",
-        "A casa da rocha não caiu, “porque estava fundada sobre a rocha”. A da areia caiu, e a sua queda foi grande. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
+        "A casa da rocha não caiu, “porque ela estava fundada sobre a rocha”. A da areia caiu, e a sua queda foi grande. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
         "Esperar o Senhor que vem é também examinar os alicerces. Sobre o que estou construindo a vida: sobre a opinião dos outros, o dinheiro, a saúde que um dia passa? Ou sobre a fidelidade a Deus nas pequenas coisas? Cada dia é uma nova chance de pôr uma pedra firme.",
       ],
       pergunta: "Que palavra de Jesus posso pôr em prática hoje para firmar a minha casa?",
@@ -446,7 +446,7 @@ const parte: ParteDasReflexoes = {
     "MAT 3:1-12": {
       paragrafos: [
         "João Batista aparece no deserto da Judeia pregando: “Fazei penitência, porque está perto o Reino dos Céus.” Veste pele de camelo, come gafanhotos e mel silvestre. É a voz que Isaías anunciou: “Preparai o caminho do Senhor.” Gente de toda a região vai até ele, confessa os pecados e é batizada no Jordão.",
-        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão por pai”; é preciso dar “frutos dignos de penitência”. O machado já está encostado na raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
+        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão como pai”; é preciso dar “frutos dignos de penitência”. O machado já está encostado na raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
         "Preparar o caminho do Senhor é endireitar o que está torto na nossa vida. A confissão dos pecados, que o povo fazia junto ao Jordão, a Igreja nos oferece no sacramento da Reconciliação. Não basta ter sido batizado ou vir de família católica: a conversão se mostra em frutos concretos, como reconciliar-se, ajudar quem precisa, mudar um hábito ruim.",
       ],
       pergunta: "Que caminho torto na minha vida preciso endireitar para receber o Senhor?",

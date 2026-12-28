@@ -4,11 +4,11 @@ const dita = (x, y, s, cor, k = 0) => g(x, y, s, `<path d="M-52 -30 Q-52 -48 -34
 const DURO = veste7("homem", { tunica: "#e0d6bc", manto: "#7f4f5f", faixa: "#573340", pele: 0, cabelo: "#1f1a18" }, 3.8);
 const planos = [
   M12(33, "Se a árvore é boa, o seu fruto é bom;", ["6-trave", "nem é má a árvore que dá bons frutos."], { tr: "luz", som: [[0.3, "passaros"]] }),
-  M12(33, "se a árvore é má, o seu fruto é mau.", ["6-trave", "Não é boa a árvore que dá frutos maus,"], { tr: "desliza", som: [[0.3, "vento"]] }),
+  M12(33, "se a árvore é má, o seu fruto é mau.", ["6-trave", "Não é boa a árvore que dá maus frutos,"], { tr: "desliza", som: [[0.3, "vento"]] }),
   M12(33, "É pelo fruto que se conhece a árvore.", ["6-trave", "Pois cada árvore se conhece pelo seu fruto."], { tr: "funde" }),
   C12(34, "Raça de víboras,", campo11m("tarde"), [540, 830, 1.05], [540, 850, 1.15], (t) => gente(t, ["jesus", 830, 1160, 2.1, "maos", "triste", { fala: 1, olhar: 0.7 }], [MAU12[0], 245, 1160, 2, "junto11m", "surpresa", { olhar: 0.7 }], [MAU12[2], -160, 1165, 1.95, "queixo7", "sereno", { olhar: 0.7 }], [BOM12[0], 1240, 1165, 1.95, "peito", "sereno", { olhar: 0.7 }]) + g(570, 1200, 1, pedra(0.9)) + g(590 + t * 26, 1085, 0.95, vibora(t)), { tr: "funde", som: [[0.3, "vento"]] }),
   C12(34, "como podeis dizer coisas boas, se sois maus?", vila7("tarde"), [540, 790, 1.05], [540, 780, 1.13], (t) => MAU12[0](400, 1220, 2.5, t, { dir: 1, pose: "prega", cara: "feliz", fala: 1, olhar: 0.7 }) + g(420, 1010, 1, `<path d="M0 34 Q-58 -6 -40 -40 Q-16 -60 0 -30 Q16 -60 40 -40 Q58 -6 0 34Z" fill="#4a4560" stroke="#2f2b42" stroke-width="6"/>`) + g(800, 560, pop((t - 0.2) / 0.4), nuvemFala(0, 0, 1.2, g(-34, 34, 0.9, flor(t, 0, "#e86a8a")) + g(34, 34, 0.9, flor(t, 1, "#f2b84a")))), { tr: "desliza", som: [[0.3, "estouro"]] }),
-  M12(34, "Pois a boca fala do que está cheio o coração.", ["6-trave", "Porque a boca fala daquilo de que o coração está cheio."], { tr: "funde" }),
+  M12(34, "Pois a boca fala do que está cheio o coração.", ["6-trave", "Porque a boca fala daquilo que enche o coração."], { tr: "funde" }),
   M12(35, "O homem bom tira coisas boas", ["6-trave", "O homem bom tira o bem"], { tr: "desliza" }),
   M12(35, "do seu bom tesouro,", ["6-trave", "do bom tesouro do seu coração,"], { tr: "luz", som: [[0.2, "coro"]] }),
   M12(35, "e o homem mau tira coisas más do seu mau tesouro.", ["6-trave", "e o homem mau tira o mal do seu mau tesouro."], { tr: "funde", som: [[0.3, "sombra"]] }),

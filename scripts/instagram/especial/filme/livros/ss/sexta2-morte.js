@@ -53,15 +53,15 @@ const planos = comPausas([
     clarao(760, 880, 380, 0.6) + g(760, 1005, 1.25, jarra2("#b5673f", 1), 84) + `<circle cx="908" cy="${n1(lerp(985, 1010, cl(t / 0.8)))}" r="${n1(11 * (1 - cl((t - 0.6) / 0.5)))}" fill="#7fc4e8"/>`,
   ]), { pausa: 1 }),
 
-  V2("Jo 19,28", "Depois, sabendo Jesus que tudo estava cumprido,", (t, d) => {
+  V2("Jo 19,28", "Depois disso, Jesus sabia que tudo já estava cumprido.", (t, d) => {
     const c = [540, 780, lerp(1.1, 1, t / d)], u = ease(t / d);
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 620, 760, 0.6) + vezes(5, (i) => { const q = ease((t - i * 0.22) / 0.7), a = -PI * (0.1 + 0.2 * i); return op(q, rolo2(t + i, 540 + C(a) * 480, 760 + S(a) * 400, 0.42, q, 4)); }) + cruz2(540, 1130, 0.9, t, { ...MADE, cabeca: 4 }));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  V2("Jo 19,28", "para que se cumprisse uma palavra da Escritura", (t, d) => {
+  V2("Jo 19,28", "E, para se cumprir uma palavra da Escritura", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 740, 700, 0.95) + raios(540, 740, 900, t, 22, 0.25) + rolo2(t, 540, 740, 1.6, ease(t / (d * 0.6)), 6));
   }, { tr: "funde" }),
-  V2("Jo 19,28", "que ainda restava, disse: “Tenho sede.”", (t, d) => {
+  V2("Jo 19,28", "que ainda restava, ele disse: “Tenho sede.”", (t, d) => {
     const u = ease(t / d), c = [540, lerp(640, 590, u), lerp(1.35, 1.6, u)];
     return calvario(c, t, "breu", { ...TREVA2, semCidade: 1 }) + cam(c, cruz2(540, 1000, 1.08, t, { ...MADE, cabeca: lerp(12, 3, u) }));
   }, { tr: "funde", pausa: 0.9 }),
@@ -124,11 +124,11 @@ const planos = comPausas([
     const u = ease(t / d), c = [540, lerp(700, 760, u), lerp(1.12, 1, u)];
     return calvario(c, t, "ouro", { luz: [540, 520, 1200] }) + cam(c, clarao(540, 500, 900, 1) + raios(540, 500, 1200, t, 30, 0.25 + 0.3 * u) + cruz2(540, 1000, 1.1, 0, { quieto: 1, cabeca: -16 }) + vulto(centuriao(250, 1200, 1.25, t, { semElmo: 1, ajoelha: 1, pose: "noPeito", cima: 0.8 }), "#4f3038"));
   }, { tr: "funde", pausa: 1.1, som: [[0.1, "coro"]] }),
-  V2("Lc 23,48", "E todo o povo que assistia a esse espetáculo", (t, d) => {
+  V2("Lc 23,48", "E toda a multidão que estava ali", (t, d) => {
     const c = [lerp(480, 600, t / d), 790, 1.05];
     return calvario(c, t, "noite", { luz: [540, 420, 800], semCidade: 1 }) + cam(c, clarao(540, 820, 760, 0.4) + [["homem", -150], ["idosa", 90], ["mulher2", 330], ["homem2", 580], ["menina", 790], ["idoso", 990], ["mulher", 1230]].map(([n, x], i) => P(n, x, 1220 + (i % 2) * 24, 2, t, { k: i * 1.9, cara: "triste", pose: i % 2 ? "maos" : "noPeito", olhar: 0.1, cima: 0.8 })).join(""));
   }, { musica: "sereno", tr: "funde" }),
-  V2("Lc 23,48", "e via o que acontecia", (t, d) => {
+  V2("Lc 23,48", "e viu o que tinha acontecido", (t, d) => {
     const c = [540, 780, lerp(1.08, 1.02, t / d)];
     return calvario(c, t, "noite", { luz: [540, 520, 850] }) + cam(c, cruz2(540, 960, 0.85, 0, { quieto: 1, cabeca: -16 }) + vulto(plateia(t, FILAS, { k: 9 }), "#1b2148", 0.75));
   }, { tr: "funde" }),
@@ -137,16 +137,16 @@ const planos = comPausas([
     return calvario(c, t, "noite", { luz: [820, 500, 700] }) + cam(c, cruz2(850, 900, 0.6, 0, { quieto: 1, cabeca: -16 }) + [["homem", 180], ["mulher2", 430], ["idoso", 690], ["idosa", -90], ["homem2", 960], ["mulher", 1230]].map(([n, x], i) => P(n, x + h, 1215 + (i % 2) * 22, 1.95, t, { k: i * 2.3, dir: -1, anda: "anda", cara: "triste", pose: "batePeito", inclina: 6, cima: -0.5, lagrima: i === 1 ? 1 : 0 })).join(""));
   }, { tr: "funde", pausa: 1, som: [[0.3, "passos"]] }),
 
-  V2("Jo 19,33", "Quando chegaram a Jesus", (t, d) => {
+  V2("Jo 19,33", "Mas, quando chegaram a Jesus,", (t, d) => {
     const c = [540, 790, 1.04], x = lerp(980, 860, ease(t / d));
     return calvario(c, t, "tarde", { luz: [440, 520, 850] }) + cam(c, cruz2(400, 975, 0.95, 0, { quieto: 1, cabeca: -16 }) + sold(1, x, 1215, 1.75, t, { dir: -1, anda: "anda", olhar: 0.5, cima: 0.4, pose: "leva", mao: g(0, 0, 0.75, `<path d="M-14 60 L-24 -170 Q0 -190 24 -170 L14 60Z" fill="#7d5230"/>`) }) + sold(3, x + 260, 1225, 1.75, t, { dir: -1, anda: "anda", olhar: 0.5 }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  V2("Jo 19,33", "e viram que ele já estava morto,", (t, d) => calvario([500, 740, 1.4], t, "tarde", { luz: [260, 420, 800], semCidade: 1 }) + cruz2(215, 960, 0.75, 0, { quieto: 1, cabeca: -16 }) + clarao(620, 760, 520, 0.4) + sold(1, 650, 1480, 3, t, { dir: -1, cara: "triste", olhar: 0.6, cima: [[0, 0.2], [0.8, 0.8]], pose: "maos" }), { tr: "funde" }),
-  V2("Jo 19,33", "não lhe quebraram as pernas.", (t, d) => {
+  V2("Jo 19,33", "viram que ele já estava morto.", (t, d) => calvario([500, 740, 1.4], t, "tarde", { luz: [260, 420, 800], semCidade: 1 }) + cruz2(215, 960, 0.75, 0, { quieto: 1, cabeca: -16 }) + clarao(620, 760, 520, 0.4) + sold(1, 650, 1480, 3, t, { dir: -1, cara: "triste", olhar: 0.6, cima: [[0, 0.2], [0.8, 0.8]], pose: "maos" }), { tr: "funde" }),
+  V2("Jo 19,33", "Por isso não quebraram as pernas dele.", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.08, t / d)];
     return calvario(c, t, "tarde", { luz: [540, 500, 900] }) + cam(c, clarao(540, 700, 560, 0.7) + cruz2(540, 975, 1, 0, { quieto: 1, cabeca: -16 }) + sold(1, 215, 1215, 1.7, t, { cara: "triste", olhar: 0.3, cima: [[0, 0.6], [1, -0.6]], pose: "noPeito" }) + sold(3, 870, 1220, 1.7, t, { dir: -1, cara: "triste", pose: "maos", olhar: 0.3, cima: 0.6 }) + g(330, 1240, 0.9, `<path d="M-120 0 L110 -22 Q132 0 110 22Z" fill="#7d5230"/>`));
   }, { tr: "funde", pausa: 0.9 }),
-  V2("Jo 19,34", "Mas um dos soldados abriu-lhe o lado com uma lança,", (t, d) => {
+  V2("Jo 19,34", "Mas um dos soldados abriu o lado de Jesus com uma lança,", (t, d) => {
     const c = [540, 760, lerp(1.05, 1.12, t / d)];
     return calvario(c, t, "tarde", { luz: [540, 640, 900] }) + cam(c, cruz2(540, 1000, 0.62, 0, { quieto: 1, cabeca: -16 }) + vulto(sold(1, 385, 1060, 0.62, t, { pose: "leva", olhar: 0.5, cima: 0.6, mao: g(0, 0, 0.62, lanca2(330)) }) + P("mulher", 700, 1062, 0.6, t, { dir: -1, pose: "noPeito", inclina: 10 }) + P("homem2", 770, 1066, 0.6, t, { dir: -1, pose: "noPeito", inclina: 10 }), "#3a2438"));
   }, { tr: "funde", som: [[0.6, "vento"]] }),
@@ -155,15 +155,15 @@ const planos = comPausas([
     return calvario(c, t, "tarde", { luz: [560, 520, 560] }) + multiplica("#5f4a86", 0.62) + cam(c, clarao(620, 520, 420, 0.75) + lado2(620, 985, 1.05, 0, u, { corAro: "#fff0c0" }) + clarao(220, 1080, 420 * u, 0.85 * u) + maria2(175, 1225, 1.5, t, { pose: "ora", olhar: 0.7, cima: 0.9 }) + joao2(355, 1240, 1.5, t, { pose: "noPeito", olhar: 0.7, cima: 0.9 }));
   }, { tr: "luz", musica: "gloria", pausa: 1.6, som: [[0.4, "coro"]] }),
 
-  V2("Jo 19,36", "Porque estas coisas aconteceram", (t, d) => {
+  V2("Jo 19,36", "Tudo isso aconteceu", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.08, t / d)];
     return casaDentro(c, t, { noite: 1 }) + multiplica("#4a4080", 0.3) + cam(c, clarao(560, 840, 620, 0.7) + joao2(540, 1290, 2.6, t, { pose: "escreve", olhar: 0.1, cima: -0.5, roupa: { cabelo: "#e8e2d8" } }) + `<rect x="60" y="1066" width="960" height="330" rx="14" fill="#6b4426"/><rect x="30" y="1040" width="1020" height="46" rx="14" fill="#8a5a34"/><path d="M380 1040 L420 996 H720 L760 1040Z" fill="#f6e8c6"/>${vezes(3, (i) => `<path d="M${430 - i * 8} ${1008 + i * 11} H${n1(430 + 250 * cl(t * 0.9 - i * 0.5))}" stroke="#5f4a30" stroke-width="4"/>`)}` + g(170, 1040, 1.3, vela15(t)));
   }, { tr: "funde" }),
-  V2("Jo 19,36", "para que se cumprisse esta palavra da Escritura:", (t, d) => {
+  V2("Jo 19,36", "para se cumprir esta palavra da Escritura:", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 740, 700, 0.95) + raios(540, 740, 900, t, 22, 0.25) + rolo2(t, 540, 740, 1.6, ease(t / (d * 0.6)), 5));
   }, { tr: "funde" }),
-  V2("Jo 19,36", "“Não lhe quebrareis osso algum.”", (t, d) => {
+  V2("Jo 19,36", "“Não quebrareis nenhum dos seus ossos.”", (t, d) => {
     const u = ease(t / d), c = [540, 780, lerp(1, 1.08, u)];
     return casaDentro(c, t, { noite: 1 }) + multiplica("#5a4a80", 0.35) + cam(c, clarao(540, 860, 700, 1) + raios(540, 860, 800, t, 22, 0.35 * u) + vulto(P("homem", 60, 1210, 1.9, t, { pose: "ora" }) + P("mulher", 1010, 1210, 1.9, t, { dir: -1, pose: "ora" }) + P("menino", -200, 1220, 1.9, t, { pose: "maos" }) + P("idoso", 1270, 1210, 1.9, t, { dir: -1, pose: "maos" }), "#3a2c50") + g(515, 1180, 3.1, ovelha(t * 0.4)));
   }, { tr: "luz", pausa: 0.9, som: [[0.3, "coro"]] }),
@@ -203,15 +203,15 @@ const planos = comPausas([
     return calvario(c, t, "tarde", { luz: [540, 600, 1100] }) + cam(c, clarao(540, 560, 800, 0.9) + cruz2(540, 1000, 1.05, 0, { quieto: 1, cabeca: -16 }));
   }, { tr: "luz", pausa: 1.5, som: [[0.2, "coro"]] }),
 
-  V2("Jo 19,41", "No lugar onde Jesus tinha sido crucificado havia um horto,", (t, d) => {
+  V2("Jo 19,41", "No lugar onde Jesus foi crucificado havia um jardim,", (t, d) => {
     const u = ease(t / (d * 0.9)), c = [lerp(180, 640, u), 790, 1.12];
     return jardim(c, t, "tarde", { tumulo: [860, 1150, 0.8, 1, 0], cruz: 120, flor: 0.8 }) + multiplica("#8a7ab8", 0.4);
   }, { musica: "noite", tr: "funde", som: [[0.4, "vento"]] }),
-  V2("Jo 19,41", "e nesse horto, um sepulcro novo,", (t, d) => {
+  V2("Jo 19,41", "e no jardim havia um sepulcro novo,", (t, d) => {
     const c = [560, 800, lerp(1.02, 1.12, t / d)];
     return jardim(c, t, "tarde", { tumulo: [600, 1160, 1.35, 1, 0], semCruz: 1, flor: 0.8 }) + multiplica("#8a7ab8", 0.4) + cam(c, clarao(640, 700, 700, 0.35));
   }, { tr: "funde" }),
-  V2("Jo 19,41", "onde ainda ninguém tinha sido depositado.", (t, d) => {
+  V2("Jo 19,41", "onde ninguém ainda tinha sido sepultado.", (t, d) => {
     const c = [lerp(170, 560, ease(t / (d * 0.85))), 800, 1.04];
     return dentro(c, t, { semPanos: 1, luz: 0.6 }) + multiplica("#7a78b0", 0.5) + cam(c, clarao(540, 900, 640, 0.35)) + poeira(t, 20);
   }, { tr: "funde", pausa: 1.4 }),

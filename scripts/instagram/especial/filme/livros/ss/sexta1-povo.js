@@ -83,7 +83,7 @@ const planos = [
     const u = sai(t / 0.9), c = [540, 790, 1.06];
     return pretorio([540, 740, 1.3], t, "tempestade", { semCortina: 1 }) + multiplica("#4a4a78", 0.4) + g(lerp(1300, 800, u), 1290, [1.9, 1.75], `<path d="M-26 60 V-560 H26 V60Z M-210 -470 H210 V-420 H-210Z" fill="#17122a" opacity=".5"/>`, 7) + cam(c, clarao(540, 740, 480, 0.8) + preso(540, 1230, 2.4, t, { cara: [[0, "serio"], [0.6, "reza"]], olhar: 0, cima: -0.1 }));
   }, { pausa: 0.8, som: [[0.1, "sombra"]] }),
-  S1(130, 130, "Jo 19,1", "Então Pilatos tomou Jesus e o mandou açoitar.", (t, d) => {
+  S1(130, 130, "Jo 19,1", "Então Pilatos mandou açoitar Jesus.", (t, d) => {
     const x = lerp(330, 560, t / d), c = [lerp(480, 580, t / d), 790, 1.04];
     return patio(c, t, "tarde", { luz: 0.6 }) + multiplica("#7a6a90", 0.35) + cam(c, g(900, 1100, 0.95, coluna1(t, { nua: 1 })) + clarao(x, 860, 480, 0.8) + sold(0, x + 230, 1170, 1.85, t, { anda: "anda", olhar: 0.4 }) + preso(x, 1190, 2.05, t, { anda: "anda", olhar: 0.4 }) + sold(1, x - 230, 1180, 1.85, t, { anda: "anda", olhar: 0.4 }));
   }, { tr: "funde", musica: "noite", som: [[0.2, "passos"], [1.4, "passos"]] }),

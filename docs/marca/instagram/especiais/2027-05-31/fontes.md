@@ -1,7 +1,7 @@
 # Fontes: Vídeo da Visitação de Nossa Senhora (31/05/2027)
 
 - Calendário (`src/liturgia`): segunda-feira, 31/05/2027, festa da Visitação de Nossa Senhora, branco.
-- Lc 1,39-56, o Evangelho do dia. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 39 “foi às pressas para a região das montanhas”; 40 “Entrou na casa de Zacarias e saudou Isabel.”; 42 “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre!”; 43 “mãe do meu Senhor”; 46 “A minha alma glorifica o Senhor”; 56 “cerca de três meses”. O salto de alegria: 41 e 44. A notícia do anjo: Lc 1,36.
+- Lc 1,39-56, o Evangelho do dia. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 39 “foi depressa para a região das montanhas”; 40 “Entrou na casa de Zacarias e saudou Isabel.”; 42 “Bendita és tu entre as mulheres, e bendito é o fruto do teu ventre!”; 43 “mãe do meu Senhor”; 46 “A minha alma glorifica o Senhor”; 56 “cerca de três meses”. O salto de alegria: 41 e 44. A notícia do anjo: Lc 1,36.
 - Que ela ficou para ajudar não está escrito no versículo 56: é a leitura da Igreja. Papa Francisco, Ângelus de 19/12/2021 (Maria sai depressa para ajudar e leva a alegria de Jesus). https://www.vatican.va/content/francesco/pt/angelus/2021/documents/papa-francesco_angelus_20211219.html. Conferido em 26/12/2026.
 - Catecismo da Igreja Católica, 495 (a mãe do Senhor é Mãe de Deus) e 523 (João, ainda no ventre, saúda a vinda de Cristo). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 26/12/2026.
 - Catecismo, 717 (a visita de Maria a Isabel, visita de Deus ao seu povo). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html. Conferido em 26/12/2026.

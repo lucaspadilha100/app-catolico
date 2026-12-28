@@ -8,7 +8,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.06);
     return cenaculoNoite(c, t, { escuro: 0.55 }) + cam(c, clarao(540, 960, 620, 0.8) + emVolta(t, (i) => ({ pose: "maos", cara: "feliz", fala: i === 2 ? 1 : 0 })) + viajante(1, 280, 1240, 2.05, t, { pose: "prega", fala: 1, cara: "riso", olhar: 0.7 }) + apostolo(3, 800, 1240, 2.05, t, { dir: -1, pose: "queixo", cara: "feliz", olhar: 0.7 }) + g(545, 1275, 1.5, lamparina(t)));
   }, { tr: "funde", musica: "sereno", som: [[0.2, "vento"]] }),
-  Q(101, "Lc 24,36", "quando Jesus se apresentou no meio deles e lhes disse:", (t, d) => {
+  Q(101, "Lc 24,36", "quando o próprio Jesus apareceu no meio deles e lhes disse:", (t, d) => {
     const k = 0.55, u = sai((t - k) / 0.8), c = chaves(t, [[0, 540, 810, 1.12], [d, 540, 780, 1]]);
     return cenaculoNoite(c, t, { escuro: 0.55 * (1 - u) }) + clarao(540, 760, 1200 * u, 0.9) + cam(c, emVolta(t, () => ({ pose: [[0, "maos"], [k + 0.1, "cobre"]], cara: [[0, "feliz"], [k, "surpresa"]] })) + op(cl(u * 1.7), jesus(540, 1205, 2.35, t, { pose: [[0, "maos"], [k + 0.7, "acolhe"]], cara: "riso" })) + frente(t, () => ({ pose: [[0, "maos"], [k + 0.1, "tapa"]], cara: [[0, "feliz"], [k, "surpresa"]], cima: 0.4 })));
   }, { tr: "luz", som: [[0.5, "coro"]] }),
@@ -33,15 +33,15 @@ const planos = [
     const c = zum(t, d, 1.04, 0.99), sl = (i) => Math.abs(S(t * 6.5 + i * 1.3)) * 44;
     return cenaculoNoite(c, t) + clarao(540, 720, 1200, 0.9) + cam(c, grupo(t, [[4, -330, 1200 - sl(1), 1.7], [2, -120, 1215 - sl(2), 1.85], [6, 1400, 1200 - sl(3), 1.7], [1, 1200, 1215 - sl(4), 1.85]], (i, x) => ({ dir: x < 540 ? 1 : -1, pose: "alegria", cara: "riso", olhar: 0.7 })) + jesus(540, 1205, 2.35, t, { pose: "abre", cara: "riso", olhar: S(t * 2) * 0.6 }) + apostolo(0, 170, 1290 - sl(5), 2.05, t, { pose: "alegria", cara: "riso", lagrima: 1, olhar: 0.7 }) + apostolo(3, 910, 1290 - sl(6), 2.05, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 })) + faiscas(540, 640, t, 0.2, 30, 720);
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  Q(107, "Jo 20,21", "Ele lhes disse de novo: “A paz esteja convosco.", (t, d) => {
+  Q(107, "Jo 20,21", "Jesus lhes disse de novo: “A paz esteja convosco.", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return cenaculoNoite(c, t) + cam(c, emVolta(t, () => ({ pose: "peito", cara: "riso" })) + jesus(540, 1205, 2.4, t, { pose: [[0, "maos"], [0.9, "bencao"]], cara: "riso", fala: [[0, 0], [0.9, 1]], luz: 0.9 }) + frente(t, () => ({ pose: "ora", cara: "riso", cima: 0.5 })));
   }, { tr: "funde" }),
-  Q(107, "Jo 20,21", "Assim como o Pai me enviou, também eu vos envio.”", (t, d) => {
+  Q(107, "Jo 20,21", "Assim como o Pai me enviou, eu também vos envio.”", (t, d) => {
     const k = d * 0.5, u = ease((t - k) / 0.7), c = zum(t, d, 1.02, 1.07);
     return cenaculoNoite([540, 760, 1.1], t) + doAlto(t, 540, 1, 1.3) + cam(c, jesus(540, 1235, 2.55, t, { pose: [[0, "apontaAlto"], [k, "acolhe"]], cara: "riso", fala: 1, cima: [[0, 0.8], [k, -0.1]], olhar: [[0, 0], [k, 0.4]], luz: 0.9 }) + [[0, 120, 1], [3, 960, -1]].map(([i, x, l]) => feixe(540, 960, x, 1080, 30, 200, 0.55 * u) + clarao(x, 990, 330 * u, 0.8) + apostolo(i, x, 1310, 2.1, t, { dir: l, pose: "ora", cara: "riso", olhar: 0.7, cima: 0.5 })).join(""));
   }, { som: [[0.3, "coro"]] }),
-  Q(109, "Jo 20,22", "Depois de dizer estas palavras,", (t, d) => {
+  Q(109, "Jo 20,22", "Depois de dizer isso,", (t, d) => {
     const c = zum(t, d, 1, 1.05);
     return cenaculoNoite(c, t) + cam(c, clarao(400, 840, 640, 0.7) + jesus(300, 1235, 2.4, t, { pose: "noPeito", cara: "feliz", olhar: 0.7, cima: [[0, 0.7], [1, 0]], luz: 0.8 }) + grupo(t, [[2, 1230, 1215, 1.95], [1, 1020, 1225, 2], [3, 830, 1265, 2.05], [0, 640, 1290, 2.05]], () => ({ dir: -1, pose: "ora", cara: "feliz", olhar: 0.8, cima: 0.2 })));
   }, { tr: "funde" }),
@@ -57,7 +57,7 @@ const planos = [
     const u = ease((t - 0.8) / 1), c = zum(t, d, 1, 1.06);
     return vila(c, t) + doAlto(t, 520, 0.8, 1.1) + cam(c, clarao(520, 900, 560, 0.7) + apostolo(0, 330, 1235, 2.25, t, { pose: [[0, "maos"], [0.6, "estende"]], fala: 1, cara: "sereno", olhar: 0.6, cima: -0.4 }) + P("homem", 700, 1265, 2.15, t, { dir: -1, ajoelha: 1, pose: "noPeito", cara: [[0, "triste"], [1.5, "sereno"]], lagrima: 1, inclina: lerp(12, 3, u), roupa: { tunica: "#9a8f80", manto: "#6f6678" } }) + op(1 - u, g(735, lerp(870, 700, u), 1.1, `<path d="M-90 30 Q-110 -30 -50 -50 Q-20 -96 40 -66 Q104 -60 96 0 Q90 44 0 44 Q-70 48 -90 30Z" fill="#5a5368"/>`)));
   }, { tr: "funde", som: [[0.6, "vento"]] }),
-  Q(112, "Jo 20,23", "eles lhes serão perdoados;", (t, d) => {
+  Q(112, "Jo 20,23", "os pecados lhes serão perdoados;", (t, d) => {
     const c = zum(t, d, 1.03, 1.08);
     return vila([540, 760, 1.15], t) + doAlto(t, 620, 1, 1.3) + cam(c, clarao(560, 860, 720, 0.9) + apostolo(0, 330, 1310, 2.4, t, { pose: "abraca", cara: "riso", olhar: 0.7 }) + P("homem", 720, 1310, 2.4, t, { dir: -1, pose: "alegria", cara: "riso", lagrima: 1, cima: 0.7, roupa: { tunica: "#f7f1e6", manto: "#9fc4a8" } })) + faiscas(700, 700, t, 0.1, 22, 460) + borboletas(t, 3, 160, 560);
   }, { tr: "luz", som: [[0.1, "coro"]] }),

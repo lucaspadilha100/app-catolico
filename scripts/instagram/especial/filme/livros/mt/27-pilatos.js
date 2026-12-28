@@ -4,7 +4,7 @@ const planos = [
     const c = z27(t, d, 1.03, 1.1), u = sai(t / 1.5);
     return sala(c, t, "madrugada") + cam(c, `<path d="M-1200 1150 H2300 V2400 H-1200Z" fill="#7a5a5f" opacity=".35"/>` + pilatosSentado(780, 1060, 2.1, t, { dir: -1, pose: [[0, "maos"], [1, "queixo"]], olhar: 0.7 }) + clarao(330, 860, 460, 0.75) + sold(1, lerp(-120, 60, u), 1190, 1.95, t, { anda: u < 0.97 ? "anda" : 0 }) + preso(lerp(80, 340, u), 1215, 2.25, t, { anda: u < 0.97 ? "anda" : 0, olhar: 0.6 }));
   }, { tr: "funde", musica: "tenso", som: [[0.1, "passos"]] }),
-  M27("11a", 11, "e o governador lhe perguntou:", 0, { usa: ["sexta1-pilatos", "chamou Jesus e lhe disse:", { v: 1, z: 1.08 }] }),
+  M27("11a", 11, "e o governador lhe perguntou:", 0, { usa: ["sexta1-pilatos", "chamou Jesus e lhe perguntou:", { v: 1, z: 1.08 }] }),
   M27("11a", 11, "“Tu és o rei dos judeus?”", 0, { usa: ["15-pilatos", "“Tu és o rei dos judeus?”", { v: 1, z: 1.05 }] }),
   M27("11b", 11, "Jesus lhe respondeu: “Tu o dizes.”", (t, d) => {
     const u = ease((t - 0.6) / 1.4);

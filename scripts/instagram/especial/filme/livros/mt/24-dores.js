@@ -26,7 +26,7 @@ const planos = [
   A24(6, "mas ainda não é o fim.", [D, "mas ainda não será o fim."], { g: "6b", som: [[0.3, "passaros"]] }),
   Q24(7, "Pois se levantará nação contra nação", (c, t) => nuvemEscura(c, t), [540, 790, 1.03], [540, 790, 1.1], (t) => encosta("#4f5a6a", 1120) + `<path d="M540 1090 Q500 1160 560 1220 Q500 1290 550 1420 L600 1420 Q560 1290 610 1220 Q560 1160 580 1090Z" fill="#26304a"/>` + [[-190, 0], [40, 1], [250, 2], [830, 3], [1040, 4], [1270, 5]].map(([x, i]) => g(x, 1150 + (i % 2) * 22, 0.85, casa(200, 230 + (i % 3) * 50, i < 3 ? "#8a6a6a" : "#5f7a90", { luz: i % 2 }))).join("") + feixe(560, 60, 566, 1180, 40, 120, 0.7) + clarao(566, 1150, 260, 0.9) + g(566, 1165, 1.3, flor(t, 1, "#fff")), { tr: "funde", som: [[0.4, "sombra"]] }),
   Q24(7, "e reino contra reino,", (c, t) => nuvemEscura(c, t), [540, 780, 1.03], [540, 780, 1.1], (t) => encosta("#4f5a6a", 1150) + g(200, 1190, 1.15, castelo24("#7a6f96", "#4a4260", "#c2593a", t)) + g(880, 1190, 1.15, castelo24("#6f8a9c", "#3f5566", "#e0b04a", t + 2)) + clarao(540, 1030, 400, 1) + g(540, 1195, 1.2, pedra(1)) + g(540, 1085, 2, lamparina(t)), { som: [[0.4, "vento"]] }),
-  A24(7, "e haverá pestes, fomes", ["21-fim", "epidemias e fomes;"], { tr: "funde" }),
+  A24(7, "e haverá pestes, fomes", ["21-fim", "epidemias e fome."], { tr: "funde" }),
   A24(7, "e terremotos em vários lugares.", [D, "Haverá terremotos em vários lugares,"], { som: [[0.3, "batida"], [0.8, "batida"]] }),
   A24(8, "Todas essas coisas são o princípio das dores.", [D, "Isso será apenas o começo das dores."], { tr: "funde", som: [[0.4, "vento"]] }),
   A24(9, "Então vos entregarão para serdes atormentados", [D, "Pois vos entregarão aos tribunais"], { tr: "funde", musica: "noite", som: [[0.4, "passos"]] }),

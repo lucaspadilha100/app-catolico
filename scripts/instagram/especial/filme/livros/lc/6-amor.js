@@ -6,7 +6,7 @@ const balcao6 = (c, t, dentro) => vila(c, t, "dia") + cam(c, `<path d="M-300 380
 const presente6 = (s, cor, fita) => g(0, 0, s, `<rect x="-60" y="-50" width="120" height="100" rx="8" fill="${cor}"/><path d="M0 -50 V50 M-60 0 H60" stroke="${fita}" stroke-width="16"/><path d="M0 -50 Q-50 -96 -44 -54 Q-30 -40 0 -50 Q50 -96 44 -54 Q30 -40 0 -50Z" fill="${fita}"/>`);
 
 const planos = [
-  L6("a", 27, "Mas a vós, que me ouvis, eu digo:", (t, d) => {
+  L6("a", 27, "Mas eu digo a vós que me ouvis:", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return planicie6(c, t, "dia", quem("rute", 215, 1250, 2.15, t, { pose: "ouvido", cara: "feliz", olhar: 0.6 }) + quem("eli", 860, 1250, 2.15, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6 }) + clarao(540, 760, 420, 0.5) + J(540, 1235, 2.4, t, { pose: "leva7", fala: 1, cara: "riso", olhar: S(t * 2) * 0.6 }) + alas(t, ["dan", "mara", "moco", "idosa"], 1240, 2, { pose: "peito", cara: "feliz" }));
   }, { tr: "luz", musica: "sereno", som: [[0.4, "passaros"]] }),
@@ -26,7 +26,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return quartoM(c, t, "noite") + cam(c, bom6(300, 1240, 2.3, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.7 }) + g(560, 1190, 1.3, lamparina(t)) + quadro(780, 560, 0.9, `or6${Math.round(d * 100)}`, `<rect x="-300" y="-220" width="600" height="440" fill="#ffe2a0"/>` + clarao(0, 40, 260, 0.8) + inimigo6(0, 250, 1.35, t, { pose: "peito", cara: "feliz", olhar: 0 }))) + poeira(t, 14);
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  L6("a", 29, "A quem te bater numa face,", (t, d) => {
+  L6("a", 29, "Se alguém te bater numa face,", (t, d) => {
     const c = zum(t, d, 1.05, 1.14);
     return vila(c, t, "ouro") + multiplica("#8a7f9c", 0.25) + cam(c, inimigo6(880, 1250, 2.2, t, { dir: 1, pose: "ombrinhos", cara: "triste", cima: -0.5 }) + bom6(330, 1290, 2.7, t, { pose: "bocaL" in POSES ? "bocaL" : "queixo", cara: "triste", olhar: 0.5, cima: 0 }) + vezes(3, (i) => g(540 + i * 30, 650 - i * 36, pop(t, 0.1 + i * 0.12, 0.3) * 0.8, estrelinha(0, 0, 1.4, t * 80))));
   }, { tr: "funde", som: [[0.1, "batida"]] }),
@@ -34,11 +34,11 @@ const planos = [
     const c = zum(t, d, 1.05, 1.12);
     return vila(c, t, "ouro") + clarao(400, 760, 520, 0.8) + cam(c, bom6(340, 1280, 2.6, t, { pose: "noPeito5", cara: "feliz", olhar: [[0, -0.8], [0.8, 0.8]] }) + inimigo6(830, 1260, 2.3, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.5, "vento"]] }),
-  L6("a", 29, "E a quem te tirar o manto,", (t, d) => {
+  L6("a", 29, "E se alguém te tirar o manto,", (t, d) => {
     const c = vai(t, d, 510, 570, 1.03), u = ease(t / d), x = 60 * u;
     return colinas(c, t, "dia") + cam(c, bom6(250, 1245, 2.3, t, { pose: "maos", cara: "surpresa", olhar: 0.7, roupa: { tunica: "#e9a05a", manto: "#e9a05a", pele: 2, cabelo: "#17100a", barba: 1 } }) + inimigo6(800 + x, 1245, 2.25, t, { dir: 1, anda: "anda", pose: "carrega", cara: "serio" }) + g(840 + x, 1000, 1, `<path d="M-130 -30 Q-60 -84 60 -60 Q150 -40 130 40 Q60 90 -60 70 Q-150 50 -130 -30Z" fill="#5a6f9a"/><path d="M-90 -20 Q0 10 100 -20 M-90 26 Q0 50 90 24" stroke="#465a80" stroke-width="10" fill="none"/>`));
   }, { tr: "desliza", som: [[0.3, "papel"], [0.8, "passos"]] }),
-  L6("a", 29, "não impeças de levar também a túnica.", (t, d) => {
+  L6("a", 29, "deixa que leve também a túnica.", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return colinas(c, t, "ouro") + cam(c, bom6(280, 1250, 2.35, t, { pose: "oferece", cara: "riso", olhar: 0.7, roupa: { tunica: "#f1e6d0", manto: "#f1e6d0", pele: 2, cabelo: "#17100a", barba: 1 } }) + inimigo6(840, 1250, 2.3, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }) + g(lerp(470, 560, ease(t / d)), 985, 0.95, `<rect x="-92" y="-44" width="184" height="88" rx="16" fill="#e9a05a"/><path d="M-92 -6 H92 M-92 20 H92" stroke="#c98043" stroke-width="9"/><path d="M-30 -44 q30 26 60 0" stroke="#c98043" stroke-width="10" fill="none"/>`));
   }, { tr: "funde", som: [[0.4, "papel"]] }),
@@ -46,15 +46,15 @@ const planos = [
     const c = vai(t, d, 515, 565, 1.03);
     return balcao6(c, t, quem("rute", 270, 1200, 2.2, t, { pose: "oferece", cara: "riso", olhar: 0.7, mao: g(20, -8, 0.62, pao6(1)) }) + `<path d="M-200 1130 H480 V1280 H-200Z" fill="#a5703f"/><path d="M-230 1120 H500" stroke="#c08a52" stroke-width="30" stroke-linecap="round"/>` + vezes(5, (i) => g(-150 + i * 118, 1086, 0.8, pao6(1))) + quem("idoso", 650, 1250, 2.05, t, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.6 }) + quem("menina2", 870, 1262, 2.05, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6 }) + quem("moco", 1180, 1250, 2.05, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.6 }));
   }, { tr: "luz", musica: "caminho", som: [[0.4, "risada"]] }),
-  L6("a", 30, "e não reclames de volta o que é teu a quem o tomar.", (t, d) => {
+  L6("a", 30, "e não peças de volta o que alguém tirou de ti.", (t, d) => {
     const c = zum(t, d, 1.02, 1.07), u = 180 * t / d;
     return relva(c, t, "ouro") + cam(c, inimigo6(780 + u, 1200, 1.75, t, { anda: "anda", pose: "ombro", cara: "surpresa", olhar: -0.5, mao: g(0, -10, 0.8, saco(1, "#c9a15a")) }) + bom6(320, 1250, 2.4, t, { pose: "acena", cara: "riso", olhar: 0.7 }) + g(120, 1255, 1, cesto(0)) + g(-180, 1240, 1.2, ovelha(t)));
   }, { tr: "desliza", som: [[0.3, "passos"], [0.9, "vento"]] }),
-  L6("b", 31, "Assim como quereis que os homens vos façam,", (t, d) => {
+  L6("b", 31, "O que quereis que os outros vos façam,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return colinas(c, t, "dia") + cam(c, quem("rapaz", 700, 1262, 2.35, t, { ajoelha: 0.7, pose: "oferece", dir: -1, cara: "triste", olhar: 0.7, cima: 0.6 }) + quem("menina", 300, 1255, 2.45, t, { pose: "oferece", cara: "riso", olhar: 0.7, cima: -0.4 }) + g(1010, 1240, 1.1, pedra(1)) + g(1200, 1240, 1.2, arvore(t, 3)));
   }, { tr: "funde", som: [[0.4, "passos"]] }),
-  L6("b", 31, "fazei também vós a eles.", (t, d) => {
+  L6("b", 31, "fazei também a eles.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), p = Math.abs(S(t * 5)) * 16;
     return colinas(c, t, "ouro") + clarao(540, 800, 480, 0.6) + cam(c, quem("rapaz", 330, 1255 - p, 2.45, t, { pose: "oferece", cara: "riso", olhar: 0.7 }) + quem("menina", 740, 1262 - p, 2.35, t, { ajoelha: 0.4, dir: -1, pose: "oferece", cara: "riso", olhar: 0.7, cima: 0.5 }) + g(-140, 1240, 1.2, arvore(t, 3)) + g(1190, 1235, 1.2, ovelha(t)));
   }, { tr: "funde", som: [[0.3, "risada"]] }),
@@ -66,7 +66,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return planicie6(c, t, "dia", J(540, 1290, 2.8, t, { pose: "maos", fala: 1, cara: "feliz", olhar: S(t * 2) * 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  L6("a", 32, "Porque também os pecadores amam os que os amam.", (t, d) => {
+  L6("a", 32, "Os pecadores também amam aqueles que os amam.", (t, d) => {
     const c = zum(t, d, 1.02, 1.07);
     return salaZ(c, t, "noite") + cam(c, clarao(540, 900, 420, 0.7) + inimigo6(330, 1190, 2.3, t, { pose: "ombro5", cara: "riso", olhar: 0.7 }) + P("homem", 750, 1190, 2.25, t, { dir: -1, pose: "ombro5", cara: "riso", olhar: 0.7, k: 8, roupa: { tunica: "#7a6a4a", manto: "#8a4a3f", pele: 0, cabelo: "#5a3a1f", barba: 1 } }) + g(540, 1220, 1.5, mesa(300, g(-110, -34, 0.9, taca5(1)) + g(110, -34, 0.9, taca5(1)) + g(0, -30, 0.8, pao6(1)))));
   }, { tr: "funde", som: [[0.3, "risada"]] }),
@@ -78,7 +78,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return planicie6(c, t, "dia", J(330, 1255, 2.45, t, { pose: "leva7", fala: 1, cara: "feliz", olhar: 0.7 }) + ap("filipe", 780, 1250, 2.3, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.7 }) + ap("tome", 1190, 1245, 2.15, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.7 }) + ap("andre", -110, 1245, 2.15, t, { pose: "queixo", cara: "surpresa", olhar: 0.7 }));
   }, { tr: "funde" }),
-  L6("a", 33, "Porque também os pecadores fazem o mesmo.", (t, d) => {
+  L6("a", 33, "Os pecadores também fazem isso.", (t, d) => {
     const c = zum(t, d, 1.03, 1.09), v = S(t * 2.4) * 7;
     return vila(c, t, "ouro") + cam(c, `<path d="M540 420 V1200 M430 1220 H650" stroke="#8a5a34" stroke-width="30" stroke-linecap="round"/><g transform="rotate(${n1(v)} 540 460)"><path d="M210 460 H870" stroke="#a5703f" stroke-width="26" stroke-linecap="round"/></g>${[-1, 1].map((k) => { const x = 540 + k * 320, y = 460 + k * v * 5.6; return `<path d="M${x - 120} ${n1(y + 250)} L${x} ${n1(y)} L${x + 120} ${n1(y + 250)}" stroke="#7d5230" stroke-width="9" fill="none"/>` + g(x, y + 215, 1.05, presente6(1, k < 0 ? "#58b3a8" : "#e8737a", k < 0 ? "#f6c95c" : "#fff1dc")) + `<path d="M${x - 140} ${n1(y + 250)} H${x + 140} Q${x + 100} ${n1(y + 320)} ${x} ${n1(y + 320)} Q${x - 100} ${n1(y + 320)} ${x - 140} ${n1(y + 250)}Z" fill="${OURO}"/>`; }).join("")}` + inimigo6(-190, 1245, 2.2, t, { pose: "queixo", cara: "feliz", olhar: 0.7 }) + quem("moco", 1270, 1245, 2.2, t, { dir: -1, pose: "queixo", cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.3, "batida"]] }),
@@ -90,15 +90,15 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return planicie6(c, t, "ouro", g(-40, 1140, 1.4, arvore(t, 1)) + g(1130, 1140, 1.4, arvore(t, 4)) + clarao(540, 760, 460, 0.6) + J(540, 1280, 2.7, t, { pose: "bencao", fala: 1, cara: "feliz", olhar: [[0, 0.7], [d * 0.5, -0.7]] }));
   }, { tr: "funde" }),
-  L6("a", 34, "Porque também os pecadores emprestam uns aos outros,", (t, d) => {
+  L6("a", 34, "Os pecadores também emprestam uns aos outros,", (t, d) => {
     const c = vai(t, d, 515, 565, 1.02), u = (t * 0.9) % 1;
     return vila(c, t, "noite", { luz: 1 }) + cam(c, clarao(540, 1000, 420, 0.7) + inimigo6(230, 1245, 2.2, t, { pose: "oferece", cara: "feliz", olhar: 0.7 }) + P("homem", 540, 1245, 2.15, t, { pose: "oferece", cara: "feliz", olhar: 0.7, k: 8, roupa: { tunica: "#7a6a4a", manto: "#8a4a3f", pele: 0, cabelo: "#5a3a1f", barba: 1 } }) + quem("moco", 850, 1245, 2.2, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7 }) + [0, 1].map((i) => moeda11(lerp(370 + i * 310, 440 + i * 280, u), 960 - 60 * S(PI * u), 1.1, u * 180)).join(""));
   }, { tr: "funde", som: [[0.3, "batida"], [0.9, "batida"]] }),
-  L6("a", 34, "para receberem outro tanto.", (t, d) => {
+  L6("a", 34, "para receber a mesma coisa.", (t, d) => {
     const c = zum(t, d, 1.05, 1.12), n = Math.floor(cl(t / 1.1) * 9);
     return salaZ(c, t, "noite") + multiplica("#8a86a8", 0.2) + cam(c, `<path d="M-300 1030 H1400 V1090 H-300Z" fill="#a5703f"/><path d="M-300 1030 H1400" stroke="#c08a52" stroke-width="18"/>` + g(330, 1010, 1.5, torre6(9)) + g(750, 1010, 1.5, torre6(n)) + maozona(910, 1010 - n * 33 - 70, 200, 1.3, "#4a3f52", PELE[1]) + `<path d="M430 860 H650 M430 920 H650" stroke="#fff1dc" stroke-width="20" stroke-linecap="round" opacity="${n >= 9 ? 1 : 0.15}"/>`);
   }, { tr: "funde", som: [[0.2, "batida"], [0.6, "batida"], [1, "batida"]] }),
-  L6("b", 35, "Amai, pois, os vossos inimigos,", (t, d) => {
+  L6("b", 35, "Amai, portanto, os vossos inimigos,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return abismo6(c, t, "ouro", 6, clarao(540, 860, 460, 0.9) + bom6(400, 1130, 2, t, { pose: "abraco", cara: "riso", olhar: 0.7 }) + inimigo6(665, 1130, 2, t, { dir: -1, pose: "abraco", cara: "riso", olhar: 0.7 })) + faiscas(540, 700, t, 0.3, 14, 300);
   }, { tr: "luz", musica: "gloria", som: [[0.3, "coro"]] }),
@@ -110,7 +110,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return cam(c, ceu("dia"), 0.1) + cam(c, nuvem(100 + t * 16, 420, 1.2) + nuvem(860 + t * 10, 560, 0.9), 0.3) + clarao(540, 800, 520, 0.9) + cam(c, maozona(lerp(470, 330, ease(t / 1.1)), 960, -10, 1.35, "#5f7fa8", PELE[2]) + g(1080, 0, [-1, 1], maozona(lerp(470, 330, ease(t / 1.1)), 960, -10, 1.35, "#e2934c", PELE[2])) + vezes(6, (i) => { const u = cl((t - 0.3 - i * 0.1) / 1.3); return u <= 0 ? "" : g(540 + (i - 2.5) * 150 * u, 880 - 460 * u * (0.7 + sem(i) * 0.5), 0.7, borboleta(t + i, ["#f6c95c", "#e8737a", "#8fd3f5"][i % 3])); }));
   }, { tr: "luz", som: [[0.3, "vento"]] }),
-  L6("b", 35, "E a vossa recompensa será muito grande,", (t, d) => {
+  L6("b", 35, "Então a vossa recompensa será muito grande,", (t, d) => {
     const u = t / d, c = [540, lerp(820, 740, ease(u)), 1.03];
     return cam(c, ceu("ouro"), 0.08) + ceuDoPai(t, 0.9) + cam(c, vezes(12, (i) => { const w = 210 + i * 34, y = 640 + i * 52; return `<path d="M${540 - w} ${y} H${540 + w} L${540 + w + 14} ${y + 40} H${540 - w - 14}Z" fill="${i % 2 ? "#fff6dc" : "#ffe9b0"}"/>`; }) + g(540, 640, 0.55, cidadeSanta6(t)) + bom6(400, lerp(1230, 1080, u), lerp(2, 1.7, u), t, { anda: "anda", cara: "riso", cima: 0.8, olhar: 0.4 }) + inimigo6(690, lerp(1230, 1080, u), lerp(2, 1.7, u), t, { dir: -1, anda: "anda", cara: "riso", cima: 0.8, olhar: 0.4 }) + nuvens6(t, 1270, 11));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
@@ -122,7 +122,7 @@ const planos = [
     const c = zum(t, d, 1, 1.06);
     return cam(c, ceu("dia"), 0.08) + clarao(540, 380, 420, 1) + cam(c, `<circle cx="540" cy="380" r="104" fill="#ffd45e"/>`, 0.3) + cam(c, nuvem(150, 430, 1.1) + nuvem(930, 430, 1.1), 0.5) + chuva(t, 40, 0.35) + cam(c, `<rect x="-1200" y="900" width="1716" height="1800" fill="#8cc063"/><rect x="564" y="900" width="1736" height="1800" fill="#8cc063"/><path d="M516 900 H564 L640 2600 H440Z" fill="#d9b98a"/>${espigas6(t, -500, 460, 1010, 0.8, 14)}${espigas6(t + 1, 620, 1580, 1010, 0.8, 14)}` + bom6(270, 1245, 2.2, t, { pose: "ora", cara: "riso", cima: 0.7 }) + inimigo6(820, 1245, 2.2, t, { dir: -1, pose: "cruzados", cara: "serio", olhar: -0.6 }) + vezes(8, (i) => g([-260, -60, 120, 440, 640, 990, 1160, 1340][i], 1290, pop(t, 0.3 + i * 0.1, 0.4) * 1.2, flor(t, i, ["#e8737a", "#fff", "#f6c95c"][i % 3]))));
   }, { tr: "luz", musica: "sereno", som: [[0.2, "agua"], [0.8, "passaros"]] }),
-  L6("a", 36, "Sede, pois, misericordiosos,", (t, d) => {
+  L6("a", 36, "Sede, portanto, misericordiosos,", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return deserto(c, t, "tarde") + cam(c, g(-150, 1220, 1.3, palmeira(t)) + bom6(330, 1240, 2.35, t, { ajoelha: 0.6, pose: "oferece", cara: "feliz", olhar: 0.7, cima: -0.4 }) + inimigo6(740, 1262, 2.2, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.7, mao: "" }) + `<path d="M664 806 Q740 770 822 800 L818 830 Q740 800 668 838Z" fill="#fff8ec" stroke="#d9c9a8" stroke-width="5"/>` + g(560, 1245, 0.9, vaso(1, "#c98a5a")) + g(960, 1230, 1, pedra(1)));
   }, { tr: "funde", som: [[0.3, "agua"]] }),
@@ -142,11 +142,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return colinas(c, t, "ouro") + clarao(540, 800, 620, 0.9) + cam(c, quem("dan", 400, 1255, 2.5, t, { pose: "abraco", cara: "riso", olhar: 0.7 }) + quem("ze", 690, 1255, 2.5, t, { dir: -1, pose: "abraco", cara: "reza", olhar: 0.6 }) + quem("idosa", -110, 1240, 2.1, t, { pose: "ora", cara: "riso", olhar: 0.6 }) + quem("menina", 1160, 1255, 2.2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 })) + faiscas(540, 640, t, 0.3, 16, 340);
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  L6("b", 38, "Dai, e vos será dado:", (t, d) => {
+  L6("b", 38, "Dai,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return trigal6(c, t, "dia", quem("eli", 235, 1250, 2.2, t, { pose: "oferece", cara: "riso", olhar: 0.7, mao: g(20, 10, 0.8, saco(1, "#c9a15a")) }) + quem("mulher2", 640, 1250, 2.15, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + quem("menino2", 875, 1262, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }), { yf: 1460 });
   }, { tr: "desliza", som: [[0.4, "risada"]] }),
-  L6("b", 38, "porão na dobra do vosso manto", (t, d) => {
+  L6("b", 38, "e vos será dado:", (t, d) => {
     const c = zum(t, d, 1.05, 1.14);
     return trigal6(c, t, "dia", quem("eli", 540, 1290, 2.8, t, { pose: "maos", cara: "riso", olhar: 0, cima: 0.7 }) + `<path d="M360 985 Q540 1120 720 985 L700 1130 Q540 1240 380 1130Z" fill="#5f8ab4"/><path d="M360 985 Q540 1090 720 985 Q540 1050 360 985Z" fill="#e2ae42"/>` + graos6(t, 880, 500, 650, 1010, 26, 50) + maozona(1000, 480, 200, 1.2, "#c98a4a", PELE[1]), { yf: 1500 });
   }, { tr: "funde", som: [[0.3, "papel"]] }),
@@ -154,15 +154,15 @@ const planos = [
     const c = zum(t, d, 1.03, 1.08), u = cl(t / (d * 0.85));
     return trigal6(c, t, "dia", g(540, 1210, 1.7, medida6(0.15 + 0.85 * u, t, { id: 1 })) + graos6(t, 800, 380, 600, lerp(1150, 840, u), 30, 50) + g(880, 420, 1.3, `<path d="M-120 -20 Q0 -80 110 -40 L60 60 Q-40 90 -120 -20Z" fill="#c9a15a"/><path d="M-120 -20 Q-90 20 -60 40" stroke="#a5803f" stroke-width="10" fill="none"/>`, -14), { frente: 0 });
   }, { tr: "funde", som: [[0.2, "papel"], [0.9, "papel"]] }),
-  L6("b", 38, "bem calcada", (t, d) => {
+  L6("b", 38, "bem calcada e transbordante", (t, d) => {
     const c = zum(t, d, 1.05, 1.1), k = Math.abs(S(t * 5)) * 60;
     return trigal6(c, t, "dia", maozona(420, 640 + k, 80, 1.5, "#5f8ab4", PELE[2]) + maozona(680, 640 + k, 100, 1.5, "#5f8ab4", PELE[2]) + g(540, 1210, 1.7, medida6(1 - k / 700, t, { id: 2 })), { frente: 0 });
   }, { tr: "funde", som: [[0.3, "batida"], [0.9, "batida"]] }),
-  L6("b", 38, "e transbordante.", (t, d) => {
+  L6("b", 38, "será posta no vosso colo.", (t, d) => {
     const c = zum(t, d, 1.08, 1), u = ease(t / 0.8);
     return trigal6(c, t, "ouro", clarao(540, 860, 520, 0.8) + g(540, 1210, 1.7, medida6(1 + u, t, { id: 3 })) + graos6(t, 330, 800, 200, 1240, 22, 90) + graos6(t + 0.5, 750, 800, 880, 1240, 22, 90) + `<ellipse cx="200" cy="1240" rx="${n1(170 * u)}" ry="30" fill="#e2ae42"/><ellipse cx="880" cy="1240" rx="${n1(170 * u)}" ry="30" fill="#e2ae42"/>` + g(150, 1262, 1.3, galinha(t, 1)) + g(1120, 1255, 1.1, galinha(t + 1, 1)), { frente: 0 });
   }, { tr: "luz", som: [[0.2, "coro"], [0.7, "risada"]] }),
-  L6("b", 38, "Porque a medida que usardes para os outros", (t, d) => {
+  L6("b", 38, "Porque a mesma medida que usardes para os outros", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return balcao6(c, t, quem("mulher2", 800, 1240, 2.25, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + quem("eli", 270, 1200, 2.3, t, { pose: "oferece", cara: "riso", olhar: 0.7 }) + `<path d="M-200 1130 H560 V1290 H-200Z" fill="#a5703f"/><path d="M-230 1120 H580" stroke="#c08a52" stroke-width="30" stroke-linecap="round"/>` + g(120, 1110, 0.62, medida6(1.6, t, { id: 4 })) + g(545, 1010, 0.62, medida6(1.8, t, { id: 5 })));
   }, { tr: "desliza", som: [[0.4, "papel"]] }),

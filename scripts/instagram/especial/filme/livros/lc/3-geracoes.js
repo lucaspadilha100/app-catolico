@@ -114,15 +114,15 @@ const cAdao = (t, d) => { const c = zum(t, d, 1, 1.1); return jardim(c, t, "dia"
 const cDeus = (t, d) => { const u = ease((t - 0.2) / 1.2), c = chaves(t, [[0, 540, 900, 1.3], [d, 540, 760, 1]]); return ret("#1a1440") + op(0.25 + 0.75 * u, jardim(c, t)) + clarao(540, 170, 1100, 1) + raios(540, 150, 1700, t, 30, 0.6) + cam(c, feixe(540, -300, 540, 1260, 120, 420, 0.8) + vezes(26, (i) => { const v = (t * 0.55 + i / 26) % 1, a = v * 9 + i; return `<circle cx="${n1(540 + C(a) * 330 * (1 - v))}" cy="${n1(300 + v * 860)}" r="${n1(5 + sem(i) * 7)}" fill="${i % 2 ? "#ffe9ae" : "#fff"}" opacity="${(0.9 * (1 - v * 0.6)).toFixed(2)}"/>`; }) + adao(540, 1240, 2.3, t, { ajoelha: 1, pose: [[0, "peito"], [d * 0.55, "ora"]], cara: [[0, "dorme"], [d * 0.45, "surpresa"], [d * 0.62, "feliz"]], cima: [[d * 0.4, 0], [d * 0.6, 0.9]] })); };
 
 const planos = [
-  { f: 1, ref: "Lc 3,23", t: "O próprio Jesus, quando começou,", d: (t, d) => {
+  { f: 1, ref: "Lc 3,23", t: "Quando Jesus começou,", d: (t, d) => {
     const c = zum(t, d, 1.02, 1.1), x = lerp(330, 540, ease(t / d));
     return jordao(c, t, "madrugada") + op(ease(t / d), jordao(c, t, "ouro")) + clarao(880, 470, 800, 0.9) + raios(880, 470, 1200, t, 24, 0.3) + cam(c, `<path d="M-1200 1130 Q540 1080 2300 1140 V2400 H-1200Z" fill="#e0c088"/>` + P("jesus", x, 1240, 2.5, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + g(140, 1270, 1.2, ovelha(t)));
   }, tr: "luz", som: [[0.1, "passos"], [0.8, "passaros"]] },
-  { f: 1, ref: "Lc 3,23", t: "tinha cerca de trinta anos", d: (t, d) => {
+  { f: 1, ref: "Lc 3,23", t: "tinha cerca de trinta anos.", d: (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return jordao(c, t, "ouro") + clarao(540, 700, 900, 0.8) + cam(c, P("jesus", 540, 1330, 2.7, t, { pose: "peito", cara: "sereno", olhar: 0 }) + vezes(30, (i) => { const a = PI + PI * (i + 0.5) / 30; return estrelinha(540 + C(a) * 420, 830 + S(a) * 480, 1.05 * pop(t, 0.12 + i * (d - 0.8) / 30, 0.25), t * 50 + i * 24); }));
   }, som: [[0.2, "coro"]] },
-  { f: 1, ref: "Lc 3,23", t: "e era, como se pensava,", d: (t, d) => {
+  { f: 1, ref: "Lc 3,23", t: "Era, como se pensava,", d: (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return mercado(c, t) + cam(c, P("idosa", 230, 1240, 2.2, t, { pose: "noPeito", fala: 1, cara: "feliz", olhar: 0.7, k: 2 }) + P("homem2", 560, 1250, 2.2, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6, k: 4 }) + P("idoso", 860, 1240, 2.2, t, { dir: -1, pose: "peito", fala: Math.floor(t * 3) % 2, cara: "feliz", olhar: 0.6, k: 7 }));
   }, tr: "funde", som: [[0.2, "passos"]] },

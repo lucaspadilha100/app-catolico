@@ -3,15 +3,15 @@ const canto20 = (c, t, n = "ouro", o = {}) => horto(c, t, n, { tumulo: [-60, 114
 const doisAnjos = (t, o = {}) => anjo(620, 985, 1.75, t, { pose: "maos", olhar: -0.6, k: 1, ...(o[0] ?? {}) }) + anjo(1290, 985, 1.75, t, { dir: -1, pose: "maos", olhar: 0.7, k: 4, ...(o[1] ?? {}) });
 
 const planos = [
-  N20("a", 11, "Enquanto chorava, abaixou-se", (t, d) => {
+  N20("a", 11, "Enquanto chorava,", (t, d) => {
     const u = ease((t - 0.3) / 0.8), c = zum(t, d, 1.05, 1.14, 460, 820);
     return canto20(c, t, "ouro", { tumulo: [780, 1150, 1.6, 1, 0.3] }) + multiplica("#9a8ac0", 0.2) + cam(c, dama(0, 370, 1245, 2.35, t, { ajoelha: [[0.3, 0], [1, 1]], pose: [[0, "nosOlhos"], [0.9, "joelhos"]], tomba: 7 * u, inclina: 9 * u, cara: "triste", lagrima: 1, olhar: 0.7, cima: -0.3 }));
   }, { som: [[0.4, "vento"]] }),
-  N20("a", 11, "e olhou para dentro do sepulcro.", (t, d) => {
+  N20("a", 11, "abaixou-se para olhar dentro do sepulcro.", (t, d) => {
     const u = ease(t / d), c = [lerp(-40, 90, u), 810, 1.12];
     return dentro(c, t, { semPanos: 1, luz: 0.8 }) + clarao(1000, 760, 900 * u, 0.8) + cam(c, dama(0, -120, 1240, 2.15, t, { ajoelha: 1, pose: "peito", tomba: 5, cara: [[0, "triste"], [1, "surpresa"]], lagrima: 1, olhar: 0.8, cima: 0.1 }));
   }, { tr: "funde" }),
-  N20("a", 12, "Viu dois anjos vestidos de branco,", (t, d) => {
+  N20("a", 12, "E viu dois anjos vestidos de branco,", (t, d) => {
     const u = sai((t - 0.15) / 0.8), c = zum(t, d, 1.08, 1, 955, 800);
     return dentro(c, t, { semPanos: 1, luz: 0.8 }) + clarao(955, 760, 1100 * u, 0.9) + cam(c, op(cl(u * 1.5), doisAnjos(t)));
   }, { tr: "luz", musica: "gloria", som: [[0.2, "coro"]] }),

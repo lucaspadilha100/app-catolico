@@ -32,8 +32,8 @@ const planos = [
     const c = z27(t, d, 1.12, 1);
     return calvario(c, t, "tarde", { luz: [540, 520, 900] }) + cam(c, clarao(540, 560, 620, 0.85) + raios(540, 540, 900, t, 26, 0.25) + cruz2(540, 1000, 1.12, t, { cabeca: -6 }) + vulto(P("maria", 235, 1165, 0.95, t, { pose: "ora", roupa: { aureola: 0 } }) + P("evangelista", 90, 1180, 0.98, t, { pose: "noPeito", roupa: { aureola: 0 } }) + P("mulher", 370, 1165, 0.92, t, { pose: "noPeito" }), "#3a2438"));
   }, { tr: "funde", pausa: 0.6, som: [[0.3, "coro"]] }),
-  M27("35a", 35, "repartiram as roupas dele,", 0, { usa: ["sexta2-cruz", "e fizeram delas quatro partes,", { v: 1, z: 1.05 }], tr: "funde" }),
-  M27("35a", 35, "tirando a sorte.", 0, { usa: ["sexta2-cruz", "mas tiremos a sorte para ver com quem ficará.”", { v: 1, z: 1.05 }], som: [[0.7, "batida"]] }),
+  M27("35a", 35, "repartiram as roupas dele,", 0, { usa: ["sexta2-cruz", "e as dividiram em quatro partes,", { v: 1, z: 1.05 }], tr: "funde" }),
+  M27("35a", 35, "tirando a sorte.", 0, { usa: ["sexta2-cruz", "Vamos tirar a sorte para ver com quem ela fica.”", { v: 1, z: 1.05 }], som: [[0.7, "batida"]] }),
   M27("35b", 35, "Assim se cumpriu", (t, d) => {
     const c = z27(t, d, 1, 1.1, 540, 700);
     return calvario(c, t, "tempestade", { semCidade: 1, luz: [540, 460, 800] }) + cam(c, cruz2(540, 960, 0.8, t, {}) + clarao(540, 1090, 420, 0.7) + g(540, 1150, 1.5, rolo(t, 1, ease(t / 1.2), 5)));

@@ -2,8 +2,8 @@
 const R = PARTES["20-respiros"], CONFISSAO = PARTES["20-cenaculo"].at(-1);
 // a voz para depois de "Maria!", "Mestre" e "Senhor meu e Deus meu!"
 const comPausa = (l, ...ps) => l.map((p) => { const q = ps.find(([txt]) => p.t.includes(txt)); return q ? { ...p, pausa: q[1] } : p; });
-const MADALENA = { 4: { t: "Dito isso, voltou-se para trás e viu Jesus de pé," }, 14: { t: "Mas vai a meus irmãos e dize-lhes" }, 11: { musica: "gloria" } };
-const noCenaculo = PARTES["pascoa-cenaculo"].findIndex((p) => p.t === "eles lhes serão perdoados;");
+const MADALENA = { 4: { t: "Depois de dizer isso, olhou para trás e viu Jesus de pé," }, 14: { t: "Mas vai aos meus irmãos e dize-lhes" }, 11: { musica: "gloria" } };
+const noCenaculo = PARTES["pascoa-cenaculo"].findIndex((p) => p.t === "os pecados lhes serão perdoados;");
 const planos = [
   { f: 0, t: "Evangelho de Jesus Cristo segundo São João. Capítulo 20.", limpo: 1, musica: "gloria", pausa: 0.9, som: [[0.2, "passaros"], [1.1, "coro"]], d: capa("JOÃO", 20, R[0].d) },
   ...trecho("20-manha", 1, 3),

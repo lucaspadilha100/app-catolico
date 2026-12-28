@@ -65,7 +65,7 @@ const planos = [
     const c = zu(t, d, 1, 1.08, 540, 800);
     return colinas(c, t, "tarde") + cam(c, clarao(700, 940, 500, 0.6) + g(700, 1150, 1.2, miniTemplo(1 - 0.75 * ease((t - 0.3) / 0.9))) + poeirada(700, 1150, t) + P("jesus", 240, 1240, 2.5, t, { fala: 1, cara: "serio", olhar: 0.5, pose: "peito" }));
   }, { tr: "funde", som: [[0.4, "batida"]] }),
-  Q(5, "e eu o levantarei em três dias.”", (t, d) => {
+  Q(5, "e em três dias eu o levantarei.”", (t, d) => {
     const u = cl(t / d), k = u * 3, q = Math.min(2, Math.floor(k)), v = k % 1, c = zu(t, d, 1, 1.08, 540, 800);
     return cam(c, ceu(["noite", "madrugada", "ouro"][q]), 0.08) + (q === 0 ? cam(c, estrelas(t, 60, 800), 0.1) : "") + clarao(lerp(80, 1000, v), 640 - 300 * S(v * PI), 300, 0.9) + `<circle cx="${n1(lerp(80, 1000, v))}" cy="${n1(640 - 300 * S(v * PI))}" r="56" fill="#ffe27a"/>` + cam(c, `<path d="M-900 1130 Q540 1080 2000 1130 V2400 H-900Z" fill="${["#33405f", "#6a7a6a", "#84c46a"][q]}"/>` + clarao(700, 940, 640 * ease((u - 0.55) / 0.3), 1) + g(700, 1150, 1.2, miniTemplo(cl(0.25 + 0.75 * ease(u * 1.2)))) + P("jesus", 240, 1240, 2.5, t, { fala: 1, cara: "feliz", olhar: 0.5, pose: "maos" }));
   }, { tr: "funde", som: [[1.2, "coro"]] }),

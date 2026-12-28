@@ -5,15 +5,15 @@ const daQuinta = (v, trocas, o = {}) => PARTES["quinta-amor"].filter((p) => p.re
 const planos = [
   { f: 0, t: "Evangelho de Jesus Cristo segundo São João. Capítulo 17.", limpo: 1, musica: "gloria", pausa: 0.9, som: [[0.2, "vento"], [1.2, "coro"]], d: capa("JOÃO", 17, R[0].d) },
   ...trecho("17-gloria", 1, 1, { tr: "luz", musica: "sereno" }),
-  ...daQuinta(1, { 2: "para que o teu Filho te glorifique," }),
+  ...daQuinta(1, { 0: "Jesus levantou os olhos para o céu e disse:", 2: "Glorifica o teu Filho, para que o teu Filho te glorifique," }),
   ...trecho("17-gloria", 2, 5, { tr: "luz" }),
   ...trecho("17-nome", 6, 10, { tr: "luz", musica: "sereno" }),
   respiro(2.8, R[1].d, { k: 1, som: [[0.6, "passaros"]] }),
   ...trecho("17-guarda", 11, 16, { tr: "luz" }),
   ...trecho("17-envio", 17, 19, { tr: "luz" }),
   respiro(2.8, R[2].d, { k: 2, som: [[0.3, "vento"]] }),
-  ...daQuinta(20, { 0: "Não rogo somente por eles," }, { musica: "sereno" }),
-  ...daQuinta(21, { 1: "como tu, Pai, estás em mim e eu em ti;" }, { tr: "funde" }),
+  ...daQuinta(20, { 0: "Eu não rogo só por eles," }, { musica: "sereno" }),
+  ...daQuinta(21, { 1: "Como tu, Pai, estás em mim, e eu em ti," }, { tr: "funde" }),
   ...trecho("17-um", 21, 26, { tr: "luz", musica: "gloria" }),
   fimDoCapitulo((t, d) => R[0].d(t + 2, d + 2, 540), "Continua no capítulo 18"),
 ];

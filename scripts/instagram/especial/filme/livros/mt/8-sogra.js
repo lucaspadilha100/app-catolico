@@ -16,7 +16,7 @@ const planos = [
   C8(14, "Jesus viu que a sogra dele", (c, t) => casaDentro(c, t), [560, 800, 1.04], [500, 830, 1.12], (t) => { const x = lerp(1100, 800, sai(t / 1.2)); return clarao(x, 820, 560, 0.8) + leito(t, 330, 1190, 1.15, { cara: "triste", febre: 1 }) + P("jesus", x, 1215, 2.4, t, { dir: -1, anda: t < 1.1 ? "anda" : 0, pose: t < 1.1 ? null : "junto8m", cara: "sereno", olhar: 0.7, cima: -0.4 }); }, { tr: "funde", som: [[0, "passos"], [0.5, "passos"]] }),
   M8(14, "estava de cama, com febre.", ["mc-1-29-39", "A sogra de Simão estava de cama, com febre,"], { som: [[0.3, "vento"]] }),
   C8(15, "Jesus tocou a mão dela,", (c, t) => casaDentro(c, t), [540, 880, 1.1], [500, 930, 1.3], (t) => clarao(500, 980, 520, 0.9) + P("jesus", 790, 1190, 2.45, t, { dir: -1, pose: [[0, "maos"], [0.35, "toca8m"]], cara: "feliz", olhar: 0.7, cima: -0.6, tomba: 8 }) + leito(t, 400, 1210, 1.4, { cara: [[0, "triste"], [0.7, "surpresa"]], febre: 1 }), { tr: "luz", som: [[0.5, "coro"]] }),
-  M8(15, "e a febre a deixou.", ["4-cafarnaum", "e a febre a deixou."], { som: [[0.1, "vento"], [0.5, "coro"]] }),
+  M8(15, "e a febre a deixou.", ["4-cafarnaum", "e a febre passou."], { som: [[0.1, "vento"], [0.5, "coro"]] }),
   M8(15, "Ela se levantou", ["mc-1-29-39", "Na mesma hora a febre a deixou,"], { som: [[0.2, "estouro"], [0.5, "risada"]] }),
   M8(15, "e começou a servi-los.", ["mc-1-29-39", "e ela começou a servi-los."], { tr: "desliza", som: [[0.3, "risada"]] }),
   M8(16, "Ao entardecer,", ["mc-1-29-39", "Ao entardecer, depois que o sol se pôs,"], { tr: "funde", som: [[0.2, "vento"]] }),

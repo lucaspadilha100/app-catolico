@@ -13,7 +13,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 12:1-11": {
       paragrafos: [
-        "Seis dias antes da Páscoa, Jesus está em Betânia, na casa dos amigos. Marta serve, Lázaro está à mesa, e Maria derrama sobre os pés de Jesus um bálsamo caríssimo, enxugando-os com os cabelos. E “a casa inteira se encheu do perfume do bálsamo”. Judas reclama do desperdício, mas o Evangelho nos diz que ele não se importava com os pobres.",
+        "Seis dias antes da Páscoa, Jesus está em Betânia, na casa dos amigos. Marta serve, Lázaro está à mesa, e Maria derrama sobre os pés de Jesus um bálsamo caríssimo, enxugando-os com os cabelos. E “a casa inteira ficou cheia do cheiro do perfume”. Judas reclama do desperdício, mas o Evangelho nos diz que ele não se importava com os pobres.",
         "Jesus defende Maria. O gesto dela é amor que não faz conta, e anuncia, sem que ela saiba, a sepultura do Senhor. Quando diz que os pobres sempre estarão conosco, Jesus não os despreza: lembra que o amor a ele e o amor aos pobres caminham juntos, e que há horas em que só cabe adorar.",
         "Diante de Jesus podemos ser Marta, que serve, Maria, que adora, ou Judas, que mede tudo pelo dinheiro. Às vezes economizamos com Deus: o tempo da oração, a Missa, a generosidade. Maria nos ensina a dar o melhor, sem regatear.",
       ],
@@ -21,7 +21,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 13:21-33.36-38": {
       paragrafos: [
-        "Na última ceia, Jesus fica perturbado e anuncia: “um de vós me há de entregar”. Os discípulos se olham sem entender. O discípulo amado, reclinado junto ao peito do Mestre, pergunta quem é. Jesus dá o pão molhado a Judas, e Judas sai. “E já era noite.” Logo depois, Pedro promete dar a vida por Jesus, e ouve que vai negá-lo três vezes.",
+        "Na última ceia, Jesus fica perturbado e anuncia: “um de vós vai me entregar”. Os discípulos se olham sem entender. O discípulo amado, reclinado junto ao peito do Mestre, pergunta quem é. Jesus dá o pão molhado a Judas, e Judas sai. “E já era noite.” Logo depois, Pedro promete dar a vida por Jesus, e ouve que vai negá-lo três vezes.",
         "Na mesma mesa estão duas quedas. Judas entrega o Mestre e se afasta para a noite. Pedro, cheio de boa vontade, confia demais em si e também cairá. A diferença está no que vem depois: Pedro vai chorar e voltar ao Senhor, e será perdoado. A noite de Judas não precisava ser a última palavra; a misericórdia estava à mesa com ele.",
         "Todos nós conhecemos as nossas promessas grandes e as nossas fraquezas. Jesus não se surpreende com elas. O perigo é sair da sua presença e fechar-se na noite. Quando cairmos, voltemos depressa, e a confissão será o caminho de volta.",
       ],
@@ -29,7 +29,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 13:1-15": {
       paragrafos: [
-        "São João abre a narração da ceia com uma frase que resume tudo: Jesus, “que tinha amado os seus que estavam no mundo, amou-os até o fim”. E então o Senhor se levanta, tira as vestes, cinge uma toalha e lava os pés dos discípulos, trabalho que se deixava aos servos. Pedro resiste, mas ouve: “Se eu não te lavar, não terás parte comigo.”",
+        "São João abre a narração da ceia com uma frase que resume tudo: Jesus, “tinha amado os seus, que estavam no mundo, e os amou até o fim”. E então o Senhor se levanta, tira as vestes, cinge uma toalha e lava os pés dos discípulos, trabalho que se deixava aos servos. Pedro resiste, mas ouve: “Se eu não te lavar, não terás parte comigo.”",
         "Foi nessa mesma ceia que Jesus deixou a Eucaristia e confiou aos Apóstolos o sacerdócio, para que o seu sacrifício continuasse presente na Igreja (CIC 1337). O lava-pés mostra o sentido desse dom: o Senhor se abaixa até nós, purifica e serve. Antes de pedir que lavemos os pés uns dos outros, ele deixa que o recebamos. Ninguém serve como Cristo sem antes ser lavado por ele.",
         "Por isso ele diz: “eu vos dei o exemplo”. Quem comunga o Corpo de Cristo é chamado a se ajoelhar diante do irmão: o doente da família, o vizinho difícil, o pobre que ninguém quer ver. Não é um gesto bonito para uma noite só, mas o modo de viver de quem pertence a Jesus.",
       ],
@@ -46,7 +46,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 20:1-9": {
       paragrafos: [
-        "No primeiro dia da semana, “quando ainda estava escuro”, Maria Madalena vai ao sepulcro e encontra a pedra retirada. Corre a avisar Pedro e o discípulo amado. Os dois correm também. O mais jovem chega primeiro, mas espera; Pedro entra e vê os lençóis no chão e o lenço dobrado à parte. Depois entra o outro discípulo, “e viu, e creu”.",
+        "No primeiro dia da semana, “quando ainda estava escuro”, Maria Madalena vai ao sepulcro e encontra a pedra retirada. Corre a avisar Pedro e o discípulo amado. Os dois correm também. O mais jovem chega primeiro, mas espera; Pedro entra e vê os lençóis no chão e o lenço dobrado à parte. Depois entra o outro discípulo, “viu e creu”.",
         "O sepulcro vazio, por si só, ainda não explica tudo; mas é o primeiro sinal de que algo novo aconteceu (CIC 640). São João Crisóstomo, nas Homilias sobre o Evangelho de São João, observa que um ladrão não teria deixado os lençóis para trás. O discípulo que amava olha os sinais com o coração aberto e crê. Os outros só entenderão aos poucos, quando o próprio Ressuscitado lhes abrir a Escritura e se mostrar vivo. A fé pascal nasce assim: de sinais pequenos acolhidos com amor.",
         "Muitas vezes também nós chegamos ao sepulcro no escuro, com tristezas, lutos e perguntas sem resposta. A Páscoa não apaga a dor de um golpe, mas nos garante que a morte não tem a última palavra. Cristo ressuscitou de verdade. Corramos como aqueles discípulos, entremos, olhemos com fé, e levemos essa alegria para casa.",
       ],
@@ -94,7 +94,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 15:9-17": {
       paragrafos: [
-        "Jesus fala aos discípulos do amor que vem do Pai, passa por ele e chega até nós: “Como meu Pai me amou, assim também eu vos amei. Permanecei no meu amor.” E dá o seu mandamento: que nos amemos uns aos outros como ele nos amou. A medida é a cruz: “dar a própria vida pelos seus amigos”.",
+        "Jesus fala aos discípulos do amor que vem do Pai, passa por ele e chega até nós: “Assim como meu Pai me amou, eu também vos amei. Permanecei no meu amor.” E dá o seu mandamento: que nos amemos uns aos outros como ele nos amou. A medida é a cruz: “dar a própria vida pelos seus amigos”.",
         "Jesus nos chama de amigos, e não de servos, porque nos deu a conhecer tudo o que ouviu do Pai. E lembra quem tomou a iniciativa: “Não fostes vós que me escolhestes; fui eu que vos escolhi.” São Matias, escolhido para ocupar entre os Doze o lugar que Judas deixou, é um exemplo disso. A vocação não é mérito nosso, é dom, e vem com uma missão: ir e dar fruto que permaneça.",
         "A fé cristã não começa com o nosso esforço, mas com o amor de Deus que nos alcança primeiro. Isso tira de nós o peso de querer merecer tudo e nos dá alegria. E nos coloca em movimento: quem se sabe amado por Cristo aprende a amar os irmãos com paciência, perdão e serviço. É esse o fruto que dura.",
       ],
@@ -102,7 +102,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 13:16-20": {
       paragrafos: [
-        "Logo depois de lavar os pés dos discípulos, Jesus explica: “o servo não é maior do que o seu senhor”. Se o Mestre se abaixou, os discípulos não podem querer os primeiros lugares. E acrescenta: “sereis bem-aventurados se as praticardes.” Não basta saber; é preciso fazer.",
+        "Logo depois de lavar os pés dos discípulos, Jesus explica: “o servo não é maior do que o seu senhor”. Se o Mestre se abaixou, os discípulos não podem querer os primeiros lugares. E acrescenta: “bem-aventurados sereis, se as puserdes em prática.” Não basta saber; é preciso fazer.",
         "Jesus também fala da traição que se aproxima, com palavras da Escritura: alguém que come o pão com ele vai se levantar contra ele. Ele avisa antes, para que os discípulos não percam a fé quando isso acontecer. E garante que quem recebe aquele que ele envia, recebe a ele mesmo e ao Pai.",
         "Duas lições ficam para nós. A primeira: o caminho cristão é o do serviço humilde, sem buscar honra. A segunda: Deus vem até nós por meio de pessoas que ele envia: os pais, o padre, o catequista, o irmão que nos corrige. Acolhê-los com fé é acolher o próprio Cristo.",
       ],
@@ -127,14 +127,14 @@ const parte: ParteDasReflexoes = {
     "JHN 13:31-33a.34-35": {
       paragrafos: [
         "Judas acaba de sair da sala da ceia, e Jesus diz: “Agora o Filho do Homem é glorificado”. A traição começa, a cruz se aproxima, e Jesus fala em glória. Para ele, a glória é amar até o fim. Chama os discípulos de “Filhinhos” e lhes deixa, como herança, um mandamento novo.",
-        "O mandamento de amar o próximo já existia. O que é novo é a medida: “assim como eu vos amei”. Jesus ama primeiro, ama quem o vai negar e abandonar, ama até dar a vida. A caridade é o mandamento novo (CIC 1823) e a plenitude da Lei (Rm 13,10). E ela se torna o sinal que identifica os discípulos: “Nisto todos conhecerão que sois meus discípulos”.",
+        "O mandamento de amar o próximo já existia. O que é novo é a medida: “como eu vos amei”. Jesus ama primeiro, ama quem o vai negar e abandonar, ama até dar a vida. A caridade é o mandamento novo (CIC 1823) e a plenitude da Lei (Rm 13,10). E ela se torna o sinal que identifica os discípulos: “Nisto todos saberão que sois meus discípulos”.",
         "O mundo não vai reconhecer os cristãos pelos títulos, pelas roupas ou pelos discursos, mas pelo amor concreto entre eles. Uma família que se perdoa, uma comunidade onde os pobres são acolhidos, uma paróquia sem fofoca nem divisão falam de Cristo mais do que muitas palavras. Peçamos a graça de amar como ele, sobretudo onde é mais difícil.",
       ],
       pergunta: "Quem me reconheceria como discípulo de Jesus pelo modo como eu amo?",
     },
     "JHN 14:21-26": {
       paragrafos: [
-        "Jesus diz que quem guarda os seus mandamentos é quem o ama, e a esse ele se manifestará. Judas, o outro apóstolo que não é o Iscariotes, pergunta por que se manifestará aos discípulos e não ao mundo. A resposta é bonita: “Se alguém me ama, guardará a minha palavra; meu Pai o amará, e nós viremos a ele e faremos nele morada.”",
+        "Jesus diz que quem guarda os seus mandamentos é quem o ama, e a esse ele se manifestará. Judas, o outro apóstolo que não é o Iscariotes, pergunta por que se manifestará aos discípulos e não ao mundo. A resposta é bonita: “Se alguém me ama, guardará a minha palavra. Meu Pai o amará, e nós viremos a ele e faremos nele a nossa morada.”",
         "Deus não quer apenas visitar a pessoa de vez em quando. Quer morar nela. Pela graça, o Pai, o Filho e o Espírito Santo habitam na alma de quem ama e guarda a palavra de Jesus (CIC 260). E o Espírito Santo, o Consolador, vem ensinar e recordar tudo o que Jesus disse.",
         "Às vezes procuramos Deus longe, em sinais extraordinários. Ele está mais perto: na alma em graça, na palavra guardada, no mandamento vivido. Quando esquecemos o que Jesus ensinou, o Espírito nos faz lembrar, na oração e na vida da Igreja.",
       ],
@@ -142,7 +142,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 14:27-31b": {
       paragrafos: [
-        "Antes de partir, Jesus deixa um presente: “A paz vos deixo, a minha paz vos dou; eu não vo-la dou como o mundo a dá.” E repete o que já tinha dito: “Não se perturbe o vosso coração”. Ele vai para o Pai, e os discípulos, se o amassem de verdade, se alegrariam com isso.",
+        "Antes de partir, Jesus deixa um presente: “Eu vos deixo a paz, eu vos dou a minha paz. Não vos dou a paz como o mundo a dá.” E repete o que já tinha dito: “Não se perturbe o vosso coração”. Ele vai para o Pai, e os discípulos, se o amassem de verdade, se alegrariam com isso.",
         "A paz do mundo depende de tudo estar bem: saúde, dinheiro, ninguém nos incomodando. A paz de Cristo é outra. Ele a dá na véspera da Paixão, sabendo que vem o príncipe deste mundo, que nada tem nele. Quando diz que o Pai é maior, fala segundo a sua humanidade, como lê Santo Agostinho no livro Sobre a Trindade. O Símbolo atribuído a Santo Atanásio confessa que o Filho é igual ao Pai segundo a divindade e menor que o Pai segundo a humanidade.",
         "Na Missa, antes da comunhão, a Igreja recorda estas palavras ao pedir a paz. É uma paz que pode existir no meio da luta, porque vem da confiança no Pai. Jesus nos mostra o caminho: amar o Pai e fazer o que ele pede. Quem vive assim pode atravessar a tempestade sem perder o fundo da paz.",
       ],
@@ -150,15 +150,15 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 15:1-8": {
       paragrafos: [
-        "Jesus usa uma imagem simples, conhecida de todo agricultor: “Eu sou a videira, vós sois os ramos.” O Pai é o agricultor que corta o ramo seco e limpa o ramo que dá fruto, para que dê mais. E Jesus repete muitas vezes uma palavra: permanecer. O ramo só tem vida enquanto está ligado ao tronco.",
-        "Esta é uma imagem da Igreja e da vida cristã: estamos unidos a Cristo como os ramos à videira (CIC 787). A seiva que corre nele é a graça, que recebemos no Batismo, na Eucaristia, na Confissão, na oração. Por isso Jesus diz com clareza: “sem mim nada podeis fazer” (CIC 2074). A poda, às vezes dolorosa, não é castigo; é cuidado do Pai para que o fruto aumente.",
+        "Jesus usa uma imagem simples, conhecida de todo agricultor: “Eu sou a videira, e vós sois os ramos.” O Pai é o agricultor que corta o ramo seco e limpa o ramo que dá fruto, para que dê mais. E Jesus repete muitas vezes uma palavra: permanecer. O ramo só tem vida enquanto está ligado ao tronco.",
+        "Esta é uma imagem da Igreja e da vida cristã: estamos unidos a Cristo como os ramos à videira (CIC 787). A seiva que corre nele é a graça, que recebemos no Batismo, na Eucaristia, na Confissão, na oração. Por isso Jesus diz com clareza: “sem mim não podeis fazer nada” (CIC 2074). A poda, às vezes dolorosa, não é castigo; é cuidado do Pai para que o fruto aumente.",
         "Muitos tentam ser bons cristãos só pela força de vontade, e se cansam. O segredo é outro: permanecer em Jesus. Quem reza, recebe os sacramentos e guarda a sua palavra vai dando fruto sem perceber: paciência, bondade, fidelidade. E o Pai é glorificado quando damos muito fruto.",
       ],
       pergunta: "O que tem me desligado da videira, e o que posso fazer para permanecer em Jesus?",
     },
     "JHN 15:9-11": {
       paragrafos: [
-        "Em poucas palavras, Jesus abre o coração aos discípulos: “Como meu Pai me amou, assim também eu vos amei. Permanecei no meu amor.” O amor que une o Pai e o Filho desde sempre é o mesmo com que Jesus nos ama.",
+        "Em poucas palavras, Jesus abre o coração aos discípulos: “Assim como meu Pai me amou, eu também vos amei. Permanecei no meu amor.” O amor que une o Pai e o Filho desde sempre é o mesmo com que Jesus nos ama.",
         "Como permanecer nesse amor? Jesus responde: guardando os seus preceitos, assim como ele guardou os do Pai. Os mandamentos não são uma cerca que nos prende, mas o caminho para continuar perto de quem nos ama. E o fruto disso é a alegria: “para que a minha alegria esteja em vós, e a vossa alegria seja completa”.",
         "Às vezes pensamos que obedecer a Deus vai nos deixar tristes, e que a alegria está longe dos mandamentos. Jesus diz o contrário. A alegria verdadeira nasce de saber-se amado e de responder a esse amor com fidelidade, mesmo nas pequenas coisas do dia.",
       ],
@@ -166,15 +166,15 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 15:12-17": {
       paragrafos: [
-        "Jesus resume o que pede aos seus: “que vos ameis uns aos outros, como eu vos amei.” E mostra até onde vai esse amor: “Ninguém tem maior amor do que este: dar a própria vida pelos seus amigos.” Ele mesmo fará isso na cruz, poucas horas depois.",
-        "Depois diz algo que muda a relação com Deus: já não nos chama servos, mas amigos, porque nos contou o que ouviu do Pai. E lembra que a escolha foi dele: “fui eu que vos escolhi e vos designei para que vades e deis fruto”. Amigo de Jesus não fica parado; é enviado.",
+        "Jesus resume o que pede aos seus: “amai-vos uns aos outros, como eu vos amei.” E mostra até onde vai esse amor: “Ninguém tem amor maior do que este: dar a própria vida pelos seus amigos.” Ele mesmo fará isso na cruz, poucas horas depois.",
+        "Depois diz algo que muda a relação com Deus: já não nos chama servos, mas amigos, porque nos contou o que ouviu do Pai. E lembra que a escolha foi dele: “Fui eu que vos escolhi e vos constituí para que vades e deis fruto”. Amigo de Jesus não fica parado; é enviado.",
         "Ser amigo de Jesus é conversar com ele na oração, conhecer o que ele pensa pelo Evangelho e fazer o que ele pede. E essa amizade se mostra no amor aos irmãos, que nem sempre é fácil. Dar a vida, para nós, costuma ser dar um pouco de tempo, de paciência, de perdão, todos os dias.",
       ],
       pergunta: "Hoje, em que pequena coisa posso dar a vida por alguém?",
     },
     "JHN 15:18-21": {
       paragrafos: [
-        "Jesus não engana os discípulos. Avisa que o mundo os odiará, como o odiou primeiro. E lembra o que já tinha dito: “o servo não é maior do que o seu senhor. Se me perseguiram, também vos perseguirão”.",
+        "Jesus não engana os discípulos. Avisa que o mundo os odiará, como o odiou primeiro. E lembra o que já tinha dito: “o servo não é maior do que o seu senhor. Se eles me perseguiram, vão perseguir também a vós”.",
         "Aqui “o mundo” não é a criação, que é boa, nem as pessoas, que Deus ama. É o modo de viver fechado a Deus, que não suporta a luz do Evangelho. O cristão está no mundo, mas não pertence a esse modo de viver, e por isso às vezes incomoda. Desde os Apóstolos, a Igreja conhece perseguições, e ainda hoje há cristãos que morrem por causa do nome de Jesus.",
         "Para a maioria de nós, a perseguição é mais miúda: a piada no trabalho, o desprezo da família, a pressão para fazer como todo mundo. Jesus nos prepara para isso. Não precisamos responder com ódio, mas com firmeza e caridade, sabendo que ele passou primeiro por esse caminho.",
       ],
@@ -184,13 +184,13 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Na ceia, Jesus promete aos discípulos que não ficarão sozinhos. Quem o ama e guarda a sua palavra será amado pelo Pai, e eles virão e farão nele morada. O Espírito Santo, enviado pelo Pai em nome de Jesus, vai ensinar todas as coisas e recordar tudo o que ele disse. E Jesus deixa a sua paz.",
         "Estas promessas falam da vida da Igreja depois da Páscoa. Jesus volta ao Pai, mas não abandona os seus: a Santíssima Trindade faz morada em quem ama (CIC 260), e o Espírito guarda viva a memória do Senhor. É graças a ele que a Igreja, ao longo dos séculos, entende cada vez melhor o Evangelho e o transmite com fidelidade.",
-        "A paz que Jesus dá não é a do mundo, que depende de tudo estar em ordem. É a paz de quem sabe que Deus mora nele. Por isso o Senhor pode dizer, mesmo diante da cruz: “Não se perturbe o vosso coração, nem se assuste.” Peçamos ao Espírito Santo que nos recorde as palavras de Jesus quando o medo bater à porta.",
+        "A paz que Jesus dá não é a do mundo, que depende de tudo estar em ordem. É a paz de quem sabe que Deus mora nele. Por isso o Senhor pode dizer, mesmo diante da cruz: “Não se perturbe o vosso coração, nem tenha medo.” Peçamos ao Espírito Santo que nos recorde as palavras de Jesus quando o medo bater à porta.",
       ],
       pergunta: "Quando o medo chega, deixo o Espírito Santo me recordar as palavras de Jesus?",
     },
     "JHN 15:26-16:4": {
       paragrafos: [
-        "Jesus anuncia o Consolador, “aquele Espírito de verdade que procede do Pai”, que dará testemunho dele. E acrescenta: “também vós dareis testemunho”. Logo depois avisa que os discípulos serão expulsos das sinagogas, e que haverá quem os mate pensando servir a Deus.",
+        "Jesus anuncia o Consolador, “o Espírito de verdade, que procede do Pai”, que dará testemunho dele. E acrescenta: “também dareis testemunho”. Logo depois avisa que os discípulos serão expulsos das sinagogas, e que haverá quem os mate pensando servir a Deus.",
         "Jesus fala dessas coisas antes, para que os discípulos não percam a fé quando acontecerem. A perseguição não é sinal de que Deus os abandonou. O testemunho cristão nasce de duas fontes que caminham juntas: o Espírito Santo, que fala por dentro, e a vida dos discípulos, que estiveram com Jesus e contam o que viram.",
         "Quando é incompreendido por causa da fé, o cristão aprende com Jesus a não responder ao mal com o mal. O nosso testemunho, guiado pelo Espírito, é feito de verdade e de mansidão, mesmo quando nos custa.",
       ],
@@ -198,7 +198,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:5-11": {
       paragrafos: [
-        "Os discípulos estão tristes porque Jesus diz que vai partir. Ele responde: “convém a vós que eu vá”. Se ele não for, o Consolador não virá. E quando o Espírito vier, convencerá o mundo a respeito do pecado, da justiça e do juízo.",
+        "Os discípulos estão tristes porque Jesus diz que vai partir. Ele responde: “é melhor para vós que eu vá”. Se ele não for, o Consolador não virá. E quando o Espírito vier, convencerá o mundo a respeito do pecado, da justiça e do juízo.",
         "Parece estranho que seja bom Jesus partir. Mas a sua ida ao Pai, pela cruz e pela ressurreição, abre caminho para o dom do Espírito Santo, que fará Cristo presente de modo novo em toda a Igreja. O Espírito mostra ao mundo onde está o pecado, que é recusar crer em Jesus; mostra que a justiça está do lado de Cristo, que volta glorioso para o Pai; e mostra que o príncipe deste mundo já foi vencido.",
         "Há perdas que nos deixam tristes e sem entender. Deus sabe tirar delas um bem maior. Confiar nele quando não vemos é parte da fé.",
       ],
@@ -214,7 +214,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:16-20": {
       paragrafos: [
-        "Jesus diz uma frase que deixa os discípulos confusos: “Um pouco, e já não me vereis; e outra vez um pouco, e me vereis”. Eles repetem a frase entre si e não entendem. Jesus percebe e explica: eles vão chorar enquanto o mundo se alegra, mas a tristeza deles se converterá em alegria.",
+        "Jesus diz uma frase que deixa os discípulos confusos: “Mais um pouco, e já não me vereis; e outra vez um pouco, e me vereis”. Eles repetem a frase entre si e não entendem. Jesus percebe e explica: eles vão chorar enquanto o mundo se alegra, mas a tristeza deles se converterá em alegria.",
         "O primeiro “pouco” é o tempo da Paixão, quando Jesus some da vista deles na morte e no sepulcro. O segundo é a manhã da Páscoa, quando o verão vivo. Jesus não esconde a dor que vem, mas garante que ela não terá a última palavra.",
         "A nossa vida também tem esses tempos curtos e difíceis, em que Deus parece ausente e nada faz sentido. A fé não nega a tristeza, mas a vive esperando. O que hoje faz chorar pode, nas mãos de Deus, se transformar em alegria. Cristo ressuscitado é a garantia disso.",
       ],
@@ -222,7 +222,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:20-23a": {
       paragrafos: [
-        "Para falar da tristeza dos discípulos, Jesus usa uma imagem que toda mãe conhece: a mulher sofre na hora do parto, mas, depois que o filho nasce, já não se lembra da aflição, por causa da alegria. Assim também os discípulos estão tristes, mas o Senhor os verá de novo, “e ninguém vos tirará a vossa alegria”.",
+        "Para falar da tristeza dos discípulos, Jesus usa uma imagem que toda mãe conhece: a mulher sofre na hora do parto, mas, depois que o filho nasce, já não se lembra da aflição, por causa da alegria. Assim também os discípulos estão tristes, mas o Senhor os verá de novo, “e ninguém vai tirar de vós essa alegria”.",
         "A dor do parto não é sem sentido: dela nasce uma vida nova. A Paixão de Jesus também não foi derrota: dela nasceu a ressurreição e a vida nova para todos nós. A alegria pascal não depende das circunstâncias, porque nasce do encontro com Cristo vivo, e por isso ninguém a pode tirar.",
         "Há sofrimentos que parecem não ter fim. Jesus não promete que não vamos chorar, mas que o choro não é a última palavra. Unidos a ele, até a dor pode gerar vida: amadurecimento, fé mais forte, amor mais paciente.",
       ],
@@ -239,30 +239,30 @@ const parte: ParteDasReflexoes = {
     "JHN 17:1-11a": {
       paragrafos: [
         "Depois do discurso da ceia, Jesus levanta os olhos ao céu e reza: “Pai, chegou a hora: glorifica o teu Filho”. É a sua oração sacerdotal, a oração da sua hora (CIC 2746). Ele diz que a vida eterna é conhecer o único Deus verdadeiro e aquele que ele enviou, e reza pelos discípulos que o Pai lhe deu.",
-        "Conhecer, na Bíblia, não é só saber coisas. É entrar em relação, em intimidade. A vida eterna começa já aqui, quando conhecemos o Pai e o Filho na fé, no amor e na oração. E Jesus reza por nós: “É por eles que eu rogo”. Antes de pedirmos qualquer coisa, ele já está pedindo por nós ao Pai.",
+        "Conhecer, na Bíblia, não é só saber coisas. É entrar em relação, em intimidade. A vida eterna começa já aqui, quando conhecemos o Pai e o Filho na fé, no amor e na oração. E Jesus reza por nós: “Eu rogo por eles”. Antes de pedirmos qualquer coisa, ele já está pedindo por nós ao Pai.",
         "Saber que Jesus reza por nós dá muita paz. Nos momentos em que não conseguimos rezar, podemos nos unir à sua oração. E podemos pedir a graça de conhecer melhor a Deus, não só com a cabeça, mas com a vida inteira.",
       ],
       pergunta: "Conheço Deus de verdade, ou só ouvi falar dele?",
     },
     "JHN 17:11b-19": {
       paragrafos: [
-        "Jesus reza pelos discípulos que vão ficar no mundo: “Pai Santo, guarda em teu nome aqueles que me deste, para que sejam um”. Ele não pede que o Pai os tire do mundo, “mas que os guardes do mal”. E pede: “Santifica-os na verdade. A tua palavra é a verdade.”",
-        "O cristão não foge do mundo nem se fecha num canto. É enviado ao mundo, como Jesus foi enviado pelo Pai. Mas não pertence ao modo de viver que se fecha a Deus. Para viver assim, precisa ser guardado pelo Pai e santificado pela verdade da sua palavra. Jesus se oferece a si mesmo para que isso aconteça: “por eles eu me santifico a mim mesmo”.",
+        "Jesus reza pelos discípulos que vão ficar no mundo: “Pai Santo, guarda em teu nome aqueles que me deste, para que eles sejam um”. Ele não pede que o Pai os tire do mundo, “mas que os guardes do mal”. E pede: “Santifica-os na verdade. A tua palavra é a verdade.”",
+        "O cristão não foge do mundo nem se fecha num canto. É enviado ao mundo, como Jesus foi enviado pelo Pai. Mas não pertence ao modo de viver que se fecha a Deus. Para viver assim, precisa ser guardado pelo Pai e santificado pela verdade da sua palavra. Jesus se oferece a si mesmo para que isso aconteça: “Por eles eu me santifico”.",
         "Esta oração vale para nós, que vivemos no trabalho, na família, no meio das tentações de cada dia. Jesus não nos quer longe da vida, mas firmes e santos no meio dela. A palavra de Deus, lida e rezada, é o alimento que nos guarda.",
       ],
       pergunta: "Deixo que a palavra de Deus me guarde e me santifique no meio do mundo?",
     },
     "JHN 17:20-26": {
       paragrafos: [
-        "No fim da oração sacerdotal, Jesus olha para mais longe: “Não rogo somente por eles, mas também por aqueles que, por meio da sua palavra, hão de crer em mim”. Ali estamos nós. E ele pede uma coisa acima de todas: “para que todos sejam um, como tu, Pai, estás em mim e eu em ti”.",
-        "A unidade dos cristãos é um desejo do coração de Cristo (CIC 820). O modelo é a própria Trindade: o Pai e o Filho unidos no amor. E Jesus diz por que ela importa tanto: “e o mundo creia que tu me enviaste”. A divisão entre os cristãos fere o testemunho do Evangelho; a unidade o torna crível.",
+        "No fim da oração sacerdotal, Jesus olha para mais longe: “Não rogo só por eles, mas também por aqueles que vão crer em mim por meio da palavra deles”. Ali estamos nós. E ele pede uma coisa acima de todas: “para que todos sejam um, como tu, Pai, estás em mim e eu em ti”.",
+        "A unidade dos cristãos é um desejo do coração de Cristo (CIC 820). O modelo é a própria Trindade: o Pai e o Filho unidos no amor. E Jesus diz por que ela importa tanto: “para que o mundo creia que tu me enviaste”. A divisão entre os cristãos fere o testemunho do Evangelho; a unidade o torna crível.",
         "A unidade começa perto: na família, na paróquia, nos grupos da comunidade. Cada fofoca, cada rivalidade, cada mágoa guardada vai contra a oração de Jesus. Cada perdão, cada gesto de comunhão, responde a ela. Rezemos também pela unidade de todos os que creem em Cristo.",
       ],
       pergunta: "Onde posso ser instrumento de unidade, e não de divisão?",
     },
     "JHN 21:15-19": {
       paragrafos: [
-        "Depois da refeição à beira do mar, Jesus pergunta a Pedro: “Simão, filho de João, tu me amas mais do que estes?” Pergunta três vezes. Pedro fica triste e responde: “Senhor, tu conheces tudo; tu sabes que eu te amo.” A cada resposta, Jesus lhe confia o rebanho.",
+        "Depois da refeição à beira do mar, Jesus pergunta a Pedro: “Simão, filho de João, tu me amas mais do que estes?” Pergunta três vezes. Pedro fica triste e responde: “Senhor, tu sabes tudo; tu sabes que eu te amo.” A cada resposta, Jesus lhe confia o rebanho.",
         "Pedro tinha negado o Mestre três vezes, junto ao fogo, na noite da Paixão. Agora, junto às brasas, faz três vezes a sua confissão de amor. Jesus não humilha Pedro: cura a ferida e o confirma na missão de apascentar as ovelhas, que lhe dá um lugar próprio na Igreja (CIC 553). E anuncia que ele dará glória a Deus com a própria morte, que a tradição da Igreja situa em Roma.",
         "Jesus pergunta a cada um de nós a mesma coisa: “tu me amas?” Não pergunta se nunca falhamos, mas se o amamos. Depois de cada queda, a resposta humilde nos põe de novo a caminho. E vem a palavra que vale para a vida toda: “Segue-me.” Rezemos também pelo Papa, sucessor de Pedro, e pelos pastores da Igreja.",
       ],
@@ -270,7 +270,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 21:20-25": {
       paragrafos: [
-        "Logo depois de ouvir de Jesus “Segue-me”, Pedro olha para o discípulo amado e pergunta: “Senhor, e este?” Jesus responde com firmeza: “que tens tu com isso? Tu, segue-me.” O Evangelho termina dizendo que esse discípulo é quem dá testemunho destas coisas, e que Jesus fez muitas outras que não foram escritas.",
+        "Logo depois de ouvir de Jesus “Segue-me”, Pedro olha para o discípulo amado e pergunta: “Senhor, e este?” Jesus responde com firmeza: “Que te importa isso? Tu, segue-me.” O Evangelho termina dizendo que esse discípulo é quem dá testemunho destas coisas, e que Jesus fez muitas outras que não foram escritas.",
         "Pedro tinha acabado de receber uma missão e já se preocupava com o caminho do outro. Jesus o traz de volta ao essencial. Cada um tem a sua vocação, a sua cruz, o seu modo de servir. Pedro seria pastor e mártir; João seria testemunha que escreve. Os dois servem ao mesmo Senhor.",
         "Quantas vezes perdemos tempo comparando a nossa vida com a dos outros, com inveja ou com julgamento. Jesus nos diz: cuida de seguir-me. E o fim do Evangelho nos lembra que Cristo é sempre maior do que tudo o que se pode escrever sobre ele.",
       ],
@@ -278,7 +278,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 14:15-16.23-26": {
       paragrafos: [
-        "Jesus promete aos discípulos: “eu rogarei ao Pai, e ele vos dará outro Paráclito, para que fique convosco para sempre”. O Espírito Santo, enviado pelo Pai em nome de Jesus, vai ensinar todas as coisas e recordar tudo o que ele disse. E quem ama Jesus e guarda a sua palavra se torna morada do Pai e do Filho.",
+        "Jesus promete aos discípulos: “Eu pedirei ao Pai, e ele vos dará outro Paráclito, para que fique convosco para sempre”. O Espírito Santo, enviado pelo Pai em nome de Jesus, vai ensinar todas as coisas e recordar tudo o que ele disse. E quem ama Jesus e guarda a sua palavra se torna morada do Pai e do Filho.",
         "Paráclito quer dizer aquele que é chamado para estar ao lado: o defensor, o consolador. Jesus fala de “outro Paráclito”, porque ele mesmo foi o primeiro (CIC 692). Agora que volta ao Pai, envia o Espírito, que não fica só ao lado dos discípulos, mas dentro deles, para sempre. Na manhã de Pentecostes essa promessa se cumpre, e a Igreja nasce para a missão.",
         "O Espírito Santo não é uma ideia distante. Recebemos o Espírito no Batismo e na Crisma, e ele age em nós: ensina, consola, recorda as palavras de Jesus no momento certo, dá coragem para testemunhar. O caminho para acolhê-lo é o que Jesus indica: amá-lo e guardar a sua palavra. Peçamos com confiança: vinde, Espírito Santo.",
       ],
@@ -318,7 +318,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 20:2-8": {
       paragrafos: [
-        "Maria Madalena corre a avisar que o sepulcro está vazio. Pedro e o outro discípulo, “a quem Jesus amava”, correm até lá. O mais jovem chega primeiro, mas espera e deixa Pedro entrar. Depois entra também, vê os lençóis e o lenço dobrado à parte, “e viu, e creu”.",
+        "Maria Madalena corre a avisar que o sepulcro está vazio. Pedro e o outro discípulo, “que Jesus amava”, correm até lá. O mais jovem chega primeiro, mas espera e deixa Pedro entrar. Depois entra também, vê os lençóis e o lenço dobrado à parte, “viu e creu”.",
         "A Tradição reconhece nesse discípulo São João, o apóstolo que se reclinou sobre o peito de Jesus na ceia, que esteve de pé junto à cruz e recebeu Maria em sua casa. Quem esteve tão perto do coração do Mestre soube ler os sinais e crer. E o seu respeito por Pedro mostra que o amor não disputa lugares.",
         "São João escreveu o Evangelho que contempla o Verbo feito carne. Ele nos ensina que a fé nasce da intimidade com Jesus. Quanto mais perto do seu coração, na oração e na Eucaristia, mais facilmente reconhecemos os sinais da sua presença.",
       ],
@@ -326,7 +326,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 11:1-45": {
       paragrafos: [
-        "Lázaro, amigo de Jesus, adoece e morre. Quando Jesus chega a Betânia, ele já está sepultado havia quatro dias. Marta e Maria dizem a mesma frase: “Senhor, se tu estivesses aqui, o meu irmão não teria morrido.” Jesus se comove, chora junto ao túmulo e manda tirar a pedra. Depois grita: “Lázaro, vem para fora!” E o morto sai, ainda amarrado com as faixas.",
+        "Lázaro, amigo de Jesus, adoece e morre. Quando Jesus chega a Betânia, ele já está sepultado havia quatro dias. Marta e Maria dizem a mesma frase: “Senhor, se tivesses estado aqui, meu irmão não teria morrido.” Jesus se comove, chora junto ao túmulo e manda tirar a pedra. Depois grita: “Lázaro, vem para fora!” E o morto sai, ainda amarrado com as faixas.",
         "No centro do relato está a palavra de Jesus a Marta: “Eu sou a ressurreição e a vida. Quem crê em mim, ainda que esteja morto, viverá.” A volta de Lázaro a esta vida é um sinal; a promessa vai além: a vida eterna e a ressurreição da carne no último dia (CIC 994). E Jesus pergunta: “Crês nisto?” Marta responde com uma bela profissão de fé.",
         "As lágrimas de Jesus mostram que Deus não é indiferente à nossa dor. Ele chora conosco e, ao mesmo tempo, tem poder sobre a morte. O Senhor também chama do túmulo quem está morto pelo pecado. Santo Agostinho, nos Tratados sobre o Evangelho de São João, vê nos que desataram Lázaro os ministros da Igreja, que soltam as faixas do pecador no sacramento da Penitência. Que túmulo em nós precisa ouvir a voz de Jesus e se abrir?",
       ],
@@ -350,7 +350,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 14:15-21": {
       paragrafos: [
-        "Jesus diz aos discípulos: “Se me amais, guardai os meus mandamentos.” E promete pedir ao Pai “outro Paráclito”, o Espírito de verdade, que permanecerá com eles e estará neles. Depois acrescenta uma frase cheia de ternura: “Não vos deixarei órfãos; eu virei a vós.”",
+        "Jesus diz aos discípulos: “Se me amais, guardai os meus mandamentos.” E promete pedir ao Pai “outro Paráclito”, o Espírito de verdade, que permanecerá com eles e estará neles. Depois acrescenta uma frase cheia de ternura: “Não vos deixarei órfãos: eu voltarei para vós.”",
         "Amor e obediência andam juntos. Guardar os mandamentos não é cumprir regras friamente, mas responder ao amor de quem nos amou primeiro. E Jesus não nos deixa sozinhos nessa tarefa: dá o Espírito Santo, que o mundo não conhece, mas que mora em quem crê. Por ele, Jesus continua presente, e nós entramos na comunhão que une o Pai e o Filho: “eu estou em meu Pai, e vós em mim, e eu em vós.”",
         "Muita gente se sente órfã: sem rumo, sem apoio, sem ninguém. A promessa de Jesus vale para cada um. Ele vive, e porque ele vive, nós também viveremos. Quem guarda a sua palavra experimenta, aos poucos, que não está só: o Senhor se manifesta a quem o ama.",
       ],
@@ -358,7 +358,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:23b-28": {
       paragrafos: [
-        "Jesus ensina os discípulos a rezar de um modo novo: “se pedirdes alguma coisa a meu Pai em meu nome, ele a dará a vós.” E acrescenta: “Pedi e recebereis, para que a vossa alegria seja completa.” Depois revela algo que enche o coração de confiança: “o próprio Pai vos ama”.",
+        "Jesus ensina os discípulos a rezar de um modo novo: “se pedirdes alguma coisa a meu Pai em meu nome, ele vos dará.” E acrescenta: “Pedi e recebereis, para que a vossa alegria seja completa.” Depois revela algo que enche o coração de confiança: “o próprio Pai vos ama”.",
         "Rezar em nome de Jesus é rezar unidos a ele, como filhos no Filho (CIC 2614). Não chegamos ao Pai como estranhos que precisam convencer alguém. O Pai nos ama porque amamos Jesus e cremos que ele veio de Deus. É por isso que a Igreja termina as suas orações “por nosso Senhor Jesus Cristo”.",
         "Muitas vezes rezamos com medo, como quem bate numa porta fechada. Jesus nos garante que a porta está aberta e que o Pai nos ama. A oração feita com confiança, mesmo quando a resposta demora ou vem diferente, enche de alegria.",
       ],
@@ -382,7 +382,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 12:20-33": {
       paragrafos: [
-        "Alguns gentios, vindos para a festa, procuram Filipe e pedem: “Senhor, queríamos ver Jesus.” Jesus responde que chegou a hora de ser glorificado, e fala do grão de trigo que precisa morrer para dar fruto. Confessa que a sua alma está perturbada, mas não foge: “Pai, glorifica o teu nome.” E uma voz do céu responde.",
+        "Alguns gentios, vindos para a festa, procuram Filipe e pedem: “Senhor, queremos ver Jesus.” Jesus responde que chegou a hora de ser glorificado, e fala do grão de trigo que precisa morrer para dar fruto. Confessa que a sua alma está perturbada, mas não foge: “Pai, glorifica o teu nome.” E uma voz do céu responde.",
         "O desejo daqueles estrangeiros mostra que Jesus veio para todos os povos. E ele explica como vai atrair todos: “E eu, quando for levantado da terra, atrairei a mim todas as coisas.” A glória de Jesus é a cruz, onde ele se entrega por amor. A sua perturbação diante da morte mostra que é verdadeiro homem; a sua obediência ao Pai mostra o caminho da nossa salvação.",
         "Muita gente ao nosso redor também quer ver Jesus, mesmo sem dizer. Eles o verão na vida dos cristãos que aceitam ser grão de trigo: que perdoam, servem e se doam sem buscar recompensa. Ao aproximar-se a Páscoa, olhemos para a cruz e deixemo-nos atrair por ela.",
       ],
@@ -390,7 +390,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 15:26-27;JHN 16:12-15": {
       paragrafos: [
-        "Jesus promete aos discípulos o Consolador, “aquele Espírito de verdade que procede do Pai”, que dará testemunho dele. E acrescenta: “também vós dareis testemunho”. Diz ainda que tem muitas coisas a ensinar que eles ainda não podem suportar, e que o Espírito os conduzirá à verdade toda.",
+        "Jesus promete aos discípulos o Consolador, “o Espírito de verdade, que procede do Pai”, que dará testemunho dele. E acrescenta: “também dareis testemunho”. Diz ainda que tem muitas coisas a ensinar que eles ainda não podem suportar, e que o Espírito os conduzirá à verdade toda.",
         "O Espírito Santo não traz um Evangelho diferente: recebe do que é de Jesus e o anuncia. Ele é o mestre interior que faz a Igreja compreender e viver o que Cristo revelou. Em Pentecostes, ele desce sobre os Apóstolos e os transforma em testemunhas corajosas. O testemunho da Igreja nasce assim: o Espírito fala por dentro, e os discípulos falam com a vida e com a palavra.",
         "Este mesmo Espírito foi derramado em nós no Batismo e na Crisma. Ele nos ensina a rezar, nos recorda o Evangelho, nos dá força para testemunhar em casa, no trabalho, na comunidade. Não precisamos ter medo de não saber o que dizer. Peçamos com humildade que ele venha, nos guie e nos faça testemunhas alegres de Jesus.",
       ],

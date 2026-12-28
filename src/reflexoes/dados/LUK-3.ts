@@ -22,7 +22,7 @@ const parte: ParteDasReflexoes = {
     "LUK 15:1-32": {
       paragrafos: [
         "Diante dos fariseus que murmuram porque ele come com pecadores, Jesus conta três parábolas seguidas: a ovelha perdida, a moeda perdida e o filho perdido. Nas três, algo de valor se perde, alguém procura ou espera, e o encontro termina em festa. A repetição não é por acaso: Jesus quer que se entenda bem como Deus é.",
-        "O pastor deixa as noventa e nove; a mulher varre a casa inteira; o pai corre ao encontro do filho que volta e lhe devolve a veste, o anel e os sapatos. Deus não se conforma com a perda de nenhum filho. E a sua alegria é grande: há festa no céu “por um pecador que fizer penitência”. A Igreja vive essa alegria cada vez que alguém se converte e se confessa (CIC 1439).",
+        "O pastor deixa as noventa e nove; a mulher varre a casa inteira; o pai corre ao encontro do filho que volta e lhe devolve a veste, o anel e os sapatos. Deus não se conforma com a perda de nenhum filho. E a sua alegria é grande: há festa no céu “por um só pecador que faz penitência”. A Igreja vive essa alegria cada vez que alguém se converte e se confessa (CIC 1439).",
         "O capítulo termina com o filho mais velho do lado de fora, recusando a festa, e com o pai que sai para pedir que entre. É o mesmo convite que Jesus fazia aos fariseus e que faz a nós: alegrar-nos com a volta dos que estavam perdidos, em vez de murmurar. Ninguém está perdido demais para Deus, e ninguém é justo demais para dispensar a sua misericórdia.",
       ],
       pergunta: "Senhor, dá-me um coração que se alegra com a tua misericórdia.",
@@ -117,9 +117,9 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 18:1-8": {
       paragrafos: [
-        "Lucas diz logo no começo o motivo da parábola: mostrar que é preciso “orar sempre, sem deixar de fazê-lo”. Uma viúva, sem marido e sem proteção, vai e volta à casa de um juiz que não teme a Deus nem respeita ninguém. Ele acaba atendendo, não por bondade, mas para se livrar dela.",
+        "Lucas diz logo no começo o motivo da parábola: mostrar que é preciso “orar sempre, sem parar”. Uma viúva, sem marido e sem proteção, vai e volta à casa de um juiz que não teme a Deus nem respeita ninguém. Ele acaba atendendo, não por bondade, mas para se livrar dela.",
         "Jesus raciocina do menor para o maior. Se até um juiz iníquo cede à insistência, quanto mais Deus, que é Pai, fará justiça aos que clamam a ele dia e noite. A perseverança não serve para convencer Deus, que já nos ama; serve para nos manter abertos e confiantes, prontos para receber o que ele quer dar (CIC 2613). O tempo da espera também é tempo de graça.",
-        "A pergunta final é para nós: “quando vier o Filho do Homem, julgais que encontrará fé na terra?” A fé se mostra na oração que não desiste. Muitos idosos sabem disso melhor do que ninguém: rezam anos pelos filhos, pelos netos, por uma conversão. Essa oração não se perde.",
+        "A pergunta final é para nós: “quando vier o Filho do Homem, pensais que encontrará fé na terra?” A fé se mostra na oração que não desiste. Muitos idosos sabem disso melhor do que ninguém: rezam anos pelos filhos, pelos netos, por uma conversão. Essa oração não se perde.",
       ],
       pergunta: "Por quem eu deixei de rezar, cansado de esperar?",
     },
@@ -134,7 +134,7 @@ const parte: ParteDasReflexoes = {
     "LUK 18:35-43": {
       paragrafos: [
         "À beira da estrada de Jericó, um cego pede esmola. Ouve a multidão e pergunta o que é. Dizem que é Jesus Nazareno que passa. Ele não perde a ocasião e grita: “Jesus, Filho de Davi, tem piedade de mim!” Mandam que se cale, e ele grita ainda mais.",
-        "Jesus para. Manda que o tragam e lhe pergunta: “Que queres que eu te faça?” A resposta parecia óbvia, mas Jesus quer ouvir o pedido. O cego responde com simplicidade: “Senhor, que eu veja.” E recebe a vista com uma palavra: “A tua fé te salvou.” Ele não volta para a beira da estrada; segue Jesus, glorificando a Deus.",
+        "Jesus para. Manda que o tragam e lhe pergunta: “Que queres que eu faça por ti?” A resposta parecia óbvia, mas Jesus quer ouvir o pedido. O cego responde com simplicidade: “Senhor, que eu veja.” E recebe a vista com uma palavra: “A tua fé te salvou.” Ele não volta para a beira da estrada; segue Jesus, glorificando a Deus.",
         "O grito deste cego entrou na oração da Igreja como a invocação do nome de Jesus que pede misericórdia (CIC 2667). Podemos repeti-la no ônibus, na fila, na cama do hospital. E podemos fazer o pedido dele: que eu veja o que Deus quer de mim, o que preciso mudar, quem precisa de mim.",
       ],
       pergunta: "Jesus, Filho de Davi, tem piedade de mim. Senhor, que eu veja.",
@@ -149,7 +149,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 19:11-28": {
       paragrafos: [
-        "Os discípulos pensavam que o Reino de Deus ia se manifestar logo, ao chegarem a Jerusalém. Jesus conta então a parábola de um homem nobre que parte para longe a fim de tomar posse de um reino, e deixa dinheiro com os seus servos, dizendo: “Negociai até eu voltar.” Alguns cidadãos o odeiam e não o querem como rei.",
+        "Os discípulos pensavam que o Reino de Deus ia se manifestar logo, ao chegarem a Jerusalém. Jesus conta então a parábola de um homem nobre que parte para longe a fim de tomar posse de um reino, e deixa dinheiro com os seus servos, dizendo: “Negociai com este dinheiro até eu voltar.” Alguns cidadãos o odeiam e não o querem como rei.",
         "Na volta, o senhor pede contas. Os que fizeram o dinheiro render recebem cidades para governar, porque foram fiéis no pouco. O terceiro guardou o dinheiro embrulhado num lenço, por medo de um senhor que ele julgava severo. Não roubou nada, mas também não fez nada. O medo e uma imagem errada de Deus o paralisaram.",
         "Entre a partida de Jesus e a sua volta está o tempo da Igreja, o nosso tempo. A fé, os sacramentos e os dons recebidos não são para guardar embrulhados, mas para render no amor. O final da parábola é duro e lembra que recusar o Rei tem consequências. Mas o servo fiel ouve: “Muito bem, servo bom!”",
       ],
@@ -157,7 +157,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 19:41-44": {
       paragrafos: [
-        "Ao ver Jerusalém, Jesus chora sobre ela. Não é um choro de raiva, mas de amor ferido. A cidade estava recebendo a visita de Deus e não percebeu: “Ah, se ao menos neste dia que agora te foi dado também tu conhecesses o que te pode trazer a paz!” Jesus anuncia a destruição que viria, e que de fato aconteceu poucas décadas depois, quando os romanos cercaram e arrasaram a cidade.",
+        "Ao ver Jerusalém, Jesus chora sobre ela. Não é um choro de raiva, mas de amor ferido. A cidade estava recebendo a visita de Deus e não percebeu: “Ah, Jerusalém, se também tu conhecesses, ao menos neste dia que te foi dado, o que pode te trazer a paz!” Jesus anuncia a destruição que viria, e que de fato aconteceu poucas décadas depois, quando os romanos cercaram e arrasaram a cidade.",
         "As lágrimas de Jesus mostram o coração de Deus diante de quem recusa a salvação. Deus não se alegra com a ruína de ninguém. Ele visita, chama e insiste, mas respeita a nossa liberdade, e a recusa traz consequências que ele mesmo lamenta.",
         "Também a nossa vida tem os seus dias de visita: uma palavra que toca, uma pessoa que Deus põe no caminho, um convite à confissão, uma doença que faz pensar. Podemos deixar passar sem perceber. Hoje é dia de reconhecer o tempo em que Deus nos visita.",
       ],
@@ -174,7 +174,7 @@ const parte: ParteDasReflexoes = {
     "LUK 20:27-38": {
       paragrafos: [
         "Alguns saduceus, que negavam a ressurreição, aproximam-se de Jesus com um caso difícil: sete irmãos casaram-se, um depois do outro, com a mesma mulher, conforme a lei de Moisés, e todos morreram sem filhos. Na ressurreição, de quem ela será esposa? A pergunta quer mostrar que crer na vida depois da morte é um absurdo.",
-        "Jesus não foge da questão. Ensina que a vida dos ressuscitados é diferente desta: eles não se casam, porque não morrem mais, e são “iguais aos anjos”. E lembra o episódio da sarça ardente: Deus se chamou Deus de Abraão, de Isaac e de Jacó, homens já mortos havia muito tempo. Se ele é o Deus deles, eles vivem, “porque todos vivem para ele”.",
+        "Jesus não foge da questão. Ensina que a vida dos ressuscitados é diferente desta: eles não se casam, porque não morrem mais, e são “iguais aos anjos”. E lembra o episódio da sarça ardente: Deus se chamou Deus de Abraão, de Isaac e de Jacó, homens já mortos havia muito tempo. Se ele é o Deus deles, eles vivem, “porque para ele todos vivem”.",
         "A fé na ressurreição muda a forma de viver e de morrer. Não somos destinados ao nada. O Catecismo lembra que Jesus liga essa fé à sua própria pessoa, porque ele é a ressurreição e a vida (CIC 993-994). Diante do túmulo de quem amamos, podemos rezar com esperança, e viver hoje de um modo digno da vida que nos espera.",
       ],
       pergunta: "Senhor, aumenta em mim a esperança da ressurreição.",
@@ -182,7 +182,7 @@ const parte: ParteDasReflexoes = {
     "LUK 20:27-40": {
       paragrafos: [
         "Os saduceus não acreditavam na ressurreição. Para ridicularizá-la, contam o caso de uma mulher que se casou com sete irmãos, um depois do outro, e perguntam de quem ela será esposa na ressurreição. Pensam que a vida futura, se existisse, seria uma simples continuação desta.",
-        "Jesus responde que os ressuscitados não se casam, porque já não podem morrer; são “filhos de Deus, sendo filhos da ressurreição”. A vida eterna não é cópia desta vida, é plenitude. E Jesus usa as Escrituras que os próprios saduceus aceitavam: na sarça, Deus se diz Deus de Abraão, Isaac e Jacó, e ele “não é Deus de mortos, mas de vivos” (CIC 993).",
+        "Jesus responde que os ressuscitados não se casam, porque já não podem morrer; são “filhos de Deus, porque são filhos da ressurreição”. A vida eterna não é cópia desta vida, é plenitude. E Jesus usa as Escrituras que os próprios saduceus aceitavam: na sarça, Deus se diz Deus de Abraão, Isaac e Jacó, e ele “não é Deus de mortos, mas de vivos” (CIC 993).",
         "Cremos na ressurreição da carne, como rezamos no Credo. Quem morreu na graça de Deus não desapareceu: vive para Deus. Isso consola diante da morte dos nossos queridos e dá sentido à oração pelos falecidos. Os escribas acharam que Jesus falou bem; a nós cabe crer e viver como filhos da ressurreição.",
       ],
       pergunta: "Rezo pelos meus falecidos com a fé de que vivem para Deus?",
@@ -190,7 +190,7 @@ const parte: ParteDasReflexoes = {
     "LUK 21:1-4": {
       paragrafos: [
         "Jesus observa quem deposita ofertas no cofre do templo. Os ricos lançam muito; uma viúva pobre lança duas pequenas moedas. Para quem olhava de fora, a oferta dela quase não contava. Jesus afirma que ela deu mais do que todos.",
-        "A diferença está entre o que sobra e o que falta. Os outros deram do que lhes sobrava; ela deu “tudo o que tinha para o seu sustento”. Deus não mede a oferta pelo valor, mas pelo amor e pela confiança. A viúva se entregou a Deus por inteiro, sem outra garantia além dele. O Catecismo a apresenta como exemplo do coração desapegado (CIC 2544).",
+        "A diferença está entre o que sobra e o que falta. Os outros deram do que lhes sobrava; ela deu “tudo o que tinha para viver”. Deus não mede a oferta pelo valor, mas pelo amor e pela confiança. A viúva se entregou a Deus por inteiro, sem outra garantia além dele. O Catecismo a apresenta como exemplo do coração desapegado (CIC 2544).",
         "Muitas pessoas simples, aposentadas ou doentes, acham que têm pouco para oferecer. Este Evangelho diz o contrário. Um terço rezado com fé, uma visita, um sofrimento oferecido, uma pequena ajuda tirada do necessário valem muito aos olhos de Deus. Ele vê o que ninguém vê.",
       ],
       pergunta: "Dou a Deus o que me sobra ou ofereço também do que me faz falta?",
@@ -198,14 +198,14 @@ const parte: ParteDasReflexoes = {
     "LUK 21:5-11": {
       paragrafos: [
         "Alguns admiram o templo de Jerusalém, enfeitado de belas pedras e ricos donativos. Era o orgulho do povo. Jesus diz que dele não ficará pedra sobre pedra. O que parecia eterno também passa.",
-        "Logo perguntam quando será e qual será o sinal. Jesus não dá data. Previne primeiro contra os enganos: muitos virão em seu nome dizendo “O tempo está próximo”, e não se deve segui-los. Depois fala de guerras, revoltas, terremotos, epidemias e fomes, e pede: “não vos assusteis”. Essas coisas fazem parte da história, mas não são ainda o fim.",
+        "Logo perguntam quando será e qual será o sinal. Jesus não dá data. Previne primeiro contra os enganos: muitos virão em seu nome dizendo “O tempo está próximo”, e não se deve segui-los. Depois fala de guerras, revoltas, terremotos, epidemias e fomes, e pede: “não tenhais medo”. Essas coisas fazem parte da história, mas não são ainda o fim.",
         "Em todos os tempos houve quem usasse as desgraças para espalhar medo ou anunciar o fim do mundo. A atitude do discípulo é outra: não se apoiar no que passa, não se deixar enganar e manter a calma de quem sabe que a história está nas mãos de Deus. Só o Senhor não passa.",
       ],
       pergunta: "Em que eu ponho a minha segurança: no que passa ou em Deus?",
     },
     "LUK 21:5-19": {
       paragrafos: [
-        "Alguns admiram a beleza do templo, com as suas pedras e ofertas. Jesus anuncia que dele não ficará pedra sobre pedra. Os discípulos perguntam quando será, e ele fala de enganadores, guerras, terremotos, fome e sinais no céu. Mas logo acrescenta: “não vos assusteis”, porque não será logo o fim.",
+        "Alguns admiram a beleza do templo, com as suas pedras e ofertas. Jesus anuncia que dele não ficará pedra sobre pedra. Os discípulos perguntam quando será, e ele fala de enganadores, guerras, terremotos, fome e sinais no céu. Mas logo acrescenta: “não tenhais medo”, porque não será logo o fim.",
         "Antes de tudo isso, diz Jesus, os discípulos serão perseguidos, levados a tribunais, entregues até por parentes e amigos. Ele não esconde a dificuldade. Mas faz da perseguição uma ocasião de testemunho e promete a sua própria sabedoria na hora de falar. A Igreja sabe que passará por provações antes da vinda do Senhor (CIC 675), e sabe também que não caminha sozinha.",
         "A palavra final é de confiança: “não se perderá um só cabelo da vossa cabeça. Pela vossa perseverança salvareis as vossas almas.” Em tempos de notícias ruins e de medo, o cristão não vive em pânico. Persevera, faz o bem que pode e sabe que a sua vida está nas mãos de Deus.",
       ],
@@ -222,7 +222,7 @@ const parte: ParteDasReflexoes = {
     "LUK 21:20-28": {
       paragrafos: [
         "Jesus anuncia o cerco e a destruição de Jerusalém: exércitos ao redor da cidade, fuga para os montes, angústia, espada e exílio. Os primeiros cristãos viram isso se cumprir quando os romanos destruíram a cidade e o templo. Depois, as palavras de Jesus se abrem para o fim de toda a história: sinais no sol, na lua e nas estrelas, nações angustiadas, homens desmaiando de medo.",
-        "Mas no meio desse quadro escuro aparece a luz: “verão o Filho do Homem vindo numa nuvem com grande poder e majestade”. E Jesus pede uma atitude surpreendente: quando essas coisas começarem, “olhai e levantai a cabeça, porque a vossa redenção está perto”. Para o discípulo, a vinda do Senhor não é ameaça, é libertação.",
+        "Mas no meio desse quadro escuro aparece a luz: “verão o Filho do Homem vindo numa nuvem com grande poder e majestade”. E Jesus pede uma atitude surpreendente: quando essas coisas começarem, “levantai os olhos e erguei a cabeça, porque a vossa redenção está perto”. Para o discípulo, a vinda do Senhor não é ameaça, é libertação.",
         "Diante das crises do mundo e das nossas próprias crises, a tentação é baixar a cabeça e perder a esperança. O cristão olha para o alto. Não porque ignore o sofrimento, mas porque sabe quem vem ao seu encontro.",
       ],
       pergunta: "Diante do que me assusta, consigo levantar a cabeça e esperar o Senhor?",
@@ -230,8 +230,8 @@ const parte: ParteDasReflexoes = {
     "LUK 21:25-28.34-36": {
       paragrafos: [
         "Jesus fala de sinais no sol, na lua e nas estrelas, de nações angustiadas e de homens que desmaiam de medo. Então se verá o Filho do Homem vindo numa nuvem com grande poder e majestade. São imagens fortes, que falam da segunda vinda de Cristo no fim dos tempos.",
-        "A Igreja começa o Advento olhando para essa vinda final, antes de preparar o Natal. Esperamos o Senhor que veio na humildade de Belém e virá na glória. Para quem o ama, essa vinda não é motivo de terror: “levantai a cabeça, porque a vossa redenção está perto”. Mas a esperança pede vigilância, para que o coração não fique pesado “com os excessos da comida e da bebida e com as preocupações desta vida”.",
-        "Por isso Jesus conclui: “Vigiai, pois, orando em todo tempo.” O tempo de espera é tempo de oração, de sobriedade e de conversão. Podemos aproveitar estas semanas para uma boa confissão, uma oração mais fiel em família, uma caridade concreta. Quem vigia assim não tem medo da vinda do Senhor: deseja-a.",
+        "A Igreja começa o Advento olhando para essa vinda final, antes de preparar o Natal. Esperamos o Senhor que veio na humildade de Belém e virá na glória. Para quem o ama, essa vinda não é motivo de terror: “erguei a cabeça, porque a vossa redenção está perto”. Mas a esperança pede vigilância, para que o coração não fique pesado “com os excessos da comida e da bebida e com as preocupações desta vida”.",
+        "Por isso Jesus conclui: “Vigiai, pois, e orai em todo tempo.” O tempo de espera é tempo de oração, de sobriedade e de conversão. Podemos aproveitar estas semanas para uma boa confissão, uma oração mais fiel em família, uma caridade concreta. Quem vigia assim não tem medo da vinda do Senhor: deseja-a.",
       ],
       pergunta: "Como vou preparar o meu coração para a vinda do Senhor?",
     },
@@ -245,8 +245,8 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 21:34-36": {
       paragrafos: [
-        "As últimas palavras do discurso de Jesus sobre o fim são um conselho prático: “Tomai cuidado convosco”. O perigo apontado não é nada de espetacular; é o coração ficar pesado com os excessos da comida e da bebida e com as preocupações desta vida. Não é preciso um pecado grave para nos afastar de Deus: basta viver distraído.",
-        "Por isso Jesus pede: “Vigiai, pois, orando em todo tempo.” A vigilância cristã não é medo nem ansiedade; é manter o coração acordado pela oração, para que aquele dia não nos apanhe de surpresa. O objetivo é poder “vos apresentar com confiança diante do Filho do Homem”.",
+        "As últimas palavras do discurso de Jesus sobre o fim são um conselho prático: “Tomai cuidado!”. O perigo apontado não é nada de espetacular; é o coração ficar pesado com os excessos da comida e da bebida e com as preocupações desta vida. Não é preciso um pecado grave para nos afastar de Deus: basta viver distraído.",
+        "Por isso Jesus pede: “Vigiai, pois, e orai em todo tempo.” A vigilância cristã não é medo nem ansiedade; é manter o coração acordado pela oração, para que aquele dia não nos apanhe de surpresa. O objetivo é poder “vos apresentar com confiança diante do Filho do Homem”.",
         "Um coração pesado não reza. Um pouco mais de sobriedade na mesa, no uso do celular e da televisão, nas preocupações que alimentamos, abre espaço para Deus. Um momento de oração ao acordar e outro antes de dormir já mudam o rumo do dia.",
       ],
       pergunta: "O que está deixando o meu coração pesado e me impede de rezar?",
@@ -269,7 +269,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 24:1-12": {
       paragrafos: [
-        "No primeiro dia da semana, muito cedo, as mulheres vão ao sepulcro com os aromas que tinham preparado. Vão cuidar de um morto. Encontram a pedra removida e o túmulo vazio, e dois homens de roupas brilhantes lhes fazem a pergunta que atravessa os séculos: “Por que procurais entre os mortos aquele que vive?”",
+        "No primeiro dia da semana, muito cedo, as mulheres vão ao sepulcro com os aromas que tinham preparado. Vão cuidar de um morto. Encontram a pedra removida e o túmulo vazio, e dois homens de roupas brilhantes lhes fazem a pergunta que atravessa os séculos: “Por que procurais entre os mortos aquele que está vivo?”",
         "O sepulcro vazio é o primeiro sinal, e as mulheres são as primeiras mensageiras da Ressurreição (CIC 640-641). Os anjos não lhes trazem uma ideia nova: mandam que se lembrem do que Jesus tinha dito na Galileia. A fé pascal nasce da memória das suas palavras. Os apóstolos acham tudo “um delírio”; Pedro corre, vê os lençóis e volta admirado. A fé deles custou a nascer, e isso torna o seu testemunho ainda mais seguro (CIC 643-644).",
         "Também nós às vezes procuramos Jesus entre os mortos, como uma lembrança bonita ou um personagem do passado. Ele vive. Está presente na sua Igreja, na Palavra e nos sacramentos. A luz acesa na noite de Páscoa e a água do Batismo anunciam isso a quem ainda caminha na escuridão.",
       ],
@@ -287,7 +287,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Os discípulos de Emaús ainda contavam como tinham reconhecido Jesus ao partir o pão, quando ele mesmo aparece no meio de todos: “A paz esteja convosco.” Em vez de alegria, vem o medo. Eles pensam estar vendo um espírito.",
         "Jesus é paciente com essa fé lenta. Mostra as mãos e os pés, convida a tocar, pede algo para comer e come diante deles. O Ressuscitado não é um fantasma nem uma lembrança: é ele mesmo, com o corpo que sofreu, agora glorioso (CIC 645). Depois lhes abre o entendimento para compreenderem as Escrituras: a Lei, os Profetas e os Salmos falavam dele, da sua cruz e da sua ressurreição.",
-        "E logo vem a missão: em seu nome serão pregados “a penitência e o perdão dos pecados a todas as nações”. Os que tinham medo são chamados testemunhas. A paz que Jesus traz não é apenas tranquilidade; é o perdão que ele conquistou e que a Igreja continua a oferecer, sobretudo no sacramento da Reconciliação.",
+        "E logo vem a missão: em seu nome serão pregados “a penitência e o perdão dos pecados fossem anunciados a todas as nações”. Os que tinham medo são chamados testemunhas. A paz que Jesus traz não é apenas tranquilidade; é o perdão que ele conquistou e que a Igreja continua a oferecer, sobretudo no sacramento da Reconciliação.",
       ],
       pergunta: "Senhor, abre o meu entendimento para que eu compreenda as Escrituras e seja tua testemunha.",
     },

@@ -30,26 +30,26 @@ const casinhas = (t, y = 0) => vezes(26, (i) => g(-1000 + (i % 13) * 260 + (i > 
 const pinaculo = (c, t, n = "ouro", quem = "", x = 200, y = 1190) => cam(c, ceu(n), 0.08) + cam(c, nuvem(120 + t * 12, 560, 1) + nuvem(980 - t * 12, 420, 0.9) + nuvem(-300 + t * 10, 700, 1), 0.25) + cam(c, monte(1090, 50, 1, "#a7b07a"), 0.35) + cam(c, casinhas(t), 0.55) + cam(c, muroAlto(-1400, y, x + 1400 + 420) + quem);
 
 const planos = [
-  T4(1, 1, "Cheio do Espírito Santo,", (t, d) => {
+  T4(1, 1, "Jesus voltou do Jordão", (t, d) => {
     const u = sai(t / 0.9), c = vem(t, d, 1, 1.14);
     return jordao(c, t, "ouro") + clarao(540, 560, 800, 0.9) + raios(540, 480, 1100 * u, t, 26, 0.45) + cam(c, P("jesus", 540, 1210, 2.5, t, { pose: [[0, "ora"], [0.8, "abre"]], cara: [[0, "reza"], [0.9, "feliz"]], cima: [[0.8, 0.5]] })) + pomba(540, lerp(150, 305, u) + S(t * 3) * 10, 0.95, t) + soprar(560, 900, t, 5);
   }, { tr: "luz", som: [[0, "vento"], [0.3, "coro"]] }),
-  T4(1, 1, "Jesus voltou do Jordão", (t, d) => {
+  T4(1, 1, "cheio do Espírito Santo", (t, d) => {
     const x = 330 + t * 150, c = [x + 170, 790, 1.04];
     return jordao(c, t, "dia") + cam(c, passadas(x, 1220, 8) + P("jesus", x, 1210, 2.35, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + g(x + 420, 1240, 1.1, `<g transform="scale(-1 1)">${ovelha(t)}</g>`));
   }, { tr: "desliza", som: [[0, "passos"], [0.3, "agua"]] }),
   JA(1, 1, "e foi levado pelo Espírito ao deserto,", ["mc-1-12-15", "o levou para o deserto."]),
   JA(2, 2, "onde ficou quarenta dias", ["mc-1-12-15", "Ali ficou quarenta dias"], { tr: "funde", som: [[0.2, "batida"], [0.7, "batida"], [1.2, "batida"]] }),
   JA(2, 2, "e foi tentado pelo diabo.", ["mc-1-12-15", "e foi tentado por Satanás."], { tr: "funde", som: [[0, "sombra"], [0.4, "vento"]] }),
-  T4(3, 2, "Nada comeu naqueles dias", (t, d) => {
+  T4(3, 2, "Não comeu nada naqueles dias", (t, d) => {
     const c = vem(t, d, 1.16, 1), u = ease(t / d), sx = lerp(-200, 1250, u), sy = 520 - 190 * S(u * PI);
     return duna(c, t, "dia", calor(t) + P("jesus", 420, 1215, 2.4, t, { pose: "ora", cara: "reza", cima: 0.3 }) + g(680, 1250, 1.2, cesto("")) + g(850, 1240, 1.2, raposa(t, { k: 1 })), AREIA) + clarao(sx, sy, 300, 1) + `<circle cx="${n1(sx)}" cy="${n1(sy)}" r="62" fill="#fff6cf"/>`;
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  T4(3, 2, "e, passados eles, teve fome.", (t, d) => {
+  T4(3, 2, "e, no fim, teve fome.", (t, d) => {
     const c = vem(t, d, 1.02, 1.22, 540, 830);
     return duna(c, t, "tarde", clarao(480, 860, 520, 0.6) + P("jesus", 480, 1240, 2.6, t, { ajoelha: 1, pose: [[0, "peito"], [0.6, "barriga"]], cara: "sereno", olhar: [[0, 0.2], [1.2, 0.5]], cima: -0.3 }) + g(850, 1250, 1.25, raposa(t, { k: 2 })));
   }, { som: [[0.4, "vento"]] }),
-  T4(4, 3, "Então o demônio lhe disse:", (t, d) => {
+  T4(4, 3, "Então o diabo lhe disse:", (t, d) => {
     const u = ease(t / (d * 0.8)), c = vem(t, d, 1, 1.1);
     return duna(c, t, "tarde", sombra(lerp(1350, 830, u), 1200, lerp(1, 1.75, u), t, 0.92) + P("jesus", 330, 1220, 2.45, t, { pose: "peito", cara: "serio", olhar: 0.7 }), AREIA_ESCURA) + multiplica("#5a4a90", 0.35 * u) + rajada(t, 6);
   }, { tr: "desliza", som: [[0, "sombra"], [0.5, "vento"]], musica: "tenso" }),
@@ -69,7 +69,7 @@ const planos = [
     const c = vem(t, d, 1.05, 1.15), a = Math.min(1, pop(t, 0.4, 0.6)), f = ease(t / d);
     return duna(c, t, "tarde", sombra(980 + 200 * f, 1190, 1.5 - 0.3 * f, t, 0.8 - 0.3 * f) + clarao(420, 840, 760, 0.9) + P("jesus", 330, 1230, 2.6, t, { pose: [[0, "peito"], [0.3, "apontaAlto"]], fala: 1, cara: "sereno", olhar: 0.6 }) + g(760, 800, 1.05, rolo(t, 1, a)), AREIA) + faiscas(760, 800, t, 0.5, 16, 340);
   }, { tr: "luz", som: [[0.4, "coro"]] }),
-  T4(5, 4, "O homem não vive somente de pão,", (t, d) => {
+  T4(5, 4, "Não só de pão vive o homem,", (t, d) => {
     const c = vem(t, d, 1.12, 1), q = d * 0.55;
     return casaDentro(c, t) + cam(c, clarao(540, 820, 620, 0.6) + P("homem", 290, 1190, 2.1, t, { pose: "maos", cara: "feliz", olhar: [[0, 0.5], [q, 0.3]], cima: [[0, -0.3], [q, 0.8]] }) + P("mulher", 790, 1190, 2.05, t, { dir: -1, pose: "maos", cara: "feliz", olhar: [[0, 0.5], [q, 0.3]], cima: [[0, -0.3], [q, 0.8]], k: 3 }) + P("menina", 540, 1200, 2, t, { pose: [[0, "peito"], [q, "maos"]], cara: [[0, "feliz"], [q, "surpresa"]], cima: [[0, -0.4], [q, 0.9]], k: 5 }) + g(540, 1130, 1, mesa(400, g(-170, -30, 1.4, pao()) + g(150, -30, 1.4, pao()) + g(0, -30, 1, paoGrande()))) + feixe(540, -300, 540, 1120, 60, 420, 0.7 * ease((t - q) / 0.5)));
   }, { tr: "funde", som: [[0.2, "risada"]] }),
@@ -77,7 +77,7 @@ const planos = [
     const c = vem(t, d, 1.02, 1.12, 540, 760), a = Math.min(1, pop(t, 0.05, 0.6));
     return colinas(c, t, "ouro") + clarao(540, 640, 900, 1) + raios(540, 640, 1100, t, 28, 0.45) + cam(c, vezes(14, (i) => { const x = -420 + i * 150, h = 150 * sai((t - i * 0.05) / 0.8); return `<path d="M${x} 1180 Q${n1(x + S(t * 2 + i) * 10)} ${n1(1180 - h * 0.6)} ${n1(x + S(t * 2 + i) * 16)} ${n1(1180 - h)}" stroke="#d9a03a" stroke-width="10" fill="none"/>${g(x + S(t * 2 + i) * 16, 1180 - h, 1, `<ellipse cy="-24" rx="15" ry="40" fill="#f0c050"/>`)}`; }) + g(540, 660, 1.45, rolo(t, 1, a, 6)) + P("menina", 540, 1260, 2.1, t, { pose: "alegria", cara: "riso", cima: 0.8 }) + P("homem", 260, 1230, 2, t, { pose: "maos", cara: "feliz", olhar: 0.5, cima: 0.7, k: 2 }) + P("mulher", 820, 1230, 2, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.5, cima: 0.7, k: 4 }));
   }, { tr: "luz", som: [[0, "coro"]] }),
-  T4(6, 5, "O demônio o levou a um monte alto", (t, d) => {
+  T4(6, 5, "O diabo o levou a um monte alto", (t, d) => {
     const u = ease(t / d), c = [540, lerp(1500, 780, u), lerp(1.05, 1, u)];
     return cume(c, t, "madrugada", { chao: "#5a5488", larg: 0.8, quem: sombra(850, 1150, 1.5, t, 0.9) + P("jesus", 420, 1190, 2, t, { pose: "peito", cara: "serio", olhar: 0.6 }) }) + rajada(t, 8);
   }, { tr: "funde", som: [[0, "vento"], [1, "sombra"]] }),
@@ -101,19 +101,19 @@ const planos = [
     const c = vem(t, d, 1.14, 1);
     return ret("#1d1838") + cam(c, clarao(540, 720, 760, 0.7) + sombra(540, 1220, 2.7, t, 0.9) + g(540, 850, 1.7, romano) + g(210, 850, 1.2, palacio4) + g(880, 850, 1.2, zigurate) + `<path d="M-40 940 Q540 850 1120 940 Q900 1090 540 1090 Q180 1090 -40 940Z" fill="#2a2450"/>`) + vezes(26, (i) => { const v = (t * 0.55 + sem(i)) % 1; return g(80 + sem(i + 4) * 920, 200 + v * 900, 0.8, `<g transform="scale(${n1(Math.abs(C(t * 6 + i)) + 0.15)} 1)">${moeda4}</g>`); });
   }, { som: [[0.2, "sombra"]] }),
-  T4(7, 6, "porque me foram entregues,", (t, d) => {
+  T4(7, 6, "porque tudo isso me foi entregue,", (t, d) => {
     const u = ease(t / d), c = vem(t, d, 1, 1.06);
     return cume(c, t, "tarde", { u: () => 1, larg: 0.8 }) + cam(c, op(0.85, sombra(-120, 1010, 1.3 + 1.1 * u, t, 0.9) + sombra(1200, 1010, 1.3 + 1.1 * u, t + 3, 0.9) + sombra(540, 1000, 0.6 + 1.2 * u, t + 5, 0.8 * u))) + multiplica("#4a3f80", 0.65 * u);
   }, { tr: "funde", som: [[0, "sombra"], [0.6, "vento"]] }),
-  T4(7, 6, "e eu os dou a quem eu quiser.", (t, d) => {
+  T4(7, 6, "e eu o dou a quem eu quiser.", (t, d) => {
     const u = ease(t / (d * 0.6)), c = vem(t, d, 1.05, 1.16), r = t > d * 0.62;
     return cume(c, t, "tarde", { u: () => 1, larg: 0.8, quem: sombra(930, 1170, 1.8, t, 0.93) + fumaca(lerp(900, 640, u), 960, 0.9, t, 0.8, -0.5) + P("jesus", 280, 1205, 2.4, t, { pose: [[0, "peito"], [d * 0.62, "noPeito"]], cara: "serio", olhar: [[0, 0.6], [d * 0.62, -0.5]], dir: 1 }) + g(lerp(900, 640, u), 760 + S(t * 3) * 12, 1.5, coroa4(), S(t * 2) * 6) }) + multiplica("#6a5aa0", r ? 0.2 : 0.35);
   }, { som: [[0.2, "sombra"]] }),
-  T4(8, 7, "Portanto, se te prostrares diante de mim", (t, d) => {
+  T4(8, 7, "Portanto, se te ajoelhares diante de mim", (t, d) => {
     const u = ease(t / d), c = vem(t, d, 1, 1.1, 540, 740);
     return cume(c, t, "tarde", { u: () => 1, larg: 0.8, quem: sombra(740, 1180, 1.8 + 1.1 * u, t, 0.95) + P("jesus", 260, 1205, 2.1, t, { pose: "peito", cara: "serio", olhar: 0.6, cima: 0.5 }) }) + multiplica("#4a3f80", 0.3 + 0.35 * u) + rajada(t, 8);
   }, { som: [[0, "vento"], [0.7, "sombra"]] }),
-  T4(8, 7, "e me adorares, todos eles serão teus.”", (t, d) => {
+  T4(8, 7, "e me adorares, tudo será teu.”", (t, d) => {
     const c = vem(t, d, 1.1, 1.3, 540, 760), a = d * 0.55;
     return cume(c, t, "tarde", { u: () => 1, larg: 1, quem: sombra(90, 1150, 1.6, t, 0.85) + sombra(1010, 1150, 1.6, t + 2, 0.85) + clarao(540, 820, 520, 0.8) + vezes(5, (i) => { const q = t * 1.4 + i * 1.257; return g(540 + S(q) * 500, 640 + C(q) * 110, 0.95, coroa4()); }) + P("jesus", 540, 1250, 2.8, t, { pose: "noPeito", cara: "serio", olhar: [[0, 0.5], [a, -0.4]], cima: [[0, 0], [a, 0.6]] }) }) + multiplica("#5a4a90", 0.3);
   }, { som: [[0.2, "sombra"]] }),
@@ -129,11 +129,11 @@ const planos = [
     const c = vem(t, d, 1.12, 1), u = (i) => ease((t - 0.2 - i * 0.1) / 0.6);
     return cume(c, t, "ouro", { chao: "#d9bf74", larg: 0.9, quem: clarao(540, 760, 900, 0.95) + P("jesus", 540, 1220, 2.6, t, { pose: [[0, "peito"], [0.5, "abre"]], fala: 1, cara: "sereno", cima: 0.3 }) }) + [[170, 1130], [900, 1130], [60, 900], [1010, 900]].map(([x, y], i) => op(1 - u(i), g(x, y, 1.1, coroa4())) + vezes(10, (j) => { const q = u(i); return q > 0 && q < 1 ? `<circle cx="${n1(x + (sem(j + i * 7) - 0.3) * 300 * q)}" cy="${n1(y - q * 200 * sem(j) + 60 * q)}" r="${n1(12 * (1 - q) + 3)}" fill="#e6c060" opacity="${(1 - q).toFixed(2)}"/>` : ""; })).join("") + rajada(t, 5);
   }, { som: [[0.2, "vento"], [0.4, "coro"]] }),
-  T4(10, 9, "Levou-o ainda a Jerusalém,", (t, d) => {
+  T4(10, 9, "Depois o diabo levou Jesus a Jerusalém,", (t, d) => {
     const c = vem(t, d, 1, 1.12, 540, 800), u = ease(t / d);
     return jeru(c, t, "dia", clarao(540, 800, 700, 0.6) + g(540, 1140, 1.35, temploAlto()) + fumaca(lerp(1500, 1010, u), 760, 1.1, t, 0.85, 1) + P("menina", 170, 1260, 1.7, t, { pose: "acena", cara: "riso", olhar: 0.4, k: 2 }) + g(330, 1270, 0.9, ovelha(t))) + letreiro("Jerusalém", 540, 330, 120, t, 0.3, OURO);
   }, { tr: "desliza", som: [[0, "vento"], [0.4, "passaros"]] }),
-  T4(10, 9, "colocou-o sobre o pináculo do templo", (t, d) => {
+  T4(10, 9, "colocou-o na parte mais alta do templo", (t, d) => {
     const u = ease(t / (d * 0.9)), y = 1190, c = [540, lerp(1700, 780, u), 1];
     return pinaculo(c, t, "ouro", sombra(20, y - 20, 1.6, t, 0.9) + P("jesus", 360, y, 2.15, t, { pose: "peito", cara: "serio", olhar: 0.6 })) + bando(700 + t * 60, 520, t, 5, "#fff") + rajada(t, 6);
   }, { tr: "sobe", som: [[0, "vento"], [1, "passaros"]] }),
@@ -149,27 +149,27 @@ const planos = [
     const u = t / d, z = lerp(1, 1.12, ease(u)), r = S(t * 1.5) * 1.6, p = cl((t - 0.3) / (d - 0.3));
     return `<g transform="rotate(${n1(r)} 540 800) translate(540 800) scale(${n1(z * 100) / 100}) translate(-540 -800)"><rect x="-900" y="-600" width="2900" height="3200" fill="#c9ab74"/>${vezes(60, (i) => { const x = -700 + (i % 12) * 230 + (Math.floor(i / 12) % 2) * 100, y = 620 + Math.floor(i / 12) * 190; return `<rect x="${x}" y="${y}" width="104" height="86" rx="6" fill="${["#efdcb0", "#e4c890", "#f6e8c6"][i % 3]}"/><path d="M${x} ${y + 86} h104 l-14 26 h-104Z" fill="#8a6a44" opacity=".45"/>`; })}${vezes(24, (i) => `<circle cx="${-620 + (i % 12) * 230 + (i % 5) * 9}" cy="${760 + Math.floor(i / 12) * 380 + (i % 3) * 20}" r="${26 + (i % 3) * 8}" fill="#7aa85a"/><circle cx="${-628 + (i % 12) * 230 + (i % 5) * 9}" cy="${752 + Math.floor(i / 12) * 380 + (i % 3) * 20}" r="12" fill="#98c474"/>`)}<path d="M-900 1090 Q300 1030 900 1120 T2100 1060" stroke="#e9d6a6" stroke-width="46" fill="none"/>${vezes(9, (i) => `<circle cx="${n1(-300 + i * 190 + t * 12)}" cy="${n1(1085 + S(i * 2) * 18)}" r="9" fill="${["#c8453c", "#3f7fa8", "#7a5a9c"][i % 3]}"/>`)}<path d="M-900 -600 H2000 V430 H-900Z" fill="#ead3a0"/>${vezes(36, (i) => `<rect x="${-880 + (i % 12) * 240 + (Math.floor(i / 12) % 2) * 110}" y="${120 + Math.floor(i / 12) * 100}" width="222" height="84" rx="8" fill="${i % 3 ? "#dfc48c" : "#f2dfb4"}"/>`)}<rect x="-900" y="420" width="2900" height="40" fill="${OURO}"/><path d="M-900 460 H2000 V640 H-900Z" fill="#4a3a30" opacity=".35"/></g>` + g(540, lerp(470, 1080, p * p), lerp(1.5, 0.12, p), pedraPao(), t * 200) + bando(200 + t * 220, 760, t, 4, "#fff") + `<g transform="translate(0 0)">${fumaca(120, 520, 1.5, t, 0.9)}${fumaca(960, 520, 1.5, t + 3, 0.9)}</g>` + rajada(t, 8);
   }, { tr: "funde", som: [[0, "vento"], [0.6, "sombra"]] }),
-  T4(11, 10, "porque está escrito que Deus", (t, d) => {
+  T4(11, 10, "porque está escrito:", (t, d) => {
     const c = vem(t, d, 1, 1.12, 540, 760), a = Math.min(1, pop(t, 0.2, 0.6));
     return pinaculo(c, t, "tarde", sombra(720, 1180, 2.3, t, 0.93) + g(740, 780, 1.15, rolo(t, 1, a)) + op(0.45, fumaca(740, 900, 1.2, t, 0.8)) + P("jesus", 230, 1190, 2.2, t, { pose: "peito", cara: "serio", olhar: 0.6 }), 700) + multiplica("#5a4a90", 0.3);
   }, { som: [[0.2, "sombra"]] }),
-  T4(11, 10, "mandou aos seus anjos", (t, d) => {
+  T4(11, 10, "Deus mandou aos seus anjos", (t, d) => {
     const c = vem(t, d, 1.05, 1), e = (i) => sai((t - i * 0.15) / 0.8);
     return cam(c, ceu("ouro"), 0.08) + clarao(540, 300, 1000, 1) + raios(540, 240, 1400, t, 30, 0.45) + cam(c, vezes(7, (i) => nuvem(-420 + i * 320 + S(t + i) * 14, 1180 + (i % 2) * 50, 1.5)) + anjo(540, lerp(200, 740, e(2)), 1.45, t, { pose: "ora", cara: "feliz", k: 4 }) + anjo(lerp(540, 270, e(0)), lerp(300, 1110, e(0)), 1.75, t, { pose: "ora", cara: "feliz", olhar: 0.4 }) + anjo(lerp(540, 810, e(1)), lerp(300, 1110, e(1)), 1.75, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.4, k: 2 }) + anjo(lerp(540, -170, e(2)), lerp(300, 860, e(2)), 1.35, t, { pose: "ora", cara: "feliz", olhar: 0.4, k: 6 }) + anjo(lerp(540, 1250, e(2)), lerp(300, 860, e(2)), 1.35, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.4, k: 8 }));
   }, { tr: "luz", som: [[0, "coro"]] }),
-  T4(11, 10, "que cuidassem de ti e te guardassem,", (t, d) => {
+  T4(11, 10, "que cuidem de ti e te guardem,", (t, d) => {
     const x = 470 + t * 40, c = [x + 70, 780, 1.04];
     return colinas(c, t, "ouro") + cam(c, `<path d="M-900 1150 Q540 1110 2400 1150 V1310 Q540 1270 -900 1310Z" fill="#efd9a0"/>` + clarao(x, 860, 640, 0.9) + anjo(x - 260, 1200, 1.95, t, { pose: "ora", cara: "feliz", olhar: 0.6 }) + anjo(x + 300, 1200, 1.95, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.6, k: 2 }) + P("menino", x, 1240, 2, t, { anda: "anda", cara: "feliz", olhar: 0.5, k: 4 }) + g(x - 60, 1300, 0.85, ovelha(t * 2)));
   }, { som: [[0.2, "passos"], [0.5, "passaros"]] }),
-  T4(12, 11, "e que te sustentassem nos braços,", (t, d) => {
+  T4(12, 11, "e eles te levarão nas palmas das mãos,", (t, d) => {
     const c = vem(t, d, 1, 1.08), v = S(t * 2) * 16;
     return cam(c, ceu("ouro"), 0.08) + clarao(540, 700, 900, 0.95) + raios(540, 700, 1100, t, 24, 0.35) + cam(c, vezes(7, (i) => nuvem(-420 + i * 320 - t * 40, 1190 + (i % 2) * 50, 1.5)) + anjo(540, 1130 + v, 2.6, t, { pose: "segura4", cara: "feliz", olhar: 0.3, cima: -0.4 }) + g(545, 960 + v, 1.7, ovelha(t))) + bando(200 + t * 120, 380, t, 4, "#fff");
   }, { tr: "funde", som: [[0.2, "coro"], [0.8, "vento"]] }),
-  T4(12, 11, "para que não machuques o teu pé", (t, d) => {
+  T4(12, 11, "para que o teu pé não tropece", (t, d) => {
     const x = 560 + t * 60, c = [x - 20, 860, 1.1];
     return duna(c, t, "ouro", vezes(9, (i) => g(-300 + i * 230, 1250 + (i % 2) * 40, 0.6 + (i % 3) * 0.2, pedraPao())) + clarao(x, 1080, 420, 0.7) + anjo(x - 290, 1190, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: -0.2 }) + P("menino", x + 90, 1180 - Math.abs(S(t * 3)) * 60, 2.2, t, { anda: "anda", cara: "riso", olhar: 0.5, cima: -0.4 }));
   }, { som: [[0.2, "passos"]] }),
-  T4(12, 11, "em alguma pedra.”", (t, d) => {
+  T4(12, 11, "em pedra alguma.”", (t, d) => {
     const c = vem(t, d, 1.1, 1.25, 540, 860);
     return pinaculo(c, t, "tarde", sombra(720, 1190, 2, t, 0.93) + g(600, 1165, 1.5, pedraPao()) + P("jesus", 330, 1190, 2.3, t, { pose: "noPeito", cara: "serio", olhar: 0.5, cima: -0.2 }), 700) + multiplica("#5a4a90", 0.3);
   }, { tr: "funde", som: [[0.1, "sombra"]] }),
@@ -181,15 +181,15 @@ const planos = [
     const c = vem(t, d, 1, 1.18, 540, 740), u = ease((t - 0.3) / 0.9);
     return pinaculo(c, t, "ouro", clarao(540, 760, 1000 * u + 300, 1) + raios(540, 740, 1300 * u, t, 30, 0.55) + fumaca(lerp(760, 1700, u), lerp(900, 500, u), 1.5 - 0.7 * u, t * 1.6, 1 - u * 0.7, 1.5) + P("jesus", 540, 1190, 2.7, t, { pose: [[0, "peito"], [0.3, "apontaAlto"]], fala: 1, cara: "serio", olhar: 0, cima: 0.2 }), 900) + rajada(t, 5);
   }, { tr: "luz", som: [[0.3, "explosao"], [0.6, "coro"]] }),
-  T4(14, 13, "Terminada toda a tentação,", (t, d) => {
+  T4(14, 13, "Depois de tentar Jesus de todas as maneiras,", (t, d) => {
     const c = vem(t, d, 1.14, 1);
     return duna(c, t, "ouro", clarao(540, 820, 820, 0.9) + P("jesus", 480, 1215, 2.5, t, { pose: [[0, "peito"], [0.6, "maos"]], cara: [[0, "reza"], [0.8, "feliz"]], olhar: 0.3, cima: 0.4 }) + g(800, 1240, 1.3, raposa(t)) + vezes(6, (i) => g(80 + i * 190, 1330 + (i % 2) * 24, pop(t, 0.3 + i * 0.12, 0.5), broto(1, t, i)))) + bando(200 + t * 140, 420, t, 5, "#fff");
   }, { tr: "luz", som: [[0.3, "passaros"]] }),
-  T4(14, 13, "o demônio se afastou dele", (t, d) => {
+  T4(14, 13, "o diabo se afastou dele", (t, d) => {
     const u = ease(t / d), c = [540, 780, 1.05];
     return duna(c, t, "ouro", clarao(360, 860, 700, 0.9) + sombra(lerp(740, 960, u), lerp(1150, 830, u), lerp(1.5, 0.22, u), t * 1.4, 0.9 - 0.3 * u) + P("jesus", 330, 1215, 2.45, t, { pose: "noPeito", cara: "serio", olhar: 0.7 })) + rajada(t, 7);
   }, { som: [[0, "vento"], [0.3, "sombra"]] }),
-  T4(14, 13, "até certo tempo.", (t, d) => {
+  T4(14, 13, "por algum tempo.", (t, d) => {
     const c = vem(t, d, 1.1, 1), x = 400 + t * 60;
     return duna(c, t, "tarde", passadas(x, 1235) + P("jesus", x, 1225, 2.1, t, { anda: "anda", cara: "sereno", olhar: 0.5 })) + cam(c, fumaca(850 + t * 20, 700, 0.3, t, 0.9), 0.4);
   }, { tr: "funde", som: [[0.1, "passos"], [0.7, "sombra"]] }),

@@ -1,7 +1,7 @@
 # Fontes: XIII estação, Jesus é descido da cruz (Reels de 19/03/2027)
 
 - Jo 19,38-40: José de Arimateia e Nicodemos. Letra da nossa Bíblia (`public/biblia/f1`).
-- Lc 23,53: “Depois de descê-lo da cruz, envolveu-o num lençol”. Letra da nossa Bíblia (`public/biblia/f1`).
+- Lc 23,53: “Tirou o corpo da cruz, envolveu-o num lençol”. Letra da nossa Bíblia (`public/biblia/f1`).
 - Tradição: Jesus morto nos braços de Maria não está nos Evangelhos; o vídeo diz “a tradição contempla”.
 - Catecismo da Igreja Católica, 149: até a última provação, quando Jesus morreu na cruz, a fé de Maria jamais vacilou. https://www.vatican.va/archive/cathechism_po/index_new/p1s1c3_142-184_po.html. Conferido em 26/12/2026.
 - Catecismo da Igreja Católica, 1032: a oração pelos mortos (só na legenda). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html. Conferido em 26/12/2026.

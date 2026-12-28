@@ -22,14 +22,14 @@ const parte: ParteDasReflexoes = {
     "JHN 1:6-8.19-28": {
       paragrafos: [
         "O Evangelho junta dois momentos sobre João Batista. Primeiro, o começo do Evangelho diz quem ele é: um homem enviado por Deus, que veio como testemunha, para dar testemunho da luz. Depois, vemos esse testemunho na prática, quando as autoridades de Jerusalém mandam perguntar quem ele é. João não se confunde com a luz; ele aponta para ela.",
-        "As respostas de João são humildes e firmes. Ele não é o Cristo, nem Elias, nem o profeta. É só a voz que pede: “Endireitai o caminho do Senhor”. E avisa que o esperado já está perto: “no meio de vós esteve alguém que vós não conheceis”. O Messias não chega de longe com barulho; ele já caminha entre o povo, e é preciso olhos atentos para reconhecê-lo.",
+        "As respostas de João são humildes e firmes. Ele não é o Cristo, nem Elias, nem o profeta. É só a voz que pede: “Endireitai o caminho do Senhor”. E avisa que o esperado já está perto: “no meio de vós esteve alguém que não conheceis”. O Messias não chega de longe com barulho; ele já caminha entre o povo, e é preciso olhos atentos para reconhecê-lo.",
         "O Advento nos coloca nessa mesma espera. A alegria cristã não nasce de tudo estar resolvido, mas da certeza de que o Senhor está próximo. Preparar o caminho é coisa concreta: endireitar o que está torto, reconciliar-se, procurar a confissão, dar lugar ao pobre. Como João, somos chamados a ser testemunhas, gente cuja vida faz os outros perguntarem pela luz.",
       ],
       pergunta: "Que caminho torto em mim o Senhor me pede para endireitar antes da sua vinda?",
     },
     "JHN 1:29-34": {
       paragrafos: [
-        "João vê Jesus que vem em sua direção e diz uma frase que a Igreja repete em toda Missa: “Eis o Cordeiro de Deus, eis aquele que tira o pecado do mundo.” Para um judeu, o cordeiro lembrava a Páscoa, quando o sangue do cordeiro livrou o povo no Egito, e lembrava o servo que o profeta Isaías viu ser levado como cordeiro.",
+        "João vê Jesus que vem em sua direção e diz uma frase que a Igreja repete em toda Missa: “Eis o Cordeiro de Deus, aquele que tira o pecado do mundo!” Para um judeu, o cordeiro lembrava a Páscoa, quando o sangue do cordeiro livrou o povo no Egito, e lembrava o servo que o profeta Isaías viu ser levado como cordeiro.",
         "Jesus é o Cordeiro que se oferece por todos e nos liberta do pecado (CIC 608). João dá ainda outro testemunho: viu o Espírito descer e pousar sobre ele. O Espírito não apenas passa por Jesus; permanece nele. Por isso Jesus é aquele que batiza no Espírito Santo. João repete: “Eu não o conhecia.” Ele o reconheceu pelo sinal que Deus lhe tinha dado.",
         "Antes da Comunhão, o sacerdote mostra a hóstia e repete as palavras de João. Nós respondemos que não somos dignos, mas pedimos uma palavra que nos salve. Que essa frase não se torne costume vazio. Diante da Eucaristia, olhamos o mesmo Cordeiro que João apontou no Jordão e lhe entregamos o pecado que pesa sobre nós.",
       ],
@@ -54,7 +54,7 @@ const parte: ParteDasReflexoes = {
     "JHN 1:45-51": {
       paragrafos: [
         "A tradição da Igreja reconhece em Natanael o apóstolo Bartolomeu. O Evangelho mostra como ele chegou a Jesus. Filipe lhe anuncia que encontrou aquele de quem falaram Moisés e os profetas, Jesus de Nazaré. Natanael desconfia da pequena cidade, mas aceita o convite: “Vem e vê.”",
-        "Jesus o recebe com um elogio raro: é um verdadeiro israelita, “em quem não há falsidade”. Natanael era um homem sincero. Tinha dúvidas, mas não se escondia atrás delas; perguntou, foi ver e, quando reconheceu a verdade, confessou sem rodeios que Jesus é o Filho de Deus. A franqueza de coração abre caminho para a fé.",
+        "Jesus o recebe com um elogio raro: é um verdadeiro israelita, “um homem sem falsidade”. Natanael era um homem sincero. Tinha dúvidas, mas não se escondia atrás delas; perguntou, foi ver e, quando reconheceu a verdade, confessou sem rodeios que Jesus é o Filho de Deus. A franqueza de coração abre caminho para a fé.",
         "Os apóstolos não eram homens perfeitos, mas homens que se deixaram encontrar. Bartolomeu seguiu Jesus e, segundo a tradição, deu a vida pelo Evangelho. Pedimos a ele um coração sem falsidade: que digamos a Deus o que pensamos de verdade, com as nossas dúvidas, e que estejamos prontos para mudar quando ele nos mostrar coisas maiores.",
       ],
       pergunta: "Peço ao Senhor um coração sincero, sem falsidade diante dele e dos outros.",
@@ -69,7 +69,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 2:1-11": {
       paragrafos: [
-        "Num casamento em Caná, o vinho acaba. Era uma vergonha para a família dos noivos. Quem percebe primeiro é a mãe de Jesus. Ela não faz discurso nem reclama; apenas apresenta a necessidade ao Filho: “Eles não têm vinho.” A resposta de Jesus parece distante, mas Maria confia e diz aos que serviam: “Fazei tudo o que ele vos disser.”",
+        "Num casamento em Caná, o vinho acaba. Era uma vergonha para a família dos noivos. Quem percebe primeiro é a mãe de Jesus. Ela não faz discurso nem reclama; apenas apresenta a necessidade ao Filho: “Eles não têm mais vinho.” A resposta de Jesus parece distante, mas Maria confia e diz aos que serviam: “Fazei tudo o que ele vos disser.”",
         "Assim se mostra o lugar de Maria na nossa fé. Ela está atenta às faltas dos outros, intercede junto do Filho e aponta para ele (CIC 2618). Não toma o lugar de Jesus; leva até Jesus (CIC 970). O milagre é dele: a água das talhas se torna vinho bom, e os discípulos creem. É o primeiro sinal da glória do Senhor.",
         "O povo brasileiro reconhece esse cuidado na imagem de Nossa Senhora Aparecida, encontrada por pescadores pobres nas águas do rio Paraíba do Sul, em 1717. Desde então, multidões lhe levam as suas faltas: saúde, trabalho, família, fé. Ela continua a dizer o mesmo que disse em Caná. Quem vai a Maria aprende a fazer o que Jesus pede.",
       ],
@@ -85,8 +85,8 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 2:13-22": {
       paragrafos: [
-        "Perto da Páscoa, Jesus entra no Templo de Jerusalém e encontra um mercado: bois, ovelhas, pombas e cambistas. Ele faz um chicote de cordas, derruba as mesas e diz: “não façais da casa de meu Pai uma casa de comércio.” Os discípulos se lembram do que está escrito: “O zelo da tua casa me consumiu.”",
-        "Quando lhe pedem um sinal, Jesus fala de outro templo: “Destruí este Templo, e eu o levantarei em três dias.” Ninguém entende, mas o evangelista explica que ele falava do seu corpo. Depois da ressurreição, os discípulos compreenderam. Em Jesus, Deus habita de modo definitivo no meio dos homens (CIC 586). E pelo Batismo, unidos a ele, somos pedras vivas da Igreja e templos do Espírito Santo.",
+        "Perto da Páscoa, Jesus entra no Templo de Jerusalém e encontra um mercado: bois, ovelhas, pombas e cambistas. Ele faz um chicote de cordas, derruba as mesas e diz: “não façais da casa de meu Pai uma casa de comércio.” Os discípulos se lembram do que está escrito: “O zelo pela tua casa me consumiu.”",
+        "Quando lhe pedem um sinal, Jesus fala de outro templo: “Destruí este Templo, e em três dias eu o levantarei.” Ninguém entende, mas o evangelista explica que ele falava do seu corpo. Depois da ressurreição, os discípulos compreenderam. Em Jesus, Deus habita de modo definitivo no meio dos homens (CIC 586). E pelo Batismo, unidos a ele, somos pedras vivas da Igreja e templos do Espírito Santo.",
         "Celebrar a dedicação de uma igreja é agradecer pela casa de Deus no meio da cidade: lugar de oração, dos sacramentos, da comunidade reunida. Cuidamos dela com amor, com silêncio e respeito. Mas o zelo de Jesus também pede limpeza por dentro: tirar do coração o que transforma a fé em troca de interesses. A igreja de pedra está a serviço da Igreja de pessoas, onde Cristo quer morar.",
       ],
       pergunta: "Como vou tratar a igreja da minha comunidade, e o meu próprio coração, como casa de Deus?",
@@ -94,7 +94,7 @@ const parte: ParteDasReflexoes = {
     "JHN 2:13-25": {
       paragrafos: [
         "A Páscoa está perto, e Jesus sobe a Jerusalém. No Templo, encontra gente vendendo animais para os sacrifícios e cambistas trocando moedas. Com um chicote de cordas, expulsa todos e derruba as mesas. O lugar da oração tinha virado lugar de negócio, e Jesus não aceita isso na casa de seu Pai.",
-        "Pedem-lhe um sinal que prove a sua autoridade. Ele responde com palavras que só serão entendidas depois da Páscoa: “Destruí este Templo, e eu o levantarei em três dias.” O verdadeiro templo é o corpo de Jesus, que será destruído na cruz e se levantará no terceiro dia. O trecho termina com uma observação séria: muitos creram ao ver os milagres, mas Jesus não confiava neles, porque sabia o que havia no homem.",
+        "Pedem-lhe um sinal que prove a sua autoridade. Ele responde com palavras que só serão entendidas depois da Páscoa: “Destruí este Templo, e em três dias eu o levantarei.” O verdadeiro templo é o corpo de Jesus, que será destruído na cruz e se levantará no terceiro dia. O trecho termina com uma observação séria: muitos creram ao ver os milagres, mas Jesus não confiava neles, porque sabia o que havia no homem.",
         "A Quaresma é tempo de deixar Jesus entrar no templo da nossa vida e derrubar algumas mesas. Também nós podemos tratar Deus como um negócio: rezo para receber, dou para ser visto. Jesus conhece o que há em nós, e isso não é ameaça, é cuidado. Ele quer purificar o coração para que seja casa de oração. Uma confissão bem feita é um bom lugar para começar.",
       ],
       pergunta: "Que mesa da minha vida Jesus precisa derrubar nesta Quaresma?",
@@ -118,14 +118,14 @@ const parte: ParteDasReflexoes = {
     "JHN 3:13-17": {
       paragrafos: [
         "A festa da Exaltação da Santa Cruz pode parecer estranha: por que exaltar um instrumento de tortura? O Evangelho responde. Jesus lembra a serpente de bronze que Moisés levantou no deserto e diz que assim também o Filho do Homem será levantado, para que quem nele crê tenha a vida eterna. A cruz é o lugar onde Jesus é levantado para salvar.",
-        "Em seguida vem uma das frases mais conhecidas da Bíblia: “Deus amou tanto o mundo que lhe deu o seu Filho unigênito”. A cruz não é obra do acaso nem só da maldade dos homens. Por trás dela está o amor do Pai, que entrega o Filho, e o amor do Filho, que se entrega. Deus não enviou o seu Filho para condenar o mundo, mas para salvá-lo.",
+        "Em seguida vem uma das frases mais conhecidas da Bíblia: “Deus amou tanto o mundo que deu o seu Filho unigênito”. A cruz não é obra do acaso nem só da maldade dos homens. Por trás dela está o amor do Pai, que entrega o Filho, e o amor do Filho, que se entrega. Deus não enviou o seu Filho para condenar o mundo, mas para salvá-lo.",
         "Por isso o cristão faz o sinal da cruz, beija o crucifixo e o coloca nos lugares da casa. Não exaltamos o sofrimento por si mesmo, mas o amor que venceu nele. Quem carrega uma cruz pesada, doença, luto ou abandono, pode uni-la à de Cristo e encontrar ali sentido e esperança.",
       ],
       pergunta: "Vou fazer o sinal da cruz hoje com calma, lembrando o amor que ele significa.",
     },
     "JHN 3:14-21": {
       paragrafos: [
-        "Jesus fala a Nicodemos da serpente que Moisés levantou no deserto: quem tinha sido mordido e olhava para ela ficava curado. Assim também o Filho do Homem será levantado na cruz, para que todo aquele que nele crê não pereça. E Jesus revela a raiz de tudo: “Deus amou tanto o mundo que lhe deu o seu Filho unigênito”.",
+        "Jesus fala a Nicodemos da serpente que Moisés levantou no deserto: quem tinha sido mordido e olhava para ela ficava curado. Assim também o Filho do Homem será levantado na cruz, para que todo aquele que nele crê não pereça. E Jesus revela a raiz de tudo: “Deus amou tanto o mundo que deu o seu Filho unigênito”.",
         "O Filho não veio para condenar, mas para salvar. Então, de onde vem a condenação? O próprio texto responde: a luz veio ao mundo, e os homens amaram mais as trevas do que a luz. Deus não fecha a porta; somos nós que podemos fugir da luz, com medo de que as nossas obras apareçam. Quem pratica a verdade, ao contrário, se aproxima da luz.",
         "Este Evangelho é um convite à confiança. Deus conhece o nosso pecado e mesmo assim nos ama. A confissão é exatamente isso: trazer à luz o que escondemos, não para ser humilhado, mas para ser curado. Não precisamos ter medo da luz de Deus. Ela não queima; ela salva.",
       ],
@@ -133,7 +133,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 3:16-18": {
       paragrafos: [
-        "Na festa da Santíssima Trindade, a Igreja proclama um Evangelho curto, tirado da conversa de Jesus com Nicodemos. Não há aqui uma explicação do mistério, mas uma revelação do coração de Deus: “Deus amou tanto o mundo que lhe deu o seu Filho unigênito, para que todo aquele que nele crê não pereça, mas tenha a vida eterna.”",
+        "Na festa da Santíssima Trindade, a Igreja proclama um Evangelho curto, tirado da conversa de Jesus com Nicodemos. Não há aqui uma explicação do mistério, mas uma revelação do coração de Deus: “Deus amou tanto o mundo que deu o seu Filho unigênito, para que todo aquele que crê nele não se perca, mas tenha a vida eterna.”",
         "Conhecemos a Trindade pelo que Deus fez por nós. O Pai ama e envia; o Filho vem e se entrega; o Espírito Santo nos faz crer e viver dessa vida. Deus é um só, em três Pessoas, e esse mistério é o centro da fé e da vida cristã (CIC 234). Não é um Deus distante: é comunhão de amor que quer nos receber.",
         "Começamos e terminamos as orações em nome do Pai e do Filho e do Espírito Santo. Fomos batizados nesse nome. O Evangelho lembra que o Filho veio para salvar, não para condenar, e que a resposta que Deus espera é a fé. Crer é confiar nesse amor e deixar que ele nos transforme, até que também nós amemos sem medida.",
       ],
@@ -158,7 +158,7 @@ const parte: ParteDasReflexoes = {
     "JHN 3:31-36": {
       paragrafos: [
         "O trecho fecha o capítulo com um testemunho sobre Jesus. Ele vem do alto, do céu, e por isso está acima de todos. Quem é da terra fala das coisas da terra; Jesus fala do que viu e ouviu junto do Pai. Ele é o enviado que diz as palavras de Deus, e Deus não lhe dá o Espírito por medida.",
-        "O texto mostra também a relação entre o Pai e o Filho: “O Pai ama o Filho e pôs todas as coisas na sua mão.” E diante do Filho se decide a vida: quem crê nele tem a vida eterna; quem se recusa a crer não verá a vida. Não é ameaça vazia. Fechar-se ao Filho é fechar-se à fonte da vida.",
+        "O texto mostra também a relação entre o Pai e o Filho: “O Pai ama o Filho e entregou tudo nas suas mãos.” E diante do Filho se decide a vida: quem crê nele tem a vida eterna; quem se recusa a crer não verá a vida. Não é ameaça vazia. Fechar-se ao Filho é fechar-se à fonte da vida.",
         "Receber o testemunho de Jesus é confirmar que Deus é verdadeiro. A fé não é só ter ideias certas sobre Deus; é confiar na palavra do Filho, mesmo quando ela é exigente. Ele não fala de ouvir dizer. Por isso podemos apoiar nele a nossa vida.",
       ],
       pergunta: "Vou ler hoje com calma uma palavra de Jesus e confiar nela como palavra de Deus.",
@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 4:43-54": {
       paragrafos: [
-        "Jesus volta a Caná, onde transformara a água em vinho. Um oficial do rei, cujo filho está à morte em Cafarnaum, vai procurá-lo e pede que desça até a sua casa. Jesus parece duro: “Se não vedes milagres e prodígios, não credes.” Mas o pai insiste: “Senhor, vem antes que o meu filho morra.”",
+        "Jesus volta a Caná, onde transformara a água em vinho. Um oficial do rei, cujo filho está à morte em Cafarnaum, vai procurá-lo e pede que desça até a sua casa. Jesus parece duro: “Se não vedes sinais e prodígios, não acreditais.” Mas o pai insiste: “Senhor, vem antes que o meu filho morra.”",
         "Jesus não vai. Diz só: “Vai, o teu filho vive.” E o homem acredita na palavra e vai embora. É o grande passo deste Evangelho: crer sem ver, apoiado apenas na palavra de Jesus. No caminho, os criados lhe dão a notícia, e ele descobre que a febre deixou o menino na mesma hora em que Jesus falou. Então crê de vez, ele e toda a sua casa.",
         "Muitas vezes queremos que Deus faça as coisas do nosso jeito, indo aonde mandamos. A fé do oficial cresce quando ele aceita voltar para casa só com uma palavra. Assim aprendemos a confiar: rezar pelos nossos doentes, apoiar-nos na palavra do Senhor e caminhar em paz, mesmo antes de ver a resposta.",
       ],
@@ -181,15 +181,15 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 5:1-3a.5-16": {
       paragrafos: [
-        "Na piscina de Betsaida, em Jerusalém, uma multidão de doentes espera que a água se mova. Entre eles está um homem doente havia trinta e oito anos. Jesus o vê e pergunta: “Queres ficar curado?” A resposta revela a solidão dele: “não tenho ninguém que me ponha no tanque”. Sempre alguém chega antes.",
-        "Jesus não precisa da água agitada. Diz: “Levanta-te, toma a tua cama e anda.” E o homem fica curado na hora. Logo vem a crítica: era sábado, e carregar a cama era proibido. Os que vigiavam a lei não se alegram com a cura. Mais tarde, Jesus encontra o homem no Templo e completa a obra: “Não peques mais.” A cura do corpo aponta para uma cura mais funda.",
+        "Na piscina de Betsaida, em Jerusalém, uma multidão de doentes espera que a água se mova. Entre eles está um homem doente havia trinta e oito anos. Jesus o vê e pergunta: “Queres ficar curado?” A resposta revela a solidão dele: “não tenho ninguém que me leve para a piscina”. Sempre alguém chega antes.",
+        "Jesus não precisa da água agitada. Diz: “Levanta-te, pega a tua cama e anda.” E o homem fica curado na hora. Logo vem a crítica: era sábado, e carregar a cama era proibido. Os que vigiavam a lei não se alegram com a cura. Mais tarde, Jesus encontra o homem no Templo e completa a obra: “Não peques mais.” A cura do corpo aponta para uma cura mais funda.",
         "Quantas pessoas estão como aquele homem, esperando há anos, sem ninguém que as ajude. Jesus as vê e pergunta se querem ser curadas. Ele nos pede duas coisas: deixar que ele nos levante, sobretudo pela confissão, e sermos para os outros aquele alguém que faltava, que visita, leva e acompanha.",
       ],
       pergunta: "Quem está esperando há muito tempo que alguém se aproxime? Posso ser eu.",
     },
     "JHN 5:17-30": {
       paragrafos: [
-        "Jesus é perseguido por ter curado em dia de sábado. Ele responde: “Meu Pai continua trabalhando até agora, e eu também trabalho sem cessar.” A frase escandaliza ainda mais, porque Jesus chama Deus de seu Pai e se faz igual a ele. E Jesus não recua: explica que o Filho faz o que vê o Pai fazer, e que os dois agem juntos.",
+        "Jesus é perseguido por ter curado em dia de sábado. Ele responde: “Meu Pai não para de trabalhar até agora, e eu também trabalho sem parar.” A frase escandaliza ainda mais, porque Jesus chama Deus de seu Pai e se faz igual a ele. E Jesus não recua: explica que o Filho faz o que vê o Pai fazer, e que os dois agem juntos.",
         "Jesus fala do poder de dar a vida e de julgar. Assim como o Pai ressuscita os mortos, o Filho dá a vida a quem quer. E o Pai deu ao Filho todo o juízo (CIC 679). Quem ouve a palavra de Jesus e crê já passou da morte para a vida. E no último dia, todos os que estão nos sepulcros ouvirão a voz do Filho de Deus: uns para a ressurreição da vida, outros para a condenação.",
         "A vida eterna começa agora, na escuta e na fé. O texto lembra também a seriedade das nossas escolhas. Mas o juiz é o mesmo que deu a vida por nós. Podemos viver em esperança, buscando como ele não a nossa vontade, mas a vontade do Pai.",
       ],
@@ -213,7 +213,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 6:1-15": {
       paragrafos: [
-        "Uma grande multidão segue Jesus até o outro lado do mar da Galileia. Era perto da Páscoa. Jesus pergunta a Filipe onde comprar pão para tanta gente, e Filipe faz as contas: nem duzentos denários bastariam. André encontra um rapaz com cinco pães de cevada e dois peixes, mas acha pouco demais: “o que é isto para repartir entre tanta gente?”",
+        "Uma grande multidão segue Jesus até o outro lado do mar da Galileia. Era perto da Páscoa. Jesus pergunta a Filipe onde comprar pão para tanta gente, e Filipe faz as contas: nem duzentos denários bastariam. André encontra um rapaz com cinco pães de cevada e dois peixes, mas acha pouco demais: “o que é isso para tanta gente?”",
         "Jesus manda o povo sentar-se na relva, toma os pães, dá graças e os distribui. Todos comem quanto querem, e ainda sobram doze cestos. Os gestos de Jesus, tomar o pão, dar graças e distribuir, são os da Última Ceia e de cada Missa. A Igreja vê neste milagre um anúncio da Eucaristia, o pão que sacia de verdade (CIC 1335).",
         "O rapaz entregou o pouco que tinha, e foi com isso que Jesus alimentou a multidão. Também nós achamos que o nosso pouco não vale nada diante de tantas necessidades, mas nas mãos do Senhor ele se multiplica. Jesus manda recolher os pedaços, para que nada se perca. E quando o povo quer fazê-lo rei, ele se retira sozinho para o monte: não veio buscar poder, mas dar a vida.",
       ],
@@ -222,15 +222,15 @@ const parte: ParteDasReflexoes = {
     "JHN 6:16-21": {
       paragrafos: [
         "Depois da multiplicação dos pães, Jesus fica sozinho no monte, e os discípulos atravessam o mar de barco, rumo a Cafarnaum. Já está escuro, Jesus ainda não veio, e o vento forte agita o mar. Depois de remarem um bom trecho, veem Jesus andando sobre as águas e se aproximando, e ficam com medo.",
-        "Jesus diz apenas: “Sou eu, não temais.” Quando o recebem no barco, logo chegam à terra para onde iam. Ele, que pouco antes alimentou a multidão, mostra agora que é Senhor do mar e da noite. A sua presença tira o medo de quem o acolhe.",
+        "Jesus diz apenas: “Sou eu, não tenhais medo.” Quando o recebem no barco, logo chegam à terra para onde iam. Ele, que pouco antes alimentou a multidão, mostra agora que é Senhor do mar e da noite. A sua presença tira o medo de quem o acolhe.",
         "Todos passamos por travessias escuras: doença, luto, dívidas, solidão. Às vezes parece que Jesus ainda não veio. O Evangelho nos garante que ele vem, mesmo sobre as águas agitadas. O importante é recebê-lo no barco, na oração, na Palavra, na Eucaristia. Com ele, a travessia chega ao fim.",
       ],
-      pergunta: "Vou repetir hoje, na minha aflição, a palavra de Jesus: “Sou eu, não temais.”",
+      pergunta: "Vou repetir hoje, na minha aflição, a palavra de Jesus: “Sou eu, não tenhais medo.”",
     },
     "JHN 6:22-29": {
       paragrafos: [
-        "No dia seguinte à multiplicação dos pães, o povo procura Jesus e o encontra em Cafarnaum. Ele não se deixa enganar por essa procura: “vós me procurais, não porque vistes os milagres, mas porque comestes dos pães e ficastes saciados.” Buscavam o pão, não aquele que o deu.",
-        "Jesus não despreza a fome do corpo; acabou de saciá-la. Mas quer levar o povo mais longe: “Trabalhai, não pelo alimento que perece, mas pelo que dura até a vida eterna”. Quando perguntam o que devem fazer para realizar as obras de Deus, a resposta surpreende: a obra de Deus é crer naquele que ele enviou. A fé é o primeiro trabalho.",
+        "No dia seguinte à multiplicação dos pães, o povo procura Jesus e o encontra em Cafarnaum. Ele não se deixa enganar por essa procura: “vós me procurais porque comestes dos pães e ficastes satisfeitos, e não porque vistes os milagres.” Buscavam o pão, não aquele que o deu.",
+        "Jesus não despreza a fome do corpo; acabou de saciá-la. Mas quer levar o povo mais longe: “Trabalhai, não pelo alimento que se estraga, mas pelo alimento que dura até a vida eterna”. Quando perguntam o que devem fazer para realizar as obras de Deus, a resposta surpreende: a obra de Deus é crer naquele que ele enviou. A fé é o primeiro trabalho.",
         "É honesto perguntar por que procuramos Jesus. Muitas vezes rezamos só quando precisamos de alguma coisa, e isso não é errado. Mas o Senhor quer ser buscado por ele mesmo. Gastamos tanta força com o que passa. Quanto tempo damos ao alimento que permanece: a Palavra, a oração, a Eucaristia?",
       ],
       pergunta: "Por que eu procuro Jesus? Vou procurá-lo hoje só para estar com ele.",
@@ -285,7 +285,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 6:52-59": {
       paragrafos: [
-        "As palavras de Jesus sobre dar a sua carne provocam discussão: “Como pode este nos dar a comer a sua carne?” Jesus não explica de outro modo nem diz que era só uma imagem. Repete com mais força, com o solene “em verdade, em verdade”: é preciso comer a carne do Filho do Homem e beber o seu sangue para ter a vida.",
+        "As palavras de Jesus sobre dar a sua carne provocam discussão: “Como este homem pode nos dar a sua carne para comer?” Jesus não explica de outro modo nem diz que era só uma imagem. Repete com mais força, com o solene “em verdade, em verdade”: é preciso comer a carne do Filho do Homem e beber o seu sangue para ter a vida.",
         "Jesus descreve o que acontece em quem o recebe: tem a vida eterna, será ressuscitado no último dia, permanece em Cristo, e Cristo nele. E compara: assim como ele vive pelo Pai, quem se alimenta dele viverá por ele. A Comunhão aumenta a nossa união com Cristo, como o alimento sustenta o corpo (CIC 1391).",
         "É uma intimidade que nenhum de nós poderia inventar. Mas pode virar rotina. Vale a pena chegar à Missa um pouco antes, preparar-se e, depois da Comunhão, ficar em silêncio alguns minutos para agradecer. Quem recebe Jesus o leva para casa, para o trabalho, para os encontros do dia.",
       ],
@@ -293,15 +293,15 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 6:60-69": {
       paragrafos: [
-        "Depois de ouvir Jesus falar de comer a sua carne e beber o seu sangue, muitos discípulos reclamam: “Duro é este discurso! Quem o pode ouvir?” Jesus não retira nada do que disse. Pergunta se ficariam ainda mais escandalizados ao vê-lo subir para onde estava antes. E acrescenta: “As palavras que eu vos disse são espírito e vida.”",
-        "Quando diz que “a carne de nada serve”, Jesus não desmente o que acabou de ensinar sobre a sua carne dada como alimento. Santo Agostinho, nos Tratados sobre o Evangelho de São João, explica que de nada serve a carne entendida como eles a entendiam, como a carne de um morto que se corta em pedaços. A presença do Corpo e do Sangue de Cristo na Eucaristia não se alcança pelos sentidos, mas só pela fé (CIC 1381). O primeiro anúncio da Eucaristia dividiu os discípulos, e muitos voltaram atrás (CIC 1336). Jesus deixa que partam e pergunta aos Doze: “Também vós quereis retirar-vos?”",
-        "A resposta de Pedro é a de todo cristão que, mesmo sem entender tudo, confia: “Senhor, para quem iremos nós? Tu tens palavras da vida eterna.” Há momentos em que a fé parece difícil e a doutrina, exigente. Pedro não diz que tudo é fácil. Diz que não há outro lugar onde encontrar a vida. Essa fidelidade é graça que podemos pedir.",
+        "Depois de ouvir Jesus falar de comer a sua carne e beber o seu sangue, muitos discípulos reclamam: “Estas palavras são duras! Quem consegue ouvir isso?” Jesus não retira nada do que disse. Pergunta se ficariam ainda mais escandalizados ao vê-lo subir para onde estava antes. E acrescenta: “As palavras que eu vos disse são espírito e vida.”",
+        "Quando diz que “a carne de nada serve”, Jesus não desmente o que acabou de ensinar sobre a sua carne dada como alimento. Santo Agostinho, nos Tratados sobre o Evangelho de São João, explica que de nada serve a carne entendida como eles a entendiam, como a carne de um morto que se corta em pedaços. A presença do Corpo e do Sangue de Cristo na Eucaristia não se alcança pelos sentidos, mas só pela fé (CIC 1381). O primeiro anúncio da Eucaristia dividiu os discípulos, e muitos voltaram atrás (CIC 1336). Jesus deixa que partam e pergunta aos Doze: “Também quereis ir embora?”",
+        "A resposta de Pedro é a de todo cristão que, mesmo sem entender tudo, confia: “Senhor, a quem iremos? Tu tens palavras de vida eterna.” Há momentos em que a fé parece difícil e a doutrina, exigente. Pedro não diz que tudo é fácil. Diz que não há outro lugar onde encontrar a vida. Essa fidelidade é graça que podemos pedir.",
       ],
       pergunta: "Vou repetir com Pedro: Senhor, para quem iremos nós? Tu tens palavras da vida eterna.",
     },
     "JHN 7:1.2.10.25-30": {
       paragrafos: [
-        "A festa dos Tabernáculos se aproxima, e Jesus sobe a Jerusalém quase em segredo, porque procuravam matá-lo. Mesmo assim, ensina no Templo. O povo se pergunta se as autoridades teriam reconhecido que ele é o Cristo. Mas logo vem a objeção: “nós sabemos de onde este é”. Achavam que conheciam Jesus porque conheciam a sua cidade e a sua família.",
+        "A festa dos Tabernáculos se aproxima, e Jesus sobe a Jerusalém quase em segredo, porque procuravam matá-lo. Mesmo assim, ensina no Templo. O povo se pergunta se as autoridades teriam reconhecido que ele é o Cristo. Mas logo vem a objeção: “nós sabemos de onde este homem é”. Achavam que conheciam Jesus porque conheciam a sua cidade e a sua família.",
         "Jesus responde em alta voz: eles sabem de onde ele vem segundo a terra, mas não conhecem aquele que o enviou. A sua origem verdadeira está no Pai. Querem prendê-lo, mas ninguém põe as mãos nele, “porque a sua hora ainda não tinha chegado”. Nada acontece a Jesus fora do tempo do Pai.",
         "Achar que já conhecemos Jesus é um risco para quem cresceu na fé. Sabemos as orações, as histórias, as festas, e deixamos de nos surpreender. Pedimos a graça de conhecê-lo de novo, como o enviado do Pai. E aprendemos dele a serenidade de quem se sabe nas mãos de Deus, mesmo em meio a ameaças.",
       ],
@@ -317,7 +317,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 7:40-53": {
       paragrafos: [
-        "As palavras de Jesus dividem o povo. Uns dizem que ele é o profeta, outros que é o Cristo, outros duvidam, porque o Messias devia vir de Belém, e Jesus parecia ser só da Galileia. Não sabiam que ele tinha nascido justamente em Belém. Os guardas mandados para prendê-lo voltam de mãos vazias e dão uma resposta simples: “Nunca homem algum falou como este homem.”",
+        "As palavras de Jesus dividem o povo. Uns dizem que ele é o profeta, outros que é o Cristo, outros duvidam, porque o Messias devia vir de Belém, e Jesus parecia ser só da Galileia. Não sabiam que ele tinha nascido justamente em Belém. Os guardas mandados para prendê-lo voltam de mãos vazias e dão uma resposta simples: “Nunca ninguém falou como esse homem!”",
         "Os fariseus se irritam e desprezam o povo que não conhece a lei. Nicodemos, que tinha procurado Jesus de noite, levanta a voz para pedir justiça: a lei não condena ninguém sem antes ouvi-lo. A resposta é zombaria. Mesmo assim, aquele homem cauteloso começa a se colocar ao lado de Jesus.",
         "Os guardas não eram estudiosos, mas tinham os ouvidos abertos. Os mestres tinham os livros, mas fecharam o coração. A fé cresce quando escutamos Jesus sem preconceito. E às vezes pede a coragem de Nicodemos: dizer uma palavra justa no meio de um grupo que já decidiu condenar.",
       ],
@@ -326,14 +326,14 @@ const parte: ParteDasReflexoes = {
     "JHN 8:1-11": {
       paragrafos: [
         "Os escribas e fariseus trazem a Jesus uma mulher apanhada em adultério e a colocam no meio de todos. Citam a lei de Moisés e perguntam o que ele diz. Não estão preocupados com a mulher nem com a lei: querem uma armadilha para acusar Jesus. Ele se inclina e escreve com o dedo no chão, em silêncio.",
-        "Como insistem, Jesus se levanta: “Aquele de vós que estiver sem pecado seja o primeiro a apedrejá-la.” Um por um, a começar pelos mais velhos, vão embora. Ficam só Jesus e a mulher. Ele, o único sem pecado, poderia condená-la, mas diz: “Também eu não te condenarei. Vai e não peques mais.” A misericórdia não chama o pecado de coisa boa; liberta a pessoa para recomeçar.",
+        "Como insistem, Jesus se levanta: “Quem de vós não tiver pecado atire a primeira pedra.” Um por um, a começar pelos mais velhos, vão embora. Ficam só Jesus e a mulher. Ele, o único sem pecado, poderia condená-la, mas diz: “Também não te condenarei. Vai e não peques mais.” A misericórdia não chama o pecado de coisa boa; liberta a pessoa para recomeçar.",
         "É fácil ficar do lado dos que acusam e esquecer a pedra que temos nas próprias mãos. Este Evangelho nos tira dali e nos coloca no lugar da mulher, diante do olhar de Jesus. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846). Na Confissão, ouvimos de novo essas palavras e somos enviados a uma vida nova. Quem foi perdoado aprende a não atirar pedras.",
       ],
       pergunta: "Que pedra eu carrego contra alguém e preciso largar hoje?",
     },
     "JHN 8:12-20": {
       paragrafos: [
-        "No Templo, Jesus faz uma afirmação forte: “Eu sou a luz do mundo. Quem me segue não anda nas trevas, mas terá a luz da vida.” Os fariseus contestam: ele dá testemunho de si mesmo, então o seu testemunho não vale. Jesus responde que sabe de onde veio e para onde vai, e que o Pai também dá testemunho dele.",
+        "No Templo, Jesus faz uma afirmação forte: “Eu sou a luz do mundo. Quem me segue não andará nas trevas, mas terá a luz da vida.” Os fariseus contestam: ele dá testemunho de si mesmo, então o seu testemunho não vale. Jesus responde que sabe de onde veio e para onde vai, e que o Pai também dá testemunho dele.",
         "Quando perguntam onde está o seu Pai, Jesus diz que eles não conhecem nem a ele nem ao Pai. Conhecer Jesus é conhecer o Pai. Não há outro caminho para ver o rosto de Deus. E ninguém o prende, porque ainda não chegou a sua hora.",
         "A luz não serve para ser admirada de longe; serve para caminhar. Seguir Jesus é deixar que ele ilumine as escolhas pequenas: a palavra que dizemos, o dinheiro que gastamos, o modo como tratamos os de casa. Quem segue a luz não fica livre das noites da vida, mas não caminha nelas às cegas.",
       ],
@@ -341,24 +341,24 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 8:21-30": {
       paragrafos: [
-        "Jesus diz que vai partir e que, para onde vai, eles não podem ir. Os que o ouvem não entendem e chegam a pensar que ele vai se matar. Jesus explica que eles são daqui de baixo, e ele é lá de cima. E avisa com seriedade: “se não crerdes em quem eu sou, morrereis no vosso pecado.”",
-        "Perguntam-lhe: “Quem és tu?” A resposta mais clara vem em seguida: “Quando tiverdes levantado o Filho do Homem, então conhecereis quem eu sou”. É na cruz, dando a vida, que Jesus revela ser portador do nome divino (CIC 211). Ali se vê o seu amor e a sua união com o Pai, que não o deixa sozinho, porque ele sempre faz o que agrada ao Pai. Muitos, ouvindo isso, creram nele.",
+        "Jesus diz que vai partir e que, para onde vai, eles não podem ir. Os que o ouvem não entendem e chegam a pensar que ele vai se matar. Jesus explica que eles são daqui de baixo, e ele é lá de cima. E avisa com seriedade: “Se não crerdes que eu sou, morrereis nos vossos pecados.”",
+        "Perguntam-lhe: “Quem és tu?” A resposta mais clara vem em seguida: “Quando levantardes o Filho do Homem, sabereis que eu sou”. É na cruz, dando a vida, que Jesus revela ser portador do nome divino (CIC 211). Ali se vê o seu amor e a sua união com o Pai, que não o deixa sozinho, porque ele sempre faz o que agrada ao Pai. Muitos, ouvindo isso, creram nele.",
         "A Igreja nos convida a olhar para a cruz e aprender quem é Jesus. Diante dele, o pecado não tem a última palavra, se cremos e nos deixamos salvar. E podemos pedir a graça de viver como o Filho: procurando fazer o que agrada a Deus, certos de que ele não nos deixa sozinhos.",
       ],
       pergunta: "Vou olhar para o crucifixo e dizer a Jesus: eu creio em quem tu és.",
     },
     "JHN 8:31-42": {
       paragrafos: [
-        "Jesus fala aos judeus que tinham começado a crer nele: “Se permanecerdes na minha palavra, sereis verdadeiramente meus discípulos, e conhecereis a verdade, e a verdade vos libertará.” Eles se ofendem. São descendentes de Abraão e dizem que nunca foram escravos de ninguém.",
-        "Jesus fala de outra escravidão: “todo aquele que comete pecado é escravo do pecado.” O pecado parece liberdade, mas prende. Só o Filho liberta de verdade. E ser filho de Abraão não é questão de sangue, mas de fazer as obras de Abraão, que creu e obedeceu. Quem ama a Deus reconhece aquele que Deus enviou.",
+        "Jesus fala aos judeus que tinham começado a crer nele: “Se permanecerdes na minha palavra, sereis de verdade meus discípulos. Conhecereis a verdade, e a verdade vos libertará.” Eles se ofendem. São descendentes de Abraão e dizem que nunca foram escravos de ninguém.",
+        "Jesus fala de outra escravidão: “quem comete pecado é escravo do pecado.” O pecado parece liberdade, mas prende. Só o Filho liberta de verdade. E ser filho de Abraão não é questão de sangue, mas de fazer as obras de Abraão, que creu e obedeceu. Quem ama a Deus reconhece aquele que Deus enviou.",
         "Muita gente pensa que a fé tira a liberdade. Jesus diz o contrário: é permanecendo na sua palavra que ficamos livres. Os vícios, as mágoas, as mentiras repetidas nos amarram. O Filho quer soltar essas correntes. Cada confissão é um passo de liberdade.",
       ],
       pergunta: "Que corrente me prende hoje, e quando vou levá-la a Jesus na Confissão?",
     },
     "JHN 8:51-59": {
       paragrafos: [
-        "Jesus promete: “se alguém guardar a minha palavra, jamais verá a morte.” Os que o ouvem reagem com escândalo. Abraão morreu, os profetas morreram; quem ele pensa que é? Jesus responde que não busca a própria glória: é o Pai quem o glorifica. E diz que Abraão desejou ver o seu dia e se alegrou.",
-        "Zombam dele: não tem nem cinquenta anos e viu Abraão? Então Jesus diz: “antes que Abraão nascesse, eu sou.” Ele não diz que era, mas que é, e assim lembra o nome com que Deus se revelou a Moisés. Só a identidade divina de Jesus explica uma palavra assim (CIC 590): ele é eterno, Deus com o Pai. Por isso pegam em pedras para atirar nele.",
+        "Jesus promete: “quem guardar a minha palavra nunca verá a morte.” Os que o ouvem reagem com escândalo. Abraão morreu, os profetas morreram; quem ele pensa que é? Jesus responde que não busca a própria glória: é o Pai quem o glorifica. E diz que Abraão desejou ver o seu dia e se alegrou.",
+        "Zombam dele: não tem nem cinquenta anos e viu Abraão? Então Jesus diz: “antes que Abraão existisse, eu sou.” Ele não diz que era, mas que é, e assim lembra o nome com que Deus se revelou a Moisés. Só a identidade divina de Jesus explica uma palavra assim (CIC 590): ele é eterno, Deus com o Pai. Por isso pegam em pedras para atirar nele.",
         "Jesus não é apenas um grande homem do passado. Ele é, hoje e sempre. A sua palavra dá a quem a guarda uma vida que a morte não destrói. Perto da Paixão, vemos crescer a rejeição contra ele. Pedimos a graça de guardar a sua palavra com fidelidade.",
       ],
       pergunta: "Que palavra de Jesus vou guardar hoje no coração e pôr em prática?",
@@ -374,7 +374,7 @@ const parte: ParteDasReflexoes = {
     "JHN 10:1-10": {
       paragrafos: [
         "Jesus usa uma imagem conhecida de todos: o curral das ovelhas. O pastor entra pela porta, as ovelhas ouvem a sua voz, ele as chama pelo nome e vai à frente delas. O ladrão, ao contrário, sobe por outro lado. As ovelhas não seguem um estranho, porque não conhecem a sua voz. Os que ouviam não entenderam a parábola.",
-        "Então Jesus diz de modo mais claro: “eu sou a porta das ovelhas.” Quem entra por ele será salvo, entrará e sairá e encontrará pastagens. A Igreja é o rebanho cuja única porta é Cristo (CIC 754). E Jesus diz o motivo da sua vinda: “Eu vim para que elas tenham vida, e a tenham em maior abundância.”",
+        "Então Jesus diz de modo mais claro: “eu sou a porta das ovelhas.” Quem entra por ele será salvo, entrará e sairá e encontrará pastagens. A Igreja é o rebanho cuja única porta é Cristo (CIC 754). E Jesus diz o motivo da sua vinda: “Eu vim para que as ovelhas tenham vida, e vida em abundância ainda maior.”",
         "Muitas vozes nos chamam: propagandas, opiniões, promessas fáceis. Algumas vêm para roubar a paz e destruir. Reconhecer a voz do Bom Pastor pede convivência com ele: oração, Escritura, Eucaristia. No tempo da Páscoa, a Igreja reza também pelas vocações, para que não faltem pastores segundo o coração de Cristo.",
       ],
       pergunta: "Que vozes eu escuto mais do que a voz do Bom Pastor?",
@@ -398,7 +398,7 @@ const parte: ParteDasReflexoes = {
     "JHN 10:27-30": {
       paragrafos: [
         "Este Evangelho é curto, mas reúne o essencial da imagem do Bom Pastor. Jesus diz das suas ovelhas: ouvem a sua voz, ele as conhece, elas o seguem. São três verbos de uma relação viva. As ovelhas não são números num rebanho; são conhecidas uma a uma.",
-        "Jesus faz uma promessa: “Eu lhes dou a vida eterna; elas jamais hão de perecer, e ninguém as arrebatará da minha mão.” E explica de onde vem essa força: o que o Pai lhe deu é maior do que todas as coisas, e ninguém pode arrebatar da mão do Pai. Por isso termina: “Eu e o Pai somos uma só coisa.” O Filho é um com o Pai, um só Deus, e é nessa unidade que estamos guardados.",
+        "Jesus faz uma promessa: “Eu lhes dou a vida eterna. Elas jamais perecerão, e ninguém vai arrancá-las da minha mão.” E explica de onde vem essa força: o que o Pai lhe deu é maior do que todas as coisas, e ninguém pode arrebatar da mão do Pai. Por isso termina: “Eu e o Pai somos uma só coisa.” O Filho é um com o Pai, um só Deus, e é nessa unidade que estamos guardados.",
         "No tempo da Páscoa, a Igreja nos faz contemplar o Ressuscitado como o pastor que guia o seu povo. Reza também pelas vocações, para que muitos jovens escutem a voz do Senhor e o sigam no sacerdócio e na vida consagrada. E cada um de nós pode perguntar se reconhece, no meio de tanto barulho, a voz de quem nos chama pelo nome.",
       ],
       pergunta: "Vou rezar hoje por um padre ou uma religiosa que conheço, e pelas vocações.",

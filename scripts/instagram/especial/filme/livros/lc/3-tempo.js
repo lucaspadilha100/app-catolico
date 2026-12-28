@@ -27,44 +27,44 @@ const mapa3 = (c, t, acesas = {}) => ret("#6f4a30") + cam(c, `<path d="M-560 150
   + Object.entries(TERRAS).map(([n, [, , x, y]]) => { const u = acesas[n] ?? 0; return u <= 0 ? "" : clarao(x, y, 260 * u, 0.55) + letreiro(n, x, y + (n === "JUDEIA" || n === "TRACONÍTIDE" ? 70 : 52), n === "TRACONÍTIDE" ? 44 : 50, t, 0, "#fff"); }).join(""));
 
 const planos = [
-  T3(1, 1, "No décimo quinto ano", (t, d) => {
+  T3(1, 1, "Era o décimo quinto ano", (t, d) => {
     const c = zum(t, d, 1.02, 1.12), q = (i) => pop(t, 0.1 + i * (d - 0.95) / 15, 0.3), a = t * 2.1;
     return ret("#d9c6a4") + cam(c, `<rect x="-1000" y="-500" width="3100" height="1700" fill="#efe1c6"/>${vezes(28, (i) => `<rect x="${-940 + (i % 7) * 420 + (Math.floor(i / 7) % 2) * 200}" y="${200 + Math.floor(i / 7) * 230}" width="400" height="210" rx="10" fill="#fff" opacity=".28"/>`)}${coluna3(-250, 1130, 1100, 130)}${coluna3(1330, 1130, 1100, 130)}<rect x="110" y="320" width="860" height="640" rx="26" fill="#d9c39a"/><rect x="138" y="348" width="804" height="584" rx="16" fill="#fbf4e4"/>`)
       + cam(c, vezes(15, (i) => { const x = 240 + (i % 5) * 152, y = 455 + Math.floor(i / 5) * 185; return (q(i) > 0.9 && i === 14 ? clarao(x, y, 200, 0.9) : "") + g(x, y, 0.95 * q(i), `<path d="M-14 56 Q-66 20 -44 -46 M14 56 Q66 20 44 -46" stroke="#6f9a3e" stroke-width="8" fill="none" stroke-linecap="round"/>${vezes(5, (j) => [-1, 1].map((l) => `<ellipse cx="${l * [26, 46, 55, 54, 44][j]}" cy="${[46, 26, 2, -22, -44][j]}" rx="17" ry="8" fill="${i === 14 ? OURO : j % 2 ? "#7fae4a" : "#97c45c"}" transform="rotate(${l * [-10, -46, -76, -96, -120][j]} ${l * [26, 46, 55, 54, 44][j]} ${[46, 26, 2, -22, -44][j]})"/>`).join("")).split("|").join("")}`); })
         + `<path d="M-1200 1120 H2300 V2400 H-1200Z" fill="#cdb488"/><path d="M-1200 1120 H2300 V1150 H-1200Z" fill="#b99c6a"/>`
         + P("soldado", 95, 1330, 1.7, t, { pose: "aponta", cara: "serio", olhar: 0.6, cima: 0.8 }) + P("menino", 900, 1280, 1.85, t, { dir: -1, pose: [[0, "maos"], [d * 0.7, "alegria"]], cara: "surpresa", olhar: 0.6, cima: 0.9 }));
   }, { tr: "luz", som: [[0.3, "batida"], [1, "batida"]] }),
-  T3(1, 1, "do império de Tibério César,", (t, d) => {
+  T3(1, 1, "do império de Tibério César.", (t, d) => {
     const c = zum(t, d, 1, 1.1);
     return roma(c, t) + cam(c, clarao(540, 700, 560, 0.5) + `<path d="M260 1200 L330 1080 H750 L820 1200Z" fill="#d9c39a"/><rect x="330" y="1064" width="420" height="30" rx="8" fill="#fbf4e4"/>` + tiberio(540, 1078, 2.35, t, { pose: [[0, "peito"], [0.9, "estende"]], olhar: [[0, 0], [0.8, 0.7]] }) + P("soldado", 130, 1220, 2, t, { cara: "serio", olhar: 0.5, k: 2 }) + P("soldado", 950, 1220, 2, t, { dir: -1, cara: "serio", olhar: 0.5, k: 5, roupa: { pele: 3 } })) + letreiro("TIBÉRIO", 540, 300, 130, t, 0.5, OURO);
   }, { tr: "desliza", som: [[0.3, "coro"]] }),
-  T3(1, 1, "quando Pôncio Pilatos", (t, d) => {
+  T3(1, 1, "Pôncio Pilatos", (t, d) => {
     const c = zum(t, d, 1.04, 1.14);
     return sala(c, t, "dia") + cam(c, cadeira(760, 1200, 1.9) + pilatos(520, 1220, 2.5, t, { pose: [[0, "maos"], [0.7, "queixo"]], olhar: [[0, 0.6], [0.7, -0.6]], cima: 0.1 }) + sold(1, 980, 1210, 1.95, t, { dir: -1, olhar: 0.5 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  T3(1, 1, "era governador da Judeia,", (t, d) => {
+  T3(1, 1, "era governador da Judeia.", (t, d) => {
     const c = chaves(t, [[0, 460, 740, 1], [d, 420, 900, 1.3]]), u = ease((t - 0.2) / 0.5);
     return mapa3(c, t, { JUDEIA: u }) + cam(c, pilatos(372, 985, 0.98 * pop(t, 0.25, 0.4), t, { pose: "peito", olhar: 0.3 }));
   }, { tr: "sobe", som: [[0.3, "estouro"]] }),
-  T3(1, 1, "Herodes era tetrarca da Galileia,", (t, d) => {
+  T3(1, 1, "Herodes era tetrarca da Galileia;", (t, d) => {
     const c = zum(t, d, 1.02, 1.12), x = lerp(330, 470, ease(t / 1.1));
     return mar(c, t, { barco: 0.62, x: 850 + t * 10 }) + cam(c, `<path d="M-1200 1130 H2300 V2400 H-1200Z" fill="#b58ab0"/>${vezes(20, (i) => `<path d="M${-1040 + i * 170} 1130 V1010" stroke="#f0dcc0" stroke-width="34" stroke-linecap="round"/>`)}<rect x="-1200" y="976" width="3500" height="42" rx="12" fill="#fbeed6"/><rect x="-1200" y="1112" width="3500" height="40" rx="12" fill="#e2cba6"/>` + [-250, 1330].map((q) => coluna3(q, 1180, 1100, 120, "#e8cfe6", "#c9a0c4")).join("") + herodes3(x, 1240, 2.4, t, { anda: t < 1 ? "anda" : 0, pose: t < 1 ? undefined : [[0, "peito"], [1.2, "estende"]], olhar: 0.6 })) + letreiro("HERODES", 540, 300, 118, t, 0.4, OURO);
   }, { tr: "desliza", som: [[0.1, "agua"]] }),
-  T3(1, 1, "seu irmão Filipe, tetrarca da Itureia", (t, d) => {
+  T3(1, 1, "seu irmão Filipe era tetrarca da Itureia", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 770), h = 1.1;
     return cam(c, ceu("dia"), 0.08) + cam(c, `<path d="M-700 1040 L-80 640 L160 760 L560 330 L820 610 L980 520 L1700 1040Z" fill="#8fa8c4"/><path d="M560 330 L820 610 L700 580 L640 660 L560 560 L470 640 L420 482Z" fill="#fff"/>`, 0.35) + cam(c, nuvem(-180 + t * 14, 400, 1, 0.9) + nuvem(820 + t * 10, 330, 0.9, 0.9), 0.25) + cam(c, monte(1000, 50, 2, "#8fbf78") + g(110, 1000, 1, arvore(t, 1)) + g(990, 1000, 1.1, arvore(t, 3)) + g(-200, 1000, 1.2, arvore(t, 5)) + g(1290, 1010, 1.2, arvore(t, 6)), 0.7)
       + cam(c, `<path d="M-1200 1110 Q540 1060 2300 1110 V2400 H-1200Z" fill="#74b05c"/><path d="M700 1080 Q820 1130 760 1210 Q700 1300 860 1420 L1000 1420 Q880 1290 930 1210 Q960 1120 780 1078Z" fill="#6fc0e2"/>` + filipe3(400, 1220, 2.3, t, { pose: [[0, "peito"], [h, "estende"]], cara: "serio", olhar: [[0, 0.1], [h, 0.7]] }) + g(1010, 1240, 1.1, `<g transform="scale(-1 1)">${ovelha(t)}</g>`)) + letreiro("FILIPE", 540, 300, 118, t, 0.35, OURO);
   }, { tr: "desliza", som: [[0.4, "passaros"]] }),
-  T3(1, 1, "e da província da Traconítide,", (t, d) => {
+  T3(1, 1, "e da Traconítide;", (t, d) => {
     const c = chaves(t, [[0, 660, 520, 1.35], [d * 0.75, 800, 700, 1.3], [d, 800, 700, 1.33]]);
     return mapa3(c, t, { ITUREIA: 1, "TRACONÍTIDE": ease((t - 0.55) / 0.4) }) + cam(c, filipe3(lerp(655, 826, ease((t - 0.3) / 0.6)), lerp(465, 665, ease((t - 0.3) / 0.6)) + salto(t, 0.3, 70, 0.6), 0.84, t, { pose: "peito", cara: "serio", olhar: 0.4 }));
   }, { tr: "sobe", som: [[0.8, "estouro"]] }),
-  T3(1, 1, "e Lisânias, tetrarca de Abilene,", (t, d) => {
+  T3(1, 1, "e Lisânias era tetrarca de Abilene.", (t, d) => {
     const c = zum(t, d, 1.1, 1, 540, 780);
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(860, 520, 620, 0.8), 0.15) + cam(c, `<path d="M-900 1060 L-420 560 L-150 720 L180 450 L470 700 L820 480 L1180 720 L1500 560 L2100 1060Z" fill="#a86a70"/>`, 0.35) + cam(c, monte(1010, 60, 0.6, "#8f6a4a") + vezes(7, (i) => g(-460 + i * 330 + (i % 2) * 40, 1030, 1.15 + sem(i) * 0.3, `<path d="M-14 10 V-300 H14 V10Z" fill="#6b4426"/>${vezes(5, (j) => `<path d="M${-150 + j * 26} ${-90 - j * 62} Q0 ${-140 - j * 62} ${150 - j * 26} ${-90 - j * 62} Q0 ${-60 - j * 62} ${-150 + j * 26} ${-90 - j * 62}Z" fill="${j % 2 ? "#3f7a52" : "#4f8f60"}"/>`)}`)), 0.7)
       + cam(c, `<path d="M-1200 1110 Q540 1070 2300 1120 V2400 H-1200Z" fill="#b98a58"/>` + lisanias3(620, 1220, 2.4, t, { dir: -1, pose: [[0, "maos"], [0.9, "apontaAlto"]], cara: "serio", olhar: [[0, 0], [0.9, 0.5]] }) + g(230, 1250, 1.5, jumento(t))) + letreiro("LISÂNIAS", 540, 300, 112, t, 0.35, OURO);
   }, { tr: "desliza", som: [[0.3, "vento"]] }),
-  T3(2, 2, "sendo sumos sacerdotes Anás e Caifás,", (t, d) => {
+  T3(2, 2, "Os sumos sacerdotes eram Anás e Caifás.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return patio(c, t, "ouro") + cam(c, clarao(540, 760, 520, 0.4) + chefe(1, 60, 1190, 1.75, t, { olhar: 0.4 }) + chefe(3, 1020, 1190, 1.75, t, { dir: -1, olhar: 0.4 }) + anas3(355, 1240, 2.35, t, { pose: [[0, "maos"], [1, "peito"]], olhar: [[0, 0.5], [1.4, 0]] }) + chefe(0, 725, 1240, 2.35, t, { dir: -1, pose: [[0, "peito"], [1.2, "maos"]], olhar: [[0, 0.5], [1.4, 0]] }) + letreiro("ANÁS", 330, 520, 92, t, 1, "#fff") + letreiro("CAIFÁS", 755, 520, 92, t, 1.5, "#fff"));
   }, { tr: "funde", som: [[0.3, "passos"]] }),

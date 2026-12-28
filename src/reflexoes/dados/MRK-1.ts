@@ -341,7 +341,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 10:13-16": {
       paragrafos: [
-        "Trazem crianças a Jesus para que ele as toque, e os discípulos repreendem quem as traz. Jesus fica “muito indignado”, coisa rara de se ler no Evangelho. E diz: “Deixai vir a mim as crianças e não as impeçais, porque o Reino de Deus é dos que são como elas.”",
+        "Trazem crianças a Jesus para que ele as toque, e os discípulos repreendem quem as traz. Jesus fica “muito indignado”, coisa rara de se ler no Evangelho. E diz: “Deixai as crianças virem a mim e não as impeçais, porque o Reino de Deus é dos que são como elas.”",
         "A criança não tem méritos para apresentar nem poder para negociar. Recebe tudo como presente e confia. É assim que se recebe o Reino de Deus: não como prêmio conquistado, mas como dom acolhido. Jesus abraça as crianças, impõe as mãos sobre elas e as abençoa. E a Igreja batiza as crianças desde pequenas, para que não fiquem privadas da graça de ser filhos de Deus (CIC 1250).",
         "Pais, avós e padrinhos têm aqui uma missão bonita: levar as crianças a Jesus, rezar com elas, abençoá-las. E todos nós somos chamados a voltar a ser pequenos diante de Deus, com confiança simples e coração aberto.",
       ],
@@ -357,7 +357,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 10:28-31": {
       paragrafos: [
-        "Depois do encontro com o homem rico, Pedro lembra a Jesus: “Aqui estamos nós, que deixamos tudo e te seguimos.” É quase uma pergunta: e o que vamos receber?",
+        "Depois do encontro com o homem rico, Pedro lembra a Jesus: “Nós deixamos tudo e te seguimos.” É quase uma pergunta: e o que vamos receber?",
         "Jesus responde com uma promessa generosa. Quem deixou casa, família ou terras por amor dele e do Evangelho receberá cem vezes mais já neste tempo, e no mundo que há de vir, a vida eterna. Mas acrescenta duas palavras importantes: “com perseguições”. Seguir Jesus não livra das dificuldades. E termina dizendo que muitos primeiros serão últimos, e muitos últimos serão primeiros.",
         "O cem vezes mais se vê na vida de tantos religiosos, missionários e leigos que, ao deixar alguma coisa por Deus, ganharam uma família maior, a Igreja. Deus não se deixa vencer em generosidade. O que entregamos a ele não se perde; volta multiplicado, ainda que de um jeito diferente do que esperávamos.",
       ],
@@ -422,10 +422,10 @@ const parte: ParteDasReflexoes = {
     "MRK 10:46-52": {
       paragrafos: [
         "Saindo de Jericó, Jesus passa por um cego que pede esmola à beira do caminho, Bartimeu. Ao saber que é Jesus, ele começa a gritar: “Jesus, Filho de Davi, tem misericórdia de mim!” Muitos mandam que se cale, mas ele grita ainda mais.",
-        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu te faça?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te curou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
+        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu faça por ti?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te curou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
         "O grito de Bartimeu tornou-se oração da Igreja, repetida por muitos cristãos ao longo dos séculos: Senhor Jesus, tem misericórdia de mim (CIC 2616, 2667). Ele nos ensina a insistir mesmo quando os outros mandam calar, a largar a capa que nos prende e a pedir com clareza o que precisamos. E a cura verdadeira se mostra quando passamos a seguir Jesus.",
       ],
-      pergunta: "Se Jesus me perguntar agora “Que queres que eu te faça?”, o que vou responder?",
+      pergunta: "Se Jesus me perguntar agora “Que queres que eu faça por ti?”, o que vou responder?",
     },
     "MRK 11:11-26": {
       paragrafos: [
@@ -462,7 +462,7 @@ const parte: ParteDasReflexoes = {
     "MRK 12:18-27": {
       paragrafos: [
         "Os saduceus, que negavam a ressurreição, propõem a Jesus um caso para ridicularizar essa fé: uma mulher que se casou sucessivamente com sete irmãos. Na ressurreição, de quem ela seria mulher?",
-        "Jesus responde que eles se enganam por não compreenderem “as Escrituras nem o poder de Deus” (CIC 993). A vida da ressurreição não é cópia desta: os ressuscitados serão como os anjos nos céus. E lembra o que Deus disse a Moisés na sarça: “Eu sou o Deus de Abraão, o Deus de Isaac e o Deus de Jacó.” E conclui: “Ele não é Deus de mortos, mas de vivos.” Os patriarcas vivem para Deus.",
+        "Jesus responde que eles se enganam por não compreenderem “as Escrituras nem o poder de Deus” (CIC 993). A vida da ressurreição não é cópia desta: os ressuscitados serão como os anjos nos céus. E lembra o que Deus disse a Moisés na sarça: “Eu sou o Deus de Abraão, o Deus de Isaac e o Deus de Jacó.” E conclui: “Deus não é Deus de mortos, mas de vivos.” Os patriarcas vivem para Deus.",
         "Também hoje há quem imagine a vida eterna só com as medidas desta vida, ou quem não acredite nela. Jesus nos convida a confiar no poder de Deus, que é maior do que a morte. Os nossos falecidos não estão perdidos no esquecimento; estão nas mãos do Deus dos vivos. Por isso rezamos por eles e professamos no Credo a ressurreição da carne.",
       ],
       pergunta: "Creio de verdade que Deus é o Deus dos vivos e que nos espera a ressurreição?",

@@ -27,7 +27,7 @@ const planos = [
     const u = ease(t / d);
     return salaPerto(t, { luz: 0.35 }) + op(u, cam([540, 740, 1], ceu("ouro"), 1)) + clarao(540, 820, 700 + 500 * u, 1) + raios(540, 820, 1500 * u, t, 34, 0.5 * u) + J(540, 1450, lerp(3, 3.25, u), t, { pose: [[0, "maos"], [0.8, "peito"]], fala: 1, cara: "feliz", olhar: 0 });
   }, { tr: "luz", som: [[0.6, "coro"]], pausa: 0.6 }),
-  Q14(6, 9, "Como, então, dizes:", (t, d) => {
+  Q14(6, 9, "Como é que dizes:", (t, d) => {
     const c = zum(t, d, 1.04, 1.16, 540, LARGO ? 850 : 810);
     return cenaculo(c, t) + cam(c, clarao(420, 860, 600, 0.8) + G14(t, [["simao", 1100, 1195, 1.75], ["J", 360, 1235, 2.3, { pose: "sobre14", fala: 1, olhar: 0.7 }], ["filipe", 720, 1245, 2.1, { pose: "ora", cara: "surpresa", cima: 0.3 }]]));
   }, { tr: "funde" }),
@@ -44,12 +44,12 @@ const planos = [
     const c = chaves(t, [[0, 440, LARGO ? 850 : 830, 1.12], [d, 600, LARGO ? 850 : 810, 1]]);
     return campo(c, t, "dia") + cam(c, `<path d="M120 1160 Q300 930 540 910 Q800 930 960 1160Z" fill="#79b765"/>` + clarao(540, 700, 480, 0.8) + J(540, 940, 1.9, t, { pose: "prega", fala: 1, cara: "feliz", olhar: S(t * 2) * 0.6 }) + G14(t, [["filipe", 100, 1160, 1.7, { cima: 0.7 }], ["mulher", 270, 1210, 1.8, { cima: 0.7, pose: "ora" }], ["menino", 420, 1250, 1.85, { cima: 0.8 }], ["idoso", 810, 1210, 1.8, { cima: 0.7, pose: "peito" }], ["menina", 660, 1250, 1.85, { cima: 0.8 }], ["pai", 990, 1160, 1.7, { cima: 0.7 }]]));
   }, { tr: "funde", musica: "caminho" }),
-  Q14(8, 10, "não as digo por mim mesmo;", (t, d) => {
+  Q14(8, 10, "eu não as digo por mim mesmo.", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, LARGO ? 850 : 800);
     return campo(c, t, "madrugada", { luz: 0.6 }) + feixe(540, -200, 540, 1260, 80, 330, 0.7) + clarao(540, 100, 700, 0.8) + cam(c, g(240, 1180, 1.1, rocha(1)) + clarao(540, 900, 460, 0.7) + rezando(560, 1235, 2.2, t, { cara: "feliz", olhar: 0.4, cima: 1, pose: "ora" }));
   }, { tr: "luz", som: [[0, "vento"]] }),
-  Q14(8, 10, "mas o Pai, que está em mim,", (t, d) => cam([540, 740, 1], ceu("noite"), 1) + estrelas(t, 90, 1300) + feixe(540, -200, 540, 1500, 160, 620, 0.9) + clarao(540, 60, 1100, 1) + J(540, 1450, lerp(2.9, 3.1, ease(t / d)), t, { pose: "peito", fala: 1, cara: "feliz", olhar: 0, cima: 0.9 }) + peitoAceso(555, 1430, 2.9, 0.8)),
-  Q14(8, 10, "é quem faz as obras.", (t, d) => {
+  Q14(8, 10, "É o Pai, que está em mim,", (t, d) => cam([540, 740, 1], ceu("noite"), 1) + estrelas(t, 90, 1300) + feixe(540, -200, 540, 1500, 160, 620, 0.9) + clarao(540, 60, 1100, 1) + J(540, 1450, lerp(2.9, 3.1, ease(t / d)), t, { pose: "peito", fala: 1, cara: "feliz", olhar: 0, cima: 0.9 }) + peitoAceso(555, 1430, 2.9, 0.8)),
+  Q14(8, 10, "quem faz as obras.", (t, d) => {
     const c = zum(t, d, 1.04, 1.16, 540, LARGO ? 850 : 820), q = 0.9;
     return rua(c, t, "dia") + cam(c, clarao(540, 860, 300 + 400 * ease((t - q) / 0.5), 0.9) + J(350, 1235, 2.3, t, { pose: [[0, "leva"], [q, "sobre14"]], cara: "feliz", olhar: 0.7 }) + P("leproso", 700, 1245, 2.1, t, { dir: -1, pose: [[0, "ora"], [q, "peito"]], cara: [[0, "triste"], [q, "riso"]], olhar: 0.7, cima: 0.3, roupa: { faixas: t > q ? 0 : 1, tunica: t > q ? "#e8d3a0" : "#a9a398" } }) + G14(t, [["mulher2", 1010, 1200, 1.75, { pose: [[0, "maos"], [q, "alegria"]], cara: [[0, "surpresa"], [q, "riso"]] }], ["andre", 60, 1200, 1.75, { cara: "feliz" }]]));
   }, { tr: "luz", som: [[0.8, "coro"]] }),
@@ -61,7 +61,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.14, 540, LARGO ? 850 : 820);
     return mar(c, t, { ceu: "ouro", atras: clarao(540, 960, 900, 1) + raios(540, 960, 1300, t, 30, 0.5) + `<path d="M430 1020 H650 L760 1400 H320Z" fill="#fff3c4" opacity=".55"/>` + J(540, 1160, 2.2, t, { pose: "peito", cara: "feliz", fala: 1, olhar: 0 }) + peitoAceso(550, 1150, 2.2, 0.9) }) + bando(200 + t * 90, 420, t, 6, "#fff");
   }, { som: [[0, "agua"]] }),
-  Q14(10, 12, "Crede ao menos por causa das próprias obras.", (t, d) => {
+  Q14(10, 12, "Crede ao menos por causa dessas obras.", (t, d) => {
     const u = [0.1, 0.9, 1.7].map((a) => pop(t, a, 0.45)), pos = LARGO ? [[20, 640, 240], [540, 640, 250], [1060, 640, 240]] : [[300, 470, 235], [770, 690, 235], [310, 960, 235]];
     const cs = [mar([540, 760, 1], t, { atras: "" }) + `<path d="M-200 1000 H1300 V1500 H-200Z" fill="#84c072"/>` + J(420, 1080, 1.9, t, { pose: "acolhe", cara: "feliz" }) + pes(t, 1060, [[640, 0.8]]) + P("menino", 720, 1090, 1.7, t, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.7 }),
       rua([540, 760, 1], t, "tarde") + J(400, 1100, 1.95, t, { pose: "leva", cara: "feliz", olhar: 0.7 }) + P("homem", 640, 1105, 1.8, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7, cima: 0.3 }),

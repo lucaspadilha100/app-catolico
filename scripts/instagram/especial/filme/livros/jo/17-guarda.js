@@ -17,7 +17,7 @@ const planos = [
     const c = Z(t, d, 1.08, 1);
     return campo(c, t, "tempestade", { semFlor: 1 }) + chuva(t, 60, 0.4) + rajada(t, 8) + cam(c, cupula(540, 1300, LARGO ? 720 : 480, t) + G14(t, (LARGO ? [["mateus", 20, 1215, 1.75], ["andre", 190, 1240, 1.85], ["joao", 370, 1255, 1.95], ["pedro", 560, 1262, 2], ["tiago", 745, 1255, 1.95], ["filipe", 920, 1240, 1.85], ["tome", 1080, 1215, 1.75]] : [["andre", 200, 1215, 1.7], ["filipe", 880, 1215, 1.7], ["joao", 350, 1245, 1.85], ["tiago", 730, 1245, 1.85], ["pedro", 540, 1258, 1.95]]).map(([n, x, y, s], i) => [n, x, y, s, { dir: x < 540 ? 1 : -1, pose: ["ora", "peito"][i % 2], cara: i % 3 ? "feliz" : "reza", cima: 0.6 }])));
   }, { tr: "funde", som: [[0, "trovao"], [0.5, "vento"]] }),
-  Q17(2, 11, "para que sejam um, assim como nós.", (t, d) => {
+  Q17(2, 11, "para que eles sejam um, assim como nós.", (t, d) => {
     const c = Z(t, d, 1.02, 1.12);
     return campo(c, t, "ouro", {}) + clarao(540, 560, 1000, 0.95) + raios(540, 560, 1300, t, 34, 0.45) + cam(c, G14(t, [["mateus", -190, 1210, 1.9], ["andre", 40, 1225, 1.95], ["tiago", 1040, 1225, 1.95], ["simao", 1270, 1210, 1.9], ["joao", 285, 1245, 2.05], ["tome", 795, 1245, 2.05], ["pedro", 540, 1255, 2.15]].map(([n, x, y, s], i) => [n, x, y, s, { pose: "maosDadas", cara: "riso", olhar: [[0, 0.6], [0.8, -0.6]], cima: 0.2 }])) + `<ellipse cx="540" cy="1262" rx="${n1(700 + S(t * 2) * 10)}" ry="60" fill="none" stroke="#fff6c8" stroke-width="12" opacity=".75"/>`);
   }, { tr: "luz", pausa: 0.8 }),
@@ -45,8 +45,8 @@ const planos = [
     const c = Z(t, d, 1.02, 1.14);
     return casaDentro([540, 740, 1.1], t, { noite: 1 }) + clarao(540, 820, 760, 0.85) + cam(c, g(540, 880, lerp(1.35, 1.5, t / d), rolo(t, 1, lerp(0.4, 1.15, ease(t / 1)), 6)) + g(150, 1150, 1.4, vela(t)) + g(930, 1150, 1.4, vela(t + 2)) + `<rect x="-900" y="1140" width="2900" height="60" fill="#7d4f2a"/><rect x="-900" y="1196" width="2900" height="1300" fill="#5a3820"/>`);
   }, { tr: "funde", pausa: 0.8 }),
-  Q17(6, 13, "Mas agora vou para ti,", (t, d) => oracao(t, d, "madrugada", { pose: [[0, "maos"], [0.4, "reza17"]], cima: 0.9, cara: "feliz" }, { lados: ["mateus", "tiago"], luz: 0.85 }), { tr: "luz", musica: "sereno" }),
-  Q17(6, 13, "e digo estas coisas enquanto ainda estou no mundo,", (t, d) => {
+  Q17(6, 13, "Mas agora vou para ti.", (t, d) => oracao(t, d, "madrugada", { pose: [[0, "maos"], [0.4, "reza17"]], cima: 0.9, cara: "feliz" }, { lados: ["mateus", "tiago"], luz: 0.85 }), { tr: "luz", musica: "sereno" }),
+  Q17(6, 13, "E digo estas coisas enquanto ainda estou no mundo,", (t, d) => {
     const c = Z(t, d, 1.03, 1.15);
     return cenaculo(c, t, { luz: 0.7 }) + cam(c, clarao(540, 880, 600, 0.8) + G14(t, [["andre", 30, 1205, 1.9, { cara: "feliz", olhar: 0.8 }], ["simao", 1060, 1205, 1.9, { cara: "feliz", olhar: 0.8 }], ["pedro", 220, 1245, 2.05, { cara: "feliz", olhar: 0.8, pose: "peito" }], ["filipe", 870, 1245, 2.05, { cara: "feliz", olhar: 0.8, pose: "ora" }], ["J", 540, 1230, 2.4, { fala: 1, pose: "maos", cara: "feliz", olhar: [[0, -0.7], [1.1, 0.7]] }]]) + toalha(1180, servida(t, 1180)));
   }, { tr: "funde" }),
@@ -54,7 +54,7 @@ const planos = [
     const c = Z(t, d, 1.05, 1.18);
     return terraco16(c, t, { ceu: "madrugada" }) + coluna(t, 540, 0.5) + cam(c, J(540, 1220, 2.4, t, { pose: "mao17", fala: 1, cara: "feliz", olhar: [[0, -0.7], [1, 0.7]] }) + G14(t, [["joao", 210, 1250, 2.05, { dir: 1, pose: "peito", cara: "feliz", olhar: 0.7 }], ["pedro", 870, 1250, 2.05, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7 }], ["tome", -40, 1225, 1.95, { dir: 1, pose: "ora", cara: "feliz" }], ["tadeu", 1120, 1225, 1.95, { dir: -1, pose: "ora", cara: "feliz" }]]) + [[210, 1250, 2.05], [870, 1250, 2.05]].map(([x, y, s]) => peitoAceso(x, y, s, 0.9 * ease((t - 0.5) / 0.7))).join(""));
   }, { tr: "funde" }),
-  Q17(6, 13, "a plenitude da minha alegria.", (t, d) => {
+  Q17(6, 13, "a minha alegria completa.", (t, d) => {
     const c = Z(t, d, 1.02, 1.12), u = ease((t - 0.2) / 1);
     return campo(c, t, "dia", {}) + clarao(540, 260, 900, 0.9) + bando(260 + t * 60, 380, t, 6, "#fff") + cam(c, G14(t, [["andre", 60, 1225, 2, { pose: "ceu14", cara: "riso" }], ["filipe", 1020, 1225, 2, { pose: "ceu14", cara: "riso" }], ["joao", 300, 1245, 2.1, { pose: "peito", cara: "riso", cima: 0.6 }], ["tiago", 780, 1245, 2.1, { pose: "ora", cara: "riso", cima: 0.6 }], ["pedro", 540, 1255, 2.2, { pose: "ora", cara: "riso", cima: 0.8 }], ["mateus", -180, 1210, 1.95, { cara: "riso", pose: "peito" }], ["tome", 1260, 1210, 1.95, { cara: "riso", pose: "peito" }]]) + [[60, 1225, 2], [300, 1245, 2.1], [540, 1255, 2.2], [780, 1245, 2.1], [1020, 1225, 2]].map(([x, y, s]) => peitoAceso(x, y, s, 0.85 * u)).join("") + semear(t, 1.3, 12, 1320));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "passaros"], [0.5, "coro"]], pausa: 0.9 }),
@@ -70,7 +70,7 @@ const planos = [
     const c = Z(t, d, 1, 1.08), x = t * 34;
     return campo(c, t, "madrugada", { semArvore: 1, luz: 1 }) + clarao(900, 520, 900, 0.95) + raios(900, 520, 1200, t, 30, 0.45) + cam(c, monte(1060, 110, 2.6, "#7a64a4") + chao17(1150, "#5f4c88") + J(640 + x, 1215, 2.3, t, { dir: 1, anda: "anda", pose: undefined, cara: "feliz", olhar: [[0, -0.7], [1.2, 0.7]], cima: 0.2 }) + G14(t, [["pedro", 390 + x, 1240, 2.05, { dir: 1, anda: "anda", cara: "feliz", olhar: 0.7 }], ["joao", 160 + x, 1230, 2, { dir: 1, anda: "anda", cara: "riso", olhar: 0.7 }], ["andre", -60 + x, 1215, 1.95, { dir: 1, anda: "anda", cara: "feliz", olhar: 0.7 }], ["filipe", -280 + x, 1205, 1.9, { dir: 1, anda: "anda", cara: "feliz", olhar: 0.7 }]].map(([n, X, y, s, o]) => [n, X, y, s, { pose: undefined, ...o }])));
   }, { tr: "luz", musica: "sereno", som: [[0, "passos"]], pausa: 0.8 }),
-  Q17(7, 14, "como também eu não sou do mundo.", (t, d) => {
+  Q17(7, 14, "assim como eu não sou do mundo.", (t, d) => {
     const c = Z(t, d, 1.02, 1.12);
     return cam(c, ceu("madrugada"), 0.1) + estrelas(t, 100, 900) + clarao(540, 420, 900, 0.95) + raios(540, 420, 1200, t, 30, 0.45) + nuvens(t, 860, 7, "#e6b8cc") + cam(c, monte(1090, 70, 1.1, "#6d5a9a") + J(540, 1190, 2.3, t, { pose: [[0, "peito"], [0.8, "acolhe"]], cara: "feliz", olhar: [[0, 0.5], [1, 0]], cima: 0.3 }) + vezes(9, (i) => g(-420 + i * 240, 1270, 1.1, flor(t, i, ["#ffd9e6", "#fff3c0", "#d8c6ff"][i % 3]))));
   }, { pausa: 0.8 }),
@@ -86,5 +86,5 @@ const planos = [
     const c = pan(t, d, 480, 610, 1.03), x = t * 40;
     return cam(c, ceu("noite"), 0.1) + estrelas(t, 130, 1000) + clarao(860, 420, 700, 0.95) + raios(860, 420, 900, t, 28, 0.4) + cam(c, monte(980, 120, 1.9, "#3f4a86") + chao17(1140, "#33406f") + [["avo", 640], ["pai", 420], ["menina2", 220], ["mae", 20], ["frade", -200], ["jovem", -420]].sort((a, b) => crianca(a[0]) - crianca(b[0])).map(([n, X], i) => quem(n, X + 200 + x, 1235 + (i % 2) * 20, 1.95, t, { dir: 1, anda: "anda", pose: "lume17", mao: g(0, 6, 0.9, vela17(t, i)), cara: "feliz", olhar: 0.7, cima: 0.5 })).join(""), 1);
   }, { tr: "luz", musica: "sereno", som: [[0, "passos"]] }),
-  Q17(9, 16, "como também eu não sou do mundo.", (t, d) => oracao(t, d, "tarde", { pose: [[0, "acolhe"], [0.8, "peito"]], cima: 0.8, cara: "feliz" }, { lados: ["bartolomeu", "menor"], luz: 0.85 }), { tr: "funde", pausa: 0.9 }),
+  Q17(9, 16, "assim como eu não sou do mundo.", (t, d) => oracao(t, d, "tarde", { pose: [[0, "acolhe"], [0.8, "peito"]], cima: 0.8, cara: "feliz" }, { lados: ["bartolomeu", "menor"], luz: 0.85 }), { tr: "funde", pausa: 0.9 }),
 ];

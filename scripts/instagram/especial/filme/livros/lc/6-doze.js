@@ -31,11 +31,11 @@ const planos = [
     const u = t / d, c = [540, 780, lerp(1, 1.06, u)];
     return topo6(c, t, "ouro", "") + clarao(700, lerp(900, 640, ease(u)), 620, 0.9) + cam(c, J(330, 1200, 2.3, t, { pose: [[0, "maos"], [0.5, "acena"]], fala: 1, cara: "riso", olhar: 0.7 }) + ap("pedro", lerp(1040, 850, u), 1250, 2.05, t, { dir: -1, anda: "anda", cara: "riso", olhar: 0.6 }) + ap("filipe", lerp(1330, 1180, u), 1250, 2, t, { dir: -1, anda: "anda", cara: "feliz", olhar: 0.6 }) + ap("tome", lerp(1590, 1430, u), 1250, 2, t, { dir: -1, anda: "anda", cara: "feliz", olhar: 0.6 }) + g(-160, 1230, 1.4, galo(t, 1, 1)));
   }, { tr: "luz", som: [[0.3, "passaros"], [0.9, "passos"]] }),
-  L6("a", 13, "e escolheu doze dentre eles,", (t, d) => {
+  L6("a", 13, "e escolheu doze deles,", (t, d) => {
     const c = zum(t, d, 1.05, 1), n = cl(t / (d * 0.8)) * 12;
     return topo6(c, t, "ouro", clarao(540, 820, 620, 0.6) + J(540, 970, 1.8, t, { pose: "acolhe", cara: "riso", olhar: S(t * 2) * 0.6 }) + vezes(12, (i) => { const x = 60 + (i % 6) * 192 + (i > 5 ? 0 : 0), y = i < 6 ? 1030 : 1125, on = i < n; return g(x, y, 1.15, lamparina(t + i, on ? 1 : 0)) + (on ? clarao(x, y - 40, 110, 0.7) : ""); }));
   }, { tr: "funde", som: [[0.2, "coro"], [0.9, "estouro"]] }),
-  L6("a", 13, "aos quais deu o nome de apóstolos:", (t, d) => {
+  L6("a", 13, "a quem deu o nome de apóstolos:", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return topo6(c, t, "ouro", clarao(540, 800, 760, 0.8) + raios(540, 800, 1100, t, 26, 0.3) + ap("andre", 225, 1250, 1.95, t, { pose: "peito", cara: "riso", olhar: 0.5 }) + ap("mateus", 855, 1250, 1.95, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.5 }) + J(540, 1230, 2.4, t, { pose: "acolhe", cara: "riso", fala: 1, olhar: S(t * 2) * 0.6 }) + ap("tiago", -60, 1240, 1.9, t, { pose: "ora", cara: "riso", olhar: 0.5 }) + ap("joao", -270, 1240, 1.9, t, { pose: "maos", cara: "riso", olhar: 0.5 }) + ap("bartolomeu", 1140, 1240, 1.9, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.5 }) + ap("simao", 1350, 1240, 1.9, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.5 }));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
@@ -55,28 +55,28 @@ const planos = [
     const u = ease(t / d), c = [540, 780, lerp(1, 1.1, u)];
     return ret("#2c2540") + cam(c, `<rect x="-1200" y="1180" width="3500" height="1500" fill="#1f1a2f"/><path d="M640 200 Q900 120 1040 380 V1180 H640Z" fill="#ffdc96" opacity=".9"/><path d="M640 1180 H1040 L760 1700 H0Z" fill="#ffdc96" opacity=".22"/>` + g(840, 1160, 1, [["pedro", -110], ["joao", 110], ["jesus", 0]].map(([n, x]) => n === "jesus" ? J(x, 0, 1.45, t, { pose: "maos", cara: "triste", olhar: -0.7 }) : ap(n, x, -10, 1.2, t, { cara: "feliz", pose: "maos" })).join("")) + ap("judas", lerp(430, 260, u), 1255, 2.3, t, { dir: -1, anda: "anda", pose: "peito", cara: "triste", cima: -0.5 }) + vezes(4, (i) => { const q = cl((t - 0.5 - i * 0.25) / 0.5); return q <= 0 ? "" : moeda11(430 - i * 40, lerp(1080, 1262, q * q), 0.8, i * 60); })) + multiplica("#7a78a0", 0.3);
   }, { tr: "funde", som: [[0.4, "sombra"], [0.9, "passos"]] }),
-  L6("a", 17, "Descendo com eles, parou num lugar plano,", (t, d) => {
+  L6("a", 17, "Jesus desceu do monte com eles e parou num lugar plano.", (t, d) => {
     const u = ease(t / (d * 0.8)), c = [540, 780, 1.02], q = u < 0.95 ? "anda" : 0, y = (x) => lerp(960, 1235, cl((x + 200) / 700));
     const xs = [["jesus", 760, 2.25], ["pedro", 400, 2.05], ["joao", -205, 2]].map(([n, x, s]) => [n, x - 260 * (1 - u), s]);
     return planicie6(c, t, "dia", `<path d="M-1200 400 L-300 860 Q200 1120 560 1190 L-1200 1400Z" fill="#7aa552"/><path d="M-700 760 Q0 960 420 1190" stroke="#e8d3a0" stroke-width="50" fill="none" opacity=".7" stroke-linecap="round"/>` + xs.reverse().map(([n, x, s]) => quem(n, x, y(x), s, t, { anda: q, cara: "riso", olhar: 0.5 })).join(""));
   }, { tr: "luz", musica: "caminho", som: [[0.2, "passos"], [0.7, "passos"]] }),
-  L6("a", 17, "com um grupo numeroso de seus discípulos", (t, d) => {
+  L6("a", 17, "Ali estavam muitos dos seus discípulos", (t, d) => {
     const c = vai(t, d, 520, 560, 1.02);
     return planicie6(c, t, "dia", [["dan", -330, 1140, 1.6], ["mara", -90, 1140, 1.6], ["moco", 1170, 1140, 1.6], ["idosa", 1400, 1140, 1.6]].map(([n, x, y, s], i) => quem(n, x, y, s, t, { cara: "riso", pose: ["maos", "peito"][i % 2], olhar: x < 540 ? 0.5 : -0.5 })).join("") + ap("mateus", 235, 1255, 2.1, t, { pose: "peito", cara: "riso", olhar: 0.6 }) + J(540, 1255, 2.3, t, { pose: "acolhe", cara: "riso", olhar: S(t * 2) * 0.6 }) + ap("simao", 845, 1255, 2.1, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6 }));
   }, { tr: "desliza", som: [[0.4, "risada"]] }),
-  L6("a", 17, "e uma grande multidão de gente", (t, d) => {
+  L6("a", 17, "e uma grande multidão", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1.25, 1, ease(u))];
     return planicie6(c, t, "dia", povo(t, 1000, 1290, 6, 0.75, 1.5, { ate: 1700, de: () => -640, bracos: 0 })) + bando(200 + 260 * u, 430, t, 5, "#fff");
   }, { tr: "funde", som: [[0.2, "risada"], [0.8, "passos"]] }),
-  L6("a", 17, "de toda a Judeia, de Jerusalém", (t, d) => {
+  L6("a", 17, "de toda a Judeia,", (t, d) => {
     const u = 150 * t / d, c = [540, 780, 1.03];
     return porta(c, t, "dia") + cam(c, quem("abraao", 780 - u, 1240, 2.05, t, { dir: -1, anda: "anda", pose: "bastaoL", mao: `<path d="M0 -60 V112" stroke="#7d5230" stroke-width="12" stroke-linecap="round"/>`, cara: "riso" }) + quem("rute", 480 - u, 1240, 2, t, { dir: -1, anda: "anda", cara: "riso", pose: "peito" }) + g(1180 - u, 1250, 1.5, vira(jumento(t, 1))) + quem("menino", 1000 - u, 1255, 2, t, { dir: -1, anda: "corre", cara: "riso" })) + nomeL("Judeia", 540, 340, 120, t, 0.15) + nomeL("Jerusalém", 540, 470, 120, t, 0.85);
   }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "estouro"]] }),
-  L6("a", 17, "e do litoral de Tiro e de Sidônia,", (t, d) => {
+  L6("a", 17, "de Jerusalém e do litoral de Tiro e de Sidônia.", (t, d) => {
     const u = 120 * t / d, c = [540, 780, 1.03];
     return areia5(c, t, "dia", [[250, 1.05, 1], [1380, 1, -1]]) + cam(c, quem("mulher2", 330 + u, 1240, 2.05, t, { anda: "anda", cara: "riso", pose: "peito" }) + quem("noe", 640 + u, 1240, 2.05, t, { anda: "anda", cara: "riso" }) + quem("rapaz", 70 + u, 1255, 2.05, t, { anda: "corre", cara: "riso", pose: "alegria" }) + quem("dan", -230 + u, 1240, 2, t, { anda: "anda", cara: "feliz" }) + g(930, 1130, 0.9, gaivota5(t))) + nomeL("Tiro", 540, 340, 120, t, 0.3) + nomeL("Sidônia", 540, 470, 120, t, 1);
   }, { tr: "desliza", som: [[0.1, "agua"], [0.6, "passos"], [1, "estouro"]] }),
-  L6("a", 18, "que tinham vindo para ouvi-lo", (t, d) => {
+  L6("a", 18, "Tinham vindo para ouvir Jesus", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return planicie6(c, t, "dia", clarao(540, 760, 480, 0.5) + g(540, 1180, 1.1, pedra(1.1)) + J(540, 1110, 2.1, t, { pose: "prega", fala: 1, cara: "riso", olhar: S(t * 2) * 0.6 }) + quem("rute", 215, 1262, 2.05, t, { ajoelha: 1, pose: "peito", cara: "feliz", olhar: 0.6, cima: 0.4 }) + quem("idoso", 865, 1262, 2.05, t, { dir: -1, ajoelha: 1, pose: "ouvido", cara: "feliz", olhar: 0.6, cima: 0.4 }) + quem("noe", -130, 1250, 2, t, { ajoelha: 1, pose: "queixo", cara: "feliz", olhar: 0.7 }) + quem("mara", 1210, 1250, 2, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.7 }) + quem("menino", -340, 1255, 2, t, { ajoelha: 1, pose: "maos", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
@@ -92,11 +92,11 @@ const planos = [
     const c = zum(t, d, 1.1, 1.02), u = ease((t - 0.1) / 0.8);
     return planicie6(c, t, "dia") + multiplica("#6a6488", 0.6 * (1 - u)) + feixe(540, -300, 540, 1260, 120 + 200 * u, 420 + 300 * u, 0.5 * u) + cam(c, clarao(540, 820, 620 * u, 0.8) + nuvemNegra6(540 - 500 * u, 440 - 160 * u, 2, t, 1 - u) + nuvemNegra6(890 + 400 * u, 520 - 160 * u, 1.1, t + 2, 0.7 * (1 - u)) + J(200, 1250, 2.35, t, { pose: "leva7", cara: "riso", olhar: 0.7 }) + quem("dan", 640, 1250, 2.4, t, { dir: -1, ajoelha: [[0, 1], [0.5, 0]], pose: [[0, "cabeca5"], [0.5, "peito"]], cara: [[0, "surpresa"], [0.6, "riso"]], cima: 0.4, olhar: 0.4 }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  L6("a", 19, "Todo o povo procurava tocá-lo,", (t, d) => {
+  L6("a", 19, "Todos procuravam tocar em Jesus,", (t, d) => {
     const c = zum(t, d, 1.03, 1.1), m = [[-60, 960, -14, 2], [40, 1130, -26, 0], [-160, 800, -4, 3], [1140, 960, 194, 1], [1050, 1130, 206, 4], [1240, 800, 184, 0]];
     return planicie6(c, t, "ouro") + clarao(540, 780, 640, 0.8) + cam(c, J(540, 1290, 2.9, t, { pose: "acolhe", cara: "riso", olhar: S(t * 2) * 0.6 }) + m.map(([x, y, r, p], i) => maozona(x + (i < 3 ? 1 : -1) * (150 + 26 * S(t * 3 + i)), y, r, 1, ["#c9863a", "#5a6f9a", "#7a4a3a", "#3f8a7a", "#8f6bb0", "#e2ae42"][i], PELE[p])).join(""));
   }, { tr: "funde", som: [[0.3, "risada"]] }),
-  L6("a", 19, "porque saía dele uma força que curava a todos.", (t, d) => {
+  L6("a", 19, "porque dele saía uma força que curava a todos.", (t, d) => {
     const c = zum(t, d, 1.08, 1), v = (i) => (t * 0.42 + i / 5) % 1;
     return planicie6(c, t, "ouro", vezes(5, (i) => `<ellipse cx="540" cy="1150" rx="${n1(1100 * v(i))}" ry="${n1(300 * v(i))}" fill="none" stroke="#fff3c0" stroke-width="${n1(30 * (1 - v(i)))}" opacity="${(0.9 * (1 - v(i))).toFixed(2)}"/>`) + clarao(540, 820, 700, 0.9) + raios(540, 820, 1100, t, 26, 0.3) + J(540, 1225, 2.35, t, { pose: "acolhe", cara: "riso", olhar: S(t * 2) * 0.5 }) + quem("idosa", 215, 1255, 2, t, { pose: "ergue7", cara: "riso", olhar: 0.6 }) + quem("menino2", 860, 1262, 2.15, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }) + alas(t, ["eli", "mara", "noe", "rute"], 1245, 2, { pose: "ora", cara: "riso" }) + vezes(8, (i) => g(-380 + i * 260, 1300 + (i % 2) * 20, pop(t, 0.3 + i * 0.12, 0.4) * 1.2, flor(t, i, ["#e8737a", "#fff", "#f6c95c"][i % 3]))));
   }, { tr: "luz", som: [[0.2, "coro"], [0.9, "risada"]] }),

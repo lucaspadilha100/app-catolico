@@ -13,7 +13,7 @@
 Roteiro: `scripts/instagram/especial/filme/curtas/especial-santa-cruz.js`
 
 - 14/9: festa da Exaltação da Santa Cruz (`src/liturgia/calendario.ts`). Leituras: Nm 21,4b-9 e Jo 3,13-17.
-- Nm 21,7-9 (“Pecamos”, “Faze uma serpente de bronze e põe-na como sinal”) e Jo 3,14-17 (“assim é preciso que o Filho do Homem seja levantado”, “Deus amou tanto o mundo que lhe deu o seu Filho unigênito”), texto exato da Bíblia do app.
+- Nm 21,7-9 (“Pecamos”, “Faze uma serpente de bronze e põe-na como sinal”) e Jo 3,14-17 (“também é preciso que o Filho do Homem seja levantado”, “Deus amou tanto o mundo que deu o seu Filho unigênito”), texto exato da Bíblia do app.
 - “Não era o bronze que curava: era Deus”: Sb 16,7. A imagem como sinal da salvação que viria por Cristo: Catecismo da Igreja Católica, 2130 e 2132: https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap1_2083-2195_po.html . Conferido em 27/12/2026.
 - “Salve, ó Cruz, nossa única esperança”: do hino Vexilla Regis, de Venâncio Fortunato (século VI), domínio público, tradução nossa.
 - Novena no app: `exaltacao-da-santa-cruz`.

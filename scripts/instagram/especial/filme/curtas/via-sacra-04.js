@@ -21,7 +21,7 @@ const planos = [
     const c = zoom(t, d, 1.02, 1.1);
     return memoria(templo(c, t) + cam(c, clarao(420, 900, 520, 0.8) + maria2(330, 1240, 2.4, t, { cara: "sereno", colo: { santo: 1, acordado: 1 }, pose: "carrega", olhar: 0.7 }) + P("simeao", 780, 1240, 2.4, t, { dir: -1, k: 6, pose: [[0, "maos"], [1, "leva"]], fala: [[0, 0], [1.2, 1]], cara: "triste", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  Q(2, "“uma espada traspassará a tua própria alma”.", (t, d) => memoria(templo([540, 760, 1.4], t) + clarao(540, 780, 760, 0.8) + maria2(540, 1500, lerp(2.95, 3.25, ease(t / d)), t, { cara: "triste", colo: { santo: 1 }, pose: "carrega", olhar: [[0, 0.6], [1.2, 0]], cima: [[0, 0.1], [1.4, -0.6]] })), { tr: "funde", som: [[0.6, "sombra"]] }),
+  Q(2, "“uma espada atravessará a tua própria alma”.", (t, d) => memoria(templo([540, 760, 1.4], t) + clarao(540, 780, 760, 0.8) + maria2(540, 1500, lerp(2.95, 3.25, ease(t / d)), t, { cara: "triste", colo: { santo: 1 }, pose: "carrega", olhar: [[0, 0.6], [1.2, 0]], cima: [[0, 0.1], [1.4, -0.6]] })), { tr: "funde", som: [[0.6, "sombra"]] }),
   Q(3, "Ela não pode tirar a dor do Filho,", (t, d) => viela([720, 740, 1.5], t, "tarde") + clarao(600, 760, 800, 0.8) + maria2(560, 1490, lerp(2.95, 3.2, ease(t / d)), t, { dir: -1, pose: "noPeito", lagrima: 1, olhar: 0.6, cima: 0 }), { tr: "funde", som: [[0.2, "vento"]] }),
   Q(3, "mas fica perto dele, com amor e com fé.", (t, d) => {
     const x = 330 + t * 34, c = [lerp(520, 590, t / d), 800, lerp(1.04, 1.1, t / d)];

@@ -10,11 +10,11 @@ const planos = comPausas([
     const x = 640 + t * 26, c = [lerp(520, 570, t / d), 800, lerp(1.02, 1.09, t / d)];
     return viela(c, t, "tarde") + cam(c, vulto(P("mulher", 90, 1140, 1.5, t, { pose: "ora", k: 3 }) + P("idoso", 985, 1140, 1.5, t, { dir: -1, pose: "maos", k: 6 }) + P("homem", -250, 1140, 1.5, t, { pose: "maos", k: 2 }) + P("mulher", 1320, 1140, 1.5, t, { dir: -1, pose: "ora", k: 5 }), "#8f5f5c") + clarao(x, 800, 620, 0.85) + comCruz2(x, 1225, 2.05, t, { cara: "triste", olhar: 0.3, cima: -0.2 }));
   }, { musica: "caminho", tr: "funde", som: [[0.2, "passos"], [1.1, "vento"]] }),
-  V2("Jo 19,17", "ele saiu para o lugar chamado Calvário,", (t, d) => {
+  V2("Jo 19,17", "Jesus saiu para o lugar chamado Calvário,", (t, d) => {
     const x = 330 + t * 62, c = [lerp(500, 590, t / d), 790, 1.03];
     return saida2(c, t) + cam(c, sold(2, x + 270, 1186, 1.35, t, { anda: "anda", olhar: -0.2 }) + clarao(x, 960, 420, 0.8) + comCruz2(x, 1200, 1.4, t, { cara: "triste" }) + sold(1, x - 400, 1192, 1.35, t, { anda: "anda", olhar: 0.3 }));
   }, { som: [[0.1, "passos"], [1.5, "passos"]] }),
-  V2("Jo 19,17", "em hebraico Gólgota,", (t, d) => {
+  V2("Jo 19,17", "em hebraico Gólgota.", (t, d) => {
     const u = t / d, c = chaves(t, [[0, 440, 940, 1.35], [d, 540, 790, 1.02]]), x = lerp(150, 230, u), y = lerp(1160, 1118, u);
     return calvario(c, t, "tarde", { luz: [540, 760, 760] }) + cam(c, jesusVulto(x, y, 0.62, t, { anda: "anda", pose: "segura", tomba: 6, cor: "#3a2438" }) + vulto(g(0, 0, 1, comMadeiro(x, y, 0.62, -5)) + sold(1, x + 130, y - 12, 0.6, t, { anda: "anda" }), "#3a2438")) + rajada(t, 3) + letras("Gólgota", 540, 440, 140, t, 0.15, "#fff0d0");
   }, { tr: "funde", pausa: 0.9, som: [[0.3, "vento"]] }),
@@ -51,21 +51,21 @@ const planos = comPausas([
     return LADEIRA(c, t, "ouro", { luz: [700, 560, 900] }) + cam(c, clarao(x - 60, 850, 700, 0.85) + juntos2(x, 1215, 1.75, t, { anda: t > d * 0.55 ? 1 : 0, jesus: { olhar: [[0, 0.3], [0.8, -0.8]], cara: "sereno" }, simao: { cara: [[0, "surpresa"], [1, "sereno"]], olhar: 0.8 } }));
   }, { tr: "luz", pausa: 1, som: [[0.2, "coro"], [1.3, "passos"]] }),
 
-  V2("Lc 23,27", "Uma grande multidão do povo o seguia,", (t, d) => {
+  V2("Lc 23,27", "Uma grande multidão do povo seguia Jesus.", (t, d) => {
     const c = chaves(t, [[0, 640, 840, 1.22], [d, 540, 790, 1.02]]), x = 640 + t * 24, y = 1085 - t * 9;
     return LADEIRA(c, t, "tarde", { luz: [860, 520, 800] }) + cam(c, clarao(x, y - 130, 330, 0.9) + juntos2(x, y, 0.82, t, {}) + sold(2, x + 150, y - 24, 0.8, t, { anda: "anda" }) + `<g transform="translate(${n1(t * 14)} 0)">${plateia(t, FILAS, { k: 3 })}</g>`);
   }, { tr: "funde", som: [[0.1, "passos"], [1.2, "passos"]] }),
-  V2("Lc 23,27", "e também mulheres, que batiam no peito,", (t, d) => {
+  V2("Lc 23,27", "Havia também mulheres que batiam no peito", (t, d) => {
     const c = [lerp(480, 600, t / d), 790, 1.05], h = t * 26;
     return LADEIRA(c, t, "tarde", { luz: [900, 460, 700] }) + cam(c, filha(2, 120 + h, 1215, 2.05, t, { anda: "anda", pose: "batePeito", olhar: 0.5 }) + filha(1, -160 + h, 1225, 2, t, { anda: "anda", pose: "batePeito", olhar: 0.5 }) + filha(0, 450 + h, 1230, 2.2, t, { anda: "anda", pose: "batePeito", olhar: 0.5, lagrima: 1 }) + filha(3, 790 + h, 1225, 2.1, t, { anda: "anda", pose: "batePeito", olhar: 0.5, lagrima: 1 }) + P("idosa", 1120 + h, 1220, 2, t, { k: 9, cara: "triste", anda: "anda", pose: "batePeito", olhar: 0.5, roupa: { tunica: "#cdbfae", manto: "#8a6a5a", veu: "#cdb8a0" } }));
   }, { som: [[0.3, "sombra"]] }),
-  V2("Lc 23,27", "chorando e lamentando por ele.", (t, d) => LADEIRA([560, 760, 1.4], t, "tarde", { luz: [820, 460, 700] }) + clarao(640, 620, 560, 0.5) + filha(3, 560, 1480, lerp(3, 3.15, t / d), t, { pose: "maoNoRosto", lagrima: 1, olhar: [[0, 0], [1.1, 0.6]], cima: [[0, -0.3], [1.1, 0.3]] }) + P("menina", 235, 1430, 3.3, t, { k: 3, cara: "triste", lagrima: 1, pose: "abraca", olhar: 0.5, cima: 0.5 }), { tr: "funde", som: [[0.2, "vento"]] }),
-  V2("Lc 23,28", "Jesus, voltando-se para elas, disse:", (t, d) => {
+  V2("Lc 23,27", "e choravam por ele.", (t, d) => LADEIRA([560, 760, 1.4], t, "tarde", { luz: [820, 460, 700] }) + clarao(640, 620, 560, 0.5) + filha(3, 560, 1480, lerp(3, 3.15, t / d), t, { pose: "maoNoRosto", lagrima: 1, olhar: [[0, 0], [1.1, 0.6]], cima: [[0, -0.3], [1.1, 0.3]] }) + P("menina", 235, 1430, 3.3, t, { k: 3, cara: "triste", lagrima: 1, pose: "abraca", olhar: 0.5, cima: 0.5 }), { tr: "funde", som: [[0.2, "vento"]] }),
+  V2("Lc 23,28", "Jesus se voltou para elas e disse:", (t, d) => {
     const v = t > 0.9, c = [540, 800, lerp(1.02, 1.12, ease(t / d))];
     return LADEIRA(c, t, "tarde", { luz: [700, 520, 900] }) + cam(c, clarao(730, 820, 640, 0.9) + simao(415, 1212, 1.6, t, { pose: "levanta", olhar: 0.7, cara: "triste" }) + comMadeiro(760, 1225, 1.95) + jesus2(760, 1225, 1.95, t, v ? { dir: -1, pose: [[0, "levanta"], [1, "acolhe2"]], cara: "triste", olhar: 0.7 } : { anda: 0, pose: "segura", cara: "triste", olhar: [[0, 0.4], [0.8, -0.7]] }) + filha(0, -60, 1250, 2, t, { pose: "noPeito", olhar: 0.7, cima: 0.2 }) + filha(1, 130, 1265, 2.05, t, { pose: "ora", olhar: 0.7, cima: 0.2 }));
   }, { tr: "funde", musica: "sereno" }),
-  V2("Lc 23,28", "“Filhas de Jerusalém, não choreis por mim,", (t, d) => LADEIRA([700, 740, 1.5], t, "ouro", { luz: [600, 440, 900] }) + clarao(560, 700, 860, 0.95) + comMadeiro(600, 1500, 3.1) + jesus2(600, 1500, lerp(3.1, 3.28, ease(t / d)), t, { dir: -1, pose: [[0, "acolhe2"], [1.4, "noPeito"]], cara: "triste", fala: 1, olhar: 0.55, cima: -0.05 }), { tr: "funde", som: [[0.2, "coro"]] }),
-  V2("Lc 23,28", "mas chorai por vós mesmas", (t, d) => {
+  V2("Lc 23,28", "“Filhas de Jerusalém, não choreis por mim.", (t, d) => LADEIRA([700, 740, 1.5], t, "ouro", { luz: [600, 440, 900] }) + clarao(560, 700, 860, 0.95) + comMadeiro(600, 1500, 3.1) + jesus2(600, 1500, lerp(3.1, 3.28, ease(t / d)), t, { dir: -1, pose: [[0, "acolhe2"], [1.4, "noPeito"]], cara: "triste", fala: 1, olhar: 0.55, cima: -0.05 }), { tr: "funde", som: [[0.2, "coro"]] }),
+  V2("Lc 23,28", "Chorai por vós mesmas", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return LADEIRA(c, t, "ouro", { luz: [900, 460, 900] }) + cam(c, clarao(760, 800, 700, 0.6) + filha(2, 210, 1225, 2.25, t, { pose: "ora", olhar: 0.6, cima: 0.2 }) + filha(0, 540, 1235, 2.4, t, { pose: "noPeito", lagrima: 1, olhar: 0.6, cima: 0.2 }) + filha(1, 870, 1225, 2.25, t, { pose: "noPeito", olhar: 0.4, cima: 0.2 }) + filha(3, -110, 1230, 2.2, t, { pose: "ora", olhar: 0.6, cima: 0.2 }) + P("idosa", 1190, 1230, 2.1, t, { k: 9, cara: "triste", pose: "ora", dir: -1 }));
   }, { tr: "funde" }),
@@ -78,11 +78,11 @@ const planos = comPausas([
     const u = t / d, c = [lerp(480, 560, u), 790, lerp(1.1, 1.02, u)], x = lerp(330, 540, u), y = lerp(1085, 1000, ease(u));
     return calvario(c, t, "tarde", { luz: [540, 680, 900] }) + cam(c, halo(x + 6, y - 226 * 0.95, 82 * 0.95) + vulto(simao(x - 290, y + 60, 0.92, t, { anda: "anda", pose: "levanta" }) + g(0, 0, 1, comMadeiro(x, y, 0.95, -5)) + P("jesus", x, y, 0.95, t, { anda: "anda", pose: "segura", tomba: 4, roupa: { aureola: 0 } }) + sold(2, x + 200, y + 10, 0.9, t, { anda: "anda" }) + sold(1, x - 460, y + 130, 0.92, t, { anda: "anda" }), "#3a2438")) + rajada(t, 4);
   }, { tr: "funde", som: [[0.2, "vento"], [1, "passos"]] }),
-  V2("Lc 23,33", "ali o crucificaram,", (t, d) => {
+  V2("Lc 23,33", "ali crucificaram Jesus", (t, d) => {
     const u = ease(t / (d * 0.95)), c = [540, 800, lerp(1.02, 1.08, t / d)], k = lerp(-64, 0, u);
     return calvario([540, 940, 1.35], t, "tarde", { luz: [540, 480, 900], semCidade: 1 }) + cam(c, clarao(540, 460, 700, 0.7) + dama(0, 215, 1225, 2, t, { cara: "triste", pose: [[0, "maos"], [0.5, "noPeito"]], olhar: [[0, -0.5], [d * 0.9, 0.5]], cima: 0.7 }) + maria2(545, 1215, 2.1, t, { pose: "ora", olhar: [[0, -0.5], [d * 0.9, 0.1]], cima: 0.7 }) + joao2(860, 1225, 2.1, t, { pose: [[0, "maos"], [0.5, "noPeito"]], olhar: [[0, -0.6], [d * 0.9, -0.2]], cima: 0.7 }) + P("homem", -120, 1235, 2, t, { cara: "triste", pose: "maos", k: 3, olhar: 0.4, cima: 0.7 }) + P("idosa", 1190, 1235, 2, t, { cara: "triste", pose: "ora", k: 5, dir: -1, cima: 0.7 }) + sombraDaCruz(540, 1560, 1.15, k, 0.55)) + multiplica("#6a4a80", 0.25 * u);
   }, { tr: "funde", som: [[0.1, "sombra"]] }),
-  V2("Lc 23,33", "e também os ladrões,", (t, d) => {
+  V2("Lc 23,33", "e os dois ladrões,", (t, d) => {
     const c = chaves(t, [[0, 540, 690, 1.35], [d, 540, 770, 1.02]]);
     return calvario(c, t, "tarde", { luz: [540, 560, 1000] }) + cam(c, raios(540, 520, 1000, t, 24, 0.18) + tres2(540, 1000, 1.05, t));
   }, { tr: "funde", som: [[0.4, "vento"]] }),

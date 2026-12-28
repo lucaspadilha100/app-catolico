@@ -207,3 +207,17 @@ Escolhas que ficam registradas:
 - Mt 23,32: "a medida dos crimes".
 
 Não mudaram, porque encostam na fé ou na oração: Mt 5,32; 5,39; 6,11-13 (Pai-Nosso); 8,22; 12,31; 12,46-50; 13,15; 16,20; 19,9; 19,11-12; 26,64; 27,11. Em 13,55; 23,9; 24,28; 25,1 e 28,19 só a frase ficou mais simples, com o mesmo sentido.
+
+## Lucas e João, versículo a versículo (28/12/2026)
+
+1.759 versículos em frases que se entendem ouvindo (991 de Lucas, 768 de João), sempre a partir do Figueiredo e da Vulgata, depois lidos de novo contra as duas fontes. A lista de antes e depois está em `releitura-nt/lucas.json` e `releitura-nt/joao.json`. O que vale saber:
+
+- Jo 14,31: "para que o mundo conheça que eu amo o Pai". Falha de impressão da edição de 1950, completada pela Vulgata.
+- Jo 3,16: "deu o seu Filho unigênito", como a Vulgata (*Filium suum unigenitum daret*).
+- Jo 6,51 e 6,58: "viverá para sempre".
+- Lc 10,2: "colheita" no lugar de "messe", como em Mateus.
+- Lc 12,7: "passarinhos" no lugar de "pardais".
+- Lc 5,35: "Esposo" com maiúscula, como em Mateus 9,15.
+- Horas do dia como se fala hoje; na Paixão continuam "hora sexta" e "hora nona".
+
+Ficaram como estavam, porque encostam na fé, na oração ou no jeito de Jesus falar: o Pai-Nosso (Lc 11,2-4), a instituição da Eucaristia (Lc 22,19-20), o prólogo de João no que é doutrina (Jo 1,1-14), "Mulher" (Jo 2,4; 19,26), "Eu sou" (Jo 8,58; 18,5), "ainda não vou" (Jo 7,8), "Paráclito" (Jo 14,16) e "Não me toques" (Jo 20,17).

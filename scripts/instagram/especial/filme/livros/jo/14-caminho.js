@@ -6,11 +6,11 @@ const planos = [
     const c = zum(t, d, 1.05, 1.22, 600, LARGO ? 850 : 810);
     return cenaculo(c, t) + cam(c, clarao(600, 860, 620, 0.7) + G14(t, [["mateus", 60, 1195, 1.8], ["filipe", 1080, 1195, 1.8], ["J", 300, 1230, 2.2, { olhar: 0.7 }], ["tome", 720, lerp(1290, 1235, ease(t / 0.5)), 2.25, { pose: [[0, "maos"], [0.5, "abre14"]], fala: [[0, 0], [0.6, 1]], cara: "triste", olhar: 0.7 }]]) + toalha(1120, servida(t, 1120)));
   }, { tr: "funde" }),
-  Q14(2, 5, "“Senhor, não sabemos para onde vais;", (t, d) => {
+  Q14(2, 5, "“Senhor, não sabemos para onde vais.", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, LARGO ? 850 : 830);
     return encruzilhada(c, t) + cam(c, ap("tome", 450, 1240, 2.25, t, { pose: [[0, "testa"], [1.3, "abre14"]], cara: "triste", olhar: S(t * 2.6), dir: 1, fala: 1 })) + nevoa(t, 0.5);
   }, { tr: "luz", som: [[0, "vento"]] }),
-  Q14(2, 5, "como podemos saber o caminho?”", (t, d) => {
+  Q14(2, 5, "Como podemos saber o caminho?”", (t, d) => {
     const x = chaves(t, [[0, 260], [0.9, 620], [1.7, 330], [d, 480]])[0], dir = t < 0.9 ? 1 : t < 1.7 ? -1 : 1, c = [540, LARGO ? 850 : 830, 1.1];
     return encruzilhada(c, t) + cam(c, ap("tome", x, 1240, 2.2, t, { anda: "corre", dir, cara: "surpresa", olhar: 0.7, pose: "abre14" })) + nevoa(t + 4, 0.5);
   }, { som: [[0.1, "passos"]] }),
@@ -38,12 +38,12 @@ const planos = [
     const u = ease(t / 0.8), c = zum(t, d, 1, 1.08, LARGO ? 540 : 480, LARGO ? 870 : 820), x = lerp(-120, 20, t / d);
     return abismo(c, t) + cam(c, clarao(540, 1060, 700, 0.9 * u) + g(lerp(-900, 0, u), 0, 1, `<path d="M742 1008 H822 L896 1196 H800Z" fill="#b98350"/><path d="M800 1196 H896 V1230 H800Z" fill="#6b4426"/><path d="M96 1076 H1010 L1030 1124 H60Z" fill="#b98350"/><path d="M60 1124 H1030 V1164 H60Z" fill="#7d4f2a"/><path d="M130 1092 H980 M110 1110 H990" stroke="#9a6538" stroke-width="5"/>`) + J(590, 1106, 1.75, t, { dir: -1, pose: "leva", fala: 1, cara: "feliz", olhar: 0.7 }) + G14(t, [["idoso", x + 340, 1100, 1.55, { anda: "anda", dir: 1, pose: "leva", cima: 0.2, cara: "riso" }], ["menino", x + 210, 1100, 1.55, { anda: "anda", dir: 1, pose: "acena", cara: "riso" }], ["mulher", x + 70, 1090, 1.55, { anda: "anda", dir: 1, pose: "peito" }], ["homem2", x - 90, 1085, 1.5, { anda: "anda", dir: 1 }]]));
   }, { som: [[0, "batida"], [0.5, "passos"]], pausa: 0.5 }),
-  Q14(6, 7, "Se me conhecêsseis,", (t, d) => salaPerto(t) + clarao(540, 800, 900, 0.85) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: "peito", fala: 1, cara: "feliz", olhar: [[0, -0.6], [0.9, 0.4]] }), { tr: "funde" }),
-  Q14(6, 7, "certamente conheceríeis também o meu Pai.", (t, d) => {
+  Q14(6, 7, "Se vós me conhecêsseis,", (t, d) => salaPerto(t) + clarao(540, 800, 900, 0.85) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: "peito", fala: 1, cara: "feliz", olhar: [[0, -0.6], [0.9, 0.4]] }), { tr: "funde" }),
+  Q14(6, 7, "com certeza conheceríeis também o meu Pai.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 840 : 800), u = ease(t / 1.4);
     return jordao(c, t, "ouro") + feixe(540, -200, 540, 1240, 110, 420, 0.85) + clarao(540, 100, 900, 1) + raios(540, 100, 1300, t, 30, 0.45) + pombaDeLuz(t, 540, lerp(250, LARGO ? 330 : 420, u), 0.55) + cam(c, clarao(540, 860, 480, 0.8) + J(540, 1230, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0, cima: 0.9 }) + P("joao", 830, 1225, 2, t, { dir: -1, pose: "ora", cara: "surpresa", olhar: 0.6, cima: 0.7 }) + `<path d="M-900 1165 Q200 1140 1000 1168 T2300 1150 V2400 H-900Z" fill="#4f9fc4" opacity=".78"/><path d="M380 1190 q80 -16 150 0 t160 0 M250 1230 q80 -16 150 0 t160 0 M700 1235 q80 -16 150 0" stroke="#d8f0fa" stroke-width="7" fill="none" opacity=".8"/>`);
   }, { tr: "luz", som: [[0, "agua"], [0.4, "coro"]] }),
-  Q14(7, 7, "Mas em breve o conhecereis;", (t, d) => {
+  Q14(7, 7, "Mas em breve o conhecereis,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 850 : 810), u = ease(t / d);
     return cenaculo(c, t, { semLampada: 1, luz: 0.3 + 0.4 * u, janela: "madrugada" }) + cam(c, clarao(540, 860, 560, 0.8) + G14(t, [["filipe", -60, 1195, 1.75, { cima: 0.4 }], ["tome", 110, 1205, 1.85, { cima: 0.4, pose: "queixo14" }], ["joao", 290, 1235, 2.05, { cima: 0.4, pose: "ora" }], ["pedro", 800, 1235, 2.05, { cima: 0.4, pose: "peito" }], ["mateus", 970, 1205, 1.85, { cima: 0.4 }], ["simao", 1140, 1195, 1.75, { cima: 0.4 }], ["J", 540, 1230, 2.35, { pose: "acolhe", fala: 1, olhar: [[0, 0.5], [1.1, -0.5]] }]]));
   }, { tr: "funde" }),

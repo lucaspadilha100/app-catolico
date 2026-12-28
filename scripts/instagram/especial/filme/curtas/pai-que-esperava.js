@@ -60,7 +60,7 @@ const planos = [
     const c = zu(t, d, 1, 1.16, 540, 800), u = ease((t - 0.4) / 0.6);
     return chiqueiro(c, t, "madrugada") + clarao(540, 700, 900 * u, 0.85) + cam(c, pobre(540, 1240, 2.8, t, { cara: [[0, "triste"], [0.5, "surpresa"], [1, "feliz"]], cima: [[0, -0.7], [0.6, 0.5]], pose: [[0, "maos"], [0.5, "peito"]] }));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  Q(3, "“Vou me levantar, irei ao encontro do meu pai.”", (t, d) => {
+  Q(3, "“Vou me levantar, voltar para o meu pai.”", (t, d) => {
     const x = 180 + t * 110, c = [x + 330, 810, 1.05];
     return estrada(c, t, "madrugada") + cam(c, clarao(x + 620, 860, 520, 0.8) + pobre(x + 140, 1250, 2.5, t, { anda: "anda", fala: 1, cara: "feliz", olhar: 0.6, cima: 0.3, pose: "peito" }));
   }, { tr: "luz", som: [[0.2, "passos"], [1, "passos"], [1.8, "passos"]] }),

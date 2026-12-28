@@ -31,7 +31,7 @@ export const OCASIOES: Record<Ocasiao, ModeloDeOcasiao> = {
     lembranca: "Lembrança da Primeira Comunhão",
     convite: "para a Primeira Comunhão de",
     rotuloDoNome: "Nome",
-    frase: { texto: "Eu sou o pão vivo que desceu do céu. Se alguém comer deste pão, viverá eternamente.", referencia: "Jo 6,51", livro: "JHN", capitulo: 6, trechos: ["Eu sou o pão vivo que desceu do céu. Se alguém comer deste pão, viverá eternamente."] },
+    frase: { texto: "Eu sou o pão vivo que desceu do céu. Quem comer deste pão viverá para sempre.", referencia: "Jo 6,51", livro: "JHN", capitulo: 6, trechos: ["Eu sou o pão vivo que desceu do céu. Quem comer deste pão viverá para sempre."] },
   },
   crisma: {
     nome: "Crisma",

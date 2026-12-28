@@ -41,7 +41,7 @@ const planos = [
   M21("a", 43, "o Reino de Deus será tirado de vós", [RV, "o Reino de Deus será tirado de vós"], { som: [[0.4, "vento"]] }),
   M21("a", 43, "e dado a um povo", [RV, "e dado a um povo"], { tr: "luz", som: [[0.3, "coro"]] }),
   M21("a", 43, "que produza os frutos do Reino.", [RV, "que produza os frutos do Reino.”"], {}),
-  M21("a", 44, "Quem cair sobre esta pedra se despedaçará;", [LV, "Todo aquele que cair sobre essa pedra ficará despedaçado,"], { tr: "funde", som: [[0.6, "batida"]] }),
+  M21("a", 44, "Quem cair sobre esta pedra se despedaçará;", [LV, "Quem cair sobre essa pedra ficará em pedaços,"], { tr: "funde", som: [[0.6, "batida"]] }),
   M21("a", 44, "e aquele sobre quem esta pedra cair ficará esmagado.”", [LV, "e aquele sobre quem ela cair será esmagado.”"], { som: [[0.6, "batida"]] }),
   M21("a", 45, "Os chefes dos sacerdotes e os fariseus,", [RV, "Os chefes dos sacerdotes e os fariseus,"], { tr: "funde" }),
   M21("a", 45, "depois de ouvirem as suas parábolas,", [RV, "depois de ouvirem as suas parábolas,"], {}),

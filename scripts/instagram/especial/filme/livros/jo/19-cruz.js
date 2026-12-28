@@ -14,26 +14,26 @@ const PURP19 = { manto: "#6a2f86", faixa: "#8a5aa6" };
 
 const planos = [
   JA19(1, 17, "Carregando a sua cruz,", CAMINHO, { tr: "funde", som: [[0.2, "passos"], [1.1, "vento"]] }),
-  JA19(1, 17, "ele saiu para o lugar chamado Calvário,", CAMINHO, { som: [[0.1, "passos"], [1.5, "passos"]] }),
-  JA19(1, 17, "em hebraico Gólgota,", CAMINHO, { tr: "funde", som: [[0.3, "vento"]] }),
-  JA19(2, 18, "onde o crucificaram,", ["sexta2-caminho", "ali o crucificaram,"], { tr: "funde", som: [[0.1, "sombra"]] }),
-  JA19(2, 18, "e com ele outros dois,", ["sexta2-caminho", "e também os ladrões,"], { tr: "funde", som: [[0.4, "vento"]] }),
+  JA19(1, 17, "Jesus saiu para o lugar chamado Calvário,", CAMINHO, { som: [[0.1, "passos"], [1.5, "passos"]] }),
+  JA19(1, 17, "em hebraico Gólgota.", CAMINHO, { tr: "funde", som: [[0.3, "vento"]] }),
+  JA19(2, 18, "Ali crucificaram Jesus", ["sexta2-caminho", "ali crucificaram Jesus"], { tr: "funde", som: [[0.1, "sombra"]] }),
+  JA19(2, 18, "e, com ele, outros dois homens,", ["sexta2-caminho", "e os dois ladrões,"], { tr: "funde", som: [[0.4, "vento"]] }),
   JA19(2, 18, "um de cada lado,", ["sexta2-caminho", "um à direita e outro à esquerda."]),
   J19(2, 18, "e Jesus no meio.", (t, d) => {
     const u = ease(t / d), c = [540, lerp(760, 700, u), lerp(1.08, 1.2, u)];
     return calvario(c, t, "tarde", { luz: [540, 500, 1000] }) + cam(c, clarao(540, 540, 620, 0.9) + raios(540, 520, 900 * u, t, 24, 0.3) + tres2(540, 1000, 1.05, t));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
 
-  JA19(3, 19, "Pilatos escreveu também um letreiro", CRUZ, { tr: "funde" }),
-  JA19(3, 19, "e o pôs sobre a cruz.", CRUZ, { tr: "funde", som: [[0.5, "vento"]] }),
-  JA19(4, 19, "Nele estava escrito:", CRUZ),
+  JA19(3, 19, "Pilatos escreveu também uma inscrição", CRUZ, { tr: "funde" }),
+  JA19(3, 19, "e a pôs sobre a cruz.", CRUZ, { tr: "funde", som: [[0.5, "vento"]] }),
+  JA19(4, 19, "Nela estava escrito:", CRUZ),
   JA19(4, 19, "JESUS NAZARENO, REI DOS JUDEUS.", CRUZ, { tr: "funde", som: [[0.1, "coro"]] }),
 
-  J19(5, 20, "Muitos judeus leram esse letreiro,", (t, d) => {
+  J19(5, 20, "Muitos judeus leram essa inscrição,", (t, d) => {
     const c = zoom2(t, d, 1.03, 1.1);
     return calvario(c, t, "tarde", { luz: [760, 480, 900] }) + cam(c, cruz2(790, 950, 0.85, t, { cabeca: 6 }) + clarao(330, 880, 560, 0.45) + gente19(0, 160, 1225, 2, t, { pose: "queixo", olhar: 0.7, cima: 0.8 }) + gente19(1, 420, 1235, 2, t, { pose: "ora", olhar: 0.7, cima: 0.8, lagrima: 1 }) + gente19(3, 620, 1240, 1.75, t, { pose: "maos", olhar: 0.5, cima: 0.9 }) + gente19(2, -90, 1230, 2, t, { pose: "noPeito", olhar: 0.7, cima: 0.7 }) + gente19(5, 1200, 1230, 1.95, t, { dir: -1, pose: "maos", olhar: 0.6, cima: 0.8 }) + gente19(4, 1350, 1230, 1.9, t, { dir: -1, pose: "ora", olhar: 0.6, cima: 0.8 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  J19(5, 20, "porque o lugar onde Jesus tinha sido crucificado", (t, d) => {
+  J19(5, 20, "porque o lugar onde Jesus foi crucificado", (t, d) => {
     const u = ease(t / d), c = chaves(t, [[0, 540, 700, 1.3], [d, 520, 780, 1.02]]);
     return calvario(c, t, "tarde", { luz: [540, 520, 1000] }) + cam(c, clarao(540, 560, 560, 0.6) + tres2(540, 1000, 0.9, t) + vulto(gente19(1, 180, 1190, 0.95, t, { pose: "ora" }) + gente19(2, 70, 1195, 0.95, t, { pose: "noPeito" }) + gente19(5, 910, 1190, 0.95, t, { dir: -1, pose: "maos" }), "#3a2438"));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
@@ -41,16 +41,16 @@ const planos = [
     const c = chaves(t, [[0, 760, 780, 1.04], [d, 470, 790, 1.04]]);
     return saida2(c, t) + cam(c, clarao(1010, 640, 300, 0.7) + cruz2(1030, 815, 0.3, t, { cabeca: -6 }), 0.5) + cam(c, gente19(6, 560, 1225, 1.75, t, { pose: "maos", olhar: 0.6, cima: 0.5 }) + gente19(0, 800, 1235, 1.8, t, { pose: "noPeito", olhar: 0.6, cima: 0.5 }) + gente19(2, 250, 1230, 1.8, t, { anda: "anda", olhar: 0.6, cima: 0.4 }));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  ...["E estava escrito em hebraico,", "em grego", "e em latim."].map((frase, i) => J19(6, 20, frase, (t, d) => {
+  ...["Ela estava escrita em hebraico,", "em grego", "e em latim."].map((frase, i) => J19(6, 20, frase, (t, d) => {
     const c = [540, 740, lerp(1 + i * 0.04, 1.05 + i * 0.04, t / d)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 660, 1000, 1) + raios(540, 660, 1200, t + i * 2, 28, 0.35) + madeiro19 + `<rect x="-900" y="1040" width="2900" height="118" fill="#4a3040"/>` + g(540, 660, 1.16, tabua19(1, i + cl(t / 0.7), i + 1)));
   }, i ? {} : { tr: "funde", som: [[0.2, "coro"]] })),
 
-  J19(7, 21, "Os chefes dos sacerdotes dos judeus", (t, d) => {
+  J19(7, 21, "Então os chefes dos sacerdotes dos judeus", (t, d) => {
     const c = zoom2(t, d, 1.03, 1.1);
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, clarao(540, 820, 620, 0.5) + chefe(1, 220, 1220, 2.05, t, { pose: "maos", olhar: 0.6 }) + chefe(0, 540, 1250, 2.3, t, { anda: t < 1 ? "anda" : 0, pose: t < 1 ? undefined : "maos", olhar: 0.5 }) + chefe(3, 865, 1220, 2.05, t, { pose: "cruzados", olhar: 0.5 }) + chefe(2, -110, 1215, 1.95, t, { pose: "maos", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  J19(7, 21, "diziam então a Pilatos:", (t, d) => {
+  J19(7, 21, "disseram a Pilatos:", (t, d) => {
     const c = zoom2(t, d, 1.03, 1.1);
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, chefe(1, 30, 1215, 1.95, t, { pose: "maos", olhar: 0.7 }) + chefe(0, 290, 1225, 2.2, t, { pose: "peito", fala: 1, olhar: 0.7 }) + clarao(790, 860, 420, 0.5) + pilatosSentado(790, 1130, 2.1, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.7 }));
   }),
@@ -58,7 +58,7 @@ const planos = [
     const c = zoom2(t, d, 1.02, 1.08);
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, clarao(540, 560, 460, 0.7) + g(540, 480, 0.82, tabua19(1)) + chefe(0, 300, 1400, 2.4, t, { pose: [[0, "maos"], [0.4, "nega"]], fala: 1, cara: "serio", olhar: 0.6, cima: 0.7 }) + chefe(3, 820, 1400, 2.3, t, { dir: -1, pose: "cruzados", olhar: 0.5, cima: 0.7 }));
   }, { tr: "funde" }),
-  J19(7, 21, "mas sim o que ele diz:", (t, d) => sala([700, 730, 1.5], t, "tarde", { vista: "tarde" }) + clarao(540, 780, 560, 0.4) + chefe(0, 540, 1470, lerp(2.85, 2.95, ease(t / d)), t, { pose: "peito", fala: 1, cara: "serio", olhar: 0.6 })),
+  J19(7, 21, "mas o que ele diz:", (t, d) => sala([700, 730, 1.5], t, "tarde", { vista: "tarde" }) + clarao(540, 780, 560, 0.4) + chefe(0, 540, 1470, lerp(2.85, 2.95, ease(t / d)), t, { pose: "peito", fala: 1, cara: "serio", olhar: 0.6 })),
   J19(7, 21, "‘Eu sou rei dos judeus.’”", (t, d) => {
     const u = ease(t / d);
     return sala([260, 700, 1.7], t, "madrugada", { vista: "tempestade" }) + multiplica("#5a5a88", 0.3) + feixe(540, -200, 540, 1500, 100, 480, 0.35) + clarao(540, 720, 760, 0.95) + op(0.4 * u, raios(540, 700, 1200, t, 28, 0.8)) + jesus2(540, 1470, lerp(2.95, 3.1, u), t, { pose: "amarrado", olhar: 0, cima: 0.1, roupa: PURP19 }) + VEU19;
@@ -73,21 +73,21 @@ const planos = [
   }),
 
   JA19(9, 23, "Depois de crucificarem Jesus,", CRUZ, { tr: "funde" }),
-  JA19(9, 23, "os soldados tomaram as suas vestes", CRUZ, { tr: "funde", som: [[0.3, "vento"]] }),
-  JA19(9, 23, "e fizeram delas quatro partes,", CRUZ, { tr: "funde", som: [[0.4, "vento"]] }),
-  JA19(9, 23, "uma para cada soldado,", CRUZ, { tr: "funde" }),
-  JA19(9, 23, "e tomaram também a túnica.", CRUZ, { tr: "funde" }),
-  JA19(10, 23, "A túnica, porém, não tinha costura:", CRUZ, { tr: "funde" }),
-  JA19(10, 23, "era toda tecida de alto a baixo.", CRUZ, { tr: "luz", som: [[0.3, "coro"]] }),
-  JA19(11, 24, "Disseram então uns aos outros:", CRUZ, { tr: "funde" }),
-  JA19(11, 24, "“Não a rasguemos,", CRUZ, { tr: "funde", som: [[0.3, "sombra"]] }),
-  JA19(11, 24, "mas tiremos a sorte para ver com quem ficará.”", CRUZ, { tr: "funde", som: [[0.7, "batida"]] }),
-  J19(12, 24, "Era para que se cumprisse a Escritura, que diz:", (t, d) => {
+  JA19(9, 23, "os soldados pegaram as roupas dele", CRUZ, { tr: "funde", som: [[0.3, "vento"]] }),
+  JA19(9, 23, "e as dividiram em quatro partes,", CRUZ, { tr: "funde", som: [[0.4, "vento"]] }),
+  JA19(9, 23, "uma para cada soldado.", CRUZ, { tr: "funde" }),
+  JA19(9, 23, "Pegaram também a túnica.", CRUZ, { tr: "funde" }),
+  JA19(10, 23, "Mas a túnica não tinha costura:", CRUZ, { tr: "funde" }),
+  JA19(10, 23, "era feita de um tecido só, de cima até embaixo.", CRUZ, { tr: "luz", som: [[0.3, "coro"]] }),
+  JA19(11, 24, "Então disseram uns aos outros:", CRUZ, { tr: "funde" }),
+  JA19(11, 24, "“Não vamos rasgar a túnica.", CRUZ, { tr: "funde", som: [[0.3, "sombra"]] }),
+  JA19(11, 24, "Vamos tirar a sorte para ver com quem ela fica.”", CRUZ, { tr: "funde", som: [[0.7, "batida"]] }),
+  J19(12, 24, "Assim se cumpriu a Escritura, que diz:", (t, d) => {
     const c = zoom2(t, d, 1.02, 1.1);
     return noiteAntiga(c, t, { estrela: [800, 430] }) + cam(c, clarao(520, 900, 560, 0.7) + autor("davi", 380, 1290, 2.5, t, { pose: "leva", olhar: [[0, 0.7], [1.6, 0.4]], cima: [[0, 0.7], [1.6, -0.2]] }) + g(770, 960, 0.8, rolo(t, 1, ease((t - 0.3) / 1), 5)));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
   JA19(12, 24, "“Repartiram entre si as minhas roupas", ["sexta2-cruz", "Repartiram entre si as minhas vestes"], { tr: "funde", som: [[0.2, "vento"]] }),
-  JA19(12, 24, "e lançaram sorte sobre a minha veste.”", ["sexta2-cruz", "e lançaram sorte sobre a minha túnica."], { som: [[0.8, "batida"]] }),
+  JA19(12, 24, "e tiraram a sorte sobre a minha veste.”", ["sexta2-cruz", "e lançaram sorte sobre a minha túnica."], { som: [[0.8, "batida"]] }),
   J19(13, 24, "E foi isso que os soldados fizeram.", (t, d) => {
     const c = [lerp(500, 580, t / d), 790, 1.04], x = t * 40;
     return calvario(c, t, "tarde", { luz: [540, 460, 850] }) + cam(c, cruz2(540, 940, 0.8, t, {}) + [[0, -60], [1, 205], [3, 830]].map(([i, X], k) => sold(i, X + x, 1230 + (k % 2) * 14, 1.9, t, { anda: "anda", pose: "oferece", cara: "serio", olhar: 0.4, cima: -0.4, mao: g(-22, -6, 0.42, k === 1 ? tunica19 : pano2(["#b5332f", "", "#d9b98a"][k], ["#8f2624", "", "#b3925f"][k])) })).join(""));
@@ -96,13 +96,13 @@ const planos = [
   JA19(14, 25, "Junto à cruz de Jesus estavam de pé a sua mãe,", CRUZ, { tr: "funde", som: [[0.3, "vento"]] }),
   JA19(14, 25, "a irmã de sua mãe, Maria, mulher de Cléofas,", CRUZ, { tr: "funde" }),
   JA19(14, 25, "e Maria Madalena.", CRUZ, { tr: "funde" }),
-  JA19(15, 26, "Jesus, vendo a sua mãe", CRUZ, { tr: "funde" }),
-  JA19(15, 26, "e, ali presente, o discípulo que ele amava,", CRUZ, { tr: "funde" }),
-  JA19(15, 26, "disse à sua mãe:", CRUZ, { tr: "funde" }),
+  JA19(15, 26, "Jesus viu a sua mãe", CRUZ, { tr: "funde" }),
+  JA19(15, 26, "e, ali com ela, o discípulo que ele amava.", CRUZ, { tr: "funde" }),
+  JA19(15, 26, "Então disse à sua mãe:", CRUZ, { tr: "funde" }),
   JA19(16, 26, "“Mulher, eis aí o teu filho.”", CRUZ, { tr: "funde", som: [[0.3, "coro"]] }),
   JA19(17, 27, "Depois disse ao discípulo:", CRUZ, { tr: "funde" }),
   JA19(18, 27, "“Eis aí a tua mãe.”", CRUZ, { tr: "funde", som: [[0.3, "coro"]] }),
-  JA19(19, 27, "E desde aquela hora", CRUZ, { tr: "funde" }),
+  JA19(19, 27, "E, daquela hora em diante,", CRUZ, { tr: "funde" }),
   JA19(19, 27, "o discípulo a recebeu em sua casa.", CRUZ, { tr: "funde", som: [[0.2, "passos"]] }),
 ];
 const tunica19 = `<rect x="-104" y="-44" width="208" height="88" rx="20" fill="#fff8ea"/><path d="M-100 0 H100" stroke="#d9c49a" stroke-width="8"/>`;

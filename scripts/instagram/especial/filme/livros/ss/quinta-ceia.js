@@ -12,31 +12,31 @@ const planos = [
     const c = zum(t, d, 1, 1.08), k = S(t * 6);
     return cam(c, `<rect x="-900" y="-900" width="2900" height="3400" fill="#dcb27e"/>${vezes(24, (i) => `<rect x="${-860 + (i % 6) * 420 + (Math.floor(i / 6) % 2) * 200}" y="${60 + Math.floor(i / 6) * 200}" width="280" height="96" rx="16" fill="#000" opacity=".045"/>`)}` + clarao(540, 700, 760, 0.6) + P("mulher", 540, 1230, 2.5, t, { pose: "amassa", cara: "feliz", olhar: [[0, 0], [1, 0.6]], cima: -0.4 }) + P("menina", 950, 1260, 2.3, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.2 }) + P("idosa", 110, 1230, 2.1, t, { pose: "leva", cara: "feliz", olhar: 0.7 }) + `<rect x="-900" y="1035" width="2900" height="60" fill="#a56d3f"/><rect x="-900" y="1090" width="2900" height="700" fill="#8a5530"/>` + g(540 + k * 6, 1030, [1.5 + k * 0.08, 1.2 - k * 0.08], chato(1.3)) + [-330, -120, 130, 330, 760, 930, 1150, 1330].map((x, i) => g(x, 1026, 1.25 * pop(t, 0.1 + i * 0.12, 0.4), chato())).join(""));
   }, { tr: "luz", som: [[0.3, "passaros"]] }),
-  L(1, "Lc 22,7", "em que se devia imolar o cordeiro da Páscoa.", (t, d) => {
+  L(1, "Lc 22,7", "em que se devia imolar o cordeiro pascal.", (t, d) => {
     const u = t / d, c = [lerp(500, 580, u), lerp(800, 760, u), 1.04];
     return templo(c, t) + multiplica("#ffcf8a", 0.4) + clarao(540, 560, 900, 0.6) + cam(c, comOCordeiro(lerp(150, 330, u), 1210, 2, t) + P("idoso", lerp(-120, 40, u), 1200, 1.8, t, { anda: "anda", pose: "ora", cara: "feliz", olhar: 0.6 }) + P("menino", lerp(400, 560, u), 1235, 1.9, t, { anda: "anda", cara: "feliz", olhar: -0.7, cima: 0.2 }) + P("mulher2", 860, 1205, 1.8, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.6 }) + P("homem", 1060, 1210, 1.85, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6 }) + P("mulher", -330, 1210, 1.8, t, { pose: "ora", cara: "feliz", olhar: 0.6 }) + P("homem2", 1290, 1210, 1.8, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  L(2, "Lc 22,8", "Jesus enviou Pedro e João, dizendo:", (t, d) => {
+  L(2, "Lc 22,8", "Jesus enviou Pedro e João,", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return jerusalem(c, t, "dia") + cam(c, clarao(540, 880, 520, 0.6) + J(700, 1225, 2.3, t, { dir: -1, pose: [[0, "maos"], [0.5, "ombro"]], fala: [[0, 0], [1.4, 1]], cara: "feliz", olhar: 0.7 }) + ap("joao", 180, 1230, 2.05, t, { anda: t < 0.6 ? "anda" : 0, pose: t < 0.6 ? undefined : "maos", cara: "feliz", olhar: 0.7, cima: 0.2 }) + ap("pedro", 390, 1235, 2.15, t, { pose: "maos", cara: "feliz", olhar: 0.7, cima: 0.2 }) + ap("tiago", 960, 1205, 1.8, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }) + ap("andre", 1130, 1205, 1.8, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6 }));
   }, { tr: "funde" }),
-  L(3, "Lc 22,8", "“Ide preparar a Páscoa para nós,", (t, d) => {
+  L(3, "Lc 22,8", "dizendo:", (t, d) => {
     const c = zum(t, d, 1, 1.06);
     return jerusalem([540, 740, 1.2], t, "dia", { semArvore: 1 }) + clarao(330, 760, 640, 0.6) + cam(c, J(330, 1440, 2.95, t, { pose: [[0, "peito"], [0.4, "aponta"]], fala: 1, cara: "feliz", olhar: 0.7, cima: 0.1 }) + ap("pedro", 900, 1470, 2.6, t, { dir: 1, pose: "maos", cara: "feliz", olhar: [[0, -0.7], [0.8, 0.4]], cima: 0.2 }));
   }),
-  L(3, "Lc 22,8", "para que a comamos.”", (t, d) => {
+  L(3, "Lc 22,8", "“Ide preparar para nós a ceia da Páscoa.”", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 860), its = [[60, () => chato(1.1)], [220, () => copo(1)], [370, () => prato(1.05, vezes(5, (i) => `<path d="M${-44 + i * 20} -4 q-8 -26 4 -40 q12 16 4 40Z" fill="${i % 2 ? "#5f9f4f" : "#7fb85f"}"/>`))], [540, () => calice(0.95)], [710, () => chato(1.15)], [860, () => copo(1)], [1010, () => vela(t, 1, 1)], [-120, () => vela(t + 1, 1, 1)], [-290, () => chato()], [1180, () => chato()], [1350, () => copo()]];
     return cenaculo(c, t, { janela: "tarde" }) + cam(c, ap("pedro", 300, 1190, 2.05, t, { pose: "oferece", cara: "feliz", olhar: 0.4, cima: -0.4 }) + ap("joao", 800, 1190, 2, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.4, cima: -0.4 }) + toalha(1060, its.map(([x, f], i) => { const q = pop(t, 0.05 + i * 0.09, 0.3); return g(x, 1054 - 70 * (1 - q), q, f()); }).join("")));
   }, { tr: "funde", som: [[0.4, "batida"]] }),
-  L(4, "Lc 22,14", "Quando chegou a hora, Jesus se pôs à mesa,", (t, d) => {
+  L(4, "Lc 22,14", "Quando chegou a hora, Jesus se pôs à mesa", (t, d) => {
     const u = ease((t - 0.2) / 1.2), c = zum(t, d, 1, 1.12, 540, 830), m = t < 1.4;
     return ceia(t, c, {}, (n, i) => ({ cara: n === "judas" ? "serio" : "feliz", olhar: n === "judas" ? -0.3 : 0.7, cima: [[0, 0.5], [1.4, 0.1]], pose: i % 2 ? "maos" : "peito" }), { semJesus: 1, antes: J(lerp(540, 540, u), lerp(1080, 1180, u), lerp(1.75, 2.05, u), t, { pose: m ? "maos" : "acolhe", anda: m && u < 0.97 ? "anda" : 0, cara: "feliz", olhar: [[0, 0], [1.5, -0.6], [2.2, 0.6]] }) });
   }, { tr: "luz", som: [[0.3, "passos"], [0.9, "coro"]] }),
-  L(4, "Lc 22,14", "e com ele os doze apóstolos.", (t, d) => {
+  L(4, "Lc 22,14", "com os doze apóstolos.", (t, d) => {
     const x = lerp(100, 980, ease(t / d)), c = [x, 800, 1.22], k = [540 + (x - 540) * 1, 800, 1.22];
     return cenaculo(c, t) + cam(k, NOMES.map((n, i) => ap(n, -330 + i * 158, 1190 + (i % 2) * 22, 1.7, t, { cara: n === "judas" ? "serio" : i % 3 ? "feliz" : "riso", pose: ["maos", "peito", "ora"][i % 3], olhar: i < 6 ? 0.5 : -0.5, cima: 0.1 })).join("") + toalha(1080, servida(t, 1080)));
   }),
-  L(5, "Lc 22,15", "E lhes disse: “Desejei ansiosamente", (t, d) => salaPerto(t) + clarao(540, 800, 820, 0.75) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: [[0, "maos"], [0.9, "peito"]], fala: [[0, 0], [0.9, 1]], cara: "feliz", olhar: [[0, -0.6], [0.9, 0.5], [1.6, 0]] }), { tr: "funde" }),
+  L(5, "Lc 22,15", "E lhes disse: “Desejei muito", (t, d) => salaPerto(t) + clarao(540, 800, 820, 0.75) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: [[0, "maos"], [0.9, "peito"]], fala: [[0, 0], [0.9, 1]], cara: "feliz", olhar: [[0, -0.6], [0.9, 0.5], [1.6, 0]] }), { tr: "funde" }),
   L(5, "Lc 22,15", "comer convosco esta Páscoa,", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return cenaculo(c, t) + cam(c, clarao(420, 900, 560, 0.6) + ap("tome", 1240, 1190, 1.8, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + ap("andre", 1040, 1200, 1.9, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7 }) + ap("bartolomeu", -120, 1190, 1.8, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + ap("pedro", 820, 1215, 2.05, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7 }) + J(480, 1225, 2.4, t, { pose: [[0, "maos"], [0.5, "acolhe"]], fala: 1, cara: "feliz", olhar: [[0, -0.5], [0.9, 0.6]] }) + ap("joao", 190, 1225, 2, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.2 }) + toalha(1100, servida(t, 1100)));

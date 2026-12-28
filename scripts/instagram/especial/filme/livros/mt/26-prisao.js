@@ -45,7 +45,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.11), b = ease((t - 0.9) / 0.7);
     return noJardim(c, t, { luar: 0.34 }) + cam(c, halo(640, 1250, 2.5, 0.95) + deLuta(230, 1250, 2.1, t, { dir: -1, pose: [[0, "alto"], [1, "leva"]], inclina: 6 * b }) + tropa2(t, [[1040, "t"], [1290, "e"]], 1220, 1.9, () => ({ dir: -1, cara: "surpresa", olhar: 0.7 })) + J(640, 1262, 2.45, t, { dir: -1, pose: [[0, "maos"], [0.3, "guarda26"]], cara: "sereno", fala: [[0, 0], [0.5, 1]], olhar: 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  M26("e", 52, "“Guarda a tua espada,", 0, { usa: ["quinta-prisao", "“Mete a tua espada na bainha."] }),
+  M26("e", 52, "“Guarda a tua espada,", 0, { usa: ["quinta-prisao", "“Põe a tua espada na bainha."] }),
   M26("e", 52, "porque todos os que tomarem a espada", (t, d) => {
     const c = zum(t, d, 1, 1.08);
     return ret("#3a2a40") + clarao(540, 760, 900, 0.5) + cam(c, vezes(7, (i) => { const u = ease((t - i * 0.12) / 0.6), x = -240 + i * 260; return g(x, lerp(1500, 1010 + (i % 2) * 40, u), 2.3, espada(1.25), (i % 2 ? 14 : -14) + S(t * 3 + i) * 2); }) + vezes(7, (i) => { const u = ease((t - i * 0.12) / 0.6), x = -240 + i * 260; return g(x, lerp(1560, 1070 + (i % 2) * 40, u), 1, `<path d="M0 0 L${(i % 2 ? -1 : 1) * 60} 760" stroke="#241a30" stroke-width="92" stroke-linecap="round"/><circle r="52" fill="#241a30"/>`); }));

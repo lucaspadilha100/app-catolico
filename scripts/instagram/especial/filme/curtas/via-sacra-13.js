@@ -16,7 +16,7 @@ const planos = [
     const x = lerp(520, 660, t / d), c = [540, 780, 1.04];
     return viela([lerp(480, 580, t / d), 780, 1.04], t, "tarde") + crepusculo(0.4) + cam(c, clarao(x, 900, 620, 0.75) + g(x + 250, 1240, 1.1, vaso("#8a5a7a")) + nicodemos(x, 1235, 2.3, t, { anda: "anda", pose: "lampada", mao: lanterna(t, 0.8), cara: "triste", olhar: 0.6 }) + jose(x - 340, 1235, 2.2, t, { anda: "anda", pose: "maos", cara: "triste", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
-  Q(2, "“Depois de descê-lo da cruz,", (t, d) => {
+  Q(2, "“Tirou o corpo da cruz,", (t, d) => {
     const c = [540, 760, lerp(1.14, 1, ease(t / d))];
     return calvario(c, t, "tarde", { luz: [540, 520, 1000] }) + crepusculo(0.25) + cam(c, clarao(540, 540, 680, 0.8) + g(420, 1012, 1.05, escada(500), -12) + g(660, 1012, 1.05, escada(500), 12) + crucificado(540, 1000, 1.1, t, { vazia: 1, lencol: 1 }) + vulto(jose(210, 1115, 1.05, t, { pose: "suspende", cima: 0.8 }) + nicodemos(870, 1115, 1.05, t, { dir: -1, pose: "suspende", cima: 0.8 }) + P("maria", 60, 1135, 0.95, t, { pose: "ora", inclina: 8, roupa: { aureola: 0 } }) + P("evangelista", -60, 1135, 1, t, { pose: "abraca", roupa: { aureola: 0 } }) + dama(0, 1010, 1135, 0.95, t, { dir: -1, ajoelha: 1, pose: "ora" }), "#3a2438"));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

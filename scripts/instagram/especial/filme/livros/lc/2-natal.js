@@ -10,8 +10,8 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return palacio(c, t) + cam(c, P("soldado", 120, 1235, 2.1, t, { pose: "parado", cara: "serio", olhar: 0.4 }) + P("soldado", 960, 1235, 2.1, t, { dir: -1, pose: "parado", cara: "serio", olhar: 0.4, k: 4 }) + augusto(540, 1245, 2.3, t, { pose: [[0, "peito"], [0.6, "ergue7"]], mao: t > 0.6 ? g(0, -10, 1, rolinho("#7a2f86"), 20) : "", fala: 1, olhar: 0.2 })) + nomeL("Augusto", 540, 420, 150, t, 0.6);
   }, { musica: "caminho", tr: "luz", som: [[0.3, "vento"], [0.7, "estouro"]] }),
-  L2("a", 1, "mandando recensear todo o mundo.", (t, d) => ret("#4f7fae") + clarao(540, 780, 900, 0.7) + g(0, 0, 1, mundo2(540, 860, 320, t, { giro: 14, pose: "peito", cara: "feliz" })) + vezes(5, (i) => { const u = cl((t - 0.2 - i * 0.12) / 0.7), a = -2.6 + i * 0.52; return u > 0 ? g(540 + C(a) * 430 * u, 760 + S(a) * 330 * u, 0.9 * u, rolinho("#7a2f86"), i * 30 - 60) : ""; }), { som: [[0.2, "vento"], [0.6, "passos"]] }),
-  L2("a", 2, "Este primeiro recenseamento foi feito por Cirino,", (t, d) => {
+  L2("a", 1, "que mandava fazer um censo em todo o mundo.", (t, d) => ret("#4f7fae") + clarao(540, 780, 900, 0.7) + g(0, 0, 1, mundo2(540, 860, 320, t, { giro: 14, pose: "peito", cara: "feliz" })) + vezes(5, (i) => { const u = cl((t - 0.2 - i * 0.12) / 0.7), a = -2.6 + i * 0.52; return u > 0 ? g(540 + C(a) * 430 * u, 760 + S(a) * 330 * u, 0.9 * u, rolinho("#7a2f86"), i * 30 - 60) : ""; }), { som: [[0.2, "vento"], [0.6, "passos"]] }),
+  L2("a", 2, "Este primeiro censo foi feito por Cirino,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return palacioDavi(c, t) + cam(c, mesaLista(t, 540, 1230, 1.6, cirino(540, 1230, 2.3, t, { pose: "escreve", cima: -0.5, olhar: 0.2 })) + P("homem", 180, 1240, 2.05, t, { pose: "leva7", mao: g(-20, 10, 0.8, rolinho()), cara: "feliz", olhar: 0.6 }) + P("soldado", 930, 1240, 2.05, t, { dir: -1, pose: "parado", olhar: 0.5 })) + nomeL("Cirino", 540, 420, 160, t, 0.7);
   }, { tr: "funde", som: [[0.4, "vento"]] }),
@@ -19,7 +19,7 @@ const planos = [
     const c = [540, 780, lerp(1, 1.1, ease(t / d))];
     return cam(c, ceu("ouro"), 0.08) + cam(c, nuvem(160 + t * 12, 330, 1, 0.9) + monte(960, 60, 1, "#c99a6a"), 0.4) + cam(c, cidadezinha(540, 1010, 1.4, "ouro", 0, 2) + `<path d="M-1200 1000 H2300 V2400 H-1200Z" fill="#d9b27a"/>` + [-60, 1140].map((x, i) => g(x, 1090, 1.7, palmeira(t, i))).join("")) + cam(c, `<path d="M240 1140 H840 V1260 H240Z" fill="#e6cfa0"/><path d="M220 1120 H860 V1150 H220Z" fill="#f3e2ba"/>` + cirino(540, 1130, 1.95, t, { pose: "saudaL", cara: "feliz", olhar: 0.4 })) + nomeL("Síria", 540, 400, 150, t, 0.2);
   }, { som: [[0.3, "vento"]] }),
-  L2("a", 3, "Todos iam alistar-se,", (t, d) => {
+  L2("a", 3, "Todos iam se registrar,", (t, d) => {
     const c = vai(t, d, 450, 630, 1.04), u = 180 * t / d;
     return colinas(c, t, "dia") + cam(c, g(u, 0, 1, quem("dan", 300, 1240, 2.15, t, { anda: "anda", pose: "bastaoL", mao: `<path d="M0 -60 V112" stroke="#7d5230" stroke-width="12" stroke-linecap="round"/>`, cara: "riso", olhar: 0.5 }) + quem("mara", 90, 1240, 2.05, t, { anda: "anda", pose: "leva7", mao: g(-30, 30, 0.6, cesto(pao())), cara: "riso", olhar: 0.5 }) + P("menina", 500, 1250, 2.1, t, { anda: "anda", pose: "alegria", cara: "riso", olhar: 0.5 }) + g(740, 1245, 1.5, burrico(t)) + quem("eli", 940, 1240, 2.1, t, { anda: "anda", pose: "peito", cara: "feliz", olhar: 0.5 }) + P("menino2", -90, 1250, 2.1, t, { anda: "anda", cara: "riso", pose: "alegria", olhar: 0.5 }) + quem("noe", -290, 1240, 2.1, t, { anda: "anda", pose: "leva7", mao: g(-30, 30, 0.7, trouxa2), cara: "feliz", olhar: 0.5 })));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.8, "risada"]] }),
@@ -27,19 +27,19 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return vila(c, t, "dia") + cam(c, quem("dan", 340, 1240, 2.1, t, { pose: "peito", fala: 1, cara: "riso", olhar: 0.7 }) + quem("mara", 140, 1240, 2, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + P("menina", -30, 1250, 2.05, t, { pose: "acena", cara: "riso", olhar: 0.7 }) + quem("viz0", -210, 1240, 2, t, { pose: "cruzados", cara: "feliz", olhar: 0.7 }) + mesaLista(t, 760, 1235, 1.35, P("homem2", 800, 1230, 2.1, t, { dir: -1, pose: "escreve", cima: -0.4, olhar: 0.6 })) + g(1150, 1240, 1.4, burrico(t)));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  L2("a", 4, "José também subiu da Galileia, da cidade de Nazaré,", (t, d) => {
+  L2("a", 4, "Por isso José também subiu da cidade de Nazaré,", (t, d) => {
     const c = vai(t, d, 470, 610, 1.04), u = t / d;
     return nazare(c, t, "ouro") + cam(c, noBurrinho(t, lerp(330, 480, u), 1235, 1.75, { cara: "riso" }) + jose(lerp(680, 830, u), 1240, 2, t, { anda: "anda", pose: "bastaoL", mao: `<path d="M0 -60 V112" stroke="#7d5230" stroke-width="12" stroke-linecap="round"/>`, cara: "feliz", olhar: 0.4 }) + P("idosa", 90, 1240, 1.9, t, { pose: "acena", cara: "riso", olhar: 0.7 }) + P("menino2", -80, 1250, 1.95, t, { pose: "acena", cara: "riso", olhar: 0.7 })) + nomeL("Nazaré", 540, 400, 150, t, 0.6);
   }, { tr: "luz", som: [[0.1, "passos"], [0.8, "passaros"]] }),
-  L2("a", 4, "para a Judeia, à cidade de Davi chamada Belém,", (t, d) => {
+  L2("a", 4, "na Galileia, até a cidade de Davi, chamada Belém, na Judeia,", (t, d) => {
     const c = [540, 780, lerp(1, 1.12, ease(t / d))], u = t / d;
     return cam(c, ceu("tarde"), 0.08) + cam(c, monte(980, 70, 1, "#a86a72"), 0.4) + cam(c, `<path d="M-1200 1130 Q100 980 760 860 T2300 960 V2400 H-1200Z" fill="#c98a5a"/>` + cidadezinha(780, 880, 1.05, "tarde", 0.7, 3) + `<path d="M620 890 Q560 960 640 1020 Q760 1090 520 1260 L300 1500 H700 Q900 1110 760 1010 Q690 950 700 890Z" fill="#ecc590"/>`) + cam(c, noBurrinho(t, lerp(290, 380, u), lerp(1240, 1215, u), 1.15, { cima: 0.4 }) + jose(lerp(510, 600, u), lerp(1230, 1200, u), 1.3, t, { anda: "anda", pose: "apontaAlto", cara: "riso", olhar: 0.4, cima: 0.4 })) + nomeL("Belém", 540, 420, 170, t, 0.9);
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "vento"]] }),
-  L2("a", 4, "porque era da casa e da família de Davi,", (t, d) => {
+  L2("a", 4, "porque era da casa e da família de Davi.", (t, d) => {
     const c = zum(t, d, 1.02, 1.09), u = pop(t, 0.2, 0.6);
     return serra(c, t, "tarde", { semVila: 1 }) + cam(c, jose(300, 1245, 2.4, t, { pose: "peito", cara: "riso", olhar: 0.5, cima: 0.5 })) + quadro(VISTA[0] ? 880 : 750, 560, 0.95 * u, "davi2", `<rect x="-300" y="-220" width="600" height="440" fill="#c9805a"/>${clarao(0, 0, 340, 0.9)}` + quem("davi", 0, 215, 1.25, t, { pose: "leva7", cara: "riso", mao: g(-30, 30, 0.85, harpa, S(t * 3) * 4) }));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  L2("a", 5, "para se alistar com Maria, sua esposa,", (t, d) => {
+  L2("a", 5, "Foi se registrar com Maria, sua esposa,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return colinas(c, t, "tarde") + clarao(540, 820, 620, 0.7) + cam(c, maria(360, 1245, 2.4, t, { pose: "ventre", cara: "riso", olhar: 0.7 }) + jose(730, 1245, 2.4, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + g(1080, 1240, 1.6, burrico(t)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
@@ -51,7 +51,7 @@ const planos = [
     const c = vai(t, d, 470, 610, 1.04), u = t / d;
     return vila(c, t, "noite", { luz: 0.9 }) + cam(c, noBurrinho(t, lerp(270, 400, u), 1235, 1.75, { cara: "feliz" }) + jose(lerp(640, 770, u), 1240, 2.05, t, { anda: "anda", pose: "ergue7", mao: g(0, 20, 0.8, lanterna(t)), cara: "feliz", olhar: 0.5 }) + quem("eli", 1100, 1240, 1.95, t, { dir: -1, pose: "acena", cara: "feliz", olhar: 0.5 }) + quem("viz1", -80, 1240, 1.95, t, { pose: "maos", cara: "feliz", olhar: 0.6 }));
   }, { tr: "luz", som: [[0.1, "passos"]] }),
-  L2("a", 6, "completaram-se os dias em que ela havia de dar à luz.", (t, d) => {
+  L2("a", 6, "chegou o dia em que Maria devia dar à luz.", (t, d) => {
     const c = [540, 780, lerp(1, 1.1, ease(t / d))];
     return cam(c, ceu("noite"), 0.08) + estrelas(t, 150, 1000) + estrelaBelem(540, 450, 1 * pop(t, 0.4, 1), t) + cam(c, `<path d="M-1200 1080 Q500 1000 2300 1080 V2400 H-1200Z" fill="#33405f"/>` + g(-150, 1090, 1, cidadezinha(0, 0, 0.8, "noite", 0.8, 1)) + g(1220, 1090, 1, cidadezinha(0, 0, 0.8, "noite", 0.8, 5)) + clarao(540, 1090, 420, 0.8) + `<path d="M300 1230 V960 H780 V1230Z" fill="#6b4426"/><path d="M240 970 L540 800 L840 970 L800 990 L540 846 L280 990Z" fill="#a9793f"/><path d="M330 1230 V990 L540 870 L750 990 V1230Z" fill="#ffd98a"/>` + jose(450, 1228, 0.9, t, { pose: "abre", cara: "feliz", olhar: 0.4 }) + maria(610, 1230, 0.88, t, { dir: -1, pose: "ventre", cara: "feliz", olhar: 0.3 }) + g(860, 1235, 0.95, burrico(t)));
   }, { tr: "funde", som: [[0.5, "coro"]] }),

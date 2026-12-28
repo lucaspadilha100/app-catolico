@@ -9,7 +9,7 @@ const planos = [
   M22("a", 16, "“Mestre, sabemos que és sincero", [CE22, "“Mestre, sabemos que és sincero"], {}),
   M22("a", 16, "e que ensinas o caminho de Deus segundo a verdade.", [CE22, "mas ensinas o caminho de Deus segundo a verdade."], { tr: "luz", som: [[0.3, "coro"]] }),
   M22("a", 16, "Não te deixas levar pela opinião dos outros,", [CE22, "e não te deixas levar pela opinião dos outros,"], { som: [[0.3, "passos"]] }),
-  M22("a", 16, "pois não olhas a aparência das pessoas.", [MO22, "que não fazes distinção de pessoas,"], { som: [[0.3, "risada"]] }),
+  M22("a", 16, "pois não olhas a aparência das pessoas.", [MO22, "Não fazes diferença entre as pessoas,"], { som: [[0.3, "risada"]] }),
   M22("a", 17, "Dize-nos o que pensas:", C22(templo21("dia"), [1.04, 1.13], (t) => J(800, 1290, 2.4, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }) + herod22(340, 1290, 2.3, t, { pose: "ombros", fala: 1, cara: "riso", olhar: 0.7 }) + largo20(chefe(1, 60, 1290, 2.1, t, { pose: "queixo", cara: "serio", olhar: 0.6 }))), { tr: "funde" }),
   M22("a", 17, "é permitido pagar o tributo a César,", [CE22, "É permitido pagar o tributo a César,"], { som: [[0.4, "batida"]] }),
   M22("a", 17, "ou não?”", [CE22, "ou não devemos pagar?”"], {}),

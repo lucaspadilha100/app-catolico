@@ -63,33 +63,33 @@ const planos = [
   }, { som: [[0.1, "vento"]] }),
 
   // João 12: os gentios
-  cena("Jo 12,20", "jo20", "Havia alguns gentios", (t, d) => {
+  cena("Jo 12,20", "jo20", "Entre os que tinham vindo adorar a Deus", (t, d) => {
     const u = sai(t / (d * 0.85)), c = zum(t, d, 1.02, 1.1);
     return porta(c, t, "dia", { luzPorta: 0.6 }) + cam(c, plateia(t, 1040, 1075, 2, 0.75, 0.9, { bracos: 0 }) + [1, 0, 2].map((i) => grego(i, lerp(-420, 0, u) + [540, 250, 830][i], 1235 + i * 8, 2.25, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : ["maos", "peito", "queixo"][i], cara: [[0, "feliz"], [0.8, "surpresa"]], olhar: [[0, 0.6], [0.9, i ? -0.5 : 0.5]], cima: 0.5 })).join("") + g(lerp(-420, 0, u) + 1050, 1250, 1.2, cabra(t, 0, { anda: u < 0.96 })));
   }, { tr: "luz", musica: "sereno", som: [[0.1, "passos"], [0.7, "passaros"]] }),
-  cena("Jo 12,20", "jo20", "entre os que tinham vindo adorar a Deus", (t, d) => {
+  cena("Jo 12,20", "jo20", "no dia da festa,", (t, d) => {
     const c = zum(t, d, 1.1, 1);
     return atrio(c, t, "dia") + feixe(540, -100, 540, 1200, 120, 460, 0.4) + cam(c, plateia(t, 1085, 1105, 1, 0.8, 0.8, { olhar: 0, bracos: 0 }) + P("idoso", 60, 1205, 1.8, t, { pose: "ergue", cara: "reza", cima: 0.5 }) + P("mulher", 1020, 1205, 1.8, t, { dir: -1, pose: "ora", cara: "reza" }) + P("idosa", -190, 1205, 1.8, t, { pose: "ora", cara: "reza", k: 6 }) + P("homem", 1270, 1205, 1.8, t, { dir: -1, pose: "ergue", cara: "reza", k: 8 }) + [0, 1, 2].map((i) => grego(i, [300, 545, 790][i], 1250, 2, t, { ajoelha: [[0.3 + i * 0.25, 0], [0.8 + i * 0.25, 1]], pose: [[0, "maos"], [0.4 + i * 0.25, "ora"]], cara: [[0, "feliz"], [0.9 + i * 0.25, "reza"]], cima: 0.4 })).join(""));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  cena("Jo 12,20", "jo20", "no dia da festa.", (t, d) => {
+  cena("Jo 12,20", "jo20", "havia alguns gentios.", (t, d) => {
     const c = [540, lerp(860, 740, ease(t / d)), 1];
     return atrio(c, t, "ouro") + cam(c, [-1, 1].map((l) => vezes(9, (i) => { const x = 540 + l * (90 + i * 118), y = 560 + 56 * S(PI * (i % 3) / 3 + 0.4) + S(t * 3 + i) * 5; return `<path d="M${x} ${n1(y)} h44 l-22 58Z" fill="${CAPAS[(i + (l > 0 ? 3 : 0)) % 7]}"/>`; })).join("") + plateia(t, 1040, 1150, 4, 0.85, 1.25, { pula: 16 }) + [["menina", 200], ["menino2", 480], ["menina2", 760], ["menino", 1010], ["menina", -160], ["menino2", 1300]].map(([n, x], i) => P(n, x, 1285 + salto((t + i * 0.12) % 0.55, 0, 60, 0.55), 1.95, t, { pose: "alegria", cara: "riso", olhar: S(t * 3 + i) * 0.5, k: i * 2 })).join("")) + bando(300 + t * 150, 330, t, 6, "#fff");
   }, { som: [[0.1, "risada"], [0.5, "passaros"]] }),
-  cena("Jo 12,21", "jo21a", "Eles se aproximaram de Filipe,", (t, d) => {
+  cena("Jo 12,21", "jo21a", "Eles foram até Filipe,", (t, d) => {
     const u = sai(t / 1.1), c = zum(t, d, 1.02, 1.1);
     return atrio(c, t, "dia") + cam(c, [2, 1, 0].map((i) => grego(i, lerp(-330, 0, u) + [470, 250, 30][i === 0 ? 0 : i === 1 ? 1 : 2], 1225 + (i === 0 ? 20 : 0), i === 0 ? 2.15 : 2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : i ? "maos" : "peito", cara: "feliz", olhar: 0.7 })).join("") + ap("filipe", 850, 1235, 2.3, t, { dir: t < 0.7 ? 1 : -1, pose: [[0, "cruzados"], [0.75, "peito"]], cara: [[0, "feliz"], [0.75, "surpresa"], [1.3, "riso"]], olhar: 0.6 }) + g(1080, 1260, 1.3, pomba(t)));
   }, { tr: "funde", som: [[0.1, "passos"], [0.5, "passos"]] }),
   cena("Jo 12,21", "jo21a", "que era de Betsaida da Galileia,", (t, d) => atrio([540, 780, 1.25], t, "dia") + ap("filipe", 640, 1470, 2.9, t, { pose: "peito", cara: "riso", olhar: [[0, 0], [0.8, -0.6]], cima: 0.4 }) + bolha(330, 480, 1.15 * pop(t, 0.2, 0.45), `<clipPath id="bt"><rect x="-206" y="-146" width="412" height="282" rx="108"/></clipPath><g clip-path="url(#bt)">${LAGO(t)}</g><text y="120" text-anchor="middle" font-family="Literata" font-weight="700" font-size="62" fill="#fff" stroke="#2a1608" stroke-width="12" paint-order="stroke">Betsaida</text>`, 1), { som: [[0.3, "agua"]] }),
-  cena("Jo 12,21", "jo21b", "e lhe fizeram este pedido:", (t, d) => {
+  cena("Jo 12,21", "jo21b", "e lhe pediram:", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return atrio(c, t, "dia") + cam(c, ap("filipe", 870, 1250, 2.4, t, { dir: -1, pose: "ouvido", cara: "feliz", olhar: 0.7 }) + grego(1, 60, 1225, 2.05, t, { pose: "ora", cara: "feliz", olhar: 0.7 }) + grego(2, 290, 1235, 2.15, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + grego(0, 545, 1255, 2.3, t, { pose: [[0, "maos"], [0.5, "oferece"]], fala: [[0, 0], [0.7, 1]], cara: "feliz", olhar: 0.7 }));
   }),
-  cena("Jo 12,21", "jo21b", "“Senhor, queríamos ver Jesus.”", (t, d) => atrio([540, 760, 1.35], t, "ouro") + clarao(540, 780, 900, 0.75) + grego(0, 540, 1480, lerp(3.1, 3.35, ease(t / d)), t, { pose: [[0, "oferece"], [1, "peito"]], fala: 1, cara: [[0, "feliz"], [1.4, "riso"]], olhar: [[0, 0.5], [1, 0.2]], cima: [[0, 0], [1, 0.4]] }), { tr: "luz", som: [[0.4, "coro"]] }),
-  cena("Jo 12,22", "jo22", "Filipe foi dizê-lo a André,", (t, d) => {
+  cena("Jo 12,21", "jo21b", "“Senhor, queremos ver Jesus.”", (t, d) => atrio([540, 760, 1.35], t, "ouro") + clarao(540, 780, 900, 0.75) + grego(0, 540, 1480, lerp(3.1, 3.35, ease(t / d)), t, { pose: [[0, "oferece"], [1, "peito"]], fala: 1, cara: [[0, "feliz"], [1.4, "riso"]], olhar: [[0, 0.5], [1, 0.2]], cima: [[0, 0], [1, 0.4]] }), { tr: "luz", som: [[0.4, "coro"]] }),
+  cena("Jo 12,22", "jo22", "Filipe foi contar a André.", (t, d) => {
     const u = sai(t / (d * 0.5)), h = d * 0.5, c = [540, 790, 1.04];
     return atrio(c, t, "ouro") + cam(c, g(170 + t * 20, 1270, 1.2, pomba(t, 2)) + ap("filipe", lerp(-280, 400, u), 1230, 2.3, t, { anda: u < 0.96 ? "corre" : 0, pose: u < 0.96 ? undefined : "cochicha", fala: [[0, 0], [h, 1]], cara: "riso", olhar: 0.8 }) + ap("andre", 760, 1235, 2.3, t, { dir: -1, pose: [[0, "maos"], [h, "ouvido"]], cara: [[0, "feliz"], [h + 0.3, "surpresa"], [h + 0.8, "riso"]], olhar: 0.7 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.5, "passos"]] }),
-  cena("Jo 12,22", "jo22", "e então André e Filipe o disseram a Jesus.", (t, d) => {
+  cena("Jo 12,22", "jo22", "Então André e Filipe contaram a Jesus.", (t, d) => {
     const u = sai(t / 1.1), c = zum(t, d, 1.02, 1.1);
     return atrio(c, t, "ouro") + cam(c, clarao(820, 860, 560, 0.75) + [1, 2].map((i) => grego(i, -330 + i * 170, 1190, 1.7, t, { pose: "maos", cara: "feliz", olhar: 0.7, cima: 0.3 })).join("") + ap("filipe", lerp(-160, 190, u), 1225, 2.15, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "leva", fala: [[0, 0], [1.4, 1]], cara: "riso", olhar: 0.7 }) + ap("andre", lerp(120, 470, u), 1240, 2.2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "oferece", fala: [[0, 0], [1.1, 1]], cara: "riso", olhar: 0.7 }) + P("jesus", 840, 1235, 2.45, t, { dir: -1, pose: [[0, "maos"], [1.2, "peito"]], cara: "feliz", olhar: 0.7 }));
   }, { som: [[0.1, "passos"]] }),
@@ -105,19 +105,19 @@ const planos = [
     const u = ease((t - 0.5) / 0.6);
     return campo([540, 760, 1.3], t, "ouro") + clarao(540, 780, 860, 0.75) + clarao(860, 900, 230 * u, 1) + P("jesus", 540, 1460, 3, t, { pose: [[0, "maos"], [0.4, "mostraGrao"]], fala: 1, cara: "feliz", olhar: [[0, 0], [0.8, 0.4]], cima: [[0, 0], [0.8, -0.4]] }) + g(866, 880, 1.15 * u, grao(1, 20));
   }, { tr: "luz" }),
-  cena("Jo 12,24", "jo24b", "se o grão de trigo que cai na terra não morrer,", (t, d) => {
+  cena("Jo 12,24", "jo24b", "o grão de trigo cai na terra e, se não morre,", (t, d) => {
     const h = 0.75, v = Math.max(0, t - h), y = Math.min(1015, 640 + 900 * v * v), c = chaves(t, [[0, 540, 700, 1.1], [d, 540, 820, 1.14]]), no = y >= 1015;
     return corte(c, "ouro") + cam(c, clarao(560, y, 200, 0.9) + maoAberta(lerp(330, 270, ease((t - 1.4) / 0.6)), lerp(560, 520, ease((t - 1.4) / 0.6)), 1.15, "") + (t < h ? g(372, 540, 1.4, grao(1, 70)) : g(lerp(372, 560, cl(v / 0.4)), t < h + 0.4 ? lerp(540, 640, v / 0.4) : Math.min(1015, 640 + 900 * (v - 0.4) * (v - 0.4)), 1.4, grao(1, lerp(70, 20, cl(v))))) + (no ? po11(560, 850, t, h + 1.05, 7, 0.8, "#d9b07a") : ""));
   }, { som: [[1.6, "batida"]] }),
-  cena("Jo 12,24", "jo24b", "fica sozinho;", (t, d) => {
+  cena("Jo 12,24", "jo24b", "fica sozinho.", (t, d) => {
     const c = zum(t, d, 1.04, 1.2, 540, 940);
     return cam(c, ceu("madrugada"), 0.08) + cam(c, monte(950, 40, 1.4, "#8f7f9f"), 0.35) + cam(c, `<path d="M-1200 1010 H2300 V2400 H-1200Z" fill="#b59a92"/>${vezes(9, (i) => `<path d="M${-520 + i * 260} 1010 l40 70 l-30 60 l50 90 M${-480 + i * 260} 1080 l90 30" stroke="#94776f" stroke-width="7" fill="none"/>`)}<ellipse cx="552" cy="1090" rx="86" ry="16" fill="#000" opacity=".18"/>` + g(540, 1055, 1.7, grao(1, 58 + S(t * 2) * 4))) + rajada(t, 7) + poeira(t, 16, "#e9d3c4");
   }, { tr: "funde", som: [[0.1, "vento"]] }),
-  cena("Jo 12,24", "jo24c", "mas, se morrer,", (t, d) => {
+  cena("Jo 12,24", "jo24c", "Mas, se morre,", (t, d) => {
     const u = ease((t - 0.35) / (d - 0.4)), c = zum(t, d, 1.24, 1.1, 540, 900);
     return corte(c, "madrugada") + cam(c, clarao(540, 1030, 300 + 200 * u, 1) + `<path d="M540 1000 Q520 930 ${n1(540 + S(t * 3) * 4)} ${n1(1000 - 230 * u)}" stroke="#a9d06a" stroke-width="17" fill="none" stroke-linecap="round"/>${u > 0.6 ? g(540, 1000 - 230 * u + 6, pop(t, d * 0.65, 0.35), `<path d="M0 0 Q-60 -50 -92 -16 Q-60 26 0 0Z M0 0 Q60 -60 96 -30 Q64 18 0 0Z" fill="#8fc45a"/>`) : ""}<path d="M540 1050 q-16 ${n1(60 * u)} -60 ${n1(110 * u)} M540 1050 q4 ${n1(80 * u)} 2 ${n1(150 * u)} M540 1050 q20 ${n1(50 * u)} 66 ${n1(96 * u)}" stroke="#f1deb8" stroke-width="9" fill="none" stroke-linecap="round"/>` + g(540, 1030, 1.5 * (1 - 0.35 * u), grao(1, 10)));
   }, { tr: "funde", som: [[0.4, "batida"]] }),
-  cena("Jo 12,24", "jo24c", "produz muito fruto.”", (t, d) => {
+  cena("Jo 12,24", "jo24c", "dá muito fruto.”", (t, d) => {
     const c = chaves(t, [[0, 540, 860, 1.16], [d, 540, 770, 1]]), n = 15;
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 560, 1000, 1) + raios(540, 560, 1300, t, 28, 0.5), 0.3) + cam(c, monte(980, 40, 1.4, "#d9a54a"), 0.4) + cam(c, `<path d="M-1200 1040 H2300 V2400 H-1200Z" fill="#d99f3a"/>` + vezes(3, (r) => vezes(26, (i) => g(-560 + i * 88 + (r % 2) * 44, [1100, 1205, 1255][r], [1.15, 0.52, 0.6][r] * pop(t, 0.02 * i + r * 0.1, 0.4), espiga(t, i + r * 3))) + (r === 0 ? clarao(540, 860, 480, 0.9) + P("jesus", 540, 1200, 2.3, t, { pose: "abre", cara: "riso", olhar: S(t * 2) * 0.5 }) + P("menina", 230, 1190, 2, t, { pose: "alegria", cara: "riso", olhar: 0.6 }) + P("menino2", 850, 1190, 2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, k: 4 }) + grego(1, -80, 1185, 1.8, t, { pose: "peito", cara: "riso", olhar: 0.6 }) + ap("filipe", 1150, 1185, 1.85, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.6 }) : "")));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),
