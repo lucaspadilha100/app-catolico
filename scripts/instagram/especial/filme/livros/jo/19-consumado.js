@@ -18,7 +18,7 @@ const planos = [
   JA19(20, 28, "Depois, sabendo Jesus que tudo estava cumprido,", MORTE, { tr: "funde", som: [[0.4, "coro"]] }),
   JA19(20, 28, "para que se cumprisse uma palavra da Escritura", MORTE, { tr: "funde" }),
   JA19(20, 28, "que ainda restava, disse: “Tenho sede.”", MORTE, { tr: "funde", pausa: 1 }),
-  J19(21, 29, "Havia ali um vaso cheio de vinagre.", (t, d) => {
+  J19(21, 29, "Havia ali uma vasilha cheia de vinagre.", (t, d) => {
     const c = zoom2(t, d, 1.02, 1.12, 540, 860);
     return calvario([540, 900, 1.25], t, "breu", { ...TREVA19, treva: 0.6 }) + cam(c, op(0.9, cruz2(800, 960, 0.6, t, { ...NOITE19, cabeca: 6 })) + clarao(420, 1000, 420, 0.65) + g(420, 1175, 1.75, talha19));
   }, { tr: "funde" }),

@@ -26,7 +26,7 @@ const planos = [
     return colinas(c, t, "dia") + cam(c, clarao(560, 860, 560 * u, 0.7) + g(150, 1190, 2.35, macieira(t, 1, 1)) + farise3(420, 1240, 2.2, t, { pose: [[0, "procura"], [h, "ampara3"]], cara: [[0, "sereno"], [h, "feliz"], [h + 0.7, "riso"]], olhar: [[0, -0.6], [h, 0.7]], cima: [[0, 0.7], [h, -0.1]] }) + P("idosa", 760, 1250, 2.05, t, { dir: -1, pose: [[0, "maos"], [h + 0.3, "oferece"]], cara: [[0, "triste"], [h + 0.3, "surpresa"], [h + 0.8, "riso"]], olhar: 0.6 }) + P("menino", 975, 1290, 1.95, t, { dir: -1, pose: [[0, "maos"], [h + 0.8, "alegria"]], cara: [[0, "sereno"], [h + 0.5, "riso"]], olhar: 0.6, k: 3 }) + vezes(4, (i) => { const x = lerp(400 + i * 16, 640 + (i % 2) * 34, u), y = lerp(690, 1000 - Math.floor(i / 2) * 30, u); return t < 0.25 + i * 0.14 ? "" : g(x, y, 1.1, `<circle r="21" fill="#d9483a"/><circle cx="-7" cy="-7" r="6" fill="#fff" opacity=".5"/>`); }));
   }, { tr: "luz", musica: "sereno", som: [[1.3, "risada"]] }),
 
-  M3(4, 9, "E não queirais dizer dentro de vós mesmos:", (t, d) => {
+  M3(4, 9, "E não digais dentro de vós mesmos:", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), b = (x, i) => balao(x, 420, 0.92 * pop(t, 0.5 + i * 0.3, 0.4), vezes(3, (j) => `<circle cx="${-52 + j * 52}" cy="${n1(-40 + Math.min(0, S(t * 7 - j)) * 16)}" r="17" fill="#b98d4f"/>`));
     return margemPerto(c, t, "dia", JOAO3(540, 1130, 1.6, t, { pose: [[0, "peito"], [0.5, "nega"]], fala: 1, olhar: t > 0.5 ? S(t * 6) * 0.4 : 0 }) + farise3(210, 1290, 2.3, t, { pose: "aoPeito3", olhar: 0.3, cima: 0.7 }) + saduceu(860, 1290, 2.3, t, { dir: -1, pose: "aoPeito3", olhar: 0.3, cima: 0.7 }) + b(270, 0) + b(830, 1));
   }, { tr: "funde", som: [[0.5, "estouro"]] }),

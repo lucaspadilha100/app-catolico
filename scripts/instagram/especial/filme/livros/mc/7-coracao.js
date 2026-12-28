@@ -92,7 +92,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 780, 1], [d, 540, 880, 1.16]]), a = t * 3.4, b = 1 + 0.03 * S(t * 9);
     return casaDentro(c, t) + cam(c, P("andre", 540, 1230, 2.7, t, { pose: "abre", cara: [[0, "surpresa"], [0.7, "riso"]], cima: -0.7, olhar: 0 }) + g(540, 1010, b, `<circle r="150" fill="#ffe9c2" stroke="#8a5a34" stroke-width="12"/>${[pao(0.95), g(0, 0, 0.85, fruta()), uvas(0.65)].map((q, i) => g(C(a + i * 2.1) * 78, S(a + i * 2.1) * 72, 1 - 0.12 * i, q, a * 50)).join("")}<path d="M0 0 m-20 0 a20 20 0 1 1 20 20 a42 42 0 1 1 42 -42" stroke="#d99a4e" stroke-width="9" fill="none" stroke-linecap="round" transform="rotate(${n1(a * 57)})"/>`) + g(130, 1240, 1.6, galinha(t, 0, { susto: 1 }), 8) + P("menino", 960, 1250, 2.3, t, { dir: -1, pose: "m7ouve", inclina: 10, cara: [[0, "surpresa"], [0.9, "riso"]], olhar: 0.7, k: 4 }));
   }, { som: [[0.3, "agua"], [0.9, "risada"]] }),
-  N(8, 19, "e depois é lançado num lugar retirado,", (t, d) => {
+  N(8, 19, "e depois é posto para fora do corpo,", (t, d) => {
     const u = cl((t - 0.1) / 1.2), e = t < 1.35 ? ease((t - 0.8) / 0.25) : 1 - ease((t - 1.35) / 0.2), c = chaves(t, [[0, 440, 760, 1], [d, 700, 830, 1.2]]);
     return colinas(c, t, "tarde") + cam(c, `<path d="M-500 1330 Q100 1180 500 1220 T860 1150" stroke="#e8cf9a" stroke-width="60" fill="none" stroke-linecap="round"/>` + g(860, 1150, 1.25, casinha(t, e)) + (u < 1 ? P("tiago", lerp(-60, 850, u), lerp(1260, 1160, u), lerp(1.7, 1.15, u), t, { anda: "corre", pose: "m7barriga", cara: "surpresa", olhar: 0.8, k: 5 }) : "") + g(560, 1240, 1.5, ovelha(t, 2)) + g(1120, 1160, 1.6, arvore(t, 2)));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.6, "passos"], [1.45, "porta"]] }),

@@ -85,7 +85,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "MAT 5:14-16" },
         {
           texto:
-            "Em 1865, o beato Pio IX, que em menino tinha rezado diante do ícone, mandou que ele voltasse a ser venerado publicamente e o confiou aos Missionários Redentoristas. No ano seguinte, em 26 de abril de 1866, o ícone foi levado em procissão e colocado sobre o altar da nova igreja de Santo Afonso, perto das ruínas da antiga igreja de São Mateus. Segundo a tradição redentorista, o Papa pediu que o fizessem conhecido no mundo inteiro. Jesus nos manda pôr a luz no candeeiro, para que ilumine a todos. Peçamos a graça de dar a conhecer Jesus e a sua Mãe.",
+            "Em 1865, o beato Pio IX, que em menino tinha rezado diante do ícone, mandou que ele voltasse a ser venerado publicamente e o confiou aos Missionários Redentoristas. No ano seguinte, em 26 de abril de 1866, o ícone foi levado em procissão e colocado sobre o altar da nova igreja de Santo Afonso, perto das ruínas da antiga igreja de São Mateus. Segundo a tradição redentorista, o Papa pediu que o fizessem conhecido no mundo inteiro. Jesus nos manda pôr a luz no candelabro, para que ilumine a todos. Peçamos a graça de dar a conhecer Jesus e a sua Mãe.",
         },
         { linhas: ["Nossa Senhora do Perpétuo Socorro, fazei-nos missionários do vosso Filho em nossa casa e em nosso trabalho. Amém."] },
       ],

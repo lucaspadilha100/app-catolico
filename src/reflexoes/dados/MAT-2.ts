@@ -53,8 +53,8 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 15:29-37": {
       paragrafos: [
-        "Jesus sobe a um monte junto ao mar da Galileia e se senta. Uma grande multidão traz mudos, cegos, coxos e doentes e os coloca aos seus pés. Ele cura a todos, e o povo glorifica o Deus de Israel. Depois, Jesus diz que tem compaixão daquela gente que está com ele há três dias sem comer, e não quer despedi-los em jejum.",
-        "Com sete pães e alguns peixinhos, Jesus dá graças, parte e entrega aos discípulos, que distribuem ao povo. Todos comem e ficam saciados, e ainda sobram sete cestas. Os profetas tinham anunciado que, nos dias do Messias, os cegos veriam, os coxos andariam e Deus prepararia um banquete para todos os povos. Em Jesus, essa promessa se cumpre.",
+        "Jesus sobe a um monte junto ao mar da Galileia e se senta. Uma grande multidão traz mudos, cegos, mancos e doentes e os coloca aos seus pés. Ele cura a todos, e o povo glorifica o Deus de Israel. Depois, Jesus diz que tem compaixão daquela gente que está com ele há três dias sem comer, e não quer despedi-los em jejum.",
+        "Com sete pães e alguns peixinhos, Jesus dá graças, parte e entrega aos discípulos, que distribuem ao povo. Todos comem e ficam saciados, e ainda sobram sete cestas. Os profetas tinham anunciado que, nos dias do Messias, os cegos veriam, os mancos andariam e Deus prepararia um banquete para todos os povos. Em Jesus, essa promessa se cumpre.",
         "No Advento esperamos a vinda do Senhor, e este Evangelho mostra o que ele vem fazer: curar e alimentar. Podemos levar a ele, como aquela multidão, as nossas doenças e as de quem amamos, e colocar tudo aos seus pés. E podemos nos deixar alimentar pela Eucaristia, sinal da sua compaixão, que não nos deixa desfalecer no caminho.",
       ],
       pergunta: "Que doença ou cansaço eu vou colocar hoje aos pés de Jesus?",
@@ -94,7 +94,7 @@ const parte: ParteDasReflexoes = {
     "MAT 16:24-28": {
       paragrafos: [
         "Jesus acaba de anunciar a sua paixão, e agora diz aos discípulos que o caminho dele será também o deles: “Se alguém quer vir atrás de mim, negue-se a si mesmo, tome a sua cruz e siga-me.” Ele não promete uma vida fácil, mas uma vida verdadeira.",
-        "A palavra alma, aqui, quer dizer a própria vida, aquilo que somos diante de Deus. O mundo inteiro não paga o seu preço. Muitas vezes gastamos as forças em ganhar, guardar e aparecer, e esquecemos o que fica para sempre. Jesus lembra que virá na glória do Pai e dará a cada um a paga segundo as suas obras. A última frase, sobre os que veriam o Filho do Homem no seu reino, São João Crisóstomo e outros Padres da Igreja a ligaram à Transfiguração, que vem logo em seguida.",
+        "A palavra alma, aqui, quer dizer a própria vida, aquilo que somos diante de Deus. O mundo inteiro não paga o seu preço. Muitas vezes gastamos as forças em ganhar, guardar e aparecer, e esquecemos o que fica para sempre. Jesus lembra que virá na glória do Pai e retribuirá a cada um segundo as suas obras. A última frase, sobre os que veriam o Filho do Homem no seu reino, São João Crisóstomo e outros Padres da Igreja a ligaram à Transfiguração, que vem logo em seguida.",
         "Negar-se a si mesmo é deixar que Cristo, e não o nosso orgulho, seja o centro. Começa em coisas pequenas: perdoar, ceder, servir sem esperar aplauso.",
       ],
       pergunta: "O que eu estou tentando ganhar que pode me fazer perder o essencial?",
@@ -213,7 +213,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 20:1-16": {
       paragrafos: [
-        "Na parábola dos trabalhadores da vinha, todos recebem um denário, tanto os que trabalharam o dia inteiro quanto os que chegaram na última hora. Os primeiros reclamam, e o dono lembra que não lhes fez injustiça: cumpriu o que tinha combinado e quis ser generoso com os outros. “Ou o teu olho é mau porque eu sou bom?”",
+        "Na parábola dos trabalhadores da vinha, todos recebem um denário, tanto os que trabalharam o dia inteiro quanto os que chegaram na última hora. Os primeiros reclamam, e o dono lembra que não lhes fez injustiça: cumpriu o que tinha combinado e quis ser generoso com os outros. “Ou tens inveja porque eu sou bom?”",
         "O Reino de Deus não funciona como a nossa contabilidade. Deus chama a todos, a qualquer hora da vida, e o que dá é sempre maior do que o merecido. A frase final, “muitos são os chamados, e poucos os escolhidos”, é um aviso sério: não basta ter sido chamado. É preciso aceitar o convite e acolher com humildade a bondade do Senhor, sem inveja dos que ele também ama.",
         "Nunca é tarde para começar a trabalhar na vinha. E ter começado cedo não é motivo de orgulho, mas de gratidão.",
       ],
@@ -222,7 +222,7 @@ const parte: ParteDasReflexoes = {
     "MAT 20:1-16a": {
       paragrafos: [
         "Jesus compara o Reino a um pai de família que sai várias vezes ao dia para contratar trabalhadores para a sua vinha: de manhã cedo, na terceira hora, na sexta, na nona e até na décima primeira, quando o dia já está acabando. Os últimos dizem que estavam parados porque ninguém os tinha contratado. No fim da tarde, todos recebem o mesmo denário, a começar pelos últimos.",
-        "Os primeiros murmuram, porque acham que mereciam mais. O dono responde que não foi injusto: pagou o combinado. E acrescenta: “Ou o teu olho é mau porque eu sou bom?” A parábola não ensina como pagar salários. Mostra que a salvação é dom, e que Deus quer dar a vida eterna a todos, até aos que chegam tarde.",
+        "Os primeiros murmuram, porque acham que mereciam mais. O dono responde que não foi injusto: pagou o combinado. E acrescenta: “Ou tens inveja porque eu sou bom?” A parábola não ensina como pagar salários. Mostra que a salvação é dom, e que Deus quer dar a vida eterna a todos, até aos que chegam tarde.",
         "É fácil nos colocarmos entre os primeiros e achar que temos mais direitos diante de Deus. Mas trabalhar na vinha do Senhor desde cedo já é uma graça, não um peso. Quem entende isso se alegra quando alguém se converte no fim da vida, como o bom ladrão na cruz. O que estraga a alegria dos primeiros não é o salário, é a comparação.",
       ],
       pergunta: "Eu me alegro quando Deus é bom com os outros, ou fico comparando?",
@@ -325,7 +325,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 23:27-32": {
       paragrafos: [
-        "Jesus compara os escribas e fariseus hipócritas a sepulcros caiados: por fora parecem bonitos, mas por dentro estão cheios de ossos de mortos e de podridão. Assim eram eles: por fora pareciam justos, por dentro estavam cheios de hipocrisia e de iniquidade.",
+        "Jesus compara os escribas e fariseus hipócritas a sepulcros caiados: por fora parecem bonitos, mas por dentro estão cheios de ossos de mortos e de podridão. Assim eram eles: por fora pareciam justos, por dentro estavam cheios de hipocrisia e de maldade.",
         "Depois, Jesus fala dos monumentos que eles construíam aos profetas. Diziam que, se tivessem vivido no tempo dos pais, não teriam derramado o sangue dos profetas. Mas estavam prestes a rejeitar e entregar à morte o maior de todos os enviados. Honrar os santos do passado é fácil; difícil é escutar a voz de Deus no presente.",
         "Esta palavra é dura, mas é remédio. Ninguém está livre de cuidar mais da aparência do que da verdade. Deus vê o coração. Ele não quer de nós uma fachada, quer uma casa onde ele possa morar. O primeiro passo é reconhecer o que está escondido e entregá-lo à sua misericórdia.",
       ],

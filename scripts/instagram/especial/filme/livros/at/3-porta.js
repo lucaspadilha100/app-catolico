@@ -9,15 +9,15 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 780);
     return temploA("ouro", { x: 540 })(c, t) + cam(c, g(540, 1230, 2.1, relogioDeSol(lerp(28, 38, t / d))) + turmaA(t, [["pedro", 190, 1290, 2.1, { dir: 1, pose: "ora", cara: "feliz", olhar: 0.7 }], ["joao", 900, 1290, 2.1, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.7 }], ["moca1", -90, 1270, 2, { pose: "ora", cara: "reza" }], ["homemA", 1170, 1270, 2, { pose: "ora", cara: "reza" }]]));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  A3("2a", "Levavam para lá um homem,", (t, d) => {
+  A3("2a", "Levavam para lá um homem que não andava", (t, d) => {
     const c = [lerp(440, 640, ease(t / d)), 790, 1.05], x = 520 + t * 44, y = 1180 - Math.abs(S(t * 7)) * 6;
     return vila(c, t, "dia") + cam(c, quemA("filho3", x - 270, 1250, 2.15, t, { anda: "anda", dir: 1, cara: "feliz", pose: "parado" }) + quemA("parente2", x + 270, 1250, 2.15, t, { anda: "anda", dir: 1, cara: "feliz", pose: "parado" }) + noChao3("coxo", x, y - 40, 1.85, t, { cara: "triste", pose: "maos", olhar: 0.4, dir: 1 }) + `<path d="M${n1(x - 330)} ${n1(y - 40)} H${n1(x + 330)}" stroke="#7a4e29" stroke-width="22" stroke-linecap="round"/>` + [-1, 1].map((l) => `<circle cx="${n1(x + l * 268)}" cy="${n1(y - 40)}" r="26" fill="${PELE[l < 0 ? 1 : 2]}"/>`).join("") + g(x - 560, 1300, 1.05, caoA(t, 0, { anda: 1 })));
   }, { tr: "desliza", som: [[0.2, "passos"], [1, "passos"]] }),
-  A3("2a", "coxo desde o ventre de sua mãe,", lembraA((t, d) => {
+  A3("2a", "desde que nasceu", lembraA((t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(560, 900, 480, 0.7) + quemA("moca1", 330, 1280, 2.4, t, { dir: 1, cara: "feliz", pose: "estende", olhar: 0.7, cima: -0.4 }) + g(690, 1240, 1.5, `<path d="M-120 -20 Q0 60 120 -20" stroke="#6b4426" stroke-width="18" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-128" rx="100" ry="34" fill="#fff4dc"/><circle cx="-52" cy="-146" r="38" fill="${PELE[1]}"/><path d="M-90 -152 Q-84 -188 -52 -186 Q-20 -184 -14 -152 Q-50 -168 -90 -152Z" fill="#6f6257"/><path d="M-70 -146 q8 7 16 0 M-46 -146 q8 7 16 0 M-58 -128 q7 5 14 0" stroke="${TINTA}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-128 -118 H128 L104 -6 Q0 24 -104 -6Z" fill="#a56d3f"/><path d="M-128 -118 H128 L124 -96 H-124Z" fill="#c48a55"/>`, S(t * 2.2) * 5) + quemA("parente1", 1000, 1280, 2.3, t, { dir: -1, cara: "feliz", pose: "noPeito", olhar: 0.7, cima: -0.4 }));
   }), { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
-  A3("2a", "que todos os dias punham à porta do templo", (t, d) => {
+  A3("2a", "e que todos os dias punham à porta do templo", (t, d) => {
     const c = [540, lerp(840, 780, ease(t / d)), 1.03], u = ease((t - 0.3) / 0.8);
     return formosa3("dia", { u: 1 })(c, t) + cam(c, turmaA(t, [["filho3", 150, 1270, 2, { dir: 1, pose: "estende", olhar: 0.7, cima: -0.3 }], ["parente2", 900, 1270, 2, { dir: -1, pose: "estende", olhar: 0.7, cima: -0.3 }]]) + noChao3("coxo", 525, lerp(1190, 1290, u), 2, t, { cara: "triste", pose: "maos" }) + turmaA(t, [["avo1", -160 + t * 30, 1220, 1.7, { anda: "anda", dir: 1 }], ["homemC", 1270 - t * 30, 1220, 1.7, { anda: "anda", dir: -1 }]]));
   }, { tr: "luz", musica: "sereno", som: [[0.7, "batida"]] }),

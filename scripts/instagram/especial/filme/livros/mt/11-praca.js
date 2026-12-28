@@ -12,11 +12,11 @@ const planos = [
   M11(17, "choramos diante de vós, e não chorastes.’", ["7-joao", "cantamos lamentos, e não chorastes.’"], { tr: "desliza", som: [[0.2, "vento"]] }),
   M11(18, "Pois veio João, que não comia", ["7-joao", "Pois veio João Batista, que não comia pão"], { tr: "funde", som: [[0.3, "vento"]] }),
   M11(18, "nem bebia,", ["7-joao", "nem bebia vinho,"], { som: [[0.3, "agua"]] }),
-  C11(18, "e dizem: ‘Ele tem demônio.’", vila7(), [540, 790, 1.05], [540, 780, 1.13], (t) => gente(t, [doutor[1], 260, 1240, 2.2, "sussurra11m", "surpresa", { fala: 1, olhar: 0.8 }], [veste7("homem", { tunica: "#e0cfa8", manto: "#5f7a86", faixa: "#3f5560", turbante: "#efe3c8", pele: 0, cabelo: "#5a3a1f" }), 690, 1240, 2.2, "queixo7", "surpresa", { olhar: 0.7 }], [veste7("fariseu", { manto: "#5f7f5a", tunica: "#efe3c8", faixa: "#3f5a3a", pele: 1, cabelo: "#cfc8ba" }), 1190, 1230, 2.05, "nega", "triste", { olhar: 0.6 }]), { tr: "desliza", som: [[0.3, "sombra"]] }),
+  C11(18, "e dizem: ‘Ele está possuído pelo demônio.’", vila7(), [540, 790, 1.05], [540, 780, 1.13], (t) => gente(t, [doutor[1], 260, 1240, 2.2, "sussurra11m", "surpresa", { fala: 1, olhar: 0.8 }], [veste7("homem", { tunica: "#e0cfa8", manto: "#5f7a86", faixa: "#3f5560", turbante: "#efe3c8", pele: 0, cabelo: "#5a3a1f" }), 690, 1240, 2.2, "queixo7", "surpresa", { olhar: 0.7 }], [veste7("fariseu", { manto: "#5f7f5a", tunica: "#efe3c8", faixa: "#3f5a3a", pele: 1, cabelo: "#cfc8ba" }), 1190, 1230, 2.05, "nega", "triste", { olhar: 0.6 }]), { tr: "desliza", som: [[0.3, "sombra"]] }),
   M11(19, "Veio o Filho do Homem, que come e bebe,", ["7-joao", "Veio o Filho do Homem, que come e bebe,"], { tr: "luz", musica: "sereno", som: [[0.4, "risada"]] }),
   C11(19, "e dizem: ‘Eis aí um homem comilão", vila7(), [540, 780, 1.1], [540, 780, 1.18], (t) => gente(t, [doutor[0], 320, 1240, 2.4, "toca7", "sereno", { fala: 1, olhar: 0.7 }], ["mulher", 800, 1250, 2.2, "nega", "surpresa", { olhar: 0.7 }]), { tr: "desliza", som: [[0.3, "estouro"]] }),
   M11(19, "e bebedor de vinho,", ["7-joao", "e amigo do vinho,"], { som: [[0.2, "estouro"]] }),
   M11(19, "amigo de publicanos e de pecadores.’", ["7-joao", "que anda com publicanos e pecadores.’"], { tr: "luz", som: [[0, "passos"], [0.4, "risada"]] }),
-  M11(19, "Mas a sabedoria foi justificada", ["7-joao", "Mas a sabedoria foi justificada"], { tr: "funde", som: [[0.3, "coro"]] }),
+  M11(19, "Mas a sabedoria foi reconhecida como justa", ["7-joao", "Mas a sabedoria foi reconhecida como justa"], { tr: "funde", som: [[0.3, "coro"]] }),
   M11(19, "pelos seus filhos.”", ["7-joao", "por todos os seus filhos.”"], { som: [[0.2, "risada"], [0.6, "coro"]] }),
 ];

@@ -14,11 +14,11 @@ const planos = [
   M11(4, "“Ide contar a João", ["7-joao", "“Ide contar a João o que ouvistes e vistes:"], { tr: "desliza" }),
   C11(4, "o que ouvistes e vistes:", vila7("ouro"), [540, 790, 1.04], [540, 780, 1.12], (t) => clarao(540, 700, 560, 0.7) + gente(t, [disJ[1], 300, 1240, 2.3, "ouve11m", "surpresa", { olhar: 0.7, cima: 0.2 }], [disJ[0], 780, 1240, 2.3, "olhos7", [[0, "surpresa"], [0.8, "riso"]], { olhar: 0.6, cima: 0.2 }]), { som: [[0.3, "passaros"]] }),
   M11(5, "os cegos veem,", ["7-joao", "os cegos veem,"], { tr: "luz", som: [[0.1, "passaros"]] }),
-  M11(5, "os coxos andam,", ["7-joao", "os coxos andam,"], { som: [[0.1, "risada"], [0.5, "passos"]] }),
+  M11(5, "os mancos andam,", ["7-joao", "os mancos andam,"], { som: [[0.1, "risada"], [0.5, "passos"]] }),
   M11(5, "os leprosos ficam limpos,", ["7-joao", "os leprosos ficam limpos,"], { som: [[0.2, "agua"], [0.6, "coro"]] }),
   M11(5, "os surdos ouvem,", ["7-joao", "os surdos ouvem,"], { tr: "desliza", som: [[0.2, "passaros"]] }),
   C11(5, "os mortos ressuscitam,", (c, t) => casaDentro(c, t), [540, 830, 1.04], [540, 820, 1.14], (t) => clarao(600, 860, 620, 0.95) + raios(600, 840, 800, t, 20, 0.35) + g(640, 1200, 1.25, `<rect x="-330" y="-50" width="560" height="54" rx="20" fill="#b07f4e"/><rect x="-310" y="-92" width="520" height="54" rx="22" fill="#f3e6cf"/>`) + gente(t, ["menina2", 720, 1110, 1.9, "maos", [[0, "dorme"], [0.6, "surpresa"], [1, "riso"]], { olhar: 0.7 }], ["jesus", 290, 1230, 2.25, "oferece11m", "feliz", { olhar: 0.7 }], [VIU11, 1200, 1230, 2, "alegria", "riso"]), { tr: "luz", som: [[0.1, "coro"], [0.7, "risada"]] }),
   M11(5, "e aos pobres é anunciado o Evangelho.", ["7-joao", "aos pobres é anunciado o Evangelho."], { tr: "funde", som: [[0.3, "coro"]] }),
   M11(6, "E bem-aventurado aquele", ["7-joao", "E bem-aventurado é todo aquele"], { tr: "luz", som: [[0.3, "coro"]] }),
-  M11(6, "que não encontrar em mim motivo de escândalo.”", ["7-joao", "que não se escandalizar por causa de mim.”"], { som: [[0.2, "passos"], [1, "passos"]] }),
+  M11(6, "que não perder a fé em mim.”", ["7-joao", "que não perder a fé em mim.”"], { som: [[0.2, "passos"], [1, "passos"]] }),
 ];

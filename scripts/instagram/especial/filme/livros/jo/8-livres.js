@@ -108,7 +108,7 @@ const planos = [
     return acampamento(c, t, "tarde", { x: 1050, s: 1.15 }) + cam(c, abraao(400, 1205, 2.5, t, { pose: "daMao", cara: "feliz", olhar: 0.7, cima: -0.2, tomba: 5 }) + baixo("homem", 740, 1235, 2.2, t, { dir: -1, pose: "estende", cara: "riso", cima: 0.3, olhar: 0.6, roupa: { tunica: "#b9a382", manto: "#8a7258" } }) + g(610, 905, 1, `<path d="M-30 -26 H30 Q34 24 0 30 Q-34 24 -30 -26Z" fill="#b8683c"/><ellipse cy="-26" rx="30" ry="9" fill="#6fc3e6"/>`) + g(20, 1240, 1.6, burrico(t, { mantas: ["#d9583c"] })) + g(1010, 1250, 1.2, vira(ovelha(t * 0.5))));
   }, { tr: "funde", som: [[0.5, "agua"]] }),
   V(11, 41, "Vós fazeis as obras de vosso pai.”", (t, d) => patio([540, 750, 1.35], t, "tarde") + clarao(540, 740, 640, 0.5) + J(540, 1490, lerp(3.2, 3.35, t / d), t, { pose: "nega", fala: 1, cara: "triste", olhar: 0.4 }) + ch(4, -230, 1460, 2.7, t, { olhar: 0.7 }) + ch(1, 1320, 1460, 2.7, t, { dir: -1, olhar: 0.7 }), { tr: "funde" }),
-  V(11, 41, "Eles lhe disseram: “Nós não nascemos da impureza;", (t, d) => {
+  V(11, 41, "Eles lhe disseram: “Nós não nascemos de uma união ilegítima;", (t, d) => {
     const c = zum(t, d, 1.05, 1.13);
     return portico(c, t, "tarde") + cam(c, ch(1, 370, 1210, 2.4, t, { pose: [[0, "peito"], [d * 0.5, "nega"]], cara: "bravo", fala: 1, olhar: 0.7 }) + ch(3, 660, 1200, 2.2, t, { pose: "peito", cara: "surpresa", olhar: 0.7 }) + ch(0, 110, 1195, 2.1, t, { pose: "nega", olhar: 0.7 }) + ch(4, -140, 1200, 2.1, t, { olhar: 0.7 }) + J(960, 1190, 2.1, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }) + G(t, [["avozinha", 1230, 1200, 2, { cara: "triste" }]]));
   }, { som: [[0.3, "batida"]] }),

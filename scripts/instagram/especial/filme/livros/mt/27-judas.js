@@ -95,11 +95,11 @@ const planos = [
     chao27 + P("fariseu", 330, 1000, 1.7, t, { pose: "oferece", olhar: 0.7, k: 2 }) + P("fariseu", 830, 1000, 1.7, t, { dir: -1, pose: "leva", olhar: 0.7, k: 5 }),
     clarao(560, 700, 300, 0.6) + vezes(10, (i) => { const u = cl((t - 0.6 - i * 0.09) / 0.5); return u <= 0 ? "" : moeda27(lerp(440, 655, u), lerp(745, 765 - (i % 5) * 12, u) - 90 * S(u * PI), 0.85, i * 40); }),
   ], { abre: 1 }), { som: [[0.2, "papel"], [1, "batida"]] }),
-  M27("9b", 9, "preço daquele que foi avaliado,", profecia("jeremias", (t) => [
+  M27("9b", 9, "o preço em que os filhos", profecia("jeremias", (t) => [
     chao27 + [[190, 1], [360, 1], [900, -1], [1040, -1]].map(([x, l], i) => P(i % 2 ? "homem" : "idoso", x, 1005, 1.35, t, { dir: l, pose: "queixo", olhar: 0.7, k: i })).join(""),
     clarao(620, 700, 420, 0.95) + J(620, 1005, 1.95, t, { pose: "maos", olhar: 0, cima: 0 }),
   ])),
-  M27("9b", 9, "a quem os filhos de Israel puseram preço,", profecia("jeremias", (t, d) => {
+  M27("9b", 9, "de Israel o avaliaram,", profecia("jeremias", (t, d) => {
     const q = lerp(12, -9, ease((t - 0.3) / 1.2)), a = q * PI / 180, X = 560, Y = 560, L = 230, p = (l) => [X + l * L * C(a), Y + l * L * S(a)], [x1, y1] = p(-1), [x2, y2] = p(1), prato = (x, y) => `<path d="M${n1(x)} ${n1(y)} L${n1(x - 86)} ${n1(y + 190)} M${n1(x)} ${n1(y)} L${n1(x + 86)} ${n1(y + 190)}" stroke="#7a4a20" stroke-width="5"/><path d="M${n1(x - 104)} ${n1(y + 188)} H${n1(x + 104)} Q${n1(x + 60)} ${n1(y + 238)} ${n1(x)} ${n1(y + 238)} Q${n1(x - 60)} ${n1(y + 238)} ${n1(x - 104)} ${n1(y + 188)}Z" fill="#a86f2e"/>`;
     return [chao27 + `<path d="M${X} 540 V1010 M${X - 110} 1010 H${X + 110}" stroke="#7a4a20" stroke-width="22" stroke-linecap="round"/><path d="M${n1(x1)} ${n1(y1)} L${n1(x2)} ${n1(y2)}" stroke="#7a4a20" stroke-width="15" stroke-linecap="round"/>` + prato(x1, y1) + prato(x2, y2), vezes(9, (i) => moeda27(x2 - 56 + (i % 4) * 36, y2 + 170 - Math.floor(i / 4) * 26, 0.85, i * 30)) + clarao(x1, y1 + 110, 260, 1) + raios(x1, y1 + 110, 330, t, 18, 0.5) + g(x1, y1 + 186, 0.95, ovelha(t))];
   }), { som: [[0.6, "sombra"]] }),

@@ -17,7 +17,7 @@ const planos = [
     const c = [540, 790, lerp(1.1, 1, ease(t / d))];
     return sobradoA("dia", { luz: 1 })(c, t) + cam(c, turmaA(t, [["romano", 760 - t * 40, 1200, 1.7], ["panfilia", 940 - t * 40, 1205, 1.7], ["libio", 1120 - t * 40, 1200, 1.7], ["pontico", 1300 - t * 40, 1205, 1.7]], { dir: -1, anda: "corre", cara: "surpresa" }) + turmaA(t, [["egipcia", 40 + t * 50, 1290, 2], ["arabe", 260 + t * 50, 1280, 2], ["parto", -190 + t * 50, 1285, 2], ["menina2", 460 + t * 55, 1290, 2.05]], { dir: 1, anda: "corre", cara: "surpresa" })) + folhasA(t, 7);
   }, { tr: "desliza", som: [[0, "passos"], [0.6, "passos"]] }),
-  A2("6a", "e ficou pasmada,", (t, d) => {
+  A2("6a", "e ficou espantada,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 760);
     return viela(c, t, "ouro") + cam(c, turmaA(t, [["egipcio", 210, 1340, 2.8, { pose: "tapa" }], ["panfilia", 860, 1340, 2.8, { pose: "pasmoA" }], ["mesopotamio", -240, 1310, 2.6, { pose: "queixo" }], ["libio", 1310, 1310, 2.6, { pose: "tapa" }]], { cara: "surpresa", olhar: 0.3, cima: 0.4 }));
   }, { tr: "luz" }),

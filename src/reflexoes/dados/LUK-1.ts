@@ -13,7 +13,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 4:14-22": {
       paragrafos: [
-        "Jesus volta à Galileia “no poder do Espírito” e vai a Nazaré, onde foi criado. Na sinagoga, abre o livro de Isaías e lê a profecia sobre aquele que o Senhor consagrou com a sua unção para levar o Evangelho aos pobres, libertar os cativos e devolver a vista aos cegos. Depois se senta e diz: “Hoje se cumpriu esta Escritura aos vossos ouvidos.”",
+        "Jesus volta à Galileia “no poder do Espírito” e vai a Nazaré, onde foi criado. Na sinagoga, abre o livro de Isaías e lê a profecia sobre aquele que o Senhor consagrou com a sua unção para levar o Evangelho aos pobres, libertar os cativos e devolver a vista aos cegos. Depois se senta e diz: “Hoje se cumpriu esta Escritura que acabais de ouvir.”",
         "O que Isaías anunciava já não é promessa distante: está ali, em pessoa. Jesus é o Ungido, o Cristo, cheio do Espírito Santo. A gente de Nazaré se admira das “palavras cheias de graça”, mas logo pergunta: “Não é este o filho de José?” Conhecem a família, a casa e o ofício, e por isso custa-lhes ver nele algo mais.",
         "Nos dias depois da Epifania, a Igreja continua a mostrar quem é o menino que os magos adoraram. Também nós corremos o risco de achar Jesus conhecido demais: rezamos as mesmas orações, ouvimos as mesmas leituras. O “hoje” de Jesus vale para cada vez que a Palavra é proclamada. Ela se cumpre quando a escutamos de coração aberto.",
       ],
@@ -45,7 +45,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 2:22-40": {
       paragrafos: [
-        "Terminados os dias da purificação, Maria e José levam o menino ao templo para apresentá-lo ao Senhor e oferecer “um par de rolas ou dois pombinhos”, a oferta dos pobres. Ali estão dois anciãos que esperaram a vida inteira. Simeão toma o menino nos braços e louva a Deus; Ana, profetisa e viúva, dá graças e fala dele a todos os que esperavam a redenção.",
+        "Terminados os dias da purificação, Maria e José levam o menino ao templo para apresentá-lo ao Senhor e oferecer “um par de pombas-rolas ou dois pombinhos”, a oferta dos pobres. Ali estão dois anciãos que esperaram a vida inteira. Simeão toma o menino nos braços e louva a Deus; Ana, profetisa e viúva, dá graças e fala dele a todos os que esperavam a redenção.",
         "Simeão reconhece naquela criança a “luz para ser revelada aos gentios”; por isso, na festa da Apresentação, a Igreja abençoa as velas. Mas ele também anuncia a cruz: o menino será “o alvo da contradição”, e uma espada traspassará a alma de Maria. A alegria do encontro já traz a sombra do Calvário, e Maria a recebe em silêncio.",
         "Simeão e Ana mostram o valor da espera fiel. Não se cansaram de rezar, de ir ao templo, de confiar na promessa, e a fidelidade de muitos anos os tornou capazes de reconhecer o Senhor. Depois a família volta a Nazaré, onde o menino cresce “cheio de sabedoria”. Deus se revela também na vida simples e perseverante de cada dia.",
       ],
@@ -117,7 +117,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 1:26-38": {
       paragrafos: [
-        "O anjo Gabriel é enviado a Nazaré, a uma virgem chamada Maria, desposada com José. Ele a saúda: “Deus te salve, cheia de graça, o Senhor é contigo.” E anuncia que ela conceberá um filho, que será chamado Filho do Altíssimo e cujo reino não terá fim. Maria pergunta como isso se fará, e o anjo responde que o Espírito Santo descerá sobre ela.",
+        "O anjo Gabriel é enviado a Nazaré, a uma virgem chamada Maria, desposada com José. Ele a saúda: “Ave, cheia de graça, o Senhor é contigo.” E anuncia que ela conceberá um filho, que será chamado Filho do Altíssimo e cujo reino não terá fim. Maria pergunta como isso se fará, e o anjo responde que o Espírito Santo descerá sobre ela.",
         "“Cheia de graça” é o nome com que Deus a chama. A Igreja reconhece nessa palavra que Maria foi preservada de toda mancha do pecado original desde a sua concepção e permaneceu pura de todo pecado pessoal, para ser a mãe do Salvador (CIC 490-493). A sua pergunta não é desconfiança, mas desejo de entender. E a resposta final é entrega total: “Eis aqui a escrava do Senhor; faça-se em mim segundo a tua palavra.” Naquele momento, o Filho de Deus se fez homem no seu seio.",
         "A cada Ave-Maria repetimos a saudação do anjo, e no Ângelus lembramos este momento ao longo do dia. O “faça-se” de Maria é modelo para o nosso sim a Deus, nas coisas grandes e nas pequenas. Nem sempre entendemos tudo, mas podemos confiar, como ela, que “para Deus nada é impossível”.",
       ],
@@ -125,7 +125,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 4:16-21": {
       paragrafos: [
-        "Na sinagoga de Nazaré, Jesus lê Isaías: “O Espírito do Senhor repousou sobre mim; por isso ele me consagrou com a sua unção.” Depois afirma: “Hoje se cumpriu esta Escritura aos vossos ouvidos.” Jesus é o Ungido, o Cristo, consagrado pelo Espírito para anunciar o Evangelho aos pobres, curar os de coração quebrantado e libertar os oprimidos (CIC 1286).",
+        "Na sinagoga de Nazaré, Jesus lê Isaías: “O Espírito do Senhor repousou sobre mim; por isso ele me consagrou com a sua unção.” Depois afirma: “Hoje se cumpriu esta Escritura que acabais de ouvir.” Jesus é o Ungido, o Cristo, consagrado pelo Espírito para anunciar o Evangelho aos pobres, curar os de coração quebrantado e libertar os oprimidos (CIC 1286).",
         "Na Missa do Crisma, celebrada pelo bispo com os seus padres, são abençoados os óleos dos enfermos e dos catecúmenos e consagrado o santo crisma. Por meio deles, a unção de Cristo chega aos que são batizados, crismados e ordenados, e aos doentes. Os sacerdotes renovam as promessas feitas na ordenação. Todo o povo de Deus participa da unção de Cristo, e os padres a servem de modo próprio.",
         "Esta página convida a rezar pelos padres que conhecemos, pelo nosso bispo e pelas vocações. E a lembrar que também nós fomos ungidos no Batismo e na Crisma: o Espírito que repousou sobre Jesus nos envia a levar consolo a quem sofre.",
       ],
@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 4:21-30": {
       paragrafos: [
-        "Depois de ler Isaías, Jesus declara: “Hoje se cumpriu esta Escritura aos vossos ouvidos.” Os de Nazaré se admiram, mas tropeçam na origem simples dele: “Não é este o filho de José?” Jesus lembra a viúva de Sarepta e Naaman, o sírio, estrangeiros que receberam a graça de Deus enquanto tantos em Israel ficaram de fora. Indignados, levam-no ao alto do monte para atirá-lo dali.",
+        "Depois de ler Isaías, Jesus declara: “Hoje se cumpriu esta Escritura que acabais de ouvir.” Os de Nazaré se admiram, mas tropeçam na origem simples dele: “Não é este o filho de José?” Jesus lembra a viúva de Sarepta e Naaman, o sírio, estrangeiros que receberam a graça de Deus enquanto tantos em Israel ficaram de fora. Indignados, levam-no ao alto do monte para atirá-lo dali.",
         "O profeta fala em nome de Deus, não para agradar. Jesus não suaviza a verdade para ser aceito pelos seus conterrâneos. E a verdade que ele diz é boa notícia: o amor de Deus não tem fronteiras, alcança estrangeiros, viúvas e leprosos, todos os que se abrem com fé. O que fecha a porta não é a origem de ninguém, é o coração que se julga dono de Deus.",
         "“Mas ele, passando pelo meio deles, retirou-se.” Ninguém pode deter a Palavra de Deus. Quem anuncia o Evangelho na família, no trabalho e na comunidade também encontrará resistência. Não é preciso dureza nem medo: basta fidelidade, com caridade, sabendo que a missão é do Senhor.",
       ],

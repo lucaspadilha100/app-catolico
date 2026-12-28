@@ -81,12 +81,12 @@ const conteudo: ConteudoDaNovena = {
       ],
     },
     {
-      titulo: "7º dia: Lázaro, sai para fora",
+      titulo: "7º dia: Lázaro, vem para fora",
       blocos: [
         { leitura: "JHN 11:38-44" },
         {
           texto:
-            "Jesus mandou tirar a pedra, rezou ao Pai e chamou em alta voz: Lázaro, sai para fora. E o morto saiu do túmulo. Lázaro voltou a esta vida e um dia morreria de novo; a ressurreição de Cristo é diferente, é a passagem para uma vida nova e gloriosa (CIC 646). Mas o milagre de Betânia anuncia a vitória de Jesus sobre a morte. Peçamos a graça de sair dos túmulos do pecado e do desânimo, e de deixar que Jesus nos desate.",
+            "Jesus mandou tirar a pedra, rezou ao Pai e chamou em alta voz: Lázaro, vem para fora. E o morto saiu do túmulo. Lázaro voltou a esta vida e um dia morreria de novo; a ressurreição de Cristo é diferente, é a passagem para uma vida nova e gloriosa (CIC 646). Mas o milagre de Betânia anuncia a vitória de Jesus sobre a morte. Peçamos a graça de sair dos túmulos do pecado e do desânimo, e de deixar que Jesus nos desate.",
         },
         { linhas: ["São Lázaro, amigo de Jesus, rogai por nós, para que ouçamos a voz do Senhor que nos chama para a vida. Amém."] },
       ],

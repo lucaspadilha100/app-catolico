@@ -112,7 +112,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), k = d * 0.42;
     return t < k ? casaDosIrmaos5([540, 740, 1.3], t, 0.45) + pedroAt(540, 1470, 2.95, t, { pose: "noPeito", cara: "triste", fala: 1, olhar: 0.4 }) : imaginado(deNoite5([540, 740, 1.2], t) + multiplica("#7a6a9a", 0.35) + clarao(540, 1080, 520, 0.7) + cam(c, casal5(t, 540, 1290, 2.3, { pose: "cochicha", fala: 1 }, { pose: "cochicha", olhar: 0.8 })));
   }, { tr: "funde" }),
-  A5(17, 9, "para tentar o Espírito do Senhor?", (t, d) => {
+  A5(17, 9, "para pôr à prova o Espírito do Senhor?", (t, d) => {
     const u = ease(t / 1);
     return casaDosIrmaos5([540, 740, 1.2], t, 0.55) + doAlto(t, 540, u, 1.1) + pombaDeLuz(540, 420 + S(t * 2) * 8, 1, t) + pedroAt(330, 1370, 2.4, t, { pose: "apontaAlto", cara: "triste", fala: 1, olhar: 0.4, cima: 0.6 }) + at("safira", 790, 1380, 2.3, t, { dir: -1, pose: [[0, "maos"], [0.8, "tapa"]], cara: [[0, "serio"], [0.8, "surpresa"]], olhar: 0.4, cima: [[0, 0], [0.8, 0.6]] });
   }),

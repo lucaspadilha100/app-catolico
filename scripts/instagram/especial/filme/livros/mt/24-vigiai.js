@@ -55,7 +55,7 @@ const planos = [
   A24(49, "e a comer e beber com os bêbados,", [V, "e a comer, a beber e a embriagar-se,"], { som: [[0.4, "risada"]] }),
   A24(50, "o senhor daquele servo virá num dia em que ele não espera", [V, "o senhor daquele servo virá no dia em que ele não espera"], { tr: "desliza", som: [[0.3, "passos"], [1, "passos"]] }),
   A24(50, "e numa hora que ele não sabe;", [V, "e na hora em que ele não pensa;"], { som: [[0.3, "porta"]] }),
-  A24(51, "e o removerá e porá a sua parte com os hipócritas.", [V, "ele o removerá e o porá à parte com os infiéis."], { tr: "funde", som: [[0.4, "porta"]] }),
+  A24(51, "e o mandará embora e lhe dará a mesma sorte dos hipócritas.", [V, "ele o mandará embora e lhe dará a mesma sorte dos infiéis."], { tr: "funde", som: [[0.4, "porta"]] }),
   A24(51, "Ali haverá choro", ["13-porta", "Ali haverá choro"], { g: "51b", tr: "funde", som: [[0.2, "vento"]] }),
   A24(51, "e ranger de dentes.”", ["13-porta", "e ranger de dentes,"], { g: "51b", som: [[0.1, "vento"]] }),
 ];

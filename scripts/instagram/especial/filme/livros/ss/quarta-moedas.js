@@ -53,7 +53,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return conselho(c, t, { semLuz: 1 }) + multiplica("#4a4a80", 0.3) + cam(c, clarao(560, 1010, 700, 0.75) + chefe(4, 1230, 1240, 2.2, t, { dir: -1, pose: "maos", olhar: 0.7 }) + judas(240, 1290, 2.45, t, { pose: [[0, "esconde"], [0.7, "oferece"]], fala: [[0, 0], [0.6, 1]], olhar: [[0, 0.2], [0.8, 0.7]], cima: -0.1 }) + chefe(1, 990, 1290, 2.3, t, { dir: -1, pose: "queixo", olhar: 0.7 }) + caifas(735, 1300, 2.45, t, { dir: -1, pose: "maos", olhar: 0.7 }) + g(480, 1290, 1.2, vela(t)));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
-  Q(7, "Mt 26,15", "e eu vo-lo entregarei?”", (t, d) => {
+  Q(7, "Mt 26,15", "e eu o entregarei a vós?”", (t, d) => {
     const u = ease((t - 0.25) / 0.6);
     return conselho([540, 700, 1.45], t, { semLuz: 1 }) + multiplica("#3a3a70", 0.45) + clarao(120, 960, 700, 0.55) + op(0.5 * u, clarao(850, 560, 420, 0.9) + J(850, 960, 1.75, t, { pose: "acolhe", cara: "feliz", olhar: -0.5 })) + judas(430, 1500, lerp(3.25, 3.4, ease(t / d)), t, { pose: "peito", fala: [[0, 1], [d - 0.35, 0]], olhar: [[0, -0.6], [d * 0.6, -0.4], [d * 0.9, 0.5]], cima: [[0, 0], [d * 0.6, -0.1], [d * 0.9, -0.8]] });
   }),

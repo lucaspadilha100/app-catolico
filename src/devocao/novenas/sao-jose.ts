@@ -53,7 +53,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "LUK 2:22-24" },
         {
           texto:
-            "José e Maria levam o Menino ao Templo e cumprem o que a Lei mandava. A oferta de um par de rolas ou dois pombinhos era a dos pobres, que não podiam oferecer um cordeiro. Mesmo pobre, José entrega a Deus o que pode, com fidelidade e sem vergonha da sua condição. Peçamos a graça de oferecer ao Senhor a nossa vida como ela é, com o pouco ou o muito que temos.",
+            "José e Maria levam o Menino ao Templo e cumprem o que a Lei mandava. A oferta de um par de pombas-rolas ou dois pombinhos era a dos pobres, que não podiam oferecer um cordeiro. Mesmo pobre, José entrega a Deus o que pode, com fidelidade e sem vergonha da sua condição. Peçamos a graça de oferecer ao Senhor a nossa vida como ela é, com o pouco ou o muito que temos.",
         },
         { linhas: ["São José, fiel cumpridor da Lei, ensinai-nos a amar a casa de Deus e a guardar com alegria os seus mandamentos. Amém."] },
       ],

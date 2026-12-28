@@ -32,7 +32,7 @@ const planos = [
     const c = chaves(t, [[0, 150, 800, 1.3], [d * 0.7, 860, 820, 1.35], [d, 880, 820, 1.55]]);
     return sinagoga(c, t) + cam(c, banco(200, 1130, 330) + P("mulher2", 30, 1130, 1.8, t, { cara: "riso", olhar: 0.6 }) + P("idosa", 260, 1130, 1.8, t, { dir: -1, cara: "feliz", olhar: 0.6, k: 4 }) + P("homem2", 480, 1135, 1.8, t, { cara: "feliz", olhar: 0.4, k: 6 }) + multiplica("#7a70a0", 0.0) + ele(960, 1200, 2.1, t, { pose: "peito", cara: "triste", olhar: [[0, 0], [0.9, 0], [1.3, -0.7]], cima: [[0, -0.6], [1, -0.6], [1.3, 0.1]] }) + coluna(790, 1190)) + clarao(540, 700, 500, 0.15);
   } },
-  { f: 1, ref: "Mc 3,1", t: "que tinha uma das mãos seca.", som: [[0.5, "vento"]], d: (t, d) => {
+  { f: 1, ref: "Mc 3,1", t: "que tinha uma das mãos paralisada.", som: [[0.5, "vento"]], d: (t, d) => {
     const q = 0.16 * Math.max(0, S(cl((t - 0.4) / 1.1) * PI)), fx = 830 - t * 190 + S(t * 4) * 60, fy = 280 + t * 420;
     return ret("#6d6488") + clarao(540, 640, 760, 0.35) + ele(300, 1500, 3.3, t, { pose: "parado", curado: 1, cara: "triste", olhar: 0.7, cima: -0.5 }) + g(740, 800 + S(t * 24) * 6 * (q > 0.05 ? 1 : 0), 1.75, mao(t, q, 5), 4) + g(fx, fy, 1.5, `<path d="M-40 0 Q0 -34 44 0 Q0 30 -40 0Z" fill="#b5792e"/><path d="M-56 4 L36 0" stroke="#7d4f1e" stroke-width="5" stroke-linecap="round"/>`, S(t * 4) * 50) + [[-1, 200, 420], [1, 960, 1050]].map(([l, x, y], i) => g(x + S(t * 3 + i) * 50 - t * 60, y + t * 200, 1, `<path d="M-40 0 Q0 -34 44 0 Q0 30 -40 0Z" fill="#c98a3a"/>`, S(t * 4 + i) * 60)).join("");
   } },
@@ -45,7 +45,7 @@ const planos = [
     const c = [540, 740, lerp(1.3, 1.6, t / d)];
     return sinagoga(c, t) + multiplica("#5a5080", 0.45) + [[0, 220, 1, 0.1], [2, 860, -1, 0.35]].map(([i, x, e, q]) => fari(i, x, 1450, 2.8, t, { dir: e, pose: [[0, "peito"], [q, "aponta"]], cara: "bravo", olhar: 0.7, fala: 2 })).join("") + fari(1, 540, 1530, 3, t, { pose: "escreve", cara: "bravo", olhar: [[0, 0], [0.8, 0]], cima: -0.7, mao: `<path d="M0 0 Q20 -70 74 -118 Q70 -50 14 6Z" fill="#fff"/><path d="M-8 14 L60 -100" stroke="#c9b48a" stroke-width="4"/>` }) + g(560, 1290, 1.15, `<path d="M-200 -46 H200 V60 H-200Z" fill="#f8ecc9"/><rect x="-222" y="-58" width="40" height="130" rx="18" fill="#c9a062"/><rect x="182" y="-58" width="40" height="130" rx="18" fill="#c9a062"/>${vezes(3, (i) => `<path d="M-160 ${-24 + i * 30} H${n1(-160 + cl(t * 420 - i * 220, 0, 300))}" stroke="#6b4a2c" stroke-width="8" stroke-linecap="round"/>`)}`);
   } },
-  { f: 3, ref: "Mc 3,3", t: "Jesus disse ao homem que tinha a mão seca:", tr: "funde", som: [[0, "passos"], [0.6, "passos"]], d: (t, d) => {
+  { f: 3, ref: "Mc 3,3", t: "Jesus disse ao homem que tinha a mão paralisada:", tr: "funde", som: [[0, "passos"], [0.6, "passos"]], d: (t, d) => {
     const u = sai(t / 1.3), c = chaves(t, [[0, 540, 790, 1], [d, 620, 800, 1.3]]);
     return sinagoga(c, t) + cam(c, coluna(1010, 1140) + clarao(lerp(-60, 480, u), 880, 440, 0.6) + banco(800, 1140, 170) + ele(800, 1190, 2.05, t, { ajoelha: 1, dir: -1, pose: "peito", cara: [[0, "triste"], [1.2, "surpresa"]], olhar: [[0, -0.5], [1, -0.5], [1.5, 0.7]], cima: [[0, -0.8], [1, -0.8], [1.5, 0.5]] }) + P("jesus", lerp(-60, 480, u), 1200, 2.2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "peito", tomba: u > 0.96 ? 5 : 0, cara: "feliz", olhar: 0.7, cima: -0.2, fala: [[0, 0], [1.7, 1]] }));
   } },

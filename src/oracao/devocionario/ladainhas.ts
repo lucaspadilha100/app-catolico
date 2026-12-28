@@ -686,7 +686,7 @@ const ORACOES: OracaoDoDevocionario[] = [
         resposta: "nós vos rogamos, ouvi-nos.",
       },
       ...AGNUS_PT,
-      { v: "Ele foi ferido por causa das nossas iniquidades,", r: "e nós fomos curados pelas suas feridas." },
+      { v: "Ele foi ferido por causa das nossas culpas,", r: "e nós fomos curados pelas suas feridas." },
       "Oremos. Senhor Jesus Cristo, que pelas chagas do vosso corpo curastes as nossas feridas, concedei-nos que, guardando na memória a vossa paixão, recebamos em nós os frutos da vossa redenção. Vós que viveis e reinais pelos séculos dos séculos. Amém.",
     ],
   },

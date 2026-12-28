@@ -20,7 +20,7 @@ const planos = [
   }, { tr: "luz", som: [[0.2, "passaros"]] }),
   Q13(22, 18, "Mas é preciso que se cumpra o que diz a Escritura:", ve(1, { z: [1, 1.06], em: [540, 860] }), { tr: "funde" }),
   Q13(22, 18, "‘Aquele que come o pão comigo", ve(2, { z: [1.12, 1.02], em: [540, 860] }), { musica: "tenso" }),
-  Q13(22, 18, "levantará contra mim o seu calcanhar.’", ve(3, { z: [1.12, 1.02], em: [540, 860] }), { som: [[0.6, "sombra"]] }),
+  Q13(22, 18, "se voltará contra mim.’", ve(3, { z: [1.12, 1.02], em: [540, 860] }), { som: [[0.6, "sombra"]] }),
   Q13(23, 19, "Desde agora vos digo isto, antes que aconteça,", ve(4, { z: [0.96, 1.02], em: [540, 860] }), { tr: "funde", musica: "sereno" }),
   Q13(23, 19, "para que, quando acontecer,", (t, d) => {
     const c = [540, lerp(820, 780, t / d), 1.05];
@@ -72,7 +72,7 @@ const planos = [
   }, {}),
   Q13(31, 26, "E, molhando o pão, deu-o a Judas,", ve(21, { z: [1.02, 1.1], em: [540, 860] }), {}),
   Q13(31, 26, "filho de Simão Iscariotes.", ve(22, { z: [1.1, 1.02], em: [540, 860] }), {}),
-  Q13(32, 27, "Logo depois do bocado, Satanás entrou nele.", ve(23, { z: [1.02, 1.12], em: [540, 860] }), { tr: "funde", som: [[0.4, "sombra"], [0.6, "vento"]] }),
+  Q13(32, 27, "Logo depois do pedaço de pão, Satanás entrou nele.", ve(23, { z: [1.02, 1.12], em: [540, 860] }), { tr: "funde", som: [[0.4, "sombra"], [0.6, "vento"]] }),
   Q13(33, 27, "Jesus então lhe disse:", ve(24, { z: [1.02, 1.08], em: [540, 860] }), { tr: "funde" }),
   Q13(33, 27, "“O que fazes, faze-o depressa.”", ve(25, { z: [0.96, 1.02], em: [540, 860] }), {}),
   Q13(34, 28, "Mas nenhum dos que estavam à mesa entendeu", ve(26, { z: [1.14, 1.04], em: [540, 860] }), { tr: "funde", musica: "caminho" }),
@@ -85,7 +85,7 @@ const planos = [
   Q13(35, 29, "Jesus lhe tinha dito:", ve(30, { z: [0.98, 1.04], em: [540, 860] }), {}),
   Q13(35, 29, "“Compra o que precisamos para o dia da festa”,", ve(31, { z: [1.02, 1.08], em: [540, 860] }), { tr: "luz", som: [[0.4, "passos"]] }),
   Q13(35, 29, "ou que desse alguma coisa aos pobres.", ve(32, { z: [1.08, 1.02], em: [540, 860] }), {}),
-  Q13(36, 30, "Judas, então, recebeu o bocado", ve(33, { z: [1.04, 1.12], em: [540, 860] }), { tr: "funde", musica: "noite" }),
+  Q13(36, 30, "Judas, então, recebeu o pedaço de pão", ve(33, { z: [1.04, 1.12], em: [540, 860] }), { tr: "funde", musica: "noite" }),
   Q13(36, 30, "e saiu imediatamente.", ve(34, { z: [1.02, 1.1], em: [540, 860] }), { som: [[0.3, "passos"], [0.9, "porta"]] }),
   Q13(36, 30, "E já era noite.", (t, d) => {
     const u = ease(t / (d * 0.9)), c = zum(t, d, 1.08, 1);

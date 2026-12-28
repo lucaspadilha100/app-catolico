@@ -8,7 +8,7 @@ const planos = [
     const c = pan(t, d, 440, 620, 1.04);
     return praia(c, t, "ouro") + cam(c, g(930, 1110, 1, barco(t)) + J(260, 1235, 2.25, t, { dir: 1, pose: "chama17", cara: "riso", olhar: 0.8 }) + G14(t, [["pedro", 640, 1255, 2.05, { dir: -1, anda: "anda", pose: "peito", cara: "riso", olhar: 0.8 }], ["andre", 870, 1240, 2, { dir: -1, anda: "anda", cara: "riso", olhar: 0.8 }], ["joao", 1090, 1230, 1.95, { dir: -1, anda: "anda", cara: "riso", olhar: 0.8 }]]) + (LARGO ? g(-290, 1220, 1.2, palmeira(t)) : ""));
   }, { tr: "funde", som: [[0, "agua"]] }),
-  Q17(2, 6, "Eram teus, e tu mos deste;", (t, d) => oracao(t, d, "tarde", { pose: [[0, "acolhe"], [0.9, "peito"]], cima: 0.6, cara: "feliz", olhar: -0.2 }, { lados: ["tiago", "mateus"] }), { tr: "luz" }),
+  Q17(2, 6, "Eram teus, e tu os deste a mim;", (t, d) => oracao(t, d, "tarde", { pose: [[0, "acolhe"], [0.9, "peito"]], cima: 0.6, cara: "feliz", olhar: -0.2 }, { lados: ["tiago", "mateus"] }), { tr: "luz" }),
   Q17(2, 6, "e eles guardaram a tua palavra.", (t, d) => {
     const c = Z(t, d, 1.04, 1.18);
     return casaDentro(c, t, { noite: 1 }) + clarao(540, 900, 700, 0.9) + cam(c, G14(t, [["mateus", 540, 1245, 2.35, { pose: "abracaRolo17", mao: g(-4, 6, 0.36, rolo(t, 1, 0.3, 0), 18), cara: "feliz", cima: -0.3 }], ["filipe", 200, 1245, 2.05, { dir: 1, pose: "peito", cara: "feliz", olhar: 0.7 }], ["tadeu", 880, 1245, 2.05, { dir: -1, pose: "ora", cara: "reza" }], ["menor", -60, 1220, 1.95, { cara: "feliz", olhar: 0.7 }], ["simao", 1140, 1220, 1.95, { cara: "feliz", olhar: 0.7 }]]) + [[540, 1245, 2.35], [200, 1245, 2.05], [880, 1245, 2.05]].map(([x, y, s], i) => peitoAceso(x + (i ? 0 : 70), y - (i ? 0 : 60), s, 0.8 * ease((t - 0.3 - i * 0.2) / 0.6))).join(""));

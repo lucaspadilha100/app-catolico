@@ -3,7 +3,7 @@ const RV = "mt-21-33-43-45-46", LV = "20-vinha";
 const planos = [
   M21("a", 33, "Ouvi outra parábola:", [RV, "“Ouvi outra parábola:"], { tr: "funde" }),
   M21("a", 33, "Havia um pai de família que plantou uma vinha,", [RV, "Havia um pai de família que plantou uma vinha,"], { tr: "luz", som: [[0.4, "passaros"]] }),
-  M21("a", 33, "cercou-a com uma sebe,", [RV, "cercou-a com uma sebe,"], {}),
+  M21("a", 33, "pôs uma cerca em volta,", [RV, "pôs uma cerca em volta,"], {}),
   M21("a", 33, "cavou nela um lagar", [RV, "cavou nela um lagar"], { som: [[0.3, "batida"], [0.9, "batida"]] }),
   M21("a", 33, "e construiu uma torre.", [RV, "e construiu uma torre."], { som: [[0.4, "batida"]] }),
   M21("a", 33, "Depois a arrendou a uns lavradores", [RV, "Depois a arrendou a uns lavradores"], { tr: "funde" }),

@@ -8,7 +8,7 @@ const planos = [
     const u = t / d, c = [540, 780, lerp(1.05, 1, u)];
     return calvario(c, t, "tarde", { luz: [250, lerp(700, 820, u), 700] }) + cam(c, tresCruzes(540, 990, 0.6, t, { cabeca: 16, quieto: 1 })) + multiplica("#8a7ab8", 0.3 * u) + bando(700 - 200 * u, 420, t, 5, "#5a3c50");
   }, { musica: "noite", tr: "funde", som: [[0.3, "vento"]] }),
-  V15("42", "pois era a Parasceve,", (t, d) => {
+  V15("42", "pois era o dia da preparação,", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.08, t / d)];
     return casaDentro(c, t) + multiplica("#c9a0b0", 0.35) + cam(c, clarao(540, 860, 620, 0.5) + P("mulher", 300, 1200, 2.1, t, { k: 3, pose: "oferece", cara: "sereno", olhar: 0.6, cima: -0.4 }) + P("menina", 830, 1220, 2.1, t, { dir: -1, k: 5, pose: "oferece", cara: "sereno", olhar: 0.6, cima: -0.2 }) + g(570, 1140, 1.2, mesa(210)) + g(520, 1096, 1.1, paes(4)) + g(700, 1096, 1.1, jarro("#a8643a", 0)));
   }, { tr: "funde" }),
@@ -20,7 +20,7 @@ const planos = [
     const x = 330 + t * 90, c = [540, 780, 1.03];
     return viela(c, t, "tarde") + TARDINHA(0.25) + cam(c, clarao(x, 860, 480, 0.6) + arimateia(x, 1215, 2.2, t, { anda: "anda", olhar: 0.5, cara: "sereno" })) + letras("José de Arimateia", 540, 400, 92, t, 0.5, "#fff0d0");
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),
-  V15("43a", "ilustre senador,", (t, d) => casaDentro([600, 740, 1.4], t, { noite: 1 }) + clarao(540, 700, 760, 0.7) + arimateia(540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "sereno", pose: "peito", olhar: 0.2, cima: 0.2 }), { tr: "funde" }),
+  V15("43a", "ilustre membro do conselho,", (t, d) => casaDentro([600, 740, 1.4], t, { noite: 1 }) + clarao(540, 700, 760, 0.7) + arimateia(540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "sereno", pose: "peito", olhar: 0.2, cima: 0.2 }), { tr: "funde" }),
   V15("43a", "que também esperava o Reino de Deus.", (t, d) => {
     const u = t / d, c = [540, lerp(800, 740, u), 1.03];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 90, 1000), 0.12) + cam(c, clarao(640, 470, 640, 0.85) + raios(640, 470, 800, t, 22, 0.12), 0.3) + cam(c, monte(1050, 50, 1.2, "#2b3566") + g(980, 1050, 0.7, cidade15("#3a4678", "#303a68", 1)), 0.5) + cam(c, `<path d="M-1200 1170 Q540 1120 2300 1170 V2400 H-1200Z" fill="#232c56"/>` + g(1010, 1190, 1.6, oliveira15(t, 1, ["#3f5570", "#4a6280", "#587292"])) + arimateia(380, 1220, 2.1, t, { ajoelha: 1, pose: "ora", cara: "reza", olhar: 0.5, cima: 0.9 }));

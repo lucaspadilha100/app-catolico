@@ -19,7 +19,7 @@ const planos = [
     const c = [540, 790, lerp(1.08, 1, t / d)];
     return patio(c, t, "tarde") + multiplica("#7a6a90", 0.4) + cam(c, clarao(540, 740, 560, 0.9) + g(540, 1130, 1.5, bloco15()) + coroado(540, 1090, 2.15, t, { olhar: 0, cara: "reza" }) + vulto([-190, 70, 1010, 1270].map((x, i) => P("soldado", x, 1235, 2, t, { dir: x < 540 ? 1 : -1, pose: [[0, "maos"], [0.3 + i * 0.12, "noPeito"]], tomba: 9, k: i * 2 })).join(""), "#3a2438"));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  S1(147, 146, "Jo 19,3", "“Deus te salve, rei dos judeus!”", (t, d) => {
+  S1(147, 146, "Jo 19,3", "“Salve, rei dos judeus!”", (t, d) => {
     const u = ease(t / d);
     return parede(t) + clarao(540, 700, 1100, 0.9) + op(0.35 + 0.4 * u, raios(540, 700, 1300, t, 28, 0.8)) + coroado(540, 1490, lerp(3.2, 3.4, u), t, { cara: [[0, "reza"], [0.9, "sereno"]], olhar: 0, cima: [[0, -0.3], [1.2, 0.15]] });
   }, { tr: "luz", pausa: 0.8, som: [[0.4, "coro"]] }),
@@ -27,7 +27,7 @@ const planos = [
     const u = sai(t / 1), c = [540, 790, lerp(1.02, 1.1, t / d)];
     return pretorio(c, t, "tempestade", { semCortina: 1, porta: "#3a2a44" }) + cam(c, pilatos(540, lerp(1030, 1062, u), lerp(1.7, 2.1, u), t, { anda: u < 0.94 ? "anda" : 0, pose: u < 0.94 ? undefined : "pare", fala: [[0, 0], [1.4, 1]], olhar: S(t * 1.6) * 0.4, cima: -0.3 }) + sold(0, 200, 1062, 1.75, t, { pose: "cruzados" }) + sold(4, 880, 1062, 1.75, t, { dir: -1, pose: "cruzados" }) + plateia(t, FILAS, { k: 9 }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  S1(149, 148, "Jo 19,4", "“Eis que vo-lo trago aqui fora,", (t, d) => {
+  S1(149, 148, "Jo 19,4", "“Eis que o trago a vós aqui fora,", (t, d) => {
     const u = ease(t / d), c = [lerp(470, 520, u), 740, 1.45];
     return pretorio(c, t, "tempestade", { semCortina: 1, porta: "#3a2a44" }) + pilatos(VISTA[0] ? 860 : 800, 1400, 2.7, t, { dir: -1, pose: "leva", fala: 1, olhar: [[0, 0], [0.7, 0.7]] }) + clarao(330, 900, 460 * u, 0.7) + op(0.55 * u, jesusVulto(330, 1370, 2.1, t, { cor: "#2a1c33" }));
   }),

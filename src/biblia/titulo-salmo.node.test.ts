@@ -9,7 +9,7 @@ const salmos = JSON.parse(readFileSync(join(pasta, readdirSync(pasta).find((f) =
 describe("título do salmo fora da liturgia", () => {
   it("tira o título e deixa o texto", () => {
     expect(semTituloDoSalmo(salmos[126]![0]!)).toMatch(/^Bem-aventurados todos os que temem o Senhor/);
-    expect(semTituloDoSalmo(salmos[21]![0]!)).toMatch(/^O Senhor me conduz/);
+    expect(semTituloDoSalmo(salmos[21]![0]!)).toMatch(/^O Senhor é o meu pastor/);
     expect(semTituloDoSalmo(salmos[0]![0]!)).toBe(salmos[0]![0]);
   });
   it("versículo só de título some", () => {

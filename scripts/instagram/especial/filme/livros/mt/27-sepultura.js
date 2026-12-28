@@ -45,7 +45,7 @@ const planos = [
     const c = z27(t, d, 1, 1.05), base = (x) => g(x, 1246, 1, `<path d="M-96 0 Q-104 -60 -30 -70 H60 Q108 -54 98 0Z" fill="${PEDRA_ESCURA}"/>`), s = 1.65, q = (i, x) => { const m = MULHERES[i]; return base(x) + sentado(dama(i, x, 1150, s, t, { ajoelha: 1, cara: i ? "reza" : "triste", pose: i ? "ora" : "maos", olhar: 0.6, cima: i ? -0.3 : 0.1 }), x, 1150, s, m.tunica, m.faixa); };
     return horto27(c, t, "tarde", { tumulo: [770, 1165, 1.3, 0, 0], flor: 0.8 }) + TARDE27(0.55) + cam(c, clarao(250, 960, 480, 0.5) + q(0, 140) + q(1, 370)) + poeira(t, 16);
   }, { pausa: 1.2, som: [[0.4, "coro"]] }),
-  M27(62, 62, "No dia seguinte, o que vem depois da Parasceve,", 0, { usa: ["sabado-guarda", "No dia seguinte, o que vem depois da Parasceve,", { v: 1, z: 1.05 }], tr: "luz", musica: "caminho" }),
+  M27(62, 62, "No dia seguinte, o que vem depois do dia da preparação,", 0, { usa: ["sabado-guarda", "No dia seguinte, o que vem depois do dia da preparação,", { v: 1, z: 1.05 }], tr: "luz", musica: "caminho" }),
   M27(62, 62, "os chefes dos sacerdotes e os fariseus", (t, d) => {
     const x = t * 66, c = [540, 785, 1.04];
     return viela(c, t, "ouro") + cam(c, [[3, -70], [2, 150], [0, 370], [1, 590]].map(([i, k], j) => chefe(i, k + x, 1225 + (j % 2) * 12, 2, t, { anda: "anda", olhar: 0.4, cara: "sereno" })).join(""));
@@ -60,11 +60,11 @@ const planos = [
   M27("64a", 64, "Manda, pois, guardar o sepulcro até o terceiro dia,", 0, { usa: ["sabado-guarda", "Manda, pois, guardar o sepulcro até o terceiro dia,", { v: 1, z: 1.05 }], tr: "funde" }),
   M27("64a", 64, "para que os seus discípulos não venham roubá-lo", 0, { usa: ["sabado-guarda", "para que os seus discípulos não venham roubá-lo", { v: 1, z: 1.05 }] }),
   M27("64a", 64, "e digam ao povo: ‘Ressuscitou dos mortos.’", 0, { usa: ["sabado-guarda", "e digam ao povo: ‘Ressuscitou dos mortos.’”", { v: 1, z: 1.05 }] }),
-  M27("64b", 64, "E assim este último embuste", (t, d) => {
+  M27("64b", 64, "E assim esta última mentira", (t, d) => {
     const c = z27(t, d, 1.02, 1.08);
     return sala([680, 780, 1.25], t, "dia", { vista: "dia" }) + cam(c, chefe(1, 330, 1330, 2.6, t, { pose: [[0, "maos"], [0.4, "abre"]], fala: 1, olhar: 0.6 }) + pilatos(850, 1330, 2.45, t, { dir: -1, pose: "queixo", olhar: 0.7, cima: 0 }));
   }, { tr: "funde" }),
-  M27("64b", 64, "seria pior do que o primeiro.”", (t, d) => {
+  M27("64b", 64, "seria pior do que a primeira.”", (t, d) => {
     const c = z27(t, d, 1.08, 1);
     return sala(c, t, "dia", { vista: "dia" }) + multiplica("#7a7a98", 0.3) + cam(c, [[4, 60, 2], [2, 290, 2.1], [0, 540, 2.2], [3, 800, 2.1], [1, 1030, 2]].map(([i, x, s], k) => chefe(i, x, 1215 + (k === 2 ? 20 : 0), s, t, { dir: x > 540 ? -1 : 1, pose: ["cruzados", "queixo", "maos", "cochicha", "cruzados"][k], fala: k === 3 ? 1 : 0, olhar: k === 2 ? 0 : 0.5, cara: k === 2 ? "triste" : "serio" })).join(""));
   }, { pausa: 0.6 }),

@@ -76,7 +76,7 @@ const planos = [
     const c = zum(t, d, 1.05, 1.14, 520, 800);
     return sala20([540, 740, 1.25], t) + clarao(430, 860, 760, 0.7) + cam(c, jesus(380, 1320, 2.75, t, { dir: 1, pose: "noLado", cara: "feliz", olhar: 0.6, cima: -0.4, luz: 0.7 }) + chagas(380, 1320, 2.75, t, { maos: 0, lado: 1, dir: -1 }) + D("tome", 820, 1350, 2.35, t, { dir: -1, ajoelha: 1, pose: "toca", cara: "triste", lagrima: 1, olhar: 0.7, cima: 0.3 }));
   }),
-  N20("a", 27, "E não sejas incrédulo, mas fiel.”", (t, d) => sala20([540, 700, 1.4], t) + clarao(540, 740, 1100, 0.7) + jesus(540, 1490, lerp(3.1, 3.3, ease(t / d)), t, { pose: [[0, "leva"], [1.1, "noPeito"]], cara: "feliz", fala: [[0, 1], [d - 0.4, 0]], olhar: [[0, 0.5], [1.2, 0.2]], cima: -0.2, luz: 0.8 })),
+  N20("a", 27, "E não sejas incrédulo, mas homem de fé.”", (t, d) => sala20([540, 700, 1.4], t) + clarao(540, 740, 1100, 0.7) + jesus(540, 1490, lerp(3.1, 3.3, ease(t / d)), t, { pose: [[0, "leva"], [1.1, "noPeito"]], cara: "feliz", fala: [[0, 1], [d - 0.4, 0]], olhar: [[0, 0.5], [1.2, 0.2]], cima: -0.2, luz: 0.8 })),
   N20("a", 28, "Tomé lhe respondeu:", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return sala20(c, t) + cam(c, jesus(740, 1235, 2.45, t, { dir: -1, pose: "acolhe", cara: "feliz", olhar: 0.6, cima: -0.4, luz: 0.9 }) + D("tome", 300, 1285, 2.35, t, { ajoelha: [[0.1, 0], [0.7, 1]], pose: [[0, "tapa"], [0.6, "ora"]], cara: "triste", lagrima: 1, olhar: 0.7, cima: 0.6 }) + D("pedro", 10, 1240, 2, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + D("joao", 1060, 1240, 2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + D("andre", -220, 1240, 1.95, t, { pose: "peito", cara: "riso", olhar: 0.7 }) + D("filipe", 1290, 1240, 1.95, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7 }));

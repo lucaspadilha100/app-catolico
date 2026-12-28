@@ -72,6 +72,20 @@ tradição textual, vale a Vulgata (é a Bíblia que o Figueiredo traduziu).
 - Profetas: o oráculo (o Senhor falando pela boca do profeta, "Assim diz o
   Senhor...") vai SEM aspas; aspas só em diálogo e em fala citada dentro do
   oráculo (como em Jeremias 1-26 e nos profetas menores).
+- **Trocas aprovadas pelo dono em 28/12/2026** (lista e motivos em
+  `docs/biblia/trocas-propostas.md`; valem para toda revisão nova, sempre olhando
+  o versículo inteiro): "uniu-se a" para "conhecer" quando é ter relações;
+  "tomar posse / ganhar / receber" para "possuir" o Reino e a vida eterna;
+  "sacrifício / vítima / oferta" para "hóstia / oblação"; "objetos", "utensílios",
+  "vasilha" ou "instrumento" para "vaso"; "maldade", "culpa" ou "injustiça" para
+  "iniquidade"; "descendência / povo" para "raça"; "júbilo" para "gozo"; "manco"
+  para "coxo"; "pano de saco" para "cilício"; "castigo / pagamento" para "a paga";
+  "o íntimo / o ventre" para "entranhas"; "Ave" e "Salve" para "Deus te salve";
+  "perder a fé / levar a pecar" para "escandalizar"; "joio" para "cizânia";
+  "a ti, a vós, o a..." para "to, vo-lo, lho"
+- **Ficam como estavam**: Mt 1,25, Lc 1,34 e Rm 9,22 (assunto da fé, só com um
+  padre de acordo); "o mistério da iniquidade" e "esse iníquo" (2Ts 2,7-8);
+  "anátema" em Gl 1,8-9; "estrado dos pés" em Mc 12,36, Atos e Hebreus
 - Sem referências cruzadas entre parênteses nos títulos.
 
 ## Ordem e numeração

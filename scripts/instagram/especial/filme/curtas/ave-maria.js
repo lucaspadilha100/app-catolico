@@ -25,7 +25,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 820, 1.02], [d, 540, 820, 1.12]]);
     return casaDentro(c, t) + cam(c, clarao(300, 760, 760, 0.95) + gab(lerp(-120, 290, sai(t / 0.6)), 1190, 2.4, t, { pose: [[0, "abre"], [0.6, "oferece"]], cara: "riso", olhar: 0.6 }) + maria(820, 1230, 2.4, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.6, cima: 0.2 }));
   }),
-  Q(2, "“Deus te salve, cheia de graça,", (t, d) => {
+  Q(2, "“Ave, cheia de graça,", (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1], [d, 540, 760, 1.14]]), u = ease(t / 1.2);
     return casaDentro(c, t) + cam(c, feixe(540, -200, 540, 1400, 90, 420, 0.8 * u) + raios(540, 760, 980 * u, t, 24, 0.5) + clarao(540, 780, 760 * u, 0.85) + maria(540, 1560, 3.7, t, { cara: [[0, "surpresa"], [0.9, "feliz"]], cima: [[0, 0], [0.8, 0.5]], pose: [[0, "peito"], [1, "ora"]] })) + vezes(12, (i) => { const v = (t * 0.4 + i / 12) % 1; return estrelinha(180 + sem(i) * 720, 200 + v * 950, 1.1 * S(v * PI), t * 60 + i * 30); });
   }, { som: [[0.1, "coro"]] }),

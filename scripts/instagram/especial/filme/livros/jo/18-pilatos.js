@@ -69,7 +69,7 @@ const planos = [
   JA18(8, 33, "chamou Jesus e lhe disse:", PIL18, { som: [[0.1, "passos"]] }),
   JA18(8, 33, "“Tu és o rei dos judeus?”", PIL18),
   J18(9, 34, "Jesus respondeu: “Dizes isso por ti mesmo,", (t, d) => sala([300, 720, 1.5], t) + clarao(420, 760, 820, 0.75) + pilatos(960, 1400, 2.3, t, { dir: -1, pose: "maos", olhar: 0.7 }) + calmo18(420, 1440, lerp(2.9, 3.02, ease(t / d)), t, { fala: [[0, 0], [0.8, 1]], olhar: 0.7 }), { tr: "funde" }),
-  J18(9, 34, "ou foram outros que to disseram de mim?”", (t, d) => {
+  J18(9, 34, "ou foram outros que te falaram de mim?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return sala([560, 760, 1.2], t) + cam(c, clarao(280, 820, 560, 0.7) + calmo18(280, 1290, 2.45, t, { fala: [[0, 1], [d - 0.4, 0]], olhar: 0.7 }) + pilatos(780, 1290, 2.5, t, { dir: -1, pose: "queixo", cara: [[0, "serio"], [1, "surpresa"]], olhar: [[0, 0.7], [1.2, 0], [2, 0.6]] }));
   }),

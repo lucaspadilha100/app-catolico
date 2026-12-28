@@ -125,11 +125,11 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 18:9-14": {
       paragrafos: [
-        "Dois homens sobem ao templo para rezar. O fariseu fica de pé e faz a lista das suas boas obras: jejua duas vezes por semana, paga o dízimo de tudo. Tudo isso era bom. O problema está no começo da sua oração: ele agradece por não ser “como os outros homens” e aponta o publicano. O publicano fica longe, não levanta os olhos, bate no peito e diz apenas: “Meu Deus, sê propício a mim, que sou pecador.”",
+        "Dois homens sobem ao templo para rezar. O fariseu fica de pé e faz a lista das suas boas obras: jejua duas vezes por semana, paga o dízimo de tudo. Tudo isso era bom. O problema está no começo da sua oração: ele agradece por não ser “como os outros homens” e aponta o publicano. O publicano fica longe, não levanta os olhos, bate no peito e diz apenas: “Meu Deus, tem piedade de mim, que sou pecador.”",
         "Jesus diz que foi este que voltou para casa justificado. O fariseu não pediu nada, porque achava que não precisava de nada; por isso também não recebeu nada. A humildade é o fundamento da oração (CIC 2559): só quem se reconhece pobre pode receber de Deus.",
         "A parábola foi contada para os que “desprezavam os outros”. É uma tentação de gente religiosa, de quem vai à missa e reza o terço: comparar-se e sentir-se melhor. Diante de Deus ninguém está em vantagem. Bater no peito no ato penitencial da Missa, com sinceridade, pode ser o gesto mais verdadeiro do nosso dia.",
       ],
-      pergunta: "Meu Deus, sê propício a mim, que sou pecador.",
+      pergunta: "Meu Deus, tem piedade de mim, que sou pecador.",
     },
     "LUK 18:35-43": {
       paragrafos: [
@@ -207,7 +207,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Alguns admiram a beleza do templo, com as suas pedras e ofertas. Jesus anuncia que dele não ficará pedra sobre pedra. Os discípulos perguntam quando será, e ele fala de enganadores, guerras, terremotos, fome e sinais no céu. Mas logo acrescenta: “não vos assusteis”, porque não será logo o fim.",
         "Antes de tudo isso, diz Jesus, os discípulos serão perseguidos, levados a tribunais, entregues até por parentes e amigos. Ele não esconde a dificuldade. Mas faz da perseguição uma ocasião de testemunho e promete a sua própria sabedoria na hora de falar. A Igreja sabe que passará por provações antes da vinda do Senhor (CIC 675), e sabe também que não caminha sozinha.",
-        "A palavra final é de confiança: “não se perderá um só cabelo da vossa cabeça. Pela vossa paciência possuireis as vossas almas.” Em tempos de notícias ruins e de medo, o cristão não vive em pânico. Persevera, faz o bem que pode e sabe que a sua vida está nas mãos de Deus.",
+        "A palavra final é de confiança: “não se perderá um só cabelo da vossa cabeça. Pela vossa perseverança salvareis as vossas almas.” Em tempos de notícias ruins e de medo, o cristão não vive em pânico. Persevera, faz o bem que pode e sabe que a sua vida está nas mãos de Deus.",
       ],
       pergunta: "Senhor, dá-me paciência e firmeza nas provações.",
     },
@@ -215,7 +215,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Antes de falar do fim, Jesus prepara os discípulos para a perseguição. Eles serão presos, levados a tribunais, entregues até por pais, irmãos e amigos, e odiados por causa do seu nome. Os Atos dos Apóstolos e a história dos mártires mostram que isso aconteceu, e ainda acontece em muitos lugares.",
         "Jesus não promete que o discípulo será poupado do sofrimento. Promete outra coisa: a perseguição será ocasião de testemunho, e ele mesmo dará “palavras e uma sabedoria” a que ninguém poderá resistir. Não é preciso ensaiar a defesa; é preciso confiar.",
-        "Nem sempre a perseguição é prisão. Às vezes é a zombaria no trabalho, a incompreensão em casa, o desprezo por quem vai à missa e vive a fé. A palavra de Jesus vale também aí: “Pela vossa paciência possuireis as vossas almas.” A paciência cristã não é fraqueza; é a força de quem permanece fiel.",
+        "Nem sempre a perseguição é prisão. Às vezes é a zombaria no trabalho, a incompreensão em casa, o desprezo por quem vai à missa e vive a fé. A palavra de Jesus vale também aí: “Pela vossa perseverança salvareis as vossas almas.” A perseverança cristã não é fraqueza; é a força de quem permanece fiel.",
       ],
       pergunta: "Senhor, dá-me coragem de dar testemunho de ti sem medo.",
     },

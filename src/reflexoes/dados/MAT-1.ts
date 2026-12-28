@@ -93,11 +93,11 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 5:13-16": {
       paragrafos: [
-        "Logo depois das bem-aventuranças, Jesus diz aos discípulos quem eles são: “Vós sois o sal da terra.” “Vós sois a luz do mundo.” Não diz que devem tentar ser; diz que são. O sal dá sabor e conserva; a luz mostra o caminho. Mas o sal pode perder a força, e a lâmpada pode ficar escondida debaixo do alqueire.",
+        "Logo depois das bem-aventuranças, Jesus diz aos discípulos quem eles são: “Vós sois o sal da terra.” “Vós sois a luz do mundo.” Não diz que devem tentar ser; diz que são. O sal dá sabor e conserva; a luz mostra o caminho. Mas o sal pode perder a força, e a lâmpada pode ficar escondida debaixo da vasilha.",
         "A luz do discípulo não é dele. Vem de Cristo, que é a luz do mundo, e chega até nós pelo Batismo. Por isso Jesus termina dizendo que os homens devem ver as boas obras “e glorifiquem o vosso Pai, que está nos céus”. O bem que fazemos não aponta para nós, mas para Deus.",
         "Ser sal e luz não exige feitos extraordinários. Uma família que reza junta, um trabalhador honesto, uma vizinha que visita os doentes, um avô que conta aos netos a fé que recebeu: tudo isso dá sabor e claridade ao mundo. O perigo é o sal perder o gosto, quando a fé vira costume sem vida, ou a luz ficar escondida por vergonha ou preguiça.",
       ],
-      pergunta: "Onde a minha fé tem ficado escondida debaixo do alqueire?",
+      pergunta: "Onde a minha fé tem ficado escondida debaixo da vasilha?",
     },
     "MAT 10:7-13": {
       paragrafos: [
@@ -270,7 +270,7 @@ const parte: ParteDasReflexoes = {
     "MAT 10:34-11:1": {
       paragrafos: [
         "Jesus diz palavras que assustam: não veio trazer paz, mas espada, e os inimigos do homem serão os da sua própria casa. Não quer dizer que Jesus deseje a briga. Quer dizer que a escolha por ele às vezes divide, porque nem todos o aceitam.",
-        "Por isso ele pede o primeiro lugar no coração: quem ama pai, mãe, filho ou filha mais do que a ele não é digno dele. Pede também a cruz: tomá-la e segui-lo. “Quem perder a sua alma por mim a achará.” E, no fim, promete recompensa até para quem der um copo de água fria a um dos seus pequeninos.",
+        "Por isso ele pede o primeiro lugar no coração: quem ama pai, mãe, filho ou filha mais do que a ele não é digno dele. Pede também a cruz: tomá-la e segui-lo. “Quem perder a sua vida por mim a achará.” E, no fim, promete recompensa até para quem der um copo de água fria a um dos seus pequeninos.",
         "Amar Jesus acima de tudo não diminui o amor à família; ao contrário, o purifica e o torna mais verdadeiro. A cruz de cada dia se carrega no cuidado com os de casa, na doença, no trabalho. E nenhum gesto de bondade se perde, por menor que seja: um copo de água dado por amor a Cristo fica guardado diante de Deus.",
       ],
       pergunta: "Jesus ocupa o primeiro lugar no meu coração, antes de tudo e de todos?",
@@ -341,15 +341,15 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 13:24-30": {
       paragrafos: [
-        "Um homem semeia boa semente no seu campo. Enquanto todos dormem, o inimigo vem e semeia cizânia no meio do trigo. Quando as plantas crescem, aparecem as duas. Os servos querem arrancar a cizânia, mas o dono não deixa: arrancando uma, arrancariam também o trigo. A separação fica para a colheita.",
-        "A parábola toca numa pergunta antiga: por que o mal cresce no meio do bem? Jesus diz com clareza que o mal não vem do semeador: “Foi o homem inimigo que fez isso.” E mostra a paciência de Deus, que não tem pressa em julgar e dá tempo para a conversão.",
-        "Às vezes gostaríamos de uma Igreja, uma família, uma comunidade só de trigo. Mas o trigo e a cizânia crescem juntos, e muitas vezes passam também por dentro do nosso coração. Cabe a nós cuidar do trigo, sem desanimar diante do mal e sem querer fazer o papel de juiz. A colheita pertence a Deus.",
+        "Um homem semeia boa semente no seu campo. Enquanto todos dormem, o inimigo vem e semeia joio no meio do trigo. Quando as plantas crescem, aparecem as duas. Os servos querem arrancar o joio, mas o dono não deixa: arrancando um, arrancariam também o trigo. A separação fica para a colheita.",
+        "A parábola toca numa pergunta antiga: por que o mal cresce no meio do bem? Jesus diz com clareza que o mal não vem do semeador: “Foi um inimigo que fez isso.” E mostra a paciência de Deus, que não tem pressa em julgar e dá tempo para a conversão.",
+        "Às vezes gostaríamos de uma Igreja, uma família, uma comunidade só de trigo. Mas o trigo e o joio crescem juntos, e muitas vezes passam também por dentro do nosso coração. Cabe a nós cuidar do trigo, sem desanimar diante do mal e sem querer fazer o papel de juiz. A colheita pertence a Deus.",
       ],
       pergunta: "Sei ter com os outros a paciência que Deus tem comigo?",
     },
     "MAT 13:31-35": {
       paragrafos: [
-        "Jesus compara o Reino dos Céus a duas coisas pequenas. Um grão de mostarda, a menor das sementes, que cresce até virar árvore, onde as aves do céu fazem ninho. E um pouco de fermento, que uma mulher esconde em três medidas de farinha, até que tudo fique levedado.",
+        "Jesus compara o Reino dos Céus a duas coisas pequenas. Um grão de mostarda, a menor das sementes, que cresce até virar árvore, onde as aves do céu fazem ninho. E um pouco de fermento, que uma mulher esconde em três medidas de farinha, até que tudo fique fermentado.",
         "O Reino de Deus começa pequeno e escondido. Começou num menino nascido em Belém, num grupo de doze homens, num túmulo vazio. E cresceu até acolher povos de toda a terra. A força não está no tamanho, mas na vida que Deus põe dentro. O fermento não aparece, mas transforma a massa inteira.",
         "Isso consola quem acha que faz pouco. Uma oração em casa, uma criança na catequese, um gesto de bondade no bairro: são sementes e fermento. Não vemos o resultado logo, mas Deus faz crescer. A fé de muitos de nós começou com uma avó que rezava o terço.",
       ],
@@ -365,8 +365,8 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 13:36-43": {
       paragrafos: [
-        "Em casa, longe da multidão, os discípulos pedem a Jesus que explique a parábola da cizânia. Ele explica com clareza: quem semeia a boa semente é o Filho do Homem; o campo é o mundo; a boa semente são os filhos do Reino; a cizânia, os maus filhos; o inimigo é o diabo; a colheita é o fim do mundo.",
-        "Jesus fala com seriedade do juízo final. Haverá uma separação, e os que praticam a iniquidade serão lançados na fornalha de fogo. Mas a palavra final é de luz: “os justos resplandecerão como o sol no Reino de seu Pai”. A Igreja crê que Cristo virá na glória para julgar os vivos e os mortos, e que então o Reino de Deus chegará à sua plenitude (CIC 1038-1042).",
+        "Em casa, longe da multidão, os discípulos pedem a Jesus que explique a parábola do joio. Ele explica com clareza: quem semeia a boa semente é o Filho do Homem; o campo é o mundo; a boa semente são os filhos do Reino; o joio, os maus filhos; o inimigo é o diabo; a colheita é o fim do mundo.",
+        "Jesus fala com seriedade do juízo final. Haverá uma separação, e os que fazem o mal serão lançados na fornalha de fogo. Mas a palavra final é de luz: “os justos resplandecerão como o sol no Reino de seu Pai”. A Igreja crê que Cristo virá na glória para julgar os vivos e os mortos, e que então o Reino de Deus chegará à sua plenitude (CIC 1038-1042).",
         "Os discípulos não ficaram com a dúvida: foram perguntar a Jesus em casa. Também nós podemos levar à oração aquilo que não entendemos. Pensar no fim não é viver com medo, mas viver com seriedade. Enquanto há tempo, Deus espera a nossa conversão e nos dá a graça de crescer como trigo bom.",
       ],
       pergunta: "Vivo como quem sabe que um dia estará diante de Deus?",
@@ -461,7 +461,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 11:2-11": {
       paragrafos: [
-        "João está no cárcere e ouve falar das obras de Cristo. Manda perguntar: “És tu aquele que há de vir, ou é outro que esperamos?” Jesus não responde com um simples sim. Manda contar o que estão vendo: cegos que veem, coxos que andam, leprosos limpos, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres.",
+        "João está no cárcere e ouve falar das obras de Cristo. Manda perguntar: “És tu aquele que há de vir, ou é outro que esperamos?” Jesus não responde com um simples sim. Manda contar o que estão vendo: cegos que veem, mancos que andam, leprosos limpos, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres.",
         "São os sinais que os profetas tinham anunciado para o tempo do Messias. Jesus deixa que os fatos falem. Depois elogia João diante da multidão: não era uma cana agitada pelo vento nem um homem de roupas finas; era profeta, e mais do que profeta, o mensageiro que prepara o caminho. Entre os nascidos de mulher, ninguém foi maior do que ele.",
         "São João Crisóstomo explica que João mandou os discípulos para que eles mesmos vissem as obras e cressem em Jesus. Também nós, nas horas escuras, podemos levar a ele as nossas perguntas. E a resposta continua a mesma: olhar as obras de Deus. A alegria do Advento nasce daí: o Senhor está perto e já age no meio de nós, sobretudo entre os pobres e os que sofrem.",
       ],
@@ -470,7 +470,7 @@ const parte: ParteDasReflexoes = {
     "MAT 1:1-17": {
       paragrafos: [
         "A genealogia de Jesus abre o Evangelho de Mateus. São três séries de catorze gerações: de Abraão a Davi, de Davi à deportação para a Babilônia, e da deportação até Cristo. Mateus quer mostrar que Jesus é o filho de Abraão, herdeiro da promessa, e o filho de Davi, o rei esperado.",
-        "Na lista aparecem nomes que surpreendem. Junto com patriarcas e reis, há mulheres estrangeiras, como Raab e Rute, e histórias marcadas pelo pecado, como a de Davi com “aquela que tinha sido de Urias”. Deus não escolheu uma família perfeita. Entrou numa história verdadeira, com luzes e sombras, para salvá-la por dentro.",
+        "Na lista aparecem nomes que surpreendem. Junto com patriarcas e reis, há mulheres estrangeiras, como Raab e Rute, e histórias marcadas pelo pecado, como a de Davi com “aquela que tinha sido mulher de Urias”. Deus não escolheu uma família perfeita. Entrou numa história verdadeira, com luzes e sombras, para salvá-la por dentro.",
         "Nestes dias que antecedem o Natal, a lista de nomes nos lembra que Deus é fiel ao longo do tempo. Cumpre as promessas, ainda que demore, ainda que os homens falhem. A nossa história pessoal, com seus capítulos difíceis, também pode ser lugar da ação de Deus.",
       ],
       pergunta: "Confio que Deus age também nos capítulos difíceis da minha história?",
@@ -582,7 +582,7 @@ const parte: ParteDasReflexoes = {
     "MAT 13:1-23": {
       paragrafos: [
         "Jesus fala à multidão sentado num barco e conta a parábola do semeador. A semente cai à beira do caminho, no terreno pedregoso, entre os espinhos e em boa terra. Depois, a sós com os discípulos, explica por que fala em parábolas e o sentido de cada terreno.",
-        "A semente é “a palavra do Reino”. À beira do caminho, ela é arrancada pelo Maligno antes de entrar no coração. No terreno pedregoso, é recebida com alegria, mas não tem raiz, e a primeira dificuldade a seca. Entre os espinhos, os cuidados deste mundo e o engano das riquezas a sufocam. Na boa terra, é ouvida, entendida e dá fruto. O semeador é generoso e lança a semente em todo lugar.",
+        "A semente é “a palavra do Reino”. À beira do caminho, ela é arrancada pelo Maligno antes de entrar no coração. No terreno pedregoso, é recebida com alegria, mas não tem raiz, e a primeira dificuldade a seca. Entre os espinhos, as preocupações deste mundo e o engano das riquezas a sufocam. Na boa terra, é ouvida, entendida e dá fruto. O semeador é generoso e lança a semente em todo lugar.",
         "Todos temos um pouco de cada terreno. A Palavra que ouvimos na Missa pode se perder no caminho de volta para casa. Para que crie raiz, é preciso guardá-la, voltar a ela durante a semana, rezar com ela. E arrancar os espinhos: a ansiedade e o apego ao dinheiro, que não deixam a Palavra respirar.",
       ],
       pergunta: "O que pode ajudar a Palavra de Deus a criar raiz em mim nesta semana?",
@@ -597,9 +597,9 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 13:24-43": {
       paragrafos: [
-        "Jesus conta três parábolas do Reino: o trigo e a cizânia crescendo juntos no mesmo campo até a colheita; o grão de mostarda, a menor das sementes, que vira árvore; e o fermento que leveda toda a massa. Depois, em casa, explica aos discípulos a parábola da cizânia.",
-        "O campo é o mundo, a boa semente são os filhos do Reino, a cizânia é semeada pelo inimigo, que é o diabo. O dono do campo não deixa arrancá-la antes do tempo, para não perder o trigo. É a paciência de Deus, que espera a conversão. No fim haverá juízo, e os justos resplandecerão como o sol. A mostarda e o fermento mostram que o Reino começa pequeno e cresce por dentro, com a força de Deus.",
-        "Estas parábolas nos curam de duas tentações: a de desanimar porque o mal parece forte e a de querer arrancar à força tudo o que nos parece cizânia. Deus é o senhor da colheita. A nós cabe ser trigo bom e fermento escondido na massa: na família, no trabalho, na comunidade.",
+        "Jesus conta três parábolas do Reino: o trigo e o joio crescendo juntos no mesmo campo até a colheita; o grão de mostarda, a menor das sementes, que vira árvore; e o fermento que leveda toda a massa. Depois, em casa, explica aos discípulos a parábola do joio.",
+        "O campo é o mundo, a boa semente são os filhos do Reino, o joio é semeado pelo inimigo, que é o diabo. O dono do campo não deixa arrancá-la antes do tempo, para não perder o trigo. É a paciência de Deus, que espera a conversão. No fim haverá juízo, e os justos resplandecerão como o sol. A mostarda e o fermento mostram que o Reino começa pequeno e cresce por dentro, com a força de Deus.",
+        "Estas parábolas nos curam de duas tentações: a de desanimar porque o mal parece forte e a de querer arrancar à força tudo o que nos parece joio. Deus é o senhor da colheita. A nós cabe ser trigo bom e fermento escondido na massa: na família, no trabalho, na comunidade.",
       ],
       pergunta: "Onde Deus me pede para ser fermento, com paciência e sem desânimo?",
     },
@@ -607,7 +607,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Jesus explica aos discípulos a parábola do semeador. A semente é a palavra do Reino. Quem a ouve e não a entende perde-a para o Maligno, como a semente comida pelas aves. Quem a recebe com alegria, mas sem raiz, desanima na primeira perseguição. Quem a deixa entre os espinhos a vê sufocada pelos cuidados do mundo e pelo engano das riquezas.",
         "Só na boa terra a semente dá fruto: em quem “ouve a palavra, a entende e dá fruto”. Ouvir, entender e dar fruto são três passos. Não basta ouvir; é preciso deixar a Palavra entrar e transformar a vida. E o fruto não é igual para todos: cem, sessenta, trinta.",
-        "Jesus fala de “engano das riquezas”. O dinheiro promete segurança e acaba tomando o espaço de Deus. Os cuidados deste mundo, as preocupações de cada dia, também podem sufocar. Para preparar a boa terra, ajuda reservar todos os dias um momento de silêncio com o Evangelho.",
+        "Jesus fala de “engano das riquezas”. O dinheiro promete segurança e acaba tomando o espaço de Deus. As preocupações deste mundo, as de cada dia, também podem sufocar. Para preparar a boa terra, ajuda reservar todos os dias um momento de silêncio com o Evangelho.",
       ],
       pergunta: "Que espinhos estão sufocando a Palavra de Deus no meu coração?",
     },
@@ -630,7 +630,7 @@ const parte: ParteDasReflexoes = {
     "MAT 11:16-19": {
       paragrafos: [
         "Jesus compara a sua geração a meninos sentados na praça, que reclamam dos companheiros: tocaram música, e ninguém dançou; cantaram lamento, e ninguém chorou. Nada agrada.",
-        "Veio João, austero, que não comia nem bebia, e disseram que tinha demônio. Veio Jesus, que come e bebe com publicanos e pecadores, e disseram que era “comilão e bebedor de vinho”. Quem não quer se converter sempre encontra uma desculpa. Mas “a sabedoria foi justificada pelos seus filhos”: os frutos mostram que Deus agia nos dois.",
+        "Veio João, austero, que não comia nem bebia, e disseram que tinha demônio. Veio Jesus, que come e bebe com publicanos e pecadores, e disseram que era “comilão e bebedor de vinho”. Quem não quer se converter sempre encontra uma desculpa. Mas “a sabedoria foi reconhecida como justa pelos seus filhos”: os frutos mostram que Deus agia nos dois.",
         "Também nós podemos inventar razões para não ouvir a Deus. A Igreja é exigente demais, ou não é exigente o bastante; o padre fala muito, ou fala pouco. Deus vem até nós de muitos modos e pede um coração disponível, que não fique esperando a forma perfeita para responder.",
       ],
       pergunta: "Que desculpa tenho usado para não responder ao que Deus me pede?",
@@ -653,7 +653,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 10:37-42": {
       paragrafos: [
-        "Jesus faz pedidos fortes: quem ama pai ou mãe, filho ou filha, mais do que a ele, não é digno dele. Quem não toma a sua cruz e não o segue também não. E diz: “Quem acha a sua alma a perderá; e quem perder a sua alma por mim a achará.”",
+        "Jesus faz pedidos fortes: quem ama pai ou mãe, filho ou filha, mais do que a ele, não é digno dele. Quem não toma a sua cruz e não o segue também não. E diz: “Quem acha a sua vida a perderá; e quem perder a sua vida por mim a achará.”",
         "Jesus pede o primeiro lugar, e só Deus pode pedir isso. Amar Jesus acima de todos não tira o amor à família; põe esse amor em ordem. Depois o Evangelho fala de acolhida: quem recebe os enviados recebe Jesus, e quem recebe Jesus recebe o Pai. Nenhum gesto se perde, nem um copo de água fria dado a um pequenino por ser discípulo.",
         "A cruz de cada dia muitas vezes está dentro de casa: cuidar de um doente, ter paciência com quem é difícil, renunciar ao próprio gosto. A acolhida também: abrir a porta, servir um café, ouvir quem precisa. Jesus promete que tudo isso tem recompensa diante do Pai.",
       ],

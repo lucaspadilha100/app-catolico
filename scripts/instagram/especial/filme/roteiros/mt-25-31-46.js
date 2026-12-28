@@ -68,7 +68,7 @@ const planos = [
     const u = sai((t - 0.1) / 0.8), c = chaves(t, [[0, 540, 760, 1], [d, 540, 800, 1.18]]);
     return gloria(c, t) + cam(c, feixe(540, 100, 540, 1250, 110, 340, 0.7) + rei(540, 1140, 2.5, t, { ajoelha: [[0.3, 0], [0.9, 0.7]], pose: "abre", cara: "riso", olhar: S(t * 4) * 0.5, cima: -0.4 }) + [["menina", -200, 330, 1], ["menino2", 1280, 760, -1], ["menino", -460, 160, 1], ["menina2", 1540, 930, -1]].map(([q, a, b, e], i) => P(q, lerp(a, b, u), 1240 + (i > 1 ? 40 : 0), 2.2, t, { dir: e, anda: u < 0.97 ? "corre" : 0, pose: u < 0.97 ? "alegria" : i % 2 ? "abre" : "alegria", cara: "riso", olhar: 0.7, cima: 0.4, k: i * 2 })).reverse().join(""));
   } },
-  { f: 4, ref: "Mt 25,34", t: "possuí o Reino que vos está preparado", tr: "funde", som: [[0.4, "porta"], [0.8, "coro"]], d: (t, d) => {
+  { f: 4, ref: "Mt 25,34", t: "tomai posse do Reino que vos está preparado", tr: "funde", som: [[0.4, "porta"], [0.8, "coro"]], d: (t, d) => {
     const u = ease((t - 0.35) / 1.1), c = chaves(t, [[0, 540, 780, 1], [d, 540, 760, 1.18]]);
     return gloria(c, t, "#f3d793") + cam(c, g(540, 1100, 1.1, portao(t, u)) + raios(540, 760, 900 * u, t, 22, 0.6)) + P("menina", 190, 1330, 2.7, t, { pose: [[0, "maos"], [0.8, "alegria"]], cara: [[0, "surpresa"], [1, "riso"]], olhar: 0.6, cima: 0.8 }) + P("idoso", 420, 1400, 2.2, t, { pose: [[0, "peito"], [1, "cobre"]], cara: "surpresa", olhar: 0.3, cima: 0.8, k: 3, tomba: -5 * u }) + P("mulher", 700, 1400, 2.2, t, { dir: -1, pose: [[0, "maos"], [0.9, "abre"]], cara: [[0, "surpresa"], [1, "riso"]], olhar: 0.3, cima: 0.8, k: 5 }) + P("menino2", 930, 1330, 2.7, t, { dir: -1, pose: [[0, "procura"], [1.1, "alegria"]], cara: [[0, "surpresa"], [1, "riso"]], olhar: 0.6, cima: 0.8, k: 7 });
   } },

@@ -58,7 +58,7 @@ const planos = [
     const c = chaves(t, [[0, 420, 790, 1.08], [d, 640, 790, 1.08]]);
     return cana(c, t, "noite") + cam(c, talhaPedra(1010, 1230, 1.4, t, { cor: AGUA2, n: 0.4 }) + [["homem2", 820, 2.1], ["mulher", 610, 2.05], ["menino", 440, 2.2], ["idosa", 260, 2], ["homem", 40, 2.1], ["menina", -140, 2.2], ["pastor", 1260, 2]].map(([n, x, s], i) => P(n, x, 1240, s, t, { dir: x > 1100 ? -1 : 1, pose: i === 0 ? "estende" : i === 6 ? "maos" : ["maos", "ergue", "peito", "ora", "alegria"][i - 1], cara: i % 2 ? "riso" : "feliz", olhar: 0.6, k: i * 2 })).join("") + pingo(935, 1000, 1190, t, AGUA2, 3));
   }, {}),
-  V2(6, 6, "cada uma levava dois ou três almudes.", (t, d) => {
+  V2(6, 6, "cada uma levava dois ou três barris pequenos.", (t, d) => {
     const q = t > d * 0.55, c = chaves(t, [[0, 540, 780, 1.12], [d, 540, 770, 1.02]]);
     return cana([540, 760, 1.4], t, "noite") + cam(c, clarao(560, 900, 560, 0.6) + g(560, 1500, 1, P("menino", 40, -640 + (q ? 14 : 0) + S(t * 8) * 4, 2.7, t, { pose: q ? "alegria" : "maos", cara: q ? "riso" : "surpresa", olhar: 0.3, cima: 0.2 })) + talhaPedra(590, 1330, 2.45, t) + servente(1, 170, 1330, 2.5, t, { pose: q ? "coca" : "abre", cara: "riso", olhar: 0.7, cima: 0.3 }) + [0, 1, 2].map((i) => g(950 + (i % 2) * 60 - (i === 2 ? 20 : 0), 1330 - (i === 2 ? 130 : i * 6), pop(t, 0.2 + i * 0.35, 0.4), jarro2(["#d98a4a", "#c9723f", "#e0a060"][i], 0, 1.15))).join(""));
   }, { som: [[0.3, "batida"], [1.5, "risada"]] }),

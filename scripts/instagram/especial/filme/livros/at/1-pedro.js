@@ -36,7 +36,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return quartoA(3)(c, t) + cam(c, turmaA(t, [["pedro", 540, 1380, 3.1, { fala: 1, pose: "noPeito", cara: "triste", olhar: [[0, 0.3], [1, -0.3]], cima: -0.3 }], ["joao", 60, 1340, 2.5, { cara: "triste", olhar: 0.7, cima: -0.2 }], ["tiago", 1030, 1340, 2.5, { cara: "triste", olhar: 0.6, cima: -0.3 }]]));
   }, { tr: "funde" }),
-  A1("18a", "Este homem adquiriu um campo com o preço da iniquidade", (t, d) => {
+  A1("18a", "Este homem adquiriu um campo com o preço do seu pecado", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 1000);
     return campoA("tarde", { x: 960 })(c, t) + cam(c, g(540, 1150, 2.1, bolsinha(1)) + vezes(12, (i) => { const u = ease((t - 0.2 - i * 0.07) / 0.5); return u <= 0 ? "" : prata(560 + (i - 5) * 62 * u, lerp(1090, 1180 + (i % 3) * 26, u) - 90 * S(u * PI), 1.05, i * 30); }) + g(-210, 1120, 1.4, secaA(t)) + g(1310, 1120, 1.2, secaA(t + 2)));
   }, { tr: "funde", som: [[0.3, "batida"], [0.6, "vento"]] }),

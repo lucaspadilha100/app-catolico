@@ -209,7 +209,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return lugarSanto([540, 780, 1.3], t, { luz: 1 }) + cam(c, clarao(540, 800, 900, 1) + raios(540, 800, 1000, t, 30, 0.45) + gab(540, 1260, 2.35, t, { pose: [[0, "maos"], [0.9, "peito"]], fala: 1, cara: "feliz", olhar: [[0, -0.5], [1, 0]] })) + letreiro("Gabriel", 540, 370, 170, t, 0.9);
   }, { tr: "luz", som: [[0.3, "vento"]] }),
-  L1("a", 19, "que assisto diante de Deus,", (t, d) => {
+  L1("a", 19, "que estou na presença de Deus,", (t, d) => {
     const c = [540, lerp(860, 740, ease(t / d)), 1.04];
     return ret("#5a7ac0") + clarao(540, 260, 1200, 1) + ceuDoPai(t, 1) + cam(c, nuvens6(t, 1190) + gab(540, 1200, 2.4, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.9 }) + [[-190, 1], [1270, -1]].map(([x, l], i) => gab(x, 1140, 1.8, t, { dir: l, pose: "eleva7", cara: "riso", cima: 0.9, k: i * 3 + 7 })).join("") + nuvens6(t + 4, 1290));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

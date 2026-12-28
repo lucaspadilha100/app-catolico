@@ -53,7 +53,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.13, 540, 740);
     return portico3("ouro")(c, t) + cam(c, turmaA(t, [["joao", 850, 1370, 2.75, { dir: -1, cara: "feliz", pose: "maos", olhar: -0.5 }], ["pedro", 380, 1390, 2.9, { dir: 1, fala: 1, cara: "feliz", pose: "noPeito", olhar: -0.4 }]]) + turmaA(t, [["menina", -170, 1330, 2.3, { dir: 1, cara: "surpresa", olhar: 0.7 }], ["avoh", 1290, 1320, 2.3, { dir: -1, cara: "surpresa", olhar: 0.7 }]]));
   }, { tr: "funde" }),
-  A3("12a", "como se por nossa virtude ou poder", (t, d) => {
+  A3("12a", "como se por nossa força ou santidade", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 770);
     return patio3("ouro", { x: 760 })(c, t) + cam(c, turmaA(t, [["joao", 900, 1290, 2.3, { dir: -1, cara: "feliz", pose: "nega", olhar: 0.5 }], ["homemB", -130, 1280, 2.1, { dir: 1, cara: "surpresa" }], ["parente2", 1230, 1280, 2.1, { dir: -1, cara: "surpresa" }]]) + at("pedro", 400, 1350, 2.7, t, { fala: 1, cara: "feliz", pose: "pasmoA", olhar: [[0, -0.6], [0.6, 0.6], [1.2, -0.4]] }));
   }),

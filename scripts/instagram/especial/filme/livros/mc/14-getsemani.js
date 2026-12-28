@@ -11,11 +11,11 @@ const planos = [
     const x = 430 + t * 60, c = [540, 780, 1.04];
     return getsemani([lerp(480, 560, t / d), 780, 1.04], t, { semArvore: 1 }) + luar() + cam(c, halo(x + 130, 1225, 2.1) + ap("tiago", x - 400, 1200, 1.85, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + ap("andre", x - 560, 1190, 1.8, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + ap("pedro", x - 170, 1230, 1.95, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + J(x + 130, 1225, 2.1, t, { anda: "anda", cara: "serio", fala: [[0, 0], [0.6, 1]], olhar: [[0, 0.5], [0.6, -0.6]] }) + ap("joao", x + 400, 1220, 1.9, t, { dir: 1, anda: "anda", cara: "feliz", olhar: -0.6 }));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),
-  V(1, 27, "“Todos vós vos escandalizareis", (t, d) => {
+  V(1, 27, "“Esta noite todos vós ficareis abalados na fé", (t, d) => {
     const c = chaves(t, [[0, 440, 790, 1.08], [d, 580, 790, 1.08]]);
     return getsemani(c, t, { semArvore: 1 }) + luar() + cam(c, ["andre", "joao", "pedro", "tiago", "tome", "mateus"].map((n, i) => ap(n, -120 + i * 265, 1300 + (i % 2) * 24, 2.25, t, { cara: [[0, "feliz"], [0.15 + i * 0.18, "surpresa"]], pose: [[0, "maos"], [0.2 + i * 0.18, i % 2 ? "peito" : "queixo"]], olhar: i < 3 ? 0.6 : -0.6 })).join("")) + folhas(t, 10, "#6f8a90");
   }, { som: [[0.4, "vento"]] }),
-  V(1, 27, "por minha causa esta noite,", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 780, 0.6) + J(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "triste", olhar: [[0, -0.6], [0.9, 0.6]] })),
+  V(1, 27, "por minha causa,", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 780, 0.6) + J(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "triste", olhar: [[0, -0.6], [0.9, 0.6]] })),
   V(1, 27, "pois está escrito:", (t, d) => jardimPerto(t) + multiplica("#30386a", 0.55) + clarao(540, 760, 900, 0.95) + raios(540, 760, 1000, t, 24, 0.35) + g(540, 780, lerp(1.75, 1.9, t / d), rolo(t, 1, lerp(0.3, 1, sai(t / 0.6)), 6)), { tr: "luz" }),
   V(1, 27, "‘Ferirei o pastor,", (t, d) => {
     const u = ease((t - 0.6) / 0.5), c = zum(t, d, 1.02, 1.1);
@@ -37,11 +37,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return getsemani(c, t, { semArvore: 1 }) + luar() + cam(c, halo(760, 1220, 2.2) + ap("tiago", 60, 1195, 1.8, t, { pose: "maos", cara: "serio", olhar: 0.6 }) + ap("andre", -110, 1200, 1.8, t, { pose: "maos", cara: "serio", olhar: 0.6 }) + J(760, 1220, 2.2, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.7 }) + ap("joao", 1040, 1200, 1.8, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }) + ap("pedro", lerp(250, 380, ease(t / 0.5)), 1235, 2.25, t, { anda: t < 0.5 ? "anda" : 0, pose: t < 0.5 ? undefined : "prega", fala: [[0, 0], [0.8, 1]], cara: "firme", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  V(3, 29, "se escandalizem por tua causa,", (t, d) => {
+  V(3, 29, "percam a fé em ti,", (t, d) => {
     const c = zum(t, d, 1.04, 1.1);
     return jardimPerto(t, 400) + luar() + cam(c, ["tome", "mateus", "filipe", "menor"].map((n, i) => ap(n, 90 + i * 300, 1290 + (i % 2) * 24, 2.2, t, { dir: i < 2 ? 1 : -1, cara: [[0, "surpresa"], [0.8, "triste"]], pose: ["peito", "queixo", "abraca", "maos"][i], olhar: [[0, 0.7], [0.9, -0.6]], cima: [[0, 0], [0.9, -0.4]] })).join(""));
   }),
-  V(3, 29, "eu não me escandalizarei.”", (t, d) => jardimPerto(t) + luar(0.25) + clarao(760, 760, 640, 0.5) + ap("pedro", 540, 1480, lerp(3.2, 3.4, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "firme", olhar: 0.6, cima: 0.2 }), { som: [[0.4, "batida"]] }),
+  V(3, 29, "eu não a perderei.”", (t, d) => jardimPerto(t) + luar(0.25) + clarao(760, 760, 640, 0.5) + ap("pedro", 540, 1480, lerp(3.2, 3.4, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "firme", olhar: 0.6, cima: 0.2 }), { som: [[0.4, "batida"]] }),
   V(4, 30, "Jesus lhe respondeu: “Em verdade te digo:", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return jardimPerto(t) + luar(0.25) + cam(c, halo(690, 1340, 2.7, 0.85) + ap("pedro", 270, 1340, 2.4, t, { pose: "peito", cara: [[0, "firme"], [1, "surpresa"]], olhar: 0.7, cima: 0.2 }) + J(730, 1340, 2.7, t, { dir: -1, pose: [[0, "maos"], [0.8, "estende"]], fala: [[0, 0], [1, 1]], cara: "feliz", olhar: 0.7 }));

@@ -84,7 +84,7 @@ const conteudo: ConteudoDoDesafio = {
         { leitura: "ISA 35:1-6" },
         {
           texto:
-            "O deserto vai florir, os cegos verão, o coxo saltará como o cervo. Quando João Batista mandou perguntar se Jesus era aquele que havia de vir, Jesus respondeu apontando estes mesmos sinais (Mt 11,2-5). Diante do que parece seco e sem saída, Maria nos ensina a crer que para Deus nada é impossível.",
+            "O deserto vai florir, os cegos verão, o manco saltará como o cervo. Quando João Batista mandou perguntar se Jesus era aquele que havia de vir, Jesus respondeu apontando estes mesmos sinais (Mt 11,2-5). Diante do que parece seco e sem saída, Maria nos ensina a crer que para Deus nada é impossível.",
         },
         {
           pratica:

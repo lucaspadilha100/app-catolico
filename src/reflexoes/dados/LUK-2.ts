@@ -69,7 +69,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 10:25-37": {
       paragrafos: [
-        "Um doutor da lei quer pôr Jesus à prova e pergunta o que deve fazer para possuir a vida eterna. Ele mesmo sabe a resposta: amar a Deus de todo o coração e o próximo como a si mesmo. Mas, querendo justificar-se, faz outra pergunta: “E quem é o meu próximo?” Jesus responde com uma história.",
+        "Um doutor da lei quer pôr Jesus à prova e pergunta o que deve fazer para ganhar a vida eterna. Ele mesmo sabe a resposta: amar a Deus de todo o coração e o próximo como a si mesmo. Mas, querendo justificar-se, faz outra pergunta: “E quem é o meu próximo?” Jesus responde com uma história.",
         "Um homem é assaltado e deixado quase morto na estrada. Passa um sacerdote, passa um levita, e os dois seguem ao largo. Quem para é um samaritano, alguém de quem os judeus desconfiavam. Ele se enche de compaixão, trata as feridas, leva o ferido à hospedaria, paga e promete voltar. No fim, Jesus vira a pergunta ao contrário: não importa saber quem merece ser meu próximo, mas de quem eu me faço próximo. Santo Ambrósio, no seu Comentário ao Evangelho de São Lucas, viu no samaritano o próprio Cristo, que se inclinou sobre a humanidade ferida.",
         "Todos os dias passamos por alguém caído: um vizinho sozinho, um parente doente, um pobre na esquina. Sempre há motivos para passar ao largo: pressa, medo, falta de jeito. A palavra de Jesus é simples e não deixa saída: “Vai, e faze tu o mesmo.” A caridade começa com a decisão de parar.",
       ],
@@ -86,7 +86,7 @@ const parte: ParteDasReflexoes = {
     "LUK 11:1-13": {
       paragrafos: [
         "Os discípulos veem Jesus orando e pedem: “Senhor, ensina-nos a orar.” Ele lhes entrega o Pai-Nosso, que começa pelo nome do Pai e pelo seu Reino e depois pede o pão de cada dia, o perdão e a força na tentação. A Igreja chama essa oração de resumo de todo o Evangelho (CIC 2761).",
-        "Em seguida, Jesus conta a história do amigo que bate à porta à meia-noite e só consegue os pães por causa da insistência. E conclui: “pedi, e vos será dado; buscai, e achareis; batei, e vos será aberto.” Se um pai, mesmo sendo mau, não dá uma pedra ao filho que pede pão, quanto mais o Pai do céu dará o espírito bom aos que lho pedirem. O maior dom da oração é o próprio Espírito de Deus.",
+        "Em seguida, Jesus conta a história do amigo que bate à porta à meia-noite e só consegue os pães por causa da insistência. E conclui: “pedi, e vos será dado; buscai, e achareis; batei, e vos será aberto.” Se um pai, mesmo sendo mau, não dá uma pedra ao filho que pede pão, quanto mais o Pai do céu dará o espírito bom aos que lhe pedirem. O maior dom da oração é o próprio Espírito de Deus.",
         "Às vezes desanimamos porque não recebemos o que pedimos, ou não do jeito que queríamos. Jesus não promete que toda oração será atendida como imaginamos, mas garante que nenhuma fica sem resposta. A oração perseverante vai mudando o nosso coração, até pedirmos o que o Pai deseja nos dar. Rezar o Pai-Nosso devagar, sentindo cada palavra, já é começar.",
       ],
       pergunta: "Que pedido eu deixei de fazer a Deus por desânimo e posso retomar com confiança?",
@@ -126,7 +126,7 @@ const parte: ParteDasReflexoes = {
     "LUK 14:1.7-14": {
       paragrafos: [
         "Num sábado, Jesus vai comer na casa de um chefe dos fariseus, e todos o observam. Mas ele também observa: vê os convidados escolhendo os primeiros lugares. Conta então uma parábola sobre a festa de casamento: quem se senta no primeiro lugar arrisca ser mandado para o último; quem escolhe o último pode ser chamado mais para cima. “Todo aquele que se exalta será humilhado, e todo aquele que se humilha será exaltado.”",
-        "Depois fala ao dono da casa: quando der um banquete, convide os pobres, os aleijados, os coxos e os cegos, que não têm como retribuir. A recompensa virá na ressurreição dos justos. Jesus ensina duas formas de humildade: a de quem não se põe acima dos outros e a de quem dá sem esperar volta. As duas nascem do mesmo lugar, de quem sabe que tudo é dom.",
+        "Depois fala ao dono da casa: quando der um banquete, convide os pobres, os aleijados, os mancos e os cegos, que não têm como retribuir. A recompensa virá na ressurreição dos justos. Jesus ensina duas formas de humildade: a de quem não se põe acima dos outros e a de quem dá sem esperar volta. As duas nascem do mesmo lugar, de quem sabe que tudo é dom.",
         "Também nós disputamos lugares, às vezes sem perceber: a última palavra numa conversa, o reconhecimento no trabalho, a posição na família. E gostamos de favores que voltam. O Evangelho nos convida a escolher o último lugar com alegria e a abrir a mesa a quem não pode pagar. Foi o que Cristo fez, ao se fazer servo de todos.",
       ],
       pergunta: "Quem eu posso convidar ou ajudar sem esperar nada em troca?",
@@ -158,7 +158,7 @@ const parte: ParteDasReflexoes = {
     "LUK 7:31-35": {
       paragrafos: [
         "Jesus compara a sua geração a crianças sentadas na praça que não aceitam nenhuma brincadeira: tocam flauta e ninguém dança, cantam lamentos e ninguém chora. João Batista veio austero, sem comer pão nem beber vinho, e diziam que estava possuído. Jesus veio comendo e bebendo, sentando-se com publicanos e pecadores, e o chamaram de comilão e amigo do vinho.",
-        "Quando não queremos nos converter, sempre achamos um defeito no mensageiro. Se é exigente, é duro demais; se é acolhedor, é permissivo demais. É um jeito de fugir da palavra de Deus sem dizer isso abertamente. Mas “a sabedoria foi justificada por todos os seus filhos”: quem tem o coração aberto reconhece Deus tanto no deserto de João quanto na mesa de Jesus.",
+        "Quando não queremos nos converter, sempre achamos um defeito no mensageiro. Se é exigente, é duro demais; se é acolhedor, é permissivo demais. É um jeito de fugir da palavra de Deus sem dizer isso abertamente. Mas “a sabedoria foi reconhecida como justa por todos os seus filhos”: quem tem o coração aberto reconhece Deus tanto no deserto de João quanto na mesa de Jesus.",
         "Vale perguntar se não fazemos o mesmo com a Igreja, com o padre da paróquia, com quem nos corrige. Antes de reclamar do jeito, podemos acolher o que Deus nos diz por meio dele.",
       ],
       pergunta: "Que desculpa eu uso para não ouvir o que Deus me diz por meio de outras pessoas?",
@@ -342,7 +342,7 @@ const parte: ParteDasReflexoes = {
     "LUK 12:35-38": {
       paragrafos: [
         "Jesus pede aos discípulos que estejam com a cintura cingida e as tochas acesas, como servos que esperam o senhor voltar de uma festa de casamento. Não sabem a hora. Pode ser na segunda vigília, pode ser na terceira, no meio da noite. Querem abrir a porta assim que ele chegar e bater.",
-        "Então vem uma promessa surpreendente: “ele se cingirá, os fará sentar à mesa e, passando entre eles, os servirá.” O senhor que volta não vem cobrar, vem servir os que o esperavam. É uma imagem do que Cristo fez na Última Ceia, quando lavou os pés dos discípulos, e do banquete que nos prepara no céu.",
+        "Então vem uma promessa surpreendente: “ele porá o avental, os fará sentar à mesa e, passando entre eles, os servirá.” O senhor que volta não vem cobrar, vem servir os que o esperavam. É uma imagem do que Cristo fez na Última Ceia, quando lavou os pés dos discípulos, e do banquete que nos prepara no céu.",
         "Vigiar é manter a fé acesa nas noites da vida: no cansaço, na doença, na espera longa. A tocha se alimenta com a oração e os sacramentos. Quem espera assim não vive com medo da chegada do Senhor, mas com o desejo de abrir a porta para ele.",
       ],
       pergunta: "O que mantém acesa a minha fé nas horas de noite e de espera?",
@@ -397,7 +397,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 14:12-14": {
       paragrafos: [
-        "Jesus está à mesa na casa de um chefe dos fariseus e fala ao anfitrião: quando der um almoço ou um jantar, não chame só os amigos, os irmãos, os parentes e os vizinhos ricos, que podem retribuir. Convide os pobres, os aleijados, os coxos e os cegos.",
+        "Jesus está à mesa na casa de um chefe dos fariseus e fala ao anfitrião: quando der um almoço ou um jantar, não chame só os amigos, os irmãos, os parentes e os vizinhos ricos, que podem retribuir. Convide os pobres, os aleijados, os mancos e os cegos.",
         "A razão é simples: eles não têm com que pagar. E justamente por isso o anfitrião será bem-aventurado, porque a recompensa virá “na ressurreição dos justos”. Jesus ensina a gratuidade, o amor que não calcula retorno. É o modo como Deus nos ama: ele nos convidou à sua mesa sem que pudéssemos retribuir.",
         "Muitas das nossas gentilezas esperam volta, mesmo sem perceber: um favor por outro, um presente por outro. Não é errado conviver com os amigos, mas o Evangelho pede um lugar à mesa para quem ninguém convida. Pode ser um idoso sozinho, um vizinho esquecido, uma família que passa necessidade.",
       ],
@@ -406,7 +406,7 @@ const parte: ParteDasReflexoes = {
     "LUK 14:15-24": {
       paragrafos: [
         "Um dos que estavam à mesa diz: “Bem-aventurado aquele que comer o pão no Reino de Deus.” Jesus responde com a parábola de um homem que dá uma grande ceia e convida muita gente. Na hora, todos começam a dar desculpas: um comprou um sítio, outro comprou bois, outro se casou.",
-        "As desculpas não são más em si. Terra, trabalho e casamento são coisas boas. O problema é colocá-las acima do convite. O dono da casa manda então chamar os pobres, os aleijados, os cegos e os coxos, e depois os que estão pelos caminhos, insistindo para que entrem e a casa fique cheia. Deus não desiste de encher a sua mesa.",
+        "As desculpas não são más em si. Terra, trabalho e casamento são coisas boas. O problema é colocá-las acima do convite. O dono da casa manda então chamar os pobres, os aleijados, os cegos e os mancos, e depois os que estão pelos caminhos, insistindo para que entrem e a casa fique cheia. Deus não desiste de encher a sua mesa.",
         "O banquete do Reino começa já na Eucaristia. Quantas vezes deixamos a Missa de domingo por outras coisas, todas razoáveis. O convite continua, e a insistência de Deus é sinal do seu amor. Ele quer que ninguém fique de fora.",
       ],
       pergunta: "Que desculpa eu tenho dado ao convite de Deus para a sua mesa?",
@@ -454,7 +454,7 @@ const parte: ParteDasReflexoes = {
     "LUK 7:19-23": {
       paragrafos: [
         "João Batista, que estava na prisão, manda dois discípulos perguntarem a Jesus: “És tu aquele que há de vir, ou é outro que esperamos?” Jesus não responde com uma afirmação direta. Naquela mesma hora cura muitas pessoas, liberta dos espíritos malignos, dá a vista a cegos, e diz aos mensageiros que contem a João o que viram e ouviram.",
-        "Os sinais são os que os profetas tinham anunciado para o tempo do Messias: cegos que veem, coxos que andam, leprosos purificados, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres. Jesus deixa que os fatos falem. E acrescenta: “bem-aventurado é todo aquele que não se escandalizar por causa de mim.”",
+        "Os sinais são os que os profetas tinham anunciado para o tempo do Messias: cegos que veem, mancos que andam, leprosos purificados, surdos que ouvem, mortos que ressuscitam, e o Evangelho anunciado aos pobres. Jesus deixa que os fatos falem. E acrescenta: “bem-aventurado é todo aquele que não perder a fé em mim.”",
         "São João Crisóstomo, nas Homilias sobre o Evangelho de São Mateus, explica que João mandou os discípulos para que eles mesmos vissem e cressem. Também nós podemos levar a Jesus as nossas dúvidas. Ele responde mostrando a sua ação, na nossa vida e na Igreja. A espera do Senhor se alimenta de olhar com fé para os sinais que ele já deu.",
       ],
       pergunta: "Que dúvida eu posso levar a Jesus, confiando que ele responde?",

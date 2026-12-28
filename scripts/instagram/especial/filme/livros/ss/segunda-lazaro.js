@@ -4,11 +4,11 @@ const planos = [
     const x = 190 + t * 90, c = [lerp(500, 590, t / d), 770, 1.02];
     return colinas(c, t, "ouro") + cam(c, vezes(5, (i) => g(620 + i * 250, 1080, 1, casa(230, 240 + (i % 2) * 70, TONS.dia[i % 4], { luz: i % 2 ? 0.6 : 0 }))) + `<path d="M-900 1140 Q300 1100 2300 1140 V1290 Q1100 1270 -900 1300Z" fill="#efd9a0"/>` + g(420, 1110, 1.2, oliveira(t, 1)) + ap("tiago", x - 380, 1200, 1.6, t, { anda: "anda", olhar: 0.6 }) + ap("andre", x - 250, 1195, 1.6, t, { anda: "anda", olhar: 0.6 }) + ap("pedro", x - 130, 1215, 1.65, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + ap("joao", x + 20, 1205, 1.6, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + clarao(x + 200, 940, 380, 0.6) + J(x + 200, 1220, 1.95, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + marta(1010, 1225, 1.85, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.7 })) + nome("Betânia", 540, 350, t);
   }, { tr: "luz", som: [[0.2, "passos"], [0.9, "passaros"]] }),
-  cena("Jo 12,1", "jo1", "onde havia morrido Lázaro,", (t, d) => {
+  cena("Jo 12,1", "jo1", "onde morava Lázaro, que tinha morrido", (t, d) => {
     const c = zum(t, d, 1.1, 1.02);
     return lembranca(jardimDoTumulo(c, t, "tarde") + cam(c, g(-150, 1140, 1.6, oliveira(t, 1)) + g(1330, 1140, 1.6, oliveira(t, 3)) + sepulcro(640, 1150, 1.25, 0, t) + ela(180, 1240, 2.05, t, { pose: "peito", cara: "triste", lagrima: 1, olhar: 0.6, cima: -0.3, inclina: 6 }) + marta(340, 1255, 2.05, t, { dir: -1, pose: "poeOmbro", cara: "triste", lagrima: 1, olhar: 0.4 })), 0.6);
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  cena("Jo 12,1", "jo1", "a quem Jesus ressuscitou.", (t, d) => {
+  cena("Jo 12,1", "jo1", "e que Jesus ressuscitou.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12), u = ease((t - 0.2) / 0.6);
     return lembranca(jardimDoTumulo(c, t) + cam(c, sepulcro(880, 1130, 0.95, 1, t, 0.5) + clarao(500, 860, 760, 0.9) + raios(500, 840, 1000, t, 24, 0.3) + ela(lerp(40, 235, u), 1240, 2, t, { pose: "ampara", cara: "riso", olhar: 0.7 }) + marta(lerp(940, 755, u), 1240, 2, t, { dir: -1, pose: "ampara", cara: "riso", olhar: 0.7 }) + lazaro(495, 1250, 2.3, t, { pose: "peito", cara: "riso", olhar: S(t * 2) * 0.6 })), 0.5);
   }, { tr: "luz", som: [[0.3, "coro"], [0.8, "risada"]] }),
@@ -21,7 +21,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.12);
     return lembranca(jardimDoTumulo([540, 780, 1.1], t) + cam(c, g(930, 1130, 1, oliveira(t, 2)) + clarao(400, 860, 640, 0.85) + marta(800, 1290, 2.4, t, { dir: -1, pose: [[0, "peito"], [1.6, "ora"]], cara: [[0, "triste"], [1.7, "feliz"]], olhar: 0.7, cima: 0.3, lagrima: 1 }) + J(380, 1290, 2.6, t, { pose: [[0, "peito"], [0.5, "oferece"]], fala: 1, cara: "feliz", olhar: 0.7 }) + vezes(7, (i) => g(-160 + i * 230, 1330 - (i % 2) * 30, 1.5 * pop(t, 0.7 + i * 0.22, 0.45), flor(t, i, ["#fff", "#ffd98a", "#ffb9cb"][i % 3])))), 0.5);
   }, { som: [[0.8, "passaros"]] }),
-  cena("Jo 11,43", "jo43", "“Lázaro, sai para fora!”", (t, d) => {
+  cena("Jo 11,43", "jo43", "“Lázaro, vem para fora!”", (t, d) => {
     const c = chaves(t, [[0, 400, 800, 1.2], [d, 620, 800, 1.02]]);
     return lembranca(jardimDoTumulo(c, t) + cam(c, sepulcro(960, 1140, 1.15, 1, t, 0.35) + clarao(300, 860, 620, 0.9) + J(300, 1280, 2.6, t, { pose: [[0, "maos"], [0.15, "estica"]], fala: 2, cara: "surpresa", olhar: 0.7 }) + ondas(470, 730, t * 2.2, 5, 1, "#fff6d0")), 0.45);
   }, { tr: "luz", som: [[0.1, "estouro"], [0.6, "coro"]] }),

@@ -14,7 +14,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 560, 1.12], [d, 540, 790, 1]]);
     return patio(c, t, "tarde") + cam(c, clarao(540, 900, 420, 0.7) + preso(540, 1160, 1.7, t, { olhar: 0 }) + sold(0, 250, 1150, 1.55, t, { olhar: 0.5 }) + sold(2, 830, 1150, 1.55, t, { dir: -1, olhar: 0.5 }));
   }, { som: [[0.6, "porta"]] }),
-  V15("16b", "e convocaram toda a coorte.", (t, d) => {
+  V15("16b", "e convocaram toda a tropa.", (t, d) => {
     const c = [540, 790, lerp(1.1, 0.98, t / d)], u = sai(t / (d * 0.85));
     return patio(c, t, "tarde") + cam(c, vezes(9, (i) => sold(i, -420 + i * 240, 1100, 1.35, t, { pose: "cruzados" })) + vezes(4, (i) => { const l = i % 2 ? 1 : -1, x = 540 + l * lerp(1100, 210 + Math.floor(i / 2) * 330, u); return sold(i + 2, x, 1215 + Math.floor(i / 2) * 10, 1.95, t, { dir: -l, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "cruzados" }); }) + sold(4, 540, 1235, 2.1, t, { pose: "grita", fala: 1 }));
   }, { som: [[0.2, "passos"], [0.9, "passos"]] }),
@@ -34,7 +34,7 @@ const planos = [
     const c = [540, 790, lerp(1.08, 1, t / d)];
     return patio(c, t, "tarde") + multiplica("#7a6a90", 0.4) + cam(c, clarao(540, 740, 560, 0.9) + g(540, 1130, 1.5, bloco15()) + rei15(540, 1090, 2.15, t, { olhar: 0, cara: "reza" }) + vulto([-190, 90, 990, 1270].map((x, i) => P("soldado", x, 1235, 2.05, t, { dir: x < 540 ? 1 : -1, pose: [[0, "maos"], [0.3 + i * 0.12, "apontaAlto"]], tomba: 5, k: i * 2 })).join(""), "#3a2438"));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  V15(18, "“Deus te salve, rei dos judeus!”", (t, d) => {
+  V15(18, "“Salve, rei dos judeus!”", (t, d) => {
     const u = ease(t / d);
     return parede(t) + clarao(540, 640, 1100, 0.9) + op(0.35 + 0.4 * u, raios(540, 640, 1300, t, 28, 0.8)) + rei15(540, 1500, lerp(3.4, 3.6, u), t, { pose: "maos", cara: [[0, "reza"], [0.8, "sereno"]], olhar: 0, cima: [[0, -0.3], [1.2, 0.15]] });
   }, { tr: "luz", som: [[0.3, "coro"]] }),

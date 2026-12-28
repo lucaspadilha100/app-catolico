@@ -41,7 +41,7 @@ const planos = [
     const x = lerp(560, 690, t / d);
     return [CHAO_T + g(1240, 1040, 1.1, `<path d="M-300 10 Q-60 -200 60 -210 Q200 -200 420 10Z" fill="#c2a670"/>`) + um(2, x - 530, 1115, 1.9, t, { anda: "anda", olhar: 0.7, cara: "feliz" }) + um(4, x - 760, 1105, 1.9, t, { anda: "anda", olhar: 0.7, cara: "feliz" }) + um(7, x + 330, 1125, 1.8, t, { anda: "anda", olhar: -0.5, cara: "feliz" }), clarao(x, 840, 400, 0.8) + levando(x, 1130, 1.95, t)];
   }), { pausa: 0.5 }),
-  S1(134, 134, "Is 53,5", "Mas ele foi ferido por causa das nossas iniquidades,", profecia("isaias", (t, d) => [
+  S1(134, 134, "Is 53,5", "Mas ele foi ferido por causa das nossas culpas,", profecia("isaias", (t, d) => [
     CHAO_T + um(1, 330, 1130, 1.6, t, { cara: "triste", olhar: 0.6, cima: 0.4, pose: "ora" }) + um(7, 470, 1150, 1.65, t, { cara: "triste", cima: 0.6 }) + um(2, 780, 1130, 1.6, t, { dir: -1, cara: "triste", olhar: 0.6, cima: 0.4, pose: "ora" }) + riscos(t, 26, (x) => (x > 250 && x < 880 ? 560 : 1010)),
     clarao(540, 760, 460, 0.7) + J(600, 1130, 2.5, t, { pose: "suspende", cara: "triste", cima: 0.3, olhar: 0 }) + um(8, 440, 1160, 1.55, t, { cara: "triste", olhar: 0.5, cima: 0.6, pose: "abraca" }),
   ]), { som: [[0.2, "vento"]] }),
@@ -65,7 +65,7 @@ const planos = [
     `<path d="M-600 700 Q300 620 1000 690 T1800 660 V1400 H-600Z" fill="#b39a6a"/><path d="M500 1300 Q520 1000 200 820 T-300 660 M560 1300 Q560 980 560 660 M620 1300 Q620 1000 900 850 T1400 660" stroke="#efdcae" stroke-width="62" fill="none" stroke-linecap="round"/>` + g(lerp(330, 170, t / d), lerp(890, 810, t / d), [-1.9, 1.9], ovelha(t, 1)) + g(560, lerp(930, 790, t / d), 1.7, ovelha(t + 1, 2)) + g(lerp(790, 960, t / d), lerp(920, 850, t / d), 1.9, ovelha(t + 2, 3)), "",
   ]), { pausa: 0.5, som: [[0.3, "vento"]] }),
   S1(141, 141, "Is 53,6", "E o Senhor fez cair sobre ele", profecia("isaias", (t, d) => { const u = ease(t / d); return [CHAO_T + CRUZ_T(540, 1090, 1.2, 0.35 + 0.5 * u) + [[-60, 1], [170, 1], [920, -1], [1160, -1]].map(([x, l], i) => g(x, 1110, [1.5 * l, 1.5], ovelha(t * 0.4 + i, i))).join(""), doAlto(540, 1090, t, 1) + clarao(540, 880, 380, 0.7) + J(540, 1130, 2.1, t, { pose: "acolhe1", cara: "sereno", cima: 0.5, olhar: 0 })]; }), { som: [[0.3, "coro"]] }),
-  S1(142, 141, "Is 53,6", "a iniquidade de todos nós.", profecia("isaias", (t, d) => {
+  S1(142, 141, "Is 53,6", "a culpa de todos nós.", profecia("isaias", (t, d) => {
     const x = lerp(590, 740, t / d);
     return [CHAO_T, clarao(x, 860, 460, 0.85) + levando(x, 1110, 1.95, t) + [170, 330, -350, -520].map((dx, i) => g(x - (dx > 0 ? dx * 1.35 + 90 : dx), 1120 + (i % 2) * 34, 1.3, ovelha(t + i * 0.4, i))).join("")];
   }), { pausa: 1 }),
@@ -74,5 +74,5 @@ const planos = [
     CHAO_T + [[0, 200, -1], [1, -40, -1], [5, -270, -1], [3, 880, 1], [2, 1110, 1], [0, 1340, 1]].map(([i, x, l], j) => um(i, x + l * 50 * ease(t / d), 1110, 2.05, t, { dir: l, k: j * 2.2, pose: j % 2 ? "nosOlhos" : "cruzados", cara: "serio", olhar: 0.7 })).join(""),
     clarao(540, 800, 420, 0.85) + coroado(540, 1120, lerp(1.95, 2.05, t / d), t, { olhar: 0, cima: -0.4 }),
   ], { abre: 1 }), { tr: "funde", musica: "sereno" }),
-  S1(155, 154, "Is 53,3", "um varão de dores, experimentado nos sofrimentos.", profecia("isaias", (t, d) => ["", clarao(560, 760, 620, 0.9) + coroado(560, lerp(1420, 1500, ease(t / d)) - (EM_PE ? 0 : 60), lerp(2.8, 3.1, ease(t / d)), t, { cara: "triste", lagrima: 1, olhar: [[0, -0.3], [1.4, 0]], cima: [[0, -0.6], [1.6, 0]] })]), { pausa: 1.1, som: [[0.8, "vento"]] }),
+  S1(155, 154, "Is 53,3", "um homem de dores, experimentado nos sofrimentos.", profecia("isaias", (t, d) => ["", clarao(560, 760, 620, 0.9) + coroado(560, lerp(1420, 1500, ease(t / d)) - (EM_PE ? 0 : 60), lerp(2.8, 3.1, ease(t / d)), t, { cara: "triste", lagrima: 1, olhar: [[0, -0.3], [1.4, 0]], cima: [[0, -0.6], [1.6, 0]] })]), { pausa: 1.1, som: [[0.8, "vento"]] }),
 ];

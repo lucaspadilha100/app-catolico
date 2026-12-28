@@ -23,7 +23,7 @@ POSES.amarra18 = (t) => ({ d: [104 + S(t * 6) * 6, -96], e: [70 - S(t * 6) * 6, 
 const gente18 = (l, y, s, t, f = () => ({})) => l.map(([q, o], i) => P(q, -330 + i * 250, y + (i % 2) * 24, s, t, { k: i * 1.7, dir: i < l.length / 2 ? 1 : -1, cara: "feliz", olhar: 0.7, ...f(i), roupa: o ?? {} })).join("");
 
 const planos = [
-  J18(1, 12, "Então a coorte, o tribuno", (t, d) => {
+  J18(1, 12, "Então a tropa, o tribuno", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), x = 20 * ease(t / d);
     return getsemani([540, 740, 1.25], t, { semArvore: 1, lua: [200, 330, 66] }) + luar(0.28) + clarao(900, 760, 640, 0.35) + cam(c, [[0, -160], [1, 60], [2, 1020], [0, 1230]].map(([i, q], k) => legio18(i, q + (q < 540 ? x : -x), 1190, 1.85, t, { dir: q < 540 ? 1 : -1, pose: k % 2 ? "peito" : "alto", mao: k % 2 ? "" : g(0, -6, 0.72, tocha(t + k)), olhar: 0.6 })).join("") + legio18(1, 540, 1240, 2.4, t, { pose: [[0, "maos"], [0.9, "aponta"]], olhar: 0.6 }));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),

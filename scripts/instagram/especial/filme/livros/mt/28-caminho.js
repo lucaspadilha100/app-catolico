@@ -15,7 +15,7 @@ const planos = [
     const u = ease(t / 1.2), c = zum(t, d, 1, 1.06, 580, 780);
     return caminhoDoHorto(c, t) + cam(c, jesus(810, 1225, 2.4, t, { dir: -1, pose: [[0, "maos"], [0.9, "acolhe"]], cara: "riso", olhar: 0.7, luz: 0.5 + 0.5 * u }) + asDuas(t, [lerp(60, 330, u), lerp(-240, 40, u)], 1255, 2.1, () => (t < 1 ? { anda: "corre", cara: "riso", olhar: 0.7 } : { pose: "tapa", cara: "surpresa", olhar: 0.8, cima: 0.4 })));
   }, { tr: "luz", som: [[0.1, "passos"], [0.9, "coro"]] }),
-  N28(9, 9, "“Deus vos salve.”", (t, d) => caminhoDoHorto([600, 720, 1.5], t) + jesus(540, 1490, lerp(3.05, 3.25, ease(t / d)), t, { dir: -1, pose: [[0, "maos"], [0.4, "acolhe"]], fala: 1, cara: "riso", olhar: 0.3, cima: -0.1 }) + borboletas(t, 3, 160, 520), { tr: "funde", musica: "gloria" }),
+  N28(9, 9, "“Salve.”", (t, d) => caminhoDoHorto([600, 720, 1.5], t) + jesus(540, 1490, lerp(3.05, 3.25, ease(t / d)), t, { dir: -1, pose: [[0, "maos"], [0.4, "acolhe"]], fala: 1, cara: "riso", olhar: 0.3, cima: -0.1 }) + borboletas(t, 3, 160, 520), { tr: "funde", musica: "gloria" }),
   N28(9, 9, "Elas se aproximaram, abraçaram os seus pés", (t, d) => {
     const u = ease(t / 0.9), c = chaves(t, [[0, 540, 780, 1], [d, 540, 920, 1.24]]);
     return caminhoDoHorto(c, t) + cam(c, jesus(540, 1235, 2.5, t, { pose: "acolhe", cara: "feliz", olhar: [[0, -0.4], [1.4, 0.4]], cima: -0.7 }) + dama(1, lerp(1060, 800, u), 1290, 2.1, t, { dir: -1, ...(t < 0.8 ? { anda: "anda", cara: "surpresa" } : { ajoelha: 1, inclina: 26, pose: "pes28", cara: "riso", lagrima: 1, cima: -0.4 }) }) + dama(0, lerp(20, 280, u), 1300, 2.15, t, t < 0.8 ? { anda: "anda", cara: "surpresa" } : { ajoelha: 1, inclina: 26, pose: "pes28", cara: "riso", lagrima: 1, cima: -0.4 }));

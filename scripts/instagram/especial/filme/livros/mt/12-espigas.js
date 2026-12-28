@@ -1,6 +1,6 @@
 // inclui: 12-pecas.js
 const planos = [
-  M12(1, "Naquele tempo, num dia de sábado,", ["6-sabado", "Num sábado, chamado segundo-primeiro,"], { tr: "luz", som: [[0.3, "passaros"]] }),
+  M12(1, "Naquele tempo, num dia de sábado,", ["6-sabado", "Num sábado, o segundo depois do primeiro,"], { tr: "luz", som: [[0.3, "passaros"]] }),
   M12(1, "Jesus passava por entre as plantações de cereais.", ["6-sabado", "Jesus passava pelas plantações de trigo,"], { som: [[0, "passos"], [0.5, "passos"]] }),
   C12(1, "Os seus discípulos, que tinham fome,", trigal12("dia"), [470, 800, 1.04], [610, 800, 1.04], (t) => gente(t, [DOZE11[2], 205, 1210, 2.05, "barriga12", "triste", { olhar: 0.5, cima: -0.4 }], ["pedro", 540, 1220, 2.05, "barriga12", [[0, "triste"], [0.9, "surpresa"]], { dir: 1, olhar: 0.7 }], ["evangelista", 875, 1210, 2.05, "limpa7", "triste", { olhar: 0.5, roupa: { aureola: 0 } }], ["andre", -170, 1210, 1.95, "barriga12", "triste"], [DOZE11[5], 1260, 1210, 1.95, "barriga12", "triste"]) + frente12(t), { tr: "desliza", som: [[0.3, "vento"]] }),
   M12(1, "começaram a colher espigas", ["6-sabado", "e os seus discípulos arrancavam espigas,"], { som: [[0.2, "estouro"], [0.7, "estouro"]] }),

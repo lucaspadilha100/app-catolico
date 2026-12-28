@@ -68,7 +68,7 @@ const planos = [
     const u = t / d, c = vai(t, d, 480, 600, 1.05), x = lerp(330, 660, u);
     return moldura(praia(c, t, "dia") + cam(c, g(1180, 1100, 1.2, barco(t, "", {})) + D("pedro", x, 1245, 2.4, t, { anda: "corre", cara: "riso", olhar: 0.6, roupa: MOCO }) + po21(x - 80, 1245, t)), 0.6, "m21b");
   }, { tr: "luz", som: [[0.3, "passos"], [0.9, "agua"]] }),
-  N21("a", 18, "tu te cingias e ias para onde querias;", (t, d) => {
+  N21("a", 18, "tu te vestias e ias para onde querias;", (t, d) => {
     const v = t < d * 0.45, u = cl((t - d * 0.45) / (d * 0.55)), c = [540, 780, 1.06];
     return moldura(prado21(c, t, "dia") + cam(c, D("pedro", v ? 400 : lerp(400, 780, u), 1245, 2.45, t, { anda: v ? 0 : "anda", pose: v ? "cinge" : undefined, cara: "riso", olhar: v ? 0.2 : 0.7, cima: v ? -0.4 : 0, roupa: MOCO }) + g(1090, 1260, 1.1, ovelha(t))) + bando(260 + 200 * u, 380, t, 4), 0.6, "m21c");
   }, { som: [[1.3, "passos"]] }),
@@ -80,7 +80,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return cam(c, ceu("ouro"), 0.06) + clarao(540, 640, 1300, 1) + raios(540, 640, 1700, t, 30, 0.35) + cam(c, monte(1080, 30, 1.3, "#b98a6a"), 0.6) + cam(c, `<path d="M-900 1190 Q540 1090 2300 1190 V2400 H-900Z" fill="#8a5f56"/>` + sombraSerena(P("idoso", 540, 1190, 2.4, t, { pose: "maosAbertas", cara: "reza", cima: 0.4 })));
   }, { tr: "luz", som: [[0.3, "vento"], [1, "coro"]] }),
-  N21("a", 18, "e outro te cingirá", (t, d) => {
+  N21("a", 18, "e outro te amarrará", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return cam(c, ceu("ouro"), 0.06) + clarao(620, 640, 1200, 0.9) + cam(c, monte(1080, 30, 1.3, "#b98a6a"), 0.6) + cam(c, `<path d="M-900 1200 Q540 1130 2300 1200 V2400 H-900Z" fill="#8a5f56"/>` + sombraSerena(P("idoso", 430, 1215, 2.35, t, { pose: "maos", cara: "reza" }) + P("homem", 850, 1220, 2.35, t, { dir: -1, pose: "oferece" })) + `<path d="M300 1022 Q430 1062 566 1020 L${n1(610 + S(t * 3) * 6)} 1010" stroke="#f3e0b0" stroke-width="17" fill="none" stroke-linecap="round"/>`);
   }, { tr: "funde" }),

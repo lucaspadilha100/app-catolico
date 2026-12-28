@@ -83,7 +83,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return cenaLembrada(t) + cam(c, halo(730, 1330, 2.6, 0.9) + pedro(300, 1340, 2.4, t, { pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + J(740, 1335, 2.65, t, { dir: -1, pose: "ombro", fala: 1, cara: "sereno", olhar: 0.7 })) + LEMBRANCA(t);
   }, (t, d) => perto1(t, { claro: 0.85 }) + clarao(760, 480, 680, 0.6) + pedro(540, 1490, lerp(3.4, 3.55, ease(t / d)), t, { pose: "cobre", lagrima: 1, olhar: 0, cima: -0.6, inclina: 5 })), { tr: "funde", som: [[2.6, "vento"]] }),
-  S1(67, 67, "Lc 22,62", "E, saindo para fora, Pedro chorou amargamente.", (t, d) => {
+  S1(67, 67, "Lc 22,62", "E, saindo dali, Pedro chorou amargamente.", (t, d) => {
     const u = ease(t / d), c = [540, 800, lerp(1.16, 1.02, u)];
     return muro(c, t) + cam(c, `<path d="M-900 1130 H2100 V2400 H-900Z" fill="#6a6290"/>` + clarao(480, 1000, 460, 0.4 + 0.3 * u) + pedro(480, 1230, 2.3, t, { ajoelha: 1, pose: "tapaChoro", lagrima: 1, olhar: 0.2, cima: -0.8, inclina: 7 + S(t * 5) * 1.6 }) + vezes(4, (i) => { const v = (t * 0.7 + i / 4) % 1; return `<path d="M0 -14 Q11 4 0 10 Q-11 4 0 -14Z" fill="#8fd3f5" opacity="${(0.9 * (1 - v)).toFixed(2)}" transform="translate(${n1(480 + (i % 2 ? 78 : -34))} ${n1(860 + 190 * v)}) scale(1.5)"/>`; }));
   }, { tr: "funde", som: [[0.6, "vento"]] }),

@@ -69,7 +69,7 @@ const planos = [
     const c = Z(t, d, 1.02, 1.1);
     return cam(c, ceu("dia"), 0.1) + clarao(540, 700, 1000, 0.8) + chaoDeNuvem(t, 1140) + cam(c, vivo(330, 1230, 2.4, t, { dir: 1, pose: "leva", cara: "feliz", olhar: 0.8, cima: 0.4, luz: 0.8 }) + fio16(t, 540, 850, 850, 560, 9) + pombaDeLuz(t, 860, 540, 0.85, { r: 180 }));
   }, { tr: "luz" }),
-  Q16(8, 14, "e vo-lo anunciará.", (t, d) => {
+  Q16(8, 14, "e o anunciará a vós.", (t, d) => {
     const c = Z(t, d, 1.02, 1.1, 480);
     return campo(c, t, "dia", {}) + pombaDeLuz(t, 420, 300, 0.55) + feixe(420, 300, 400, 1250, 60, 330, 0.5) + cam(c, quem("frade", 400, 1230, 2.2, t, { dir: 1, fala: 1, pose: [[0, "maos"], [0.4, "abre14"]], cara: "riso", olhar: 0.7 }) + [["menina2", 720, 1275], ["menino", 890, 1250], ["mae", 1100, 1220], ["jovem", 130, 1230], ["idosa", -90, 1215], ["homem", 1300, 1205], ["menino2", -290, 1250]].sort((a, b) => a[2] - b[2]).map(([n, x, y], i) => quem(n, x, y, 1.85, t, { dir: x > 400 ? -1 : 1, cara: i % 2 ? "riso" : "feliz", olhar: 0.7, cima: 0.3, pose: ["maos", "peito"][i % 2] })).join(""));
   }, { tr: "funde", som: [[0.1, "passaros"]], pausa: 0.6 }),
@@ -85,7 +85,7 @@ const planos = [
     const c = Z(t, d, 1.02, 1.1);
     return igreja16(c, t) + pombaDeLuz(t, 540, 390, 0.7) + feixe(540, 400, 540, 1060, 50, 170, 0.8) + cam(c, quem("mae", 270, 1230, 2.05, t, { dir: 1, ...comBebe, cara: "riso", olhar: 0.6 }) + P("padre", 830, 1230, 2.2, t, { dir: -1, pose: "leva", cara: "feliz", olhar: 0.7, cima: -0.3 }) + g(560, 1255, 1.15, pia16(t)) + (LARGO ? quem("pai", -10, 1215, 2, t, { cara: "riso", olhar: 0.7 }) + quem("avo", 1130, 1215, 1.95, t, { dir: -1, cara: "riso" }) + quem("idosa", 1340, 1205, 1.85, t, { dir: -1, cara: "feliz" }) + quem("jovem", -250, 1205, 1.9, t, { cara: "feliz" }) : ""));
   }, { tr: "luz", som: [[0.3, "agua"]] }),
-  Q16(9, 15, "e vo-lo anunciará.", (t, d) => {
+  Q16(9, 15, "e o anunciará a vós.", (t, d) => {
     const c = Z(t, d, 1.04, 1.14);
     return casaDentro(c, t, { noite: 1 }) + clarao(540, 940, 760, 0.9) + pombaDeLuz(t, 540, 330, 0.4, { o: 0.7 }) + cam(c, quem("idosa", 540, 1240, 2.25, t, { fala: 1, pose: "levaDois", mao: g(-30, -14, 0.5, `<path d="M-90 -60 Q-40 -84 0 -56 Q40 -84 90 -60 V54 Q40 32 0 58 Q-40 32 -90 54Z" fill="#fffaf0"/><path d="M0 -56 V58" stroke="#c9ab76" stroke-width="7"/><path d="M-90 54 Q-40 32 0 58 Q40 32 90 54 V68 Q40 46 0 72 Q-40 46 -90 68Z" fill="#a8334a"/>`), cara: "riso", olhar: [[0, -0.6], [0.7, 0.6]] }) + quem("menino", 230, 1270, 2.1, t, { dir: 1, cara: "riso", olhar: 0.7, pose: "maos" }) + quem("menina2", 850, 1270, 2.1, t, { dir: -1, cara: "riso", olhar: 0.7, pose: "peito" }) + (LARGO ? quem("mae", -60, 1230, 2.05, t, { cara: "feliz", olhar: 0.7 }) + quem("pai", 1150, 1230, 2.05, t, { dir: -1, cara: "feliz", olhar: 0.7 }) : ""));
   }, { tr: "funde", pausa: 0.9 }),

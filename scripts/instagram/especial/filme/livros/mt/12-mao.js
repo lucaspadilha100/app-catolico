@@ -5,7 +5,7 @@ const cova = (ov, frente = "") => `<path d="M-1300 1130 H240 Q270 1130 280 1170 
 const planos = [
   M12(9, "Partindo dali, foi à sinagoga deles.", ["mc-3-1-6", "Jesus entrou na sinagoga."], { tr: "funde", musica: "caminho", som: [[0, "passos"], [0.5, "porta"]] }),
   M12(10, "E eis que estava lá um homem", ["6-sabado", "Estava ali um homem"], { tr: "desliza" }),
-  M12(10, "com uma das mãos seca.", ["6-sabado", "que tinha a mão direita seca."], { tr: "funde", som: [[0.3, "vento"]] }),
+  M12(10, "com uma das mãos paralisada.", ["6-sabado", "que tinha a mão direita paralisada."], { tr: "funde", som: [[0.3, "vento"]] }),
   M12(10, "Para terem de que acusá-lo,", ["6-sabado", "a fim de terem de que o acusar."], { tr: "funde" }),
   C12(10, "eles lhe perguntaram:", SIN, [440, 800, 1.04], [620, 800, 1.04], (t) => gente(t, [MAU12[1], 230, 1220, 2.15, "prega", "sereno", { fala: 1, olhar: 0.8 }], ["jesus", 800, 1210, 2.35, "maos", "sereno", { olhar: 0.7 }], [MAU12[0], -170, 1220, 2, "queixo7", "sereno", { olhar: 0.7 }], [BOM12[0], 1250, 1220, 2, "peito", "feliz", { olhar: 0.6 }]), { tr: "desliza" }),
   M12(10, "“É lícito curar no sábado?”", ["6-sabado", "para ver se ele curava em dia de sábado,"], { som: [[0.3, "estouro"]] }),

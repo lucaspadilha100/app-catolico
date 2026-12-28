@@ -443,7 +443,7 @@ const conteudo: ConteudoDoDesafio = {
         },
         {
           pratica:
-            "Hoje, fique sem carne e repita ao longo do dia a oração do publicano: “Meu Deus, sê propício a mim, que sou pecador.”",
+            "Hoje, fique sem carne e repita ao longo do dia a oração do publicano: “Meu Deus, tem piedade de mim, que sou pecador.”",
         },
         viaSacra,
       ],

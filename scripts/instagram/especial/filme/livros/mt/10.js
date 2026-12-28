@@ -25,7 +25,7 @@ const MUSICA = {
   "porque naquela hora vos será inspirado": "gloria",
   "O irmão entregará à morte o irmão,": "noite",
   "Mas aquele que perseverar até o fim,": "sereno",
-  "Todo aquele, pois, que me confessar": "gloria",
+  "Todo aquele, pois, que se declarar por mim": "gloria",
   "Não penseis que vim trazer paz à terra.": "tenso",
   "Quem ama o pai ou a mãe mais do que a mim": "sereno",
   "a achará.": "gloria",

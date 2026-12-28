@@ -9,7 +9,7 @@ const planos = [
     const c = chaves(t, [[0, 640, 800, 1.15], [d, 480, 800, 1.04]]), h = d * 0.55, x = t < h ? lerp(-160, 210, sai(t / h)) : lerp(210, 40, ease((t - h) / (d - h)));
     return aprisco(c, t, "noite", { dentro: DORMEM(t) }) + luaCheia(c, 850, 380) + cam(c, porteiro(800, 1240, 2, t, { dir: -1, pose: "lampada", mao: g(0, 8, 0.9, lanterna(t)), cara: "serio", olhar: 0.4 }) + clarao(690, 960, 330, 0.55) + ladrao(x, 1265, 2.15, t, { dir: t < h ? 1 : -1, anda: "anda", pose: "nasPontas", cara: t < h ? "serio" : "surpresa", olhar: 0.6 }));
   }, { tr: "funde", musica: "noite", som: [[0.3, "passos"], [1.1, "passos"]] }),
-  cena(1, "1a", "no aprisco das ovelhas,", (t, d) => {
+  cena(1, "1a", "no curral das ovelhas,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 880);
     return pasto(c, t, "noite", { semFlor: 1 }) + luaCheia(c, 830, 390) + cam(c, dentroDoMuro("noite") + clarao(540, 1080, 520, 0.28) + rebanho(t, [["vovo", 180, 1090, 1.7], ["canela", 420, 1080, 1.65], ["carvao", 880, 1086, 1.7, { dir: -1 }], ["malha", 1130, 1110, 1.7, { dir: -1 }], ["malha", -90, 1110, 1.7, { k: 3 }], ["topete", 660, 1130, 1.75, { dir: -1 }], ["mel", 300, 1200, 1.95], ["pingo", 520, 1215, 1.9, { cara: [[0, "dorme"], [d * 0.45, "feliz"]], olhar: [[0, 0], [d * 0.6, 0.9]], cima: 0.6 }], ["canela", 1290, 1190, 1.8, { dir: -1, k: 5 }]], { cara: "dorme", deita: 1 }) + zzz(250, 900, t) + zzz(730, 900, t + 0.7));
   }, { som: [[0.4, "vento"]] }),

@@ -19,14 +19,14 @@ const planos = [
   JA19(2, 2, "e a puseram sobre a cabeça dele,", HOMEM, { tr: "funde", som: [[0.6, "sombra"]] }),
   JA19(2, 2, "e o vestiram com um manto de púrpura.", HOMEM, { tr: "funde", som: [[0.3, "vento"]] }),
   JA19(3, 3, "Depois vinham até ele e diziam:", HOMEM, { tr: "funde", som: [[0.3, "passos"]] }),
-  JA19(3, 3, "“Deus te salve, rei dos judeus!”", HOMEM, { tr: "luz", som: [[0.4, "coro"]] }),
+  JA19(3, 3, "“Salve, rei dos judeus!”", HOMEM, { tr: "luz", som: [[0.4, "coro"]] }),
   J19(4, 3, "E davam-lhe bofetadas.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = ease((t - 0.4) / 0.9), h = VISTA[0] ? 200 : -50;
     return parede(t) + multiplica("#6a5f8a", 0.45) + cam(c, op(0.34, vulto(P("soldado", -40 - h, 1330, 3.1, t, { pose: "erguido19", k: 2 }) + P("soldado", 1120 + h, 1330, 3.1, t, { dir: -1, pose: "erguido19", k: 5 }), "#1c1430")) + clarao(540, 760, 620, 0.95) + feixe(540, -200, 540, 1250, 80, 340, 0.35) + coroado(540, 1270, 2.5, t, { cara: "triste", olhar: 0, cima: lerp(-0.1, -0.8, u), inclina: 7 * u }));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),
 
   JA19(5, 4, "Pilatos saiu outra vez e lhes disse:", HOMEM, { tr: "funde", som: [[0.1, "passos"]] }),
-  JA19(5, 4, "“Eis que vo-lo trago aqui fora,", HOMEM),
+  JA19(5, 4, "“Eis que o trago a vós aqui fora,", HOMEM),
   JA19(5, 4, "para que saibais que não encontro nele crime algum.”", HOMEM),
   JA19(6, 5, "(Jesus saiu, então, trazendo a coroa de espinhos", HOMEM, { tr: "funde", som: [[0.4, "passos"], [1.8, "passos"]] }),
   JA19(6, 5, "e a veste de púrpura.)", HOMEM),
@@ -108,7 +108,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12);
     return pretorio(c, t, "tempestade") + cam(c, sold(1, 130, 1062, 1.75, t, { pose: "cruzados" }) + pilatosSentado(440, 975, 2.15, t, { pose: "maos", cara: "triste", olhar: [[0, -0.4], [1.2, 0.5]] }) + clarao(830, 780, 360, 0.75) + coroado(840, 1062, 1.95, t, { dir: -1, olhar: 0.2 }) + plateia(t * 0.6, FILAS, { k: 9 }));
   }, { som: [[0.3, "batida"]] }),
-  J19(20, 13, "no lugar chamado Litóstrotos,", (t, d) => {
+  J19(20, 13, "no lugar chamado Pavimento de Pedra,", (t, d) => {
     const c = [lerp(480, 600, t / d), 780, 1.04];
     return piso19(c, t) + multiplica("#8a7a9a", 0.3) + cam(c, clarao(540, 700, 800, 0.5) + letreiro("Litóstrotos", 540, 730, 138, t, 0.35, "#fff6e0"));
   }, { tr: "funde" }),

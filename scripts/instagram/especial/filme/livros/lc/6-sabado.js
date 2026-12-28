@@ -3,7 +3,7 @@ const sin6 = (c, t, dentro = "") => sinag(c, t, "dia") + cam(c, dentro);
 const olhar6 = (t, k) => [[0, -0.7], [1.2 + k * 0.1, 0.7]];
 
 const planos = [
-  L6("a", 1, "Num sábado, chamado segundo-primeiro,", (t, d) => {
+  L6("a", 1, "Num sábado, o segundo depois do primeiro,", (t, d) => {
     const c = zum(t, d, 1, 1.08);
     return trigal6(c, t, "ouro", g(800, 1210, 1.4, vaca(t)) + g(300, 1180, 1.1, `<path d="M-120 0 L60 -120 M20 -94 L120 0 M60 -120 L150 -176" stroke="#7d5230" stroke-width="22" stroke-linecap="round"/><path d="M-120 0 l-50 30 l70 10Z" fill="#8a8f9c"/>`)) + clarao(540, 620, 520, 0.7) + bando(200 + 300 * t / d, 420, t, 5, "#8a5a34");
   }, { tr: "luz", musica: "caminho", som: [[0.3, "passaros"], [1, "vento"]] }),
@@ -79,7 +79,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return sin6(c, t, colunaT(210, 1230, 1500, 1.5) + ele6(520, 1245, 2.4, t, { pose: "noPeito5", cara: "triste", olhar: S(t * 2) * 0.5 }) + quem("menina2", 820, 1262, 2.25, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6, cima: 0.5 }) + quem("moco", 1230, 1240, 2.1, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0.3, "passos"]] }),
-  L6("a", 6, "que tinha a mão direita seca.", (t, d) => {
+  L6("a", 6, "que tinha a mão direita paralisada.", (t, d) => {
     const c = vai(t, d, 590, 500, 1.05);
     return salaZ(c, t, "dia") + multiplica("#8a86a8", 0.35) + cam(c, ele6(330, 1240, 2.6, t, { pose: "leva7", cara: "triste", olhar: 0.4, cima: -0.7 }) + `<rect x="560" y="1010" width="620" height="40" rx="10" fill="#8a5a34"/><path d="M610 1050 V1240 M1120 1050 V1240" stroke="#6b4426" stroke-width="30"/>` + g(720, 960, 1.1, `<rect x="-14" y="-90" width="28" height="140" rx="10" fill="#a56d3f"/><rect x="-60" y="-120" width="120" height="52" rx="10" fill="#8a8f9c"/>`, 84) + g(960, 990, 1, `<path d="M-120 0 H60 L120 -30 V20 H-120Z" fill="#b9bcc6"/><path d="M60 -20 h60 v50 h-60Z" fill="#8a5a34"/>`) + `<path d="M600 1010 L690 880 M600 1010 L640 850 M600 960 Q640 950 660 900" stroke="#fff" stroke-width="4" opacity=".6" fill="none"/>`);
   }, { tr: "funde", som: [[0.4, "sombra"]] }),
@@ -99,7 +99,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09), f = (x, y) => `<path d="M${x} ${y} Q${(x + 540) / 2} ${y - 160} 540 700" stroke="#ffe9a8" stroke-width="7" fill="none" stroke-dasharray="4 22" stroke-linecap="round" stroke-dashoffset="${n1(-t * 60)}" opacity=".9"/>`;
     return sin6(c, t, doutores(t, [[0, -120], [3, 1190], [2, -380], [1, 1440]], 1235, 2, { pose: "maos", cara: "surpresa", olhar: 0.5 }) + f(-120, 760) + f(1190, 760) + f(180, 620) + f(900, 620) + clarao(540, 700, 460, 0.7) + J(540, 1300, 2.8, t, { pose: "peito", cara: "feliz", olhar: [[0, -0.7], [d * 0.55, 0.7]] }));
   }, { tr: "funde", musica: "sereno", som: [[0.4, "vento"]] }),
-  L6("a", 8, "e disse ao homem da mão seca:", (t, d) => {
+  L6("a", 8, "e disse ao homem da mão paralisada:", (t, d) => {
     const c = zum(t, d, 1.03, 1.09);
     return sin6(c, t, clarao(330, 800, 420, 0.5) + J(300, 1250, 2.45, t, { pose: "maos", fala: 1, cara: "riso", olhar: 0.7 }) + ele6(790, 1250, 2.3, t, { dir: -1, ajoelha: 0.6, pose: "noPeito5", cara: "surpresa", olhar: 0.7, cima: 0.4 }) + quem("menina2", 1240, 1262, 2.1, t, { dir: -1, pose: "ombrinhos", cara: "surpresa", olhar: 0.7 }) + doutores(t, [[1, -120]], 1240, 2.1, { pose: "queixo", cara: "surpresa" }));
   }, {}),

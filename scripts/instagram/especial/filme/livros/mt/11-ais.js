@@ -11,7 +11,7 @@ const planos = [
   M11(21, "Porque, se em Tiro e em Sidônia", ["10-setenta", "Porque, se em Tiro e Sidônia se tivessem feito"], { tr: "funde", som: [[0.3, "agua"], [1, "passaros"]] }),
   M11(21, "se tivessem feito as maravilhas que se fizeram em vós,", ["10-setenta", "os milagres que se fizeram em vós,"], { tr: "luz", som: [[0.2, "coro"], [0.9, "risada"]] }),
   M11(21, "há muito tempo elas teriam feito penitência", ["10-setenta", "há muito tempo teriam feito penitência,"], { tr: "funde", musica: "sereno", som: [[0.3, "agua"]] }),
-  M11(21, "em cilício e em cinza.", ["10-setenta", "cobrindo-se de cilício e de cinza."], { som: [[0.3, "vento"]] }),
+  M11(21, "com pano de saco e cinza.", ["10-setenta", "cobrindo-se de pano de saco e de cinza."], { som: [[0.3, "vento"]] }),
   M11(22, "Contudo, eu vos digo: no dia do Juízo", ["10-setenta", "Por isso, no dia do Juízo,"], { tr: "luz", som: [[0.2, "coro"]] }),
   M11(22, "haverá menos rigor para Tiro e Sidônia do que para vós.", ["10-setenta", "haverá menos rigor para Tiro e Sidônia do que para vós."], { tr: "funde", som: [[0.4, "vento"]] }),
   C11(23, "E tu, Cafarnaum,", lago11m("dia", "#d9bd8a"), [440, 810, 1.03], [600, 800, 1.05], (t) => vilinha11m(800, 1130, 1.45, 0, 6) + clarao(230, 840, 460, 0.8) + gente(t, ["jesus", 210, 1230, 2.25, "estende", "triste", { fala: 1, olhar: 0.7 }]), { tr: "funde", musica: "noite", som: [[0.3, "agua"]] }),

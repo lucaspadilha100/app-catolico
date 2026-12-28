@@ -191,7 +191,7 @@ const parte: ParteDasReflexoes = {
     "JHN 15:26-16:4": {
       paragrafos: [
         "Jesus anuncia o Consolador, “aquele Espírito de verdade que procede do Pai”, que dará testemunho dele. E acrescenta: “também vós dareis testemunho”. Logo depois avisa que os discípulos serão expulsos das sinagogas, e que haverá quem os mate pensando servir a Deus.",
-        "Jesus fala dessas coisas antes, para que os discípulos não se escandalizem quando acontecerem. A perseguição não é sinal de que Deus os abandonou. O testemunho cristão nasce de duas fontes que caminham juntas: o Espírito Santo, que fala por dentro, e a vida dos discípulos, que estiveram com Jesus e contam o que viram.",
+        "Jesus fala dessas coisas antes, para que os discípulos não percam a fé quando acontecerem. A perseguição não é sinal de que Deus os abandonou. O testemunho cristão nasce de duas fontes que caminham juntas: o Espírito Santo, que fala por dentro, e a vida dos discípulos, que estiveram com Jesus e contam o que viram.",
         "Quando é incompreendido por causa da fé, o cristão aprende com Jesus a não responder ao mal com o mal. O nosso testemunho, guiado pelo Espírito, é feito de verdade e de mansidão, mesmo quando nos custa.",
       ],
       pergunta: "Peço ao Espírito Santo coragem para dar testemunho de Jesus onde vivo?",
@@ -294,7 +294,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 20:24-29": {
       paragrafos: [
-        "Tomé não estava quando Jesus apareceu aos discípulos. Ao ouvir “Vimos o Senhor!”, ele exige provas: ver e tocar as marcas dos cravos e do lado. Oito dias depois, Jesus volta, convida-o a tocar as feridas e diz: “não sejas incrédulo, mas fiel.” Tomé responde: “Senhor meu e Deus meu!”",
+        "Tomé não estava quando Jesus apareceu aos discípulos. Ao ouvir “Vimos o Senhor!”, ele exige provas: ver e tocar as marcas dos cravos e do lado. Oito dias depois, Jesus volta, convida-o a tocar as feridas e diz: “não sejas incrédulo, mas homem de fé.” Tomé responde: “Senhor meu e Deus meu!”",
         "Tomé não era um homem frio. Foi ele quem disse, antes da ressurreição de Lázaro: “Vamos nós também, para morrermos com ele.” Jesus não o rejeita: vem por causa dele e o leva à mais clara profissão de fé de todo o Evangelho. São Gregório Magno, nas Homilias sobre os Evangelhos, ensina que a dúvida de Tomé, curada pelo Senhor, serviu mais à nossa fé do que a fé dos que logo creram.",
         "Segundo uma antiga tradição, Tomé levou o Evangelho até a Índia e ali deu a vida por Cristo. Nós somos os que Jesus chamou de bem-aventurados: os que não viram e creram. Quando a dúvida vier, levemos as nossas perguntas a Jesus, dentro da comunidade, como Tomé fez ao voltar para junto dos irmãos.",
       ],
@@ -326,7 +326,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 11:1-45": {
       paragrafos: [
-        "Lázaro, amigo de Jesus, adoece e morre. Quando Jesus chega a Betânia, ele já está sepultado havia quatro dias. Marta e Maria dizem a mesma frase: “Senhor, se tu estivesses aqui, o meu irmão não teria morrido.” Jesus se comove, chora junto ao túmulo e manda tirar a pedra. Depois grita: “Lázaro, sai para fora!” E o morto sai, ainda amarrado com as faixas.",
+        "Lázaro, amigo de Jesus, adoece e morre. Quando Jesus chega a Betânia, ele já está sepultado havia quatro dias. Marta e Maria dizem a mesma frase: “Senhor, se tu estivesses aqui, o meu irmão não teria morrido.” Jesus se comove, chora junto ao túmulo e manda tirar a pedra. Depois grita: “Lázaro, vem para fora!” E o morto sai, ainda amarrado com as faixas.",
         "No centro do relato está a palavra de Jesus a Marta: “Eu sou a ressurreição e a vida. Quem crê em mim, ainda que esteja morto, viverá.” A volta de Lázaro a esta vida é um sinal; a promessa vai além: a vida eterna e a ressurreição da carne no último dia (CIC 994). E Jesus pergunta: “Crês nisto?” Marta responde com uma bela profissão de fé.",
         "As lágrimas de Jesus mostram que Deus não é indiferente à nossa dor. Ele chora conosco e, ao mesmo tempo, tem poder sobre a morte. O Senhor também chama do túmulo quem está morto pelo pecado. Santo Agostinho, nos Tratados sobre o Evangelho de São João, vê nos que desataram Lázaro os ministros da Igreja, que soltam as faixas do pecador no sacramento da Penitência. Que túmulo em nós precisa ouvir a voz de Jesus e se abrir?",
       ],
@@ -358,7 +358,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:23b-28": {
       paragrafos: [
-        "Jesus ensina os discípulos a rezar de um modo novo: “se pedirdes alguma coisa a meu Pai em meu nome, ele vo-la dará.” E acrescenta: “Pedi e recebereis, para que a vossa alegria seja completa.” Depois revela algo que enche o coração de confiança: “o próprio Pai vos ama”.",
+        "Jesus ensina os discípulos a rezar de um modo novo: “se pedirdes alguma coisa a meu Pai em meu nome, ele a dará a vós.” E acrescenta: “Pedi e recebereis, para que a vossa alegria seja completa.” Depois revela algo que enche o coração de confiança: “o próprio Pai vos ama”.",
         "Rezar em nome de Jesus é rezar unidos a ele, como filhos no Filho (CIC 2614). Não chegamos ao Pai como estranhos que precisam convencer alguém. O Pai nos ama porque amamos Jesus e cremos que ele veio de Deus. É por isso que a Igreja termina as suas orações “por nosso Senhor Jesus Cristo”.",
         "Muitas vezes rezamos com medo, como quem bate numa porta fechada. Jesus nos garante que a porta está aberta e que o Pai nos ama. A oração feita com confiança, mesmo quando a resposta demora ou vem diferente, enche de alegria.",
       ],

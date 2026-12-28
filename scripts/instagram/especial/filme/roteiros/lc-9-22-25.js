@@ -69,7 +69,7 @@ const planos = [
     const x = 340 + t * 110, c = [x + 190, 790, 1.02];
     return colinas(c, t, "ouro") + cam(c, clarao(x + 520, 800, 520, 0.8) + estrada("#f6e2ae") + levaCruz(P("idoso", x - 330, 1200, 1.75, t, { anda: "anda", pose: "peito", cara: "feliz", olhar: 0.7, k: 8 }), x - 330, 1200, 1.75, t, 8, PELE[0]) + levaCruz(P("mulher", x - 90, 1195, 1.85, t, { anda: "anda", pose: "peito", cara: "riso", olhar: 0.7, k: 5 }), x - 90, 1195, 1.85, t, 5, PELE[0]) + levaCruz(jo(x + 140, 1210, 1.95, t, { anda: "anda", pose: "peito", cara: "riso", olhar: 0.7 }), x + 140, 1210, 1.95, t, 2.4) + levaCruz(P("menino", x + 20, 1290, 1.9, t, { anda: "anda", pose: "peito", cara: "riso", olhar: 0.7, k: 3 }), x + 20, 1290, 1.25, t, 3, PELE[3]) + P("jesus", x + 510, 1190, 2.2, t, { dir: -1, pose: [[0, "maos"], [0.2, "estende"]], cara: "riso", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0, "passos"], [0.3, "coro"]] }),
-  L(3, 24, "Pois quem quiser salvar a sua alma", (t, d) => {
+  L(3, 24, "Pois quem quiser salvar a sua vida", (t, d) => {
     const h = d * 0.55, u = ease((t - h) / 0.3), c = [540, 780, lerp(1.1, 1.25, t / d)], ab = Math.max(0.35, 1 - 0.65 * u);
     return casaDentro(c, t, { noite: 1 }) + multiplica("#3a3468", 0.35 + 0.2 * u) + cam(c, clarao(560, 960, 460 * ab, 0.9) + rico(500, 1210, 2.6, t, { pose: [[0, "maos"], [h * 0.5, "carrega"], [h, "maos"]], cara: [[0, "feliz"], [h * 0.4, "bravo"]], olhar: [[0, 0.3], [h * 0.4, -0.9], [h * 0.8, 0.9], [h + 0.2, 0]], cima: [[h, 0], [h + 0.3, -0.7]], tomba: S(t * 7) * 3 }) + g(560, 1175, 1.5, vela(t, ab)) + g(560, lerp(640, 1180, u), 1.7, `<path d="M-78 0 V-110 Q-78 -160 0 -164 Q78 -160 78 -110 V0Z" fill="#cfe6f2" fill-opacity=".45" stroke="#fff" stroke-width="7"/><path d="M-52 -20 V-100" stroke="#fff" stroke-opacity=".7" stroke-width="10" stroke-linecap="round"/><circle cy="-176" r="16" fill="#fff"/>`) + g(560, 1210, 1, mesa(260)));
   }, { tr: "funde", som: [[1.1, "batida"]] }),
@@ -77,7 +77,7 @@ const planos = [
     const u = ease((t - 0.15) / 0.5), l = 1 - u;
     return casaDentro([540, 760, 1.5], t, { noite: 1 }) + multiplica("#1b1836", 0.4 + 0.42 * u) + clarao(620, 980, 620 * l, 0.9) + rico(420, 1470, 3.2, t, { pose: [[0, "maos"], [0.5, "grita"]], cara: [[0, "surpresa"], [0.6, "triste"]], olhar: 0.7, cima: -0.4 }) + g(800, 1240, 2.6, vela(t, l * (0.8 + 0.2 * S(t * 30)))) + g(800, 1250, 2.5, `<path d="M-78 0 V-110 Q-78 -160 0 -164 Q78 -160 78 -110 V0Z" fill="#cfe6f2" fill-opacity=".25" stroke="#fff" stroke-opacity=".8" stroke-width="7"/>`) + (u > 0.6 ? vezes(4, (i) => { const v = (t * 0.7 + i / 4) % 1; return `<circle cx="${n1(800 + S(v * 8 + i) * 34)}" cy="${n1(1050 - 160 * v)}" r="${n1(16 + 26 * v)}" fill="#cfcbe0" opacity="${(0.5 * (1 - v)).toFixed(2)}"/>`; }) : "");
   }, { som: [[0.3, "vento"]] }),
-  L(3, 24, "mas quem perder a sua alma", (t, d) => {
+  L(3, 24, "mas quem perder a sua vida", (t, d) => {
     const h = d * 0.45, u = ease(t / h), a = pop(t, h, 0.35), c = [540, 790, 1.12];
     return aldeia(c, t, "noite", 0.3, ["#8b7f9c", "#7c7192", "#93879f", "#82779a"], "#43406b") + cam(c, clarao(500, 940, 420, 0.8) + clarao(720, 960, 420 * a, 0.8) + jo(lerp(250, 340, u), 1210, 2.4, t, { pose: [[0, "lampada"], [h * 0.4, "estende"], [h + 0.5, "lampada"]], cara: [[0, "feliz"], [h, "riso"]], olhar: 0.7, tomba: 8 * u, mao: g(0, 10, 0.75, vela(t)) }) + P("menina", 800, 1230, 2.5, t, { dir: -1, pose: "lampada", cara: [[0, "triste"], [h, "surpresa"], [h + 0.35, "riso"]], olhar: 0.7, mao: g(0, 10, 0.95, vela(t + 1, a)) }));
   }, { tr: "desliza", som: [[0.8, "coro"]] }),

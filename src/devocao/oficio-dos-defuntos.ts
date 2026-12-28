@@ -147,7 +147,7 @@ const primeiroNoturno: Bloco[] = [
 
 const segundoNoturno: Bloco[] = [
   { titulo: "Segundo noturno" },
-  ...comAntifona("Num lugar de pastagem, ali me colocou.", salmo("PSA 23:1-6", "Salmo 22", "O Senhor me conduz")),
+  ...comAntifona("Num lugar de pastagem, ali me colocou.", salmo("PSA 23:1-6", "Salmo 22", "O Senhor é o meu pastor")),
   ...comAntifona(
     "Não vos lembreis, Senhor, dos delitos da minha juventude nem das minhas ignorâncias.",
     salmo("PSA 25:1-22", "Salmo 24", "A ti, Senhor"),

@@ -3,7 +3,7 @@ const fila = (t, x, y, s, n, l, f = (i) => ({})) => vezes(n, (i) => vigia(i, x +
 const vaoSombra = (c) => vulto(c, "#4a4f78");
 
 const planos = [
-  Q(22, "Mt 27,62", "No dia seguinte, o que vem depois da Parasceve,", (t, d) => {
+  Q(22, "Mt 27,62", "No dia seguinte, o que vem depois do dia da preparação,", (t, d) => {
     const c = zum(t, d, 1.08, 1, 480, 860), u = ease(t / d);
     return horto(c, t, "ouro", { tumulo: [430, 1165, 1.5, 0, 0], semCruz: 0, flor: 0.9, sol: [930, lerp(900, 700, u)] }) + cam(c, g(860, 1240, 1, pomba15(t)));
   }, { tr: "funde", som: [[0.4, "passaros"]] }),

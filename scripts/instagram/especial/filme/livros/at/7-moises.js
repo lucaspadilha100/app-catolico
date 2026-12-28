@@ -283,7 +283,7 @@ const planos = [
     const u = ease(t / 1), c = zum(t, d, 1.02, 1.1, 540, 840);
     return noSinai7(c, t, "ouro") + luz7(t, 540, 1.1, 1) + cam(c, quem("moises", 540, 1265, 2.3, t, { pose: "alegria", cara: "riso", cima: 0.9 }) + tabuasLuz(t, 540, lerp(440, 560, u), 1.45));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  A7("38b2", "para no-las dar.", (t, d) => {
+  A7("38b2", "para dá-las a nós.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08, 540, 880);
     return sinai(c, t) + cam(c, clarao(430, 960, 420, 0.7) + quem("moises", 330, 1250, 2.35, t, { pose: "oferece", cara: "riso", olhar: 0.6 }) + g(500, 1055, 1, tabuas(1)) + E(t, [["hebA", 760, 1250, 2.15, { dir: -1, pose: "recebe", cara: "riso", olhar: 0.6 }], ["hebD", 980, 1245, 2.05, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }], ["menino", 1230, 1255, 2, { dir: -1, pose: "alegria", cara: "riso" }], ["aarao", -160, 1245, 2, { pose: "maos", cara: "riso", olhar: 0.7 }]]));
   }, { tr: "funde", pausa: 0.3 }),

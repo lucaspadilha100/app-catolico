@@ -6,7 +6,7 @@ const planos = [
   M14("a", 2, "e disse aos seus criados:", C13(salao14(), [1.02, 1.12], (t) => rei14(300, 1290, 2.35, t, { pose: "peito", fala: 1, cara: "surpresa", olhar: 0.7 }) + servoA13(700, 1290, 2.05, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 }) + nobre14(1, 925, 1280, 2, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.6 })), { tr: "funde", som: [[0.3, "passos"]] }),
   M14("b", 2, "“Este é João Batista.", [HD, "e dizia: “É João Batista"], { som: [[0.4, "estouro"]] }),
   M14("b", 2, "Ele ressuscitou dos mortos,", [HD, "ele ressuscitou dos mortos.”"], { tr: "funde" }),
-  M14("b", 2, "e por isso operam nele tantos milagres.”", [HD, "e por isso nele se operam os prodígios.”"], {}),
+  M14("b", 2, "e por isso ele faz tantos milagres.”", [HD, "e por isso ele faz tantos milagres.”"], {}),
   M14("a", 3, "Herodes tinha mandado prender João,", [HD, "Pois o próprio Herodes tinha mandado prender João"], { tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
   M14("a", 3, "acorrentá-lo e metê-lo no cárcere,", C13(cela14(0.8), [1.02, 1.12], (t) => clarao(600, 860, 460, 0.7) + batista14(540, 1270, 2.35, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.4, cima: 0.6 }) + corrente14(80, 1010, 450, 1120, 60) + corrente14(1000, 1010, 630, 1120, 60), (t, d, c) => cam(c, vezes(8, (i) => `<rect x="${-200 + i * 200}" y="-200" width="20" height="1700" fill="#14182f"/>`))), { som: [[0.4, "porta"]] }),
   M14("a", 3, "por causa de Herodíades,", [HD, "por causa de Herodíades,"], { tr: "funde" }),

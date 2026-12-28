@@ -64,7 +64,7 @@ const planos = [
     const c = vai(t, d, 470, 610, 1.05);
     return acampamento(c, t, "ouro") + clarao(540, 300, 760, 0.9) + cam(c, quem("abraao", 250, 1245, 2.3, t, { pose: "peito", cara: "riso", cima: 0.5 }) + P("idosa", 510, 1245, 2.15, t, { roupa: { tunica: "#f3dcc0", manto: "#8a4f86", veu: "#e6c9e0" }, pose: "ora", cara: "riso", cima: 0.5 }) + P("homem", 790, 1245, 2.25, t, { dir: -1, roupa: { tunica: "#f0dcb0", manto: "#b5623f", turbante: "#efe0bd" }, pose: "peito", cara: "riso", cima: 0.5 }) + P("menino", 1000, 1255, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", cima: 0.6 }) + g(20, 1245, 1.35, ovelha(t)));
   }, { tr: "funde", som: [[0.3, "passaros"]] }),
-  L1("a", 72, "e lembrar-se do seu santo pacto,", (t, d) => {
+  L1("a", 72, "e lembrar-se da sua santa aliança,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return ret("#5a2f4a") + cam(c, vezes(9, (i) => `<path d="M${-640 + i * 290} -300 H${-500 + i * 290} V1200 H${-640 + i * 290}Z" fill="#7a3f5e"/>`), 0.7) + clarao(540, 720, 900, 1) + raios(540, 720, 1000, t, 28, 0.45) + cam(c, `<path d="M-1200 1090 H2300 V2400 H-1200Z" fill="#3f2038"/><path d="M200 1090 H880 L930 1160 H150Z" fill="#e2c78f"/>` + g(540, 1096, 1.5, arca(t)) + nuvens6(t, 1230, 9, "#ffe9c4"));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
@@ -116,7 +116,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return jordao(c, t, "ouro") + ceuDoPai(t, 0.7) + cam(c, joaoG(300, 1240, 2.35, t, { pose: "despeja7", olhar: 0.7, cima: -0.1 }) + P("homem", 640, 1262, 2.3, t, { dir: -1, ajoelha: 1, pose: "ora", cara: [[0, "reza"], [1.4, "riso"]], cima: 0.3, roupa: { tunica: "#fffaf0", manto: "#f0e6d0", faixa: "#d9c9a0" } }) + gotas(600, 720, t, 16, 170) + rio7("M-1200 1290 Q540 1250 2300 1290", 80, t, 1) + quem("rute", 950, 1240, 2.1, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + quem("mara", -100, 1240, 2.05, t, { pose: "ora", cara: "riso", olhar: 0.7 }));
   }, { som: [[0.2, "agua"], [1, "coro"]] }),
-  L1("a", 78, "pelas entranhas de misericórdia do nosso Deus,", (t, d) => {
+  L1("a", 78, "pelo coração cheio de misericórdia do nosso Deus,", (t, d) => {
     const s = 1 + 0.05 * S(t * 4), u = pop(t, 0.1, 0.7);
     return ret("#b5463a") + clarao(540, 680, 1200, 1) + raios(540, 680, 1300, t, 34, 0.45) + g(540, 640, 5.2 * s * u, coracao(0, 0, 1, 0)) + clarao(540, 660, 320, 0.7) + vezes(14, (i) => { const v = (t * 0.45 + i / 14) % 1, a = i * 2.4; return estrelinha(540 + C(a) * (260 + 420 * v), 660 + S(a) * (260 + 420 * v), 1.6, t * 60 + i * 30, S(v * PI)); });
   }, { tr: "luz", som: [[0.3, "batida"], [1, "batida"]] }),

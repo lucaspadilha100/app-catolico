@@ -146,7 +146,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return trigal6(c, t, "dia", quem("eli", 235, 1250, 2.2, t, { pose: "oferece", cara: "riso", olhar: 0.7, mao: g(20, 10, 0.8, saco(1, "#c9a15a")) }) + quem("mulher2", 640, 1250, 2.15, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + quem("menino2", 875, 1262, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }), { yf: 1460 });
   }, { tr: "desliza", som: [[0.4, "risada"]] }),
-  L6("b", 38, "porão no vosso regaço", (t, d) => {
+  L6("b", 38, "porão na dobra do vosso manto", (t, d) => {
     const c = zum(t, d, 1.05, 1.14);
     return trigal6(c, t, "dia", quem("eli", 540, 1290, 2.8, t, { pose: "maos", cara: "riso", olhar: 0, cima: 0.7 }) + `<path d="M360 985 Q540 1120 720 985 L700 1130 Q540 1240 380 1130Z" fill="#5f8ab4"/><path d="M360 985 Q540 1090 720 985 Q540 1050 360 985Z" fill="#e2ae42"/>` + graos6(t, 880, 500, 650, 1010, 26, 50) + maozona(1000, 480, 200, 1.2, "#c98a4a", PELE[1]), { yf: 1500 });
   }, { tr: "funde", som: [[0.3, "papel"]] }),

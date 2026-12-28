@@ -6,7 +6,7 @@ const planos = [
   M9("b", 14, "“Por que nós e os fariseus jejuamos com frequência,", [R9, "“Por que nós e os fariseus jejuamos com frequência,"], { tr: "funde" }),
   M9("b", 14, "e os teus discípulos não jejuam?”", [R9, "e os teus discípulos não jejuam?”"], { som: [[0.3, "risada"]] }),
   M9("a", 15, "Jesus lhes respondeu:", [R9, "Jesus lhes respondeu:"], { tr: "funde" }),
-  M9("a", 15, "“Podem acaso estar tristes os filhos do esposo?", [R9, "os filhos do esposo?"], { tr: "luz", musica: "gloria", som: [[0.3, "risada"]] }),
+  M9("a", 15, "“Podem acaso estar tristes os amigos do esposo?", [R9, "os amigos do esposo?"], { tr: "luz", musica: "gloria", som: [[0.3, "risada"]] }),
   M9("b", 15, "Mas virão dias em que o esposo", [R9, "Mas virão dias em que o esposo lhes será tirado,"], { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
   M9("b", 15, "lhes será tirado,", [O9, "em que o esposo lhes será tirado,"], { som: [[0.3, "vento"]] }),
   M9("b", 15, "e então eles jejuarão.", [R9, "e então eles jejuarão.”"]),

@@ -40,7 +40,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 820);
     return viela([540, 740, 1.25], t, "tarde") + crepusculo(0.45) + cam(c, clarao(560, 900, 600, 0.8) + nicodemos(300, 1360, 2.6, t, { pose: [[0, "maos"], [0.6, "leva"]], cara: "triste", olhar: 0.7, cima: -0.3 }) + g(690, 1250, 1.75, vaso("#c2703f")) + g(960, 1265, 1.5, vaso("#8a5a7a")) + g(1250, 1250, 1.6, vaso("#5f8f9a")) + aroma(820, 960, t, 8, 460, 240));
   }),
-  Q(8, "Jo 19,39", "de quase cem libras.", (t, d) => {
+  Q(8, "Jo 19,39", "de quase cem medidas.", (t, d) => {
     const u = ease(t / (d * 0.7)), c = [540, 780, lerp(1, 1.06, t / d)];
     return calvario(c, t, "tarde", { semCidade: 1, luz: [540, 760, 700] }) + crepusculo(0.35) + cam(c, clarao(540, 900, 520, 0.8) + vezes(5, (i) => g([850, 990, 1130, 920, 1070][i], [1215, 1225, 1215, 1255, 1262][i], 1 * pop(t, 0.05 + i * 0.12, 0.35), vaso(["#c2703f", "#8a5a7a", "#5f8f9a", "#b5894a", "#a8643a"][i]))) + jose(lerp(160, 260, u), 1235, 2.15, t, { anda: u < 0.95 ? "anda" : 0, pose: "oferece", cara: "triste", olhar: 0.7 }) + nicodemos(lerp(760, 640, u), 1240, 2.1, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, pose: "oferece", cara: "triste", olhar: 0.7 }));
   }, { som: [[0.2, "batida"]] }),

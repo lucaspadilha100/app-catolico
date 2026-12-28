@@ -21,7 +21,7 @@ const planos = [
     const c = Z(t, d, 1.02, 1.14);
     return campo(c, t, "tarde", {}) + coluna(t, 540, 0.8) + cam(c, J(540, 1200, 2.45, t, { pose: "envolve16", cara: "feliz", olhar: 0, cima: [[0, -0.2], [1.4, 0.8]], roupa: VESTE }) + peitoAceso(540, 1200, 2.45, 0.8) + G14(t, [["mulher2", 200, 1235, 2, { dir: 1, pose: "ora", cara: "feliz", olhar: 0.6 }], ["pai", 890, 1235, 2, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.6 }], ["idosa", -40, 1220, 1.95, { dir: 1, pose: "ora", cara: "reza" }], ["escriba", 1130, 1220, 1.95, { dir: -1, pose: "ora", cara: "reza" }]]) + quem("menino", 380, 1290, 1.95, t, { dir: 1, pose: "ora", cara: "riso", cima: 0.5 }) + quem("menina", 710, 1290, 1.95, t, { dir: -1, pose: "ora", cara: "riso", cima: 0.5 }) + [[200, 1235, 2], [890, 1235, 2], [-40, 1220, 1.95], [1130, 1220, 1.95]].map(([x, y, s]) => peitoAceso(x, y, s, 0.7)).join(""));
   }, { tr: "luz", musica: "sereno" }),
-  Q17(3, 23, "para que sejam consumados na unidade,", (t, d) => {
+  Q17(3, 23, "para que sejam perfeitos na unidade,", (t, d) => {
     const c = pan(t, d, 480, 600, 1.03);
     return igreja16(c, t) + cam(c, clarao(540, 700, 620, 0.9) + P("padre", 540, 1080, 1.8, t, { pose: "eleva", cara: "feliz", cima: 0.8 }) + altar16(t) + paoSanto(t, 540, 478, 0.55) + fileira(t, ["mae", "homem", "menina2", "irma", "avo", "jovem", "menino", "escriba"], LARGO ? [-330, -90, 130, 330, 760, 980, 1200, 1420] : [50, 270, 810, 1030], 1255, 1.75, (i) => ({ pose: "ora", cara: i % 2 ? "reza" : "feliz", cima: 0.6, olhar: 0.7 })));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

@@ -97,6 +97,6 @@ const planos = [
     const c = [540, 790, lerp(1.06, 1.18, t / d)];
     return campo(c, t, "ouro", { atras: raios(540, 660, 1300, t, 28, 0.4) }) + cam(c, clarao(520, 850, 640, 1) + P("jesus", 390, 1225, 2.55, t, { pose: "impoe", cara: "riso", olhar: 0.7, cima: -0.4 }) + ap("joao", 720, 1290, 2.2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.7 }));
   }),
-  L21(18, 19, "Pela vossa paciência", DOR("Mas quem perseverar até o fim,"), { tr: "funde", som: [[0.2, "vento"]] }),
-  L21(18, 19, "possuireis as vossas almas.", DOR("esse será salvo."), { tr: "luz", som: [[0.2, "coro"]] }),
+  L21(18, 19, "Pela vossa perseverança", DOR("Mas quem perseverar até o fim,"), { tr: "funde", som: [[0.2, "vento"]] }),
+  L21(18, 19, "salvareis as vossas almas.", DOR("esse será salvo."), { tr: "luz", som: [[0.2, "coro"]] }),
 ];

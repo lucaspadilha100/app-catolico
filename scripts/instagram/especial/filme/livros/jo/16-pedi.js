@@ -12,7 +12,7 @@ const planos = [
     const c = Z(t, d, 1.02, 1.14);
     return casaDentro(c, t, { noite: 1 }) + feixe(540, -200, 540, 1300, 80, 420, 0.5) + cam(c, clarao(540, 960, 640, 0.8) + g(540, 640, 0.62, cruz()) + clarao(540, 560, 260, 0.6) + quem("pai", 290, 1255, 2.1, t, { dir: 1, pose: "ora", cara: "reza", ajoelha: 1 }) + quem("mae", 790, 1255, 2.1, t, { dir: -1, pose: "ora", cara: "reza", ajoelha: 1 }) + quem("menina2", 540, 1290, 2, t, { pose: "ora", cara: "feliz", cima: 0.8, ajoelha: 1 }) + (LARGO ? quem("avo", 20, 1250, 2, t, { dir: 1, pose: "ora", cara: "reza", ajoelha: 1 }) + quem("jovem", 1070, 1250, 2, t, { dir: -1, pose: "ora", cara: "reza", ajoelha: 1 }) : "")) + incenso16(t, 540, 900, 0.6);
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  Q16(1, 23, "ele vo-la dará.", (t, d) => {
+  Q16(1, 23, "ele a dará a vós.", (t, d) => {
     const c = Z(t, d, 1.02, 1.1);
     return campo(c, t, "madrugada", { semFlor: 1 }) + clarao(540, 60, 1000, 1) + raios(540, 60, 1400, t, 32, 0.45) + chuvaDeLuz(t, 40) + cam(c, fileira(t, ["mae", "menino", "avo", "homem", "menina", "freira"], LARGO ? [-250, 60, 340, 650, 950, 1270] : [120, 370, 640, 930], 1240, 2, (i) => ({ pose: ["ceu14", "alegria", "oferece"][i % 3], cara: "riso", cima: 0.9 })));
   }, { tr: "luz", pausa: 0.7 }),

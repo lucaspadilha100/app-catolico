@@ -66,7 +66,7 @@ const planos = [
   }, { silencio: 0.5, som: [[0.4, "sombra"]] }),
   L22(40, 37, "Porque eu vos digo que é preciso", (t, d) => fala22(t, d, { cara: "sereno", pose: "peito", olhar: [[0, -0.4], [1, 0.4]] }), { tr: "funde" }),
   L22(40, 37, "que se cumpra em mim ainda isto que está escrito:", (t, d) => escritura(t, d, "rolo22a", `<rect x="-300" y="-250" width="600" height="500" fill="url(#ceu-noite)"/>${vezes(16, (i) => `<circle cx="${n1(-240 + sem(i) * 480)}" cy="${n1(-190 + sem(i + 7) * 180)}" r="3" fill="#fff"/>`)}` + clarao(-30, 60, 240, 0.8) + P("idoso", -20, 200, 1.35, t, { pose: "oferece", cara: "sereno", olhar: 0.5, cima: -0.4, roupa: PROFETA }) + g(112, 88, 0.55, `<path d="M-120 -26 H120 V30 H-120Z" fill="#f8ecc9"/><path d="M-96 -8 H80 M-96 10 H60" stroke="#a5855a" stroke-width="7"/><circle cx="-124" r="20" fill="#c9a062"/><circle cx="124" r="20" fill="#c9a062"/>`)), { tr: "luz" }),
-  L22(40, 37, "‘Foi contado entre os iníquos.’", (t, d) => {
+  L22(40, 37, "‘Foi contado entre os malfeitores.’", (t, d) => {
     const c = [540, lerp(800, 760, ease(t / d)), 1.04];
     return cam(c, ceu("tarde"), 0.08) + multiplica("#8a6a9a", 0.35) + clarao(540, 760, 760, 1) + raios(540, 700, 1000, t, 28, 0.35) + cam(c, monte(1000, 40, 1, "#5a4a68"), 0.4) + cam(c, `<path d="M-1200 1200 Q200 1130 540 1000 Q880 1130 2300 1200 V2400 H-1200Z" fill="#3f3450"/>` + g(260, 1090, 1.05, cruz(1, "#4a3a50", "#3a2c40")) + g(820, 1090, 1.05, cruz(1, "#4a3a50", "#3a2c40")) + clarao(540, 760, 320, 0.95) + g(540, 1020, 1.35, cruz(1, "#8a5a3a", "#6b4426")));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

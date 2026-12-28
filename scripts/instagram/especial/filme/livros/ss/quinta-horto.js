@@ -18,8 +18,8 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return noJardim(c, t) + cam(c, halo(540, 1225, 2.3) + ap("tome", -120, 1190, 1.75, t, { pose: "maos", olhar: 0.7 }) + ap("filipe", 1210, 1190, 1.75, t, { dir: -1, pose: "maos", olhar: 0.7 }) + ap("andre", 80, 1205, 1.85, t, { pose: "maos", olhar: 0.7 }) + ap("tiago", 1010, 1205, 1.85, t, { dir: -1, pose: "maos", olhar: 0.7 }) + J(540, 1225, 2.3, t, { pose: [[0, "maos"], [0.4, "acolhe"]], fala: [[0, 0], [0.5, 1]], cara: "serio", olhar: [[0, 0.6], [0.7, -0.6]] }) + ap("pedro", 270, 1235, 2, t, { pose: "maos", olhar: 0.7, cima: 0.2 }) + ap("joao", 815, 1235, 2, t, { dir: -1, pose: "peito", olhar: 0.7, cima: 0.2 }));
   }, { tr: "funde" }),
-  L(3, "Mt 26,31", "“Esta noite eu serei", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 780, 0.6) + J(540, 1450, lerp(3, 3.15, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "triste", olhar: [[0, -0.5], [0.8, 0.5]] })),
-  L(3, "Mt 26,31", "para todos vós ocasião de escândalo.", (t, d) => {
+  L(3, "Mt 26,31", "“Esta noite todos vós", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 780, 0.6) + J(540, 1450, lerp(3, 3.15, ease(t / d)), t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "triste", olhar: [[0, -0.5], [0.8, 0.5]] })),
+  L(3, "Mt 26,31", "ficareis abalados na fé por minha causa.", (t, d) => {
     const c = chaves(t, [[0, 440, 790, 1.08], [d, 580, 790, 1.08]]);
     return noJardim(c, t) + cam(c, ["simao", "joao", "pedro", "tiago", "mateus", "tadeu"].map((n, i) => ap(n, -120 + i * 265, 1300 + (i % 2) * 24, 2.25, t, { cara: [[0, "feliz"], [0.15 + i * 0.18, "surpresa"], [1.3 + i * 0.1, "triste"]], pose: [[0, "maos"], [0.2 + i * 0.18, i % 2 ? "peito" : "queixo"]], olhar: i < 3 ? 0.6 : -0.6 })).join("")) + folhas(t, 10, "#6f8a90");
   }, { som: [[0.4, "vento"]] }),

@@ -65,7 +65,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.16, 540, LARGO ? 840 : 850), sh = t > d * 0.5 ? 4 * S(t * 40) * Math.exp(-(t - d * 0.5) * 3) : 0;
     return horto([c[0] + sh, c[1], c[2]], t, "ouro", 1, 0, 1050, 0.9) + cam(c, clarao(360, 860, 640, 0.9) + J(360, 1265, 2.6, t, { pose: [[0, "maos"], [d * 0.45, "estica"]], fala: [[0, 0], [d * 0.5, 2]], cara: "serio", olhar: 0.8 }) + (t > d * 0.5 ? ondas(520, 760, t, 4, 1) : ""));
   }, { tr: "luz", som: [[1, "vento"]] }),
-  Q11(7, "43", "“Lázaro, sai para fora!”", (t, d) => {
+  Q11(7, "43", "“Lázaro, vem para fora!”", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, LARGO ? 640 : 560, LARGO ? 840 : 860), u = ease((t - 0.8) / 0.9);
     return horto(c, t, "ouro", 1, 0.45 * u, LARGO ? 760 : 800, LARGO ? 1.25 : 1.05) + cam(c, J(LARGO ? 160 : 270, 1270, LARGO ? 2.5 : 2.3, t, { pose: "estica", fala: [[0, 2], [d - 0.4, 0]], cara: "serio", olhar: 0.8 }) + ondas(LARGO ? 360 : 440, 850, t, 5, 1));
   }, { som: [[0.1, "estouro"], [0.9, "coro"]], pausa: 0.8 }),

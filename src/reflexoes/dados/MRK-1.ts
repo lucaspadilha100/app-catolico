@@ -141,11 +141,11 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 4:21-25": {
       paragrafos: [
-        "Jesus pergunta se alguém acende uma lâmpada para colocá-la debaixo do alqueire ou da cama. Claro que não: a lâmpada vai no candelabro, para iluminar a casa. E acrescenta que nada fica escondido para sempre.",
+        "Jesus pergunta se alguém acende uma lâmpada para colocá-la debaixo de uma vasilha ou da cama. Claro que não: a lâmpada vai no candelabro, para iluminar a casa. E acrescenta que nada fica escondido para sempre.",
         "A luz é a palavra que os discípulos receberam. Ela não foi dada para ficar guardada, mas para ser vivida e mostrada. Jesus diz também: “Prestai atenção ao que ides ouvir.” E fala da medida: com a medida com que medimos os outros, seremos medidos, e ainda receberemos mais. Quem acolhe a palavra com generosidade recebe sempre mais luz; quem a despreza perde até o pouco que tinha.",
         "Há uma fé que se esconde por vergonha ou comodidade e, com o tempo, se apaga. A fé cresce quando é partilhada: numa palavra de esperança, numa oração em família, num gesto de caridade. E a generosidade com que tratamos os outros é a mesma com que Deus nos tratará.",
       ],
-      pergunta: "Onde a minha fé está escondida debaixo do alqueire?",
+      pergunta: "Onde a minha fé está escondida debaixo da vasilha?",
     },
     "MRK 4:26-34": {
       paragrafos: [
@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 5:21-43": {
       paragrafos: [
-        "Jairo, chefe da sinagoga, se lança aos pés de Jesus: a filha está morrendo. No caminho, uma mulher que sofria havia doze anos de um fluxo de sangue toca por trás a roupa de Jesus, pensando: “Se eu tocar ao menos na sua roupa, ficarei curada.” E fica curada. Jesus para e procura quem o tocou. Ela conta toda a verdade, tremendo, e ouve: “Filha, a tua fé te salvou. Vai em paz.”",
+        "Jairo, chefe da sinagoga, se lança aos pés de Jesus: a filha está morrendo. No caminho, uma mulher que sofria havia doze anos de hemorragia toca por trás a roupa de Jesus, pensando: “Se eu tocar ao menos na sua roupa, ficarei curada.” E fica curada. Jesus para e procura quem o tocou. Ela conta toda a verdade, tremendo, e ouve: “Filha, a tua fé te salvou. Vai em paz.”",
         "Enquanto isso, chega a notícia de que a menina morreu. Jesus diz a Jairo: “Não tenhas medo; somente crê.” Na casa, entre choro e zombaria, toma a mão da menina e diz: “Talitha cumi.” Ela se levanta e começa a andar. Duas mulheres, doze anos de sofrimento e doze anos de vida: Jesus vence a doença e a morte.",
         "Muitos tocavam Jesus no meio do aperto, mas só uma o tocou com fé. Também nós estamos perto dele na Missa, na comunhão, nas orações de sempre. A diferença está na fé com que nos aproximamos. E quando tudo parece perdido, como para Jairo, Jesus repete: não tenhas medo, somente crê.",
       ],

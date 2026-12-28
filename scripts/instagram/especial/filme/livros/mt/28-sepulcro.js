@@ -1,6 +1,6 @@
 // inclui: 28-pecas.js
 const planos = [
-  N28(1, 1, "Na tarde do sábado,", (t, d) => {
+  N28(1, 1, "Passado o sábado,", (t, d) => {
     const u = ease(t / d), c = chaves(t, [[0, 540, 700, 1], [d, 540, 780, 1.08]]);
     return vila(c, t, "tarde", 0.6) + multiplica("#7a78b8", 0.15 + 0.3 * u) + cam(c, clarao(900, 520, 260, 0.6 * u) + clarao(540, 960, 520, 0.7) + dama(1, 330, 1235, 2.1, t, { pose: "abraca", cara: "triste", olhar: 0.6, cima: -0.2 }) + dama(0, 700, 1245, 2.2, t, { dir: -1, pose: "lampada", mao: g(0, -14, 0.9, lamparina(t)), cara: "triste", olhar: [[0, 0.5], [1, -0.3]], cima: [[0, 0], [1, 0.4]] }));
   }, { tr: "luz", som: [[0.3, "vento"]] }),

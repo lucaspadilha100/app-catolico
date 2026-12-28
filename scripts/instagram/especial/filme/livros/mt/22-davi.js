@@ -12,7 +12,7 @@ const planos = [
   M22("a", 44, "‘Disse o Senhor ao meu Senhor:", [ME22, "‘O Senhor disse ao meu Senhor:"], { tr: "luz" }),
   M22("a", 44, "Senta-te à minha direita,", [LD22, "‘Disse o Senhor ao meu Senhor: Senta-te à minha direita,"], { som: [[0.3, "coro"]] }),
   M22("a", 44, "até que eu faça dos teus inimigos", [LD22, "até que eu ponha os teus inimigos"], {}),
-  M22("a", 44, "o escabelo dos teus pés’?", [LD22, "como escabelo dos teus pés.’"], { som: [[0.3, "coro"]] }),
+  M22("a", 44, "o apoio para os teus pés’?", [LD22, "como apoio para os teus pés.’"], { som: [[0.3, "coro"]] }),
   M22("a", 45, "Se, pois, Davi o chama seu Senhor,", [ME22, "Se o próprio Davi o chama Senhor,"], { tr: "funde", som: [[0.4, "vento"]] }),
   M22("a", 45, "como é ele seu filho?”", [LD22, "Como, então, ele é seu filho?”"], { tr: "luz", som: [[0.3, "coro"]] }),
   M22("a", 46, "E ninguém foi capaz de lhe responder uma só palavra;", C22(gal21("tarde"), [1.04, 1.14], (t) => chefe(3, 260, 1290, 2.25, t, { pose: "maos", cara: "surpresa", olhar: 0.6 }) + chefe(1, 550, 1300, 2.3, t, { pose: "ombros15", cara: "surpresa", olhar: -0.4 }) + chefe(2, 840, 1290, 2.2, t, { dir: -1, pose: "tapa12", cara: "surpresa", olhar: 0.6 })), { tr: "funde", som: [[0.5, "vento"]] }),

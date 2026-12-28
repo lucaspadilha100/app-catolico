@@ -9,11 +9,11 @@ const planos = [
     return patio(c, t, "tarde") + cam(c, ch(1, 380, 1205, 2.35, t, { pose: [[0, "maos"], [0.4, "cruzados"]], cara: "bravo", fala: 1, olhar: 0.7 }) + ch(0, 130, 1190, 2.1, t, { olhar: 0.7 }) + ch(4, -120, 1200, 2.1, t, { olhar: 0.7 }) + J(820, 1195, 2.3, t, { dir: -1, pose: "maos", olhar: 0.6 }) + G(t, [["rute", 1100, 1190, 2, { cara: "surpresa" }], ["avo", 1320, 1200, 2, { cara: "triste" }]]));
   }, { tr: "desliza", musica: "tenso", som: [[0.3, "batida"]] }),
   V(1, 48, "“Não temos razão em dizer", (t, d) => portico([540, 760, 1.35], t, "tarde") + ch(1, 540, 1510, lerp(3.2, 3.4, t / d), t, { pose: "oferece", cara: "bravo", fala: 1, olhar: S(t * 4) * 0.7 }) + ch(0, -200, 1470, 2.8, t, { olhar: 0.7 }) + ch(4, 1290, 1470, 2.8, t, { dir: -1, olhar: 0.7 })),
-  V(1, 48, "que és um samaritano e que tens demônio?”", (t, d) => {
+  V(1, 48, "que és um samaritano e que estás possuído pelo demônio?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return patio(c, t, "tarde") + cam(c, ch(4, 20, 1180, 2, t, { pose: "aponta", cara: "bravo", olhar: 0.7 }) + ch(3, 1060, 1180, 2, t, { dir: -1, pose: "aponta", cara: "bravo", olhar: 0.7 }) + clarao(500, 800, 480, 0.8) + J(480, 1200, 2.4, t, { pose: "soltos", cara: "serio", olhar: 0.2 }) + cre("tia", 800, 1225, 2.1, t, { dir: 1, pose: "cobreMenino", cara: "triste", olhar: -0.4, cima: -0.4 }) + P("menino2", 870, 1268, 1.7, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 }) + G(t, [["levita", -190, 1200, 2, { cara: "triste" }], ["avozinha", 1290, 1200, 2, { cara: "triste" }]]));
   }, { som: [[0.4, "batida"], [1.2, "sombra"]], pausa: 0.6 }),
-  V(2, 49, "Jesus respondeu: “Eu não tenho demônio;", (t, d) => patio([540, 750, 1.35], t, "ouro") + clarao(540, 740, 760, 0.8) + J(540, 1490, lerp(3.3, 3.45, t / d), t, { pose: "calmo", fala: [[0, 0], [0.8, 1]], cara: "feliz", olhar: [[0, 0.4], [d * 0.5, 0]] }), { tr: "funde", musica: "sereno" }),
+  V(2, 49, "Jesus respondeu: “Eu não estou possuído pelo demônio;", (t, d) => patio([540, 750, 1.35], t, "ouro") + clarao(540, 740, 760, 0.8) + J(540, 1490, lerp(3.3, 3.45, t / d), t, { pose: "calmo", fala: [[0, 0], [0.8, 1]], cara: "feliz", olhar: [[0, 0.4], [d * 0.5, 0]] }), { tr: "funde", musica: "sereno" }),
   V(2, 49, "mas honro a meu Pai,", (t, d) => {
     const c = zum(t, d, 1.04, 1.14);
     return patio(c, t, "ouro") + doAlto(t, 540, 0.95, 320, 380) + cam(c, baixo("jesus", 540, 1220, 2.5, t, { pose: "ora", cara: "reza", cima: 0.6 }) + G(t, [["avozinha", 110, 1210, 1.9, { pose: "ora", cara: "reza" }], ["levita", 970, 1210, 1.9, { pose: "ora", cara: "reza" }], ["menina", -100, 1250, 1.9, { pose: "ora", cara: "reza" }], ["ze", 1200, 1210, 1.9, { pose: "ora", cara: "reza" }]]));
@@ -129,7 +129,7 @@ const planos = [
     const u = ease(t / d), c = [540, 790, lerp(1.02, 1.14, u)];
     return patio(c, t, "ouro") + op(0.5 * u, ret("#241a3a")) + cam(c, clarao(540, 780, 560, 1) + J(540, 1200, 2.5, t, { pose: [[0, "um"], [d * 0.5, "peito"]], fala: 1, cara: "feliz", olhar: 0 }) + G(t, [["levita", 130, 1200, 2, { cara: "surpresa" }], [3, 950, 1200, 2, { cara: "surpresa" }], ["rute", -100, 1210, 2, { cara: "surpresa" }], [2, 1190, 1210, 2, { cara: "surpresa" }]]));
   }),
-  V(11, 58, "antes que Abraão fosse feito,", (t, d) => {
+  V(11, 58, "antes que Abraão nascesse,", (t, d) => {
     const u = cl(t / d), z = 1 + u * 1.6;
     return ret("#0b0d26") + `<g transform="translate(540 760) scale(${n1(z * 100) / 100}) translate(-540 -760)">${estrelas(t, 150, 1900)}</g>` + vezes(5, (i) => { const v = (u * 1.5 - i * 0.24) / 0.62; if (v <= 0 || v >= 1) return ""; const s = 0.15 + v * v * 2.4, o = S(v * PI); return op(o, g(540 + (i % 2 ? 1 : -1) * 520 * v * v, 760 + 300 * v, s, clarao(0, -60, 260, 0.7) + [memorial("#c9bfae", 0.7), tenda(t, "#a8553a"), abraao(0, 20, 1.3, t, { cara: "feliz" }), tenda(t, "#7a6a4a"), mundo(120, t)][i])); }) + clarao(540, 760, 300 + 700 * u, 0.95) + raios(540, 760, 500 + 900 * u, t, 24, 0.4) + op(ease((t - 1.1) / 0.5), `<circle cx="540" cy="760" r="${n1(30 + 60 * u)}" fill="#fffbe8"/>`);
   }, { tr: "luz", som: [[0.2, "vento"], [0.9, "sombra"]], pausa: 0.5 }),

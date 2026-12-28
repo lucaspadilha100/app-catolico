@@ -1,0 +1,16 @@
+// inclui: 45-pecas.js
+const JS = "joseSemFaixa";
+const planos = [
+  // capa: o abraço dos dois irmãos
+  { d: (t, d, x0 = 540) => { const x = x0 + vG(0, 40), c = [540, vG(640, 790), 1 + 0.05 * (t / d)]; return salaEgG(c, t, { h: 0.42, parede: "#e0a57e", chao: "#ad7555", friso: 240, janelas: [] }) + cam(c, feixe(x, -200, x, 1250, 160, 420, 0.5) + clarao(x, 900, 560, 0.7) + kG("ruben", x - vG(360, 330), vG(1246, 1220), vG(1.25, 1.3), t, { pose: "peito", cara: "feliz", olhar: 0.6 }) + kG("judaVelho", x + vG(360, 330), vG(1246, 1220), vG(1.25, 1.3), t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6 }) + abracaG(t, JS, "benjamimRapaz", x, vG(1264, 1238), vG(1.8, 1.95), { cara: "feliz", lagrima: 1 }, { cara: "dorme" })) + poG(t, 16); } },
+  // o silêncio: Judá reconhece no governador o rapaz da túnica
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.12, 540, 830), u = S(cl((t - 0.5) / 2.2) * PI); return REV({ h: 0.3 })(c, t, {}) + cam(c, clarao(vG(300, 280), 900, 420, 0.5) + kG(JS, vG(310, 290), 1290, 2.1, t, { pose: "peito", cara: "triste", lagrima: 1, olhar: 0.6 }) + op(0.75 * u, kG("jose", vG(310, 290), 1290, 2.1, t, { pose: "peito", cara: "feliz", olhar: 0.6 })) + kG("judaVelho", vG(780, 810), 1290, 2.05, t, { dir: -1, pose: [[0, "maos"], [1.4, "noRostoG"]], cara: "surpresa", lagrima: 1, olhar: 0.6 })); } },
+  // o abraço demorado
+  { d: (t, d) => { const c = zumG(t, d, 1.04, 1.2, 540, 760); return REV({ h: 0.42 })(c, t, {}) + cam(c, clarao(540, 820, 620, 0.6) + abracaG(t, JS, "benjamimRapaz", 540, 1540, 3.2, { cara: "reza", lagrima: 1, inclina: 8 + S(t * 1.8) * 1.5 }, { cara: "dorme", lagrima: 1, inclina: -7 + S(t * 1.8) * 1.5 })); } },
+  // a fila de carros deixa o Egito
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 840, 1.05]; return dunasG(c, t, { h: 0.68, sol: [vG(820, 1080), 700], longe: piramideG(vG(230, 80), 1000, 210) }) + cam(c, vezes(vG(2, 3), (i) => g(vG(250, 20) + i * vG(520, 560) + t * 28, 1190 + (i % 2) * 40, vG(0.72, 0.78), carrocaG(t, { anda: 1, k: i, boi: ["#c69a6a", "#a8744a", "#e0c8a4"][i], cor: ["#f6ead0", "#efd9b0", "#f3e2c4"][i], gente: cargaG })))); } },
+  // Jacó e a túnica guardada
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.14, 540, 870); return dentroTendaG(c, t, { h: 0.4 }) + cam(c, kG("jaco", vG(330, 320), 1200, 1.9, t, { ajoelha: 1, pose: "seguraG", cara: "triste", olhar: 0.6, cima: -0.6 }) + g(vG(700, 730), 1262, 1.05, `<path d="M-150 -96 H150 V0 H-150Z" fill="#8a5a34"/><path d="M-160 -112 H160 V-86 H-160Z" fill="#a8744a"/>`) + g(vG(700, 730), 1150, 1.35, tunicaCoresG(t)) + feixe(vG(830, 860), 760, vG(690, 720), 1240, 60, 200, 0.4)); } },
+  // o fim: a família de Jacó arruma os carros sob a estrela
+  { d: (t, d) => { const c = [540, lerp(860, 790, ease(cl(t / d))), 1.03]; return canaaF(c, t, { h: 0.86, estr: 1, nuv: 0, tendas: [[vG(190, -60), 1096, 1, { luz: 1 }]] }) + cam(c, clarao(540, 1040, 520, 0.45) + estrela5G(vG(540, 560), 420, 30 + 7 * S(t * 2), t) + g(vG(640, 720), 1180, vG(0.74, 0.9), carrocaG(t, { gente: cargaG })) + kG("jaco", vG(300, 260), 1256, 1.7, t, { pose: "cajadoG", mao: cajadoPecaG(), cara: "feliz", olhar: 0.4, cima: 0.8 }) + kG("netaG43", vG(480, 450), 1262, 1.35, t, { pose: "aponta", cara: "riso", olhar: 0.3, cima: 0.9 })); } },
+];

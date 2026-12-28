@@ -90,7 +90,7 @@ const planos = [
     const c = [540, 790, lerp(1.05, 1.18, t / d)];
     return campo(c, t, "ouro") + cam(c, clarao(540, 820, 600, 0.7) + ap("joao", 150, 1195, 1.95, t, { pose: "maos", cara: "surpresa", olhar: 0.7 }) + ap("andre", 940, 1195, 1.95, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7 }) + P("jesus", 545, 1225, 2.6, t, { pose: [[0, "maos"], [0.4, "oferece"], [1, "peito"]], fala: [[0, 0], [0.4, 1]], cara: "riso", olhar: [[0, -0.6], [0.8, 0.6]] }));
   }, { tr: "funde" }),
-  V11(22, 22, "“Tende a fé de Deus.", (t, d) => {
+  V11(22, 22, "“Tende fé em Deus.", (t, d) => {
     const u = sai(t / 0.8), c = [540, 780, lerp(1, 1.1, t / d)];
     return campo(c, t, "ouro") + clarao(540, 300, 900 * u, 1) + raios(540, 260, 1500 * u, t, 30, 0.6) + feixe(540, -300, 540, 1250, 30, 420, 0.6 * u) + cam(c, [["mulher", 130, 1200, 1], ["idoso", 960, 1200, -1], ["menino2", 300, 1270, 1], ["menina", 790, 1270, -1]].map(([n, x, y, e], i) => P(n, x, y, TIPOS[n].crianca ? 2.2 : 2, t, { dir: e, pose: "ora", cara: [[0, "feliz"], [0.5, "reza"]], cima: 0.5, k: i * 2 })).join("") + P("jesus", 545, 1220, 2.4, t, { pose: "ergue", cara: "feliz", cima: 0.7 }));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),

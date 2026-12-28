@@ -108,7 +108,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "ACT 10:34-35" },
         {
           texto:
-            "Benedito morreu em Palermo, em 4 de abril de 1589, e foi canonizado por Pio VII em 1807. No Brasil, a devoção a ele chegou cedo e se espalhou sobretudo entre os negros escravizados e os seus descendentes, que fundaram irmandades em seu nome; aqui a sua festa é celebrada em 5 de outubro. Como São Pedro compreendeu, Deus não faz acepção de pessoas. Benedito ensina que a santidade não depende de cor, de estudo ou de posição, mas do amor a Deus no serviço simples. Peçamos que a sua devoção nos faça mais irmãos.",
+            "Benedito morreu em Palermo, em 4 de abril de 1589, e foi canonizado por Pio VII em 1807. No Brasil, a devoção a ele chegou cedo e se espalhou sobretudo entre os negros escravizados e os seus descendentes, que fundaram irmandades em seu nome; aqui a sua festa é celebrada em 5 de outubro. Como São Pedro compreendeu, Deus não faz distinção de pessoas. Benedito ensina que a santidade não depende de cor, de estudo ou de posição, mas do amor a Deus no serviço simples. Peçamos que a sua devoção nos faça mais irmãos.",
         },
         { linhas: ["São Benedito, abençoai o povo brasileiro, que tanto vos ama. Alcançai-nos a humildade, a caridade e a paz. Amém."] },
       ],

@@ -72,7 +72,7 @@ const planos = [
     const u = 1 - ease((t - 0.2) / 0.7), c = zum(t, d, 1.02, 1.12, 540, 800);
     return portaDaSinagoga(c, t, u, { meio: clarao(540, 800, 500, 1) }) + cam(c, op(u, `<path d="M280 1160 L800 1160 L1000 1700 L80 1700Z" fill="#fff0c4" opacity=".6"/>`) + (t > 0.9 ? poeirao(540, 1170, t, 0.9, 12, 1) : "") + g(120, 1290, 1.5, pomba(t)) + g(-150, 1230, 1.4, jarrao9()) + g(1230, 1230, 1.4, jarrao9()));
   }, { som: [[0.3, "porta"], [0.9, "batida"]] }),
-  V9(5, 22, "todo aquele que confessasse", (t, d) => {
+  V9(5, 22, "todo aquele que declarasse", (t, d) => {
     const c = zum(t, d, 1.04, 1.14);
     return portico(c, t, "ouro") + clarao(540, 760, 800, 0.9) + cam(c, cre("levita", 540, 1210, 2.5, t, { pose: "peito", fala: 1, cara: "riso", olhar: 0, cima: 0.3 }) + G(t, [["rute", 230, 1200, 2.1, { pose: "peito", cara: "feliz" }], ["avozinha", 840, 1200, 2.1, { pose: "ora", cara: "feliz" }], ["ze", 0, 1205, 2.05, { cara: "feliz" }], ["tia", 1070, 1205, 2.05, { cara: "feliz", pose: "peito" }]]) + fila(t, [[1, -240, 1190, 2], [2, 1310, 1190, 2]]));
   }, { tr: "luz", musica: "sereno" }),

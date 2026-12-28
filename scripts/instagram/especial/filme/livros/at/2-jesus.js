@@ -33,7 +33,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return viela(c, t, "tarde") + cam(c, turmaA(t, [["homemA", 210, 1330, 2.6, { cara: "triste", pose: "noPeito", cima: -0.4 }], ["homemB", 880, 1330, 2.6, { cara: "triste", pose: "tapa", cima: -0.3 }], ["pedro", 545, 1290, 2.4, { cara: "triste", fala: 1, pose: "maos" }], ["moca1", -190, 1300, 2.4, { cara: "triste", pose: "ora" }], ["avoh", 1270, 1300, 2.4, { cara: "triste" }]], { olhar: 0.3 }));
   }, { tr: "funde", musica: "tenso", som: [[0.3, "sombra"]] }),
-  A2("23a", "crucificando-o por mãos de iníquos.", (t, d) => {
+  A2("23a", "crucificando-o por mãos de homens maus.", (t, d) => {
     const c = [540, lerp(800, 760, ease(t / d)), lerp(1.12, 1.02, ease(t / d))];
     return calvario(c, t, "tarde", { luz: [540, 620, 700] }) + cam(c, crucificado(540, 1010, 0.98, t, { rosto: 1 }) + [[120, 1240, 1.7, 0], [960, 1240, 1.7, 1]].map(([x, y, s, i]) => vulto(sold(i, x, y, s, t, { dir: i ? -1 : 1 }), "#3a2238")).join("") + turmaA(t, [["maria", 330, 1200, 1.55, { pose: "ora", cara: "triste", cima: 0.6 }], ["joao", 740, 1200, 1.55, { pose: "noPeito", cara: "triste", cima: 0.6 }]]));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

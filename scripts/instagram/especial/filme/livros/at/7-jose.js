@@ -117,7 +117,7 @@ const planos = [
     return casaHeb(c, t, "noite") + cam(c, clarao(520, 960, 560, 0.8) + g(560, 1200, 1.25, cama(deitado("idoso", t, { cara: "dorme", manta: "#5f6fa8", roupa: { ...GENTE.jaco[1] } }))) + E(t, [["joseG", 160, 1275, 2, { ajoelha: 1, pose: "ora", cara: "triste", lagrima: 1, olhar: 0.6 }], [0, 960, 1255, 2, { dir: -1, pose: "nosOlhos", cara: "triste", lagrima: 1 }], [3, -170, 1240, 1.95, { pose: "ora", cara: "reza" }], [9, 1230, 1240, 1.95, { dir: -1, pose: "ora", cara: "reza" }]]));
   }, { tr: "funde", musica: "noite", som: [[0.4, "vento"]] }),
 
-  A7("16a1", "Foram trasladados para Siquém", (t, d) => {
+  A7("16a1", "Foram levados para Siquém", (t, d) => {
     const u = t / d, c = [lerp(460, 620, u), 780, 1.02], x = lerp(300, 560, u);
     return serra(c, t, "tarde", { semVila: 1 }) + cam(c, vezes(2, (i) => { const q = x - i * 640, maca = g(q, 1090, 1.25, `<path d="M-200 34 H200" stroke="#7d5230" stroke-width="13" stroke-linecap="round"/><path d="M-130 30 V-20 Q-130 -58 -90 -60 H90 Q130 -58 130 -20 V30Z" fill="#f0e4cc"/><path d="M-130 -10 H130" stroke="#c9b48c" stroke-width="7"/>`); return irmao7(i * 4, q - 200, 1250, 2, t, { anda: "anda", pose: "leva7", cara: "serio", olhar: 0.6 }) + irmao7(i * 4 + 3, q + 200, 1250, 2, t, { anda: "anda", pose: "leva7", cara: "serio", olhar: 0.6 }) + maca; }) + quem("hebC", x + 460, 1250, 2, t, { anda: "anda", pose: "bastaoL", mao: g(0, 26, 0.8, cajado2), cara: "serio", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.1, "passos"], [1.1, "passos"]] }),

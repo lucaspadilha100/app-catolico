@@ -1,7 +1,7 @@
 // inclui: 22-pecas.js
 const planos = [
   L22(7, 7, "Chegou o dia dos pães ázimos,", QCE("Chegou o dia dos pães ázimos,"), { tr: "luz", musica: "caminho", som: [[0.3, "passaros"]] }),
-  L22(7, 7, "em que se devia imolar a Páscoa.", QCE("em que se devia imolar a Páscoa."), { tr: "funde", som: [[0.3, "passos"]] }),
+  L22(7, 7, "em que se devia imolar o cordeiro da Páscoa.", QCE("em que se devia imolar o cordeiro da Páscoa."), { tr: "funde", som: [[0.3, "passos"]] }),
   L22(8, 8, "Jesus enviou Pedro e João, dizendo:", QCE("Jesus enviou Pedro e João, dizendo:"), { tr: "funde" }),
   L22(8, 8, "“Ide preparar a Páscoa para nós,", QCE("“Ide preparar a Páscoa para nós,")),
   L22(8, 8, "para que a comamos.”", (t, d) => {

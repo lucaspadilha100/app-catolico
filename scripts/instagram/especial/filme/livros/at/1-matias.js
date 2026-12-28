@@ -37,7 +37,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return quartoA(3, { noite: 1, breu: 0.3 })(c, t) + cam(c, clarao(540, 900, 520, 0.9) + turmaA(t, [["tiago", 150, 1290, 2.3, { pose: "leva", cara: "feliz", olhar: 0.6 }], ["andre", 930, 1290, 2.3, { pose: "leva", cara: "feliz", olhar: 0.6 }], ["filipeApostolo", -170, 1265, 2.1], ["bartolomeu", 1250, 1265, 2.1]], { olhar: 0.7 }) + g(540, 1000 + S(t * 2) * 6, 2.1, cajado) + g(540, 1290, 1.3, `<path d="M-90 -8 Q-90 -44 -40 -40 L-14 -30 Q-6 -10 -20 -2 H-84Z M90 -8 Q90 -44 40 -40 L14 -30 Q6 -10 20 -2 H84Z" fill="#8a5a34"/><path d="M-70 -36 L-52 -8 M70 -36 L52 -8" stroke="#5e3d27" stroke-width="8"/>`));
   }, { tr: "funde", som: [[0.3, "batida"]] }),
-  A1("25a", "do qual Judas caiu pela sua prevaricação,", (t, d) => {
+  A1("25a", "do qual Judas caiu pelo seu pecado,", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 980), a = 1 - ease((t - 0.7) / 0.6);
     return ret("#2a2844") + cam(c, `<rect x="-1200" y="-400" width="3500" height="1530" fill="#3f3b5c"/><path d="M-1200 1130 H2300 V2400 H-1200Z" fill="#54425a"/>` + vezes(12, (i) => i === 6 ? "" : g(-330 + i * 156, 1130 + (i % 2) * 10, 1.3, clarao(36, -40, 90, 0.8) + lamparina(t + i))) + g(-330 + 6 * 156, 1130, 1.3, lamparina(t, Math.max(0.001, a))) + (a < 0.3 ? vapor(655, 1090, 0.6, t, 5) : "") + prata(520, 1215, 0.9) + prata(570, 1230, 0.9) + prata(720, 1218, 0.9));
   }, { tr: "funde", musica: "tenso", som: [[0.7, "sombra"]] }),

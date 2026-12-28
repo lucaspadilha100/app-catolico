@@ -50,7 +50,7 @@ const planos = [
     const c = zum(t, d, 1, 1.1), u = ease(t / (d * 0.75));
     return noJardim(c, t, { luar: 0.35 }) + fogo(0, 0.4) + cam(c, tropa2(t, [[-360, "l"], [-170, "t"], [20, "p"]], 1150, 1.5, () => ({ olhar: 0.7 })) + halo(790, 1225, 2.3, 0.85) + ap("pedro", 1060, 1210, 1.9, t, { dir: -1, pose: "abraca", cara: "surpresa", olhar: 0.8 }) + ap("tiago", 1260, 1200, 1.8, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.8 }) + J(790, 1225, 2.3, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + ap("judas", lerp(140, 450, u), 1235, 2.15, t, { anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? undefined : "maos", cara: "triste", olhar: 0.6, cima: -0.3 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"], [1.1, "passos"]] }),
-  L(6, "Mt 26,49", "“Deus te salve, Mestre.”", (t, d) => {
+  L(6, "Mt 26,49", "“Salve, Mestre.”", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return jardimPerto(t, 640) + luar(0.35) + cam(c, halo(770, 1360, 2.7, 0.8) + J(780, 1360, 2.7, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7, cima: -0.2 }) + ap("judas", 310, 1360, 2.5, t, { pose: "maos", fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.6], [1, 0.3]], cima: [[0, 0.1], [1, -0.5]] }));
   }, { tr: "funde" }),

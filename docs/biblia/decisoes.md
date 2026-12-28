@@ -176,3 +176,7 @@ Cada livro foi conferido versículo a versículo com a Vulgata, a Douay-Rheims e
 | [1TH-a-PHM](../../fontes/biblia/revisao/conferencia/1TH-a-PHM.md) | 8 | 34 |
 | [HEB-JAS](../../fontes/biblia/revisao/conferencia/HEB-JAS.md) | 7 | 52 |
 | [REV](../../fontes/biblia/revisao/conferencia/REV.md) | 31 | 36 |
+
+## Trocas de palavras de 28/12/2026
+
+O dono aprovou a lista de `docs/biblia/trocas-propostas.md`. Foram aplicadas nos 73 livros, versículo por versículo, e também nas citações do app, nas legendas dos posts e nos desenhos animados. O texto de antes está em `docs/biblia/copia-de-seguranca.md`.

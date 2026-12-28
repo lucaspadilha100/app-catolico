@@ -25,7 +25,7 @@ const planos = [
     const c = chaves(t, [[0, 500, 800, 1.02], [d, 600, 820, 1.12]]);
     return [cam(c, monte(930, 50, 1.6, "#cfc0a0") + terraNua(1040) + vezes(12, (i) => g(-420 + i * 170, 1090 + (i % 3) * 46, 0.7, flor(t, i, "#fff"))) + g(380, 1150, 2.2, jumento(t * 0.7)) + g(800 - 26 * S(t * 2), 1165 + salto(t, 0.9, 60, 0.45), 1.35, virado(jumento(t * 1.2)))), cam(c, clarao(720, 960, 360, 0.75))];
   }), { som: [[0.4, "passaros"]] }),
-  cena("Mt 21,16", "mt16c", "‘Da boca das crianças e dos que ainda mamam", (t, d) => {
+  cena("Mt 21,16", "mt16c", "‘Da boca das crianças e dos bebês de peito", (t, d) => {
     const c = zum(t, d, 1, 1.08);
     return noiteAntiga(c, t, { estrela: [880, 460] }) + cam(c, clarao(540, 900, 720, 0.6) + harpista(225, 1225, 2.1, t, { fala: 1, cara: "riso", olhar: 0.6, cima: 0.3 }) + P("mulher", 610, 1235, 2.2, t, { pose: "carrega", cara: "riso", olhar: -0.3, cima: -0.4, colo: { acordado: 1 }, roupa: { tunica: "#e9c3a0", manto: "#5f8f8a", veu: "#5f8f8a" } }) + P("menino2", 915, 1270, 2.1, t, { dir: -1, pose: "alegria", fala: 2, cara: "riso", cima: 0.7, k: 3 }) + P("menina", 1230, 1260, 2.1, t, { dir: -1, pose: "alegria", fala: 1, cara: "riso", cima: 0.7, k: 6 }) + P("menino", -170, 1265, 2.1, t, { pose: "alegria", fala: 1, cara: "riso", cima: 0.7, k: 8 })) + notas(330, 760, t) + placa("Davi", 540, 320, t, 0.3);
   }, { tr: "funde", som: [[0.3, "coro"]] }),

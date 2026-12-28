@@ -205,7 +205,7 @@ const conteudo: ConteudoDaConsagracao = {
             "O fariseu reza olhando para si e para os defeitos dos outros; o publicano não ousa levantar os olhos e pede misericórdia. Só o segundo volta para casa justificado. Conhecer-se não é desanimar, mas reconhecer a verdade diante de Deus. A humildade é a porta por onde a graça entra.",
         },
         { rubrica: "Para ler mais: Imitação de Cristo, livro I, capítulo 2." },
-        { pratica: "Repita várias vezes hoje a oração do publicano: “Meu Deus, sê propício a mim, que sou pecador.”" },
+        { pratica: "Repita várias vezes hoje a oração do publicano: “Meu Deus, tem piedade de mim, que sou pecador.”" },
       ],
     },
     {

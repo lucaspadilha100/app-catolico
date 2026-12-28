@@ -97,7 +97,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "MAT 6:22-23" },
         {
           texto:
-            "Jesus diz que o olho é a luz do corpo, e que, se o olho for simples, todo o corpo será luminoso. Mais importante que a vista do corpo é o olhar do coração. Aos puros de coração é prometido que verão a Deus, e já desde agora a pureza do coração nos faz ver segundo Deus e acolher o outro como próximo (CIC 2519). Pedir a Santa Luzia pelos olhos é também pedir um olhar limpo, sem inveja, sem malícia e sem desprezo. Peçamos a graça de ver as pessoas e as coisas como Deus as vê.",
+            "Jesus diz que o olho é a luz do corpo, e que, se o olho for são, todo o corpo terá luz. Mais importante que a vista do corpo é o olhar do coração. Aos puros de coração é prometido que verão a Deus, e já desde agora a pureza do coração nos faz ver segundo Deus e acolher o outro como próximo (CIC 2519). Pedir a Santa Luzia pelos olhos é também pedir um olhar limpo, sem inveja, sem malícia e sem desprezo. Peçamos a graça de ver as pessoas e as coisas como Deus as vê.",
         },
         { linhas: ["Senhor, purificai o nosso olhar e o nosso coração. Pela intercessão de Santa Luzia, livrai-nos de tudo o que escurece a alma. Amém."] },
       ],

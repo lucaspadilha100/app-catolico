@@ -23,7 +23,7 @@ const MUSICA = {
   "Quando se aproximaram de Jerusalém": "caminho",
   "Trouxeram a jumenta e o jumentinho,": "gloria",
   "Jesus entrou no templo de Deus": "tenso",
-  "Cegos e coxos aproximaram-se dele no templo,": "gloria",
+  "Cegos e mancos aproximaram-se dele no templo,": "gloria",
   "E, deixando-os, Jesus saiu da cidade,": "noite",
   "De manhã, quando voltava para a cidade,": "caminho",
   "Jesus lhes respondeu: “Em verdade vos digo:": "sereno",

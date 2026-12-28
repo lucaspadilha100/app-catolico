@@ -37,7 +37,7 @@ const cenaPedras = (t, d, { foco, ini, a }) => {
 };
 
 // 3. o muro que sobe
-const N3 = ["Joana", "Resa", "Zorobabel", "Salatiel", "Neri", "Melqui", "Adi", "Cosan", "Elmadã", "Her"];
+const N3 = ["Joanã", "Resa", "Zorobabel", "Salatiel", "Neri", "Melqui", "Adi", "Cosan", "Elmadã", "Her"];
 const cenaMuro = (t, d, { foco, ini, a }) => {
   const c = [540, 780, lerp(1.03, 1, cl(foco / 9))], H = 172;
   return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 400, 800, 0.7) + nuvem(-80 + t * 12, 300, 1) + nuvem(800 + t * 9, 220, 0.8), 0.2) + cam(c, monte(980, 50, 1.6, "#c9b86a") + g(-330, 990, 1.4, palmeira(t)) + g(1400, 990, 1.4, palmeira(t + 1)), 0.6) + cam(c, `<path d="M-1200 1090 H2300 V2400 H-1200Z" fill="#dcb878"/>`
@@ -137,7 +137,7 @@ const planos = [
   lista(25, 3, ["Hesli", "Nage"], cenaPedras, { som: [[0.3, "agua"]] }),
   lista(26, 5, ["Maat", "Matatias", "Semei"], cenaPedras, { som: [[0.3, "agua"]] }),
   lista(26, 8, ["José", "Judá"], cenaPedras, { som: [[0.3, "agua"], [1, "risada"]] }),
-  lista(27, 0, ["Joana", "Resa", "Zorobabel"], cenaMuro, { tr: "sobe", som: [[0.35, "batida"], [1.2, "batida"], [2.1, "batida"]] }),
+  lista(27, 0, ["Joanã", "Resa", "Zorobabel"], cenaMuro, { tr: "sobe", som: [[0.35, "batida"], [1.2, "batida"], [2.1, "batida"]] }),
   lista(27, 3, ["Salatiel", "Neri"], cenaMuro, { som: [[0.35, "batida"], [1.2, "batida"]] }),
   lista(28, 5, ["Melqui", "Adi", "Cosan"], cenaMuro, { som: [[0.35, "batida"], [1.2, "batida"], [2, "batida"]] }),
   lista(28, 8, ["Elmadã", "Her"], cenaMuro, { som: [[0.35, "batida"], [1.2, "batida"]] }),

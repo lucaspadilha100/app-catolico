@@ -358,7 +358,7 @@ const parte: ParteDasReflexoes = {
     "JHN 8:51-59": {
       paragrafos: [
         "Jesus promete: “se alguém guardar a minha palavra, jamais verá a morte.” Os que o ouvem reagem com escândalo. Abraão morreu, os profetas morreram; quem ele pensa que é? Jesus responde que não busca a própria glória: é o Pai quem o glorifica. E diz que Abraão desejou ver o seu dia e se alegrou.",
-        "Zombam dele: não tem nem cinquenta anos e viu Abraão? Então Jesus diz: “antes que Abraão fosse feito, eu sou.” Ele não diz que era, mas que é, e assim lembra o nome com que Deus se revelou a Moisés. Só a identidade divina de Jesus explica uma palavra assim (CIC 590): ele é eterno, Deus com o Pai. Por isso pegam em pedras para atirar nele.",
+        "Zombam dele: não tem nem cinquenta anos e viu Abraão? Então Jesus diz: “antes que Abraão nascesse, eu sou.” Ele não diz que era, mas que é, e assim lembra o nome com que Deus se revelou a Moisés. Só a identidade divina de Jesus explica uma palavra assim (CIC 590): ele é eterno, Deus com o Pai. Por isso pegam em pedras para atirar nele.",
         "Jesus não é apenas um grande homem do passado. Ele é, hoje e sempre. A sua palavra dá a quem a guarda uma vida que a morte não destrói. Perto da Paixão, vemos crescer a rejeição contra ele. Pedimos a graça de guardar a sua palavra com fidelidade.",
       ],
       pergunta: "Que palavra de Jesus vou guardar hoje no coração e pôr em prática?",
@@ -373,7 +373,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 10:1-10": {
       paragrafos: [
-        "Jesus usa uma imagem conhecida de todos: o aprisco das ovelhas. O pastor entra pela porta, as ovelhas ouvem a sua voz, ele as chama pelo nome e vai à frente delas. O ladrão, ao contrário, sobe por outro lado. As ovelhas não seguem um estranho, porque não conhecem a sua voz. Os que ouviam não entenderam a parábola.",
+        "Jesus usa uma imagem conhecida de todos: o curral das ovelhas. O pastor entra pela porta, as ovelhas ouvem a sua voz, ele as chama pelo nome e vai à frente delas. O ladrão, ao contrário, sobe por outro lado. As ovelhas não seguem um estranho, porque não conhecem a sua voz. Os que ouviam não entenderam a parábola.",
         "Então Jesus diz de modo mais claro: “eu sou a porta das ovelhas.” Quem entra por ele será salvo, entrará e sairá e encontrará pastagens. A Igreja é o rebanho cuja única porta é Cristo (CIC 754). E Jesus diz o motivo da sua vinda: “Eu vim para que elas tenham vida, e a tenham em maior abundância.”",
         "Muitas vozes nos chamam: propagandas, opiniões, promessas fáceis. Algumas vêm para roubar a paz e destruir. Reconhecer a voz do Bom Pastor pede convivência com ele: oração, Escritura, Eucaristia. No tempo da Páscoa, a Igreja reza também pelas vocações, para que não faltem pastores segundo o coração de Cristo.",
       ],

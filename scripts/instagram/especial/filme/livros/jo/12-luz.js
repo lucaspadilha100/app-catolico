@@ -95,7 +95,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return galeria(c, t, "tarde") + cam(c, turma(t, [["mulher", 1000, 1240, 2], ["homem", 1190, 1240, 2]], { cara: "surpresa" }) + fari(0, 260, 1290, 2.45, t, { pose: "cruzados", cara: "sereno", olhar: 0.7 }) + fari(1, 560, 1300, 2.5, t, { dir: 1, pose: "peito", cara: "serio", olhar: 0.7 }) + fari(2, -30, 1280, 2.35, t, { pose: "maos", cara: "sereno", olhar: 0.6 }));
   }, { musica: "tenso", som: [[0.2, "sombra"]] }),
-  Q12(42, 42, "não o confessavam,", (t, d) => {
+  Q12(42, 42, "não se declaravam por ele,", (t, d) => {
     const c = zum(t, d, 1.04, 1.14);
     return galeria([540, 770, 1.35], t, "tarde") + cam(c, fari(0, 990, 1290, 1.9, t, { dir: -1, olhar: 0.6 }) + chefeC(3, 480, 1430, 2.85, t, { pose: "maos", cara: [[0, "feliz"], [0.6, "triste"]], olhar: [[0, 0], [0.7, 0.8]] }));
   }),

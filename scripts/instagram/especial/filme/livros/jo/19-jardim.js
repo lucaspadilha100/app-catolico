@@ -32,7 +32,7 @@ const planos = [
   JA19(44, 39, "Veio também Nicodemos,", SEPULTURA, { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
   JA19(44, 39, "aquele que antes tinha ido de noite procurar Jesus,", SEPULTURA, { tr: "luz", som: [[0.4, "vento"]] }),
   JA19(44, 39, "trazendo uma mistura de mirra e aloés,", SEPULTURA, { tr: "funde" }),
-  JA19(44, 39, "de quase cem libras.", SEPULTURA, { som: [[0.2, "batida"]] }),
+  JA19(44, 39, "de quase cem medidas.", SEPULTURA, { som: [[0.2, "batida"]] }),
 
   J19(45, 40, "Tomaram, então, o corpo de Jesus", (t, d) => {
     const c = zoom19(t, d, 1.02, 1.09, 540, 830);

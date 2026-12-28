@@ -43,7 +43,7 @@ const planos = [
     const u = ease((t - 0.1) / 0.3), c = [540, 800, 1.05 + 0.08 * (t / d)];
     return colinas(c, t, "tarde") + cam(c, caim(250, 1210, 2.5, t, { pose: [[0, "grita"], [0.25, "cobre"]], cara: [[0, "bravo"], [0.35, "surpresa"]], olhar: 0.7, tomba: -8 * u }) + mano(850, 1210, 2.5, t, { dir: -1, pose: [[0, "cobre"], [0.6, "peito"]], cara: [[0, "surpresa"], [0.7, "feliz"]], olhar: 0.7, tomba: 6 * (1 - u) }) + g(550, lerp(-200, 1130, u), 1.2, `<path d="M-120 60 V-120 Q-120 -190 -60 -190 Q-2 -190 -2 -120 V60Z M2 60 V-120 Q2 -190 60 -190 Q120 -190 120 -120 V60Z" fill="#b8b0a6"/>${vezes(10, (i) => `<path d="M${i < 5 ? -94 : 26} ${-124 + (i % 5) * 36} h66" stroke="#7a736a" stroke-width="8" stroke-linecap="round"/>`)}`) + coracao(550, 760, 1.3 * pop(t, 0.7), t) + vezes(8, (i) => { const v = (t - 0.4) * 1.6; return v > 0 && v < 1 ? `<circle cx="${n1(550 + (i - 3.5) * 90 * v)}" cy="${n1(1190 - 60 * v)}" r="${n1(34 * v)}" fill="#e6cfa8" opacity="${n1(0.7 * (1 - v))}"/>` : ""; }));
   } },
-  { f: 2, ref: "Mt 5,21", t: "e quem matar será réu de juízo.", som: [[0.3, "batida"], [0.8, "batida"]], d: (t, d) => {
+  { f: 2, ref: "Mt 5,21", t: "e quem matar terá de responder em juízo.", som: [[0.3, "batida"], [0.8, "batida"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 800, 1.14]]);
     return palacio(c, t) + multiplica("#8a80b0", 0.4) + cam(c, feixe(540, 200, 540, 1180, 60, 320, 0.4) + g(540, 900, 1.3, trono) + juiz(540, 900, 1.8, t, { pose: [[0, "peito"], [0.4, "nega"]], cara: "serio", cima: -0.4 }) + `<path d="M300 900 H780 V990 H300Z" fill="#7d5230"/><path d="M280 880 H800 V912 H280Z" fill="#a56d3f"/>` + reu(540, 1250, 2, t, { ajoelha: 0.6, pose: "cobre", cara: "triste", cima: 0.2, olhar: S(t * 3) * 0.5 }) + P("soldado", 170, 1210, 2.1, t, { pose: "parado", cara: "serio", olhar: 0.6 }) + P("soldado", 910, 1210, 2.1, t, { dir: -1, pose: "parado", cara: "serio", olhar: 0.6, k: 5 }));
   } },
@@ -55,7 +55,7 @@ const planos = [
     const k = cl(t / 1.6), tr = S(t * 44) * 7 * k, c = chaves(t, [[0, 540, 800, 1.05], [d, 480, 820, 1.18]]);
     return casaDentro(c, t) + multiplica("#ff9a7a", 0.45 * k) + cam(c, caim(330 + tr, 1210, 2.7, t, { pose: [[0, "peito"], [0.8, "grita"]], cara: "bravo", olhar: 0.7, tomba: 5 * k }) + vezes(3, (i) => { const v = (t * 1.5 + i / 3) % 1; return [-1, 1].map((q) => `<circle cx="${n1(330 + tr + q * (170 + 90 * v))}" cy="${n1(600 - 80 * v)}" r="${n1(16 + 26 * v)}" fill="#fff" opacity="${n1(0.75 * (1 - v) * k)}"/>`).join(""); }) + mano(820, 1220, 2.4, t, { dir: -1, pose: [[0, "maos"], [0.8, "cobre"]], cara: [[0, "feliz"], [0.7, "surpresa"]], olhar: 0.7, tomba: -6 * k }) + `<g transform="translate(690 1235)"><path d="M-40 0 l30 -46 l26 40Z M20 6 l34 -34 l22 36Z" fill="#c9784a"/></g>`) + nuvemRaiva(360, 250, 1.3 * pop(t, 0.5), t);
   } },
-  { f: 3, ref: "Mt 5,22", t: "será réu de juízo.", som: [[0.3, "batida"]], d: (t, d) => {
+  { f: 3, ref: "Mt 5,22", t: "terá de responder em juízo.", som: [[0.3, "batida"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.3], [d, 540, 770, 1.04]]);
     return palacio(c, t) + multiplica("#8a80b0", 0.4) + cam(c, feixe(350, 200, 350, 1200, 60, 300, 0.45) + caim(350, 1210, 2.4, t, { pose: [[0, "grita"], [0.4, "cobre"]], cara: [[0, "bravo"], [0.45, "surpresa"], [1.1, "triste"]], olhar: [[0, 0], [0.5, 0.8]], cima: [[0, 0], [0.5, 0.5]] }) + g(880, 1000, 1.2, trono) + juiz(880, 1000, 1.8, t, { dir: -1, pose: "aponta", cara: "serio", olhar: 0.6, cima: -0.3 })) + nuvemRaiva(310, lerp(330, 260, t / d), 1.1 * (1 - ease((t - 0.4) / 0.5)) + 0.01, t);
   } },
@@ -63,7 +63,7 @@ const planos = [
     const v = t > 0.9, u = sai((t - 0.95) / 0.5), c = [540, 790, 1.05];
     return mercado(c, t) + cam(c, caim(230, 1210, 2.5, t, { pose: [[0, "peito"], [0.85, "aponta"]], fala: v ? 2 : 0, cara: "bravo", olhar: 0.7 }) + mano(860 + 30 * u, 1215, 2.4, t, { dir: -1, pose: [[0, "carrega"], [1.1, "cobre"]], cara: [[0, "feliz"], [1.05, "triste"]], olhar: 0.7, lagrima: t > 1.4 ? 1 : 0, tomba: -10 * u })) + (v ? g(lerp(420, 640, u), lerp(760, 640, u), lerp(0.4, 1, u), letreiro("Raca", 0, 0, 170, t, 0.9, "#ffe9d2", 0.03)) : "") + (u > 0.8 ? quebrado(850, 360, 1.4, t, ease((t - 1.35) / 0.3)) : "");
   } },
-  { f: 4, ref: "Mt 5,22", t: "será réu diante do conselho.", som: [[0.3, "sombra"]], d: (t, d) => {
+  { f: 4, ref: "Mt 5,22", t: "terá de responder diante do conselho.", som: [[0.3, "sombra"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 760, 1.12], [d, 540, 780, 1]]);
     return sinagoga(c, t) + multiplica("#8a80b0", 0.3) + cam(c, [[150, 960, "idoso"], [400, 920, "simeao"], [680, 920, "fariseu"], [930, 960, "idoso"]].map(([x, y, q], i) => P(q, x, y, 1.7, t, { dir: x > 540 ? -1 : 1, pose: ["peito", "nega", "peito", "nega"][i], cara: "serio", olhar: 0.4, cima: -0.5, k: i * 3 })).join("") + `<path d="M-60 960 Q540 900 1140 960 V1040 Q540 980 -60 1040Z" fill="#a56d3f"/>` + caim(540, 1260, 2.1, t, { pose: "cobre", cara: "surpresa", olhar: S(t * 4) * 0.9, cima: 0.5 }));
   } },
@@ -71,7 +71,7 @@ const planos = [
     const v = t > 0.8, u = sai((t - 0.85) / 0.4);
     return rua([540, 760, 1.4], t, "tarde") + multiplica("#ffb09a", 0.3) + caim(300, 1480, 3.3, t, { pose: [[0, "maos"], [0.75, "grita"]], fala: v ? 2 : 0, cara: "bravo", olhar: 0.8, tomba: 6 * u }) + mano(860 + 24 * u, 1470, 2.9, t, { dir: -1, pose: [[0, "maos"], [0.95, "peito"]], cara: [[0, "surpresa"], [1, "triste"]], olhar: [[0, 0.7], [1.2, 0]], cima: [[0, 0], [1.2, -0.7]], lagrima: t > 1.3 ? 1 : 0 }) + (v ? letreiro("És um tolo", 560, 430, 130, t, 0.8, "#ffe9d2", 0.02) : "");
   } },
-  { f: 5, ref: "Mt 5,22", t: "será réu do fogo do inferno.", tr: "funde", som: [[0.1, "vento"], [0.6, "sombra"]], d: (t, d) => {
+  { f: 5, ref: "Mt 5,22", t: "merecerá o fogo do inferno.", tr: "funde", som: [[0.1, "vento"], [0.6, "sombra"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.2], [d, 540, 780, 1.02]]), u = ease(t / (d * 0.8));
     return ceu("breu") + clarao(540, 1160, 760, 0.35 + 0.08 * S(t * 7)).replace(/#[0-9a-f]{3,6}/gi, "#c2452e") + cam(c, `<path d="M-300 1000 L-60 760 L160 940 L330 820 L470 1060 L610 1060 L760 800 L930 930 L1130 740 L1400 1000 V2400 H-300Z" fill="#1a1424"/><path d="M-300 1170 Q540 1120 1400 1170 V2400 H-300Z" fill="#2a2236"/>` + `<ellipse cx="${n1(300 - 60 * u)}" cy="1225" rx="${n1(240 + 160 * u)}" ry="36" fill="#0a0710" opacity=".7"/>` + caim(470, 1220, 2.4, t, { pose: [[0, "peito"], [0.7, "cobre"]], cara: [[0, "surpresa"], [0.9, "triste"]], olhar: 0.6, tomba: S(t * 5) * 3 - 5 }) + clarao(960, 900, 340, 0.7) + `<path d="M900 1180 V960 Q960 880 1020 960 V1180Z" fill="#ffe9a8"/>`) + rajada(t, 8) + vezes(14, (i) => { const v = (t * 0.8 + sem(i)) % 1; return g(1180 * v - 60, 500 + sem(i + 4) * 700, 0.8, `<path d="M0 -14 Q16 0 0 18 Q-14 0 0 -14Z" fill="#6a5a4a"/>`, t * 200 + i * 50); });
   } },

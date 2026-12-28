@@ -70,5 +70,5 @@ const planos = [
     const c = zoom(t, d, 1, 1.1, 540, 820);
     return nave(c, t) + cam(c, clarao(540, 760, 620, 0.6) + cruzNoMeio(t) + conversa("mulher2", t, { cara: "feliz", pose: "colo", fala: 0 }, { cara: "feliz", fala: 1, pose: "maos" }));
   }, { som: [[0.2, "passos"]] }),
-  { f: 9, ...fecho((t, d) => nave([540, 820, 1.06], t) + clarao(540, 800, 700, 0.8) + P("mulher2", 540, 1450, 3.2, t, { cara: "reza", pose: "batePeito" }), "O exame de consciência está no app."), t: "Meu Deus, sê propício a mim, que sou pecador!" },
+  { f: 9, ...fecho((t, d) => nave([540, 820, 1.06], t) + clarao(540, 800, 700, 0.8) + P("mulher2", 540, 1450, 3.2, t, { cara: "reza", pose: "batePeito" }), "O exame de consciência está no app."), t: "Meu Deus, tem piedade de mim, que sou pecador!" },
 ];

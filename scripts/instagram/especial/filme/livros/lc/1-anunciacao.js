@@ -38,7 +38,7 @@ const planos = [
     const c = zum(t, d, 1.1, 1), u = ease((t - 0.2) / 1.1);
     return quartoM(c, t, u > 0.5 ? "luz" : "manha") + clarao(880, 780, 900 * u, 1) + cam(c, raios(860, 780, 640 * u, t, 26, 0.45) + op(u, gabR(lerp(980, 860, u), 1200, 2.2, t, { dir: -1, pose: "maos", olhar: 0.6 })) + maria(235, 1245, 2.2, t, { dir: 1, pose: [[0, "ora"], [0.9, "peito"]], cara: [[0, "reza"], [0.7, "surpresa"]], olhar: [[0, -0.3], [0.9, 0.7]], cima: 0.2 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  L1("a", 28, "“Deus te salve, cheia de graça,", (t, d) => {
+  L1("a", 28, "“Ave, cheia de graça,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09, 600, 780), u = ease((t - 0.3) / 0.8);
     return encontro(t, c, "luz", { pose: "peito", cara: "surpresa" }, { ajoelha: u, pose: [[0, "maos"], [0.4, "saudaL"]], cara: "riso", fala: 1, inclina: 8 * u, cima: 0.2 });
   }, { tr: "luz", som: [[0.3, "coro"]] }),

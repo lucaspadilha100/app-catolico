@@ -53,7 +53,7 @@ const planos = [
     const c = [lerp(480, 600, ease(t / d)), 800, 1.12];
     return cenaculo(c, t) + cam(c, clarao(540, 840, 640, 0.75) + cabo(t, [["filipe", -230, 1195, 1.9, { pose: "maos", olhar: 0.7 }], ["mateus", -20, 1210, 1.95, { pose: "ora", olhar: 0.7 }], ["pedro", 210, 1230, 2.1, { pose: "peito", olhar: 0.7 }], ["joao", 870, 1230, 2.1, { dir: -1, pose: "peito", olhar: 0.7 }], ["tiago", 1090, 1210, 1.95, { dir: -1, pose: "maos", olhar: 0.7 }], ["andre", 1300, 1195, 1.9, { dir: -1, pose: "ora", olhar: 0.7 }]]) + J(540, 1230, 2.4, t, { pose: "abraco", fala: 1, olhar: [[0, -0.6], [1.2, 0.6]] }));
   }, { tr: "funde" }),
-  L22(30, 28, "nas minhas tentações.", (t, d) => {
+  L22(30, 28, "nas minhas provações.", (t, d) => {
     const x = t * 40, c = [540, 800, 1.06];
     return cam(c, ceu("tempestade"), 0.08) + cam(c, nuvem(-300 + t * 40, 330, 2.4, 0.9, "#565e78") + nuvem(500 + t * 30, 260, 2.6, 0.95, "#4a5168"), 0.4) + cam(c, monte(980, 50, 1, "#5a6474"), 0.4) + cam(c, `<path d="M-1200 1130 Q500 1080 2300 1130 V2400 H-1200Z" fill="#6f7468"/>` + clarao(680 + x, 920, 560, 0.75) + cabo(t, [["andre", -170 + x, 1190, 1.8, { anda: "anda", cara: "serio", olhar: 0.6 }], ["tiago", 30 + x, 1205, 1.9, { anda: "anda", cara: "serio", olhar: 0.6 }], ["joao", 230 + x, 1200, 1.9, { anda: "anda", cara: "feliz", olhar: 0.7 }], ["pedro", 430 + x, 1215, 2, { anda: "anda", cara: "serio", olhar: 0.7 }]]) + J(680 + x, 1220, 2.25, t, { anda: "anda", cara: "feliz", olhar: 0.5, cima: 0.2 })) + rajada(t * 0.6, 4) + folhas(t, 12, "#8a9a7a");
   }, { tr: "funde", som: [[0.2, "vento"]] }),

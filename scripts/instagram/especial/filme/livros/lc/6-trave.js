@@ -85,7 +85,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return deserto(c, t, "dia") + cam(c, g(670, 1230, 1.75, espinheiro6(t)) + quem("moco", 250, 1250, 2.3, t, { pose: "nega", cara: "surpresa", olhar: 0.6 }) + g(430, 1262, 0.95, cesto(0)) + g(1240, 1230, 1.4, espinheiro6(t + 2)) + g(-170, 1220, 1.2, pedra(1)));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  L6("b", 44, "nem se apanham uvas dos abrolhos.", (t, d) => {
+  L6("b", 44, "nem se apanham uvas dos cardos.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return relva(c, t, "dia") + cam(c, vezes(7, (i) => g(420 + i * 105, 1240 + (i % 2) * 16, 1.35 + (i % 3) * 0.14, cardo6(t, i))) + g(330, 1250, 2.1, jumento(t, 0)) + vezes(4, (i) => g(-420 + i * 110, 1245, 1.3, cardo6(t, i + 9))));
   }, { tr: "funde", som: [[0.4, "passos"]] }),

@@ -1,6 +1,6 @@
 # Trocas propostas para a nossa Bíblia
 
-Lista para o dono aprovar. Nada no texto da Bíblia foi mudado.
+Aprovada pelo dono em 28/12/2026 e aplicada na Bíblia toda, menos Mt 1,25, Lc 1,34 e Rm 9,22, que esperam um padre.
 
 ## Resumo
 

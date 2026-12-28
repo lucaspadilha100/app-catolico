@@ -113,7 +113,7 @@ const planos = [
     const c = chaves(t, [[0, 380, 800, 1.04], [d, 700, 800, 1.04]]);
     return margem(c, t, "tarde") + cam(c, clarao(540, 900, 760, 0.45) + NOMES.map((n, i) => { const x = -350 + i * 162; return ap(n, x, 1215 + (i % 2) * 50, 1.95, t, { dir: x < 540 ? 1 : -1, pose: ["peito", "maos"][i % 2], cara: n === "judas" ? "triste" : "feliz", olhar: n === "judas" ? -0.4 : 0.5, cima: n === "judas" ? -0.4 : 0.1 }); }).join(""));
   }, { tr: "funde" }),
-  V6("b", 70, "e contudo um de vós é o diabo?”", (t, d) => {
+  V6("b", 70, "e contudo um de vós é um diabo?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 510), u = ease(t / 1.2);
     return margem(c, t, "tarde") + multiplica("#4a3f6a", 0.45 * u) + cam(c, clarao(230, 860, 420, 0.75) + J(250, 1235, 2.35, t, { pose: "peito", cara: "triste", fala: 1, olhar: 0.7 }) + ap("joao", -20, 1230, 2.05, t, { pose: "cobre", cara: "surpresa", olhar: 0.7 }) + ap("pedro", -250, 1230, 2.05, t, { pose: "boca", cara: "surpresa", olhar: 0.7 }) + `<path d="M620 1245 L${n1(lerp(700, 1500, u))} 1330 H${n1(lerp(900, 1800, u))} L960 1245Z" fill="#0e0f26" opacity=".55"/>` + ap("judas", 800, 1240, 2.25, t, { pose: "maos", cara: "triste", olhar: 0.5, cima: -0.5 }) + ap("tome", 1080, 1230, 2.05, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }) + ap("andre", 1310, 1230, 2, t, { dir: -1, pose: "cobre", cara: "surpresa", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),

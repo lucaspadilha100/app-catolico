@@ -16,7 +16,7 @@ const planos = [
     const x = lerp(260, 640, t / d), c = [lerp(480, 580, t / d), 780, 1.04];
     return atrio(c, t, "dia") + multiplica("#b4c2de", 0.4) + cam(c, embrulhado("idosa", 930, 1190, 1.75, t, { dir: -1, cara: "riso", olhar: 0.6, k: 2 }) + P("homem", -40, 1190, 1.75, t, { pose: "cruzados", olhar: 0.6, k: 4 }) + P("mulher2", 1290, 1200, 1.8, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.6 }) + clarao(x, 860, 480, 0.7) + J(x, 1245, 2.3, t, { anda: "anda", cara: "feliz", olhar: 0.5 }) + bafo(x + 75, 800, t) + [250, 390, 830].map((q, i) => g(q + (x > q - 200 ? (x - q + 200) * 0.5 * (i % 2 ? 1 : -1) : 0), 1290, 0.95, pomba(t, i))).join("")) + flocos(t, 22, 0.6);
   }, { som: [[0.2, "passos"], [1, "passos"]] }),
-  cena(23, "23", "no alpendre de Salomão.", (t, d) => {
+  cena(23, "23", "no pórtico de Salomão.", (t, d) => {
     const c = chaves(t, [[0, 700, 720, 1.12], [d, 480, 790, 1]]), x = lerp(760, 560, t / d);
     return alpendre(c, t) + cam(c, clarao(x, 880, 460, 0.65) + J(x, 1220, 2.1, t, { dir: -1, anda: "anda", cara: "feliz", olhar: 0.5 }) + ap("joao", x + 250, 1200, 1.75, t, { dir: -1, anda: "anda", olhar: 0.6 }) + ap("pedro", x + 450, 1220, 1.8, t, { dir: -1, anda: "anda", olhar: 0.6 }) + bafo(x - 65, 810, t, -1) + colunaT(110, 1330, 1100, 1.35));
   }, { tr: "desliza", som: [[0.3, "passos"], [0.9, "vento"]] }),

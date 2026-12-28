@@ -160,7 +160,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "O que se opõe à justiça" },
         {
           texto:
-            "O Catecismo dá uma lista longa de injustiças que às vezes passam por normais: ficar com coisa emprestada ou achada, fraudar no comércio, pagar salário injusto, aproveitar-se da necessidade do outro para subir o preço, corrupção, trabalho mal feito, sonegação, desperdício (CIC 2409). Há também a acepção de pessoas, que trata cada um conforme o que ele pode oferecer em troca. E há a injustiça para com Deus: negar-lhe o tempo, a oração e o domingo que lhe pertencem. Quem prejudicou alguém tem o dever de reparar, na medida do possível.",
+            "O Catecismo dá uma lista longa de injustiças que às vezes passam por normais: ficar com coisa emprestada ou achada, fraudar no comércio, pagar salário injusto, aproveitar-se da necessidade do outro para subir o preço, corrupção, trabalho mal feito, sonegação, desperdício (CIC 2409). Há também a distinção de pessoas, que trata cada um conforme o que ele pode oferecer em troca. E há a injustiça para com Deus: negar-lhe o tempo, a oração e o domingo que lhe pertencem. Quem prejudicou alguém tem o dever de reparar, na medida do possível.",
         },
         { titulo: "Como crescer na justiça" },
         {

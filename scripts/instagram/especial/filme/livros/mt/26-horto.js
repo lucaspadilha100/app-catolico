@@ -2,8 +2,8 @@
 const G14 = "14-getsemani";
 const planos = [
   M26("a", 33, "Pedro tomou a palavra e lhe disse:", 0, { usa: [G14, "Pedro lhe disse: “Ainda que todos"], tr: "funde" }),
-  M26("a", 33, "“Ainda que todos se escandalizem por tua causa,", 0, { usa: [G14, "se escandalizem por tua causa,"] }),
-  M26("a", 33, "eu nunca me escandalizarei.”", 0, { usa: [G14, "eu não me escandalizarei.”"], som: [[0.3, "batida"]] }),
+  M26("a", 33, "“Ainda que todos percam a fé em ti,", 0, { usa: [G14, "percam a fé em ti,"] }),
+  M26("a", 33, "eu nunca a perderei.”", 0, { usa: [G14, "eu não a perderei.”"], som: [[0.3, "batida"]] }),
   M26("b", 34, "Jesus lhe respondeu: “Em verdade te digo:", 0, { usa: [G14, "Jesus lhe respondeu: “Em verdade te digo:"], tr: "funde" }),
   M26("b", 34, "nesta mesma noite,", 0, { usa: [G14, "hoje, nesta mesma noite,"], tr: "funde", som: [[0.3, "vento"]] }),
   M26("b", 34, "antes que o galo cante,", 0, { usa: [G14, "antes que o galo cante duas vezes,"], tr: "funde" }),

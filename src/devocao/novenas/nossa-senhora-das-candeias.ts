@@ -31,7 +31,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "LEV 12:6-8" },
         {
           texto:
-            "A Lei mandava que a mãe oferecesse um cordeiro, e permitia aos pobres oferecer duas rolas ou dois pombinhos. Foi esta a oferta de Maria e José. São Tomás de Aquino ensina que a Virgem, que deu à luz o Santo de Deus, não estava obrigada a essa purificação, e mesmo assim se submeteu humildemente à Lei do seu povo (Suma Teológica III, q. 37, a. 4). Por isso a piedade popular viu nessa festa a humildade de Nossa Senhora. Peçamos a graça de oferecer a Deus o pouco que temos, com o coração inteiro.",
+            "A Lei mandava que a mãe oferecesse um cordeiro, e permitia aos pobres oferecer duas pombas-rolas ou dois pombinhos. Foi esta a oferta de Maria e José. São Tomás de Aquino ensina que a Virgem, que deu à luz o Santo de Deus, não estava obrigada a essa purificação, e mesmo assim se submeteu humildemente à Lei do seu povo (Suma Teológica III, q. 37, a. 4). Por isso a piedade popular viu nessa festa a humildade de Nossa Senhora. Peçamos a graça de oferecer a Deus o pouco que temos, com o coração inteiro.",
         },
         { linhas: ["Virgem obedientíssima, que cumpristes com humildade a Lei do Senhor, ensinai-nos a fazer da nossa vida uma oferta agradável a Deus. Amém."] },
       ],

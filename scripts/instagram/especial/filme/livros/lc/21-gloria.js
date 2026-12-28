@@ -10,7 +10,7 @@ const planos = [
     const c = chaves(t, [[0, 420, 790, 1.08], [d, 660, 790, 1.08]]);
     return campo(c, t, "madrugada", { semArvore: 1 }) + multiplica("#6f6a96", 0.35) + cam(c, clarao(540, 880, 640, 0.75) + [4, 1, 3, 0, 2, 6, 5].map((k, i) => nacao(k, [-190, 50, 260, 470, 690, 900, 1130][i], 1215 + (i % 2) * 34, 2.05, t, { dir: i < 4 ? 1 : -1, pose: ["abraco", "peito", "maos", "abraco", "queixo", "peito", "maos"][i], cara: "surpresa", olhar: S(t * 1.5 + i) * 0.6, cima: 0.4 })).join(""));
   }),
-  L21(1, 25, "confusas com o bramido do mar e das ondas.", (t, d) => {
+  L21(1, 25, "confusas com o barulho do mar e das ondas.", (t, d) => {
     const c = [540, 770, lerp(1.02, 1.1, t / d)], onda = (y, a, cor, v, k) => { const x = (t * v + k * 170) % 420; return `<path d="M${n1(-1500 + x)} ${y} ${vezes(10, () => `q70 ${-a} 190 ${-a} q-60 46 10 ${a * 0.72} q90 ${a * 0.4} 220 ${a * 0.28} `)} V2400 H-1500Z" fill="${cor}"/><path d="M${n1(-1500 + x)} ${y} ${vezes(10, () => `q70 ${-a} 190 ${-a} q-60 46 10 ${a * 0.72} q90 ${a * 0.4} 220 ${a * 0.28} `)}" stroke="#dff3ff" stroke-width="9" stroke-opacity=".75" fill="none" stroke-linecap="round"/>`; };
     return nuvemEscura(c, t) + cam(c, onda(820, 130, "#3f6286", 60, 0) + onda(960, 170, "#345476", 110, 1), 0.7) + cam(c, clarao(540, 1130, 480, 0.6) + gente21(t, [["homem2", 330, 1250, 2, { pose: "abraco", olhar: 0.6 }], ["mulher2", 560, 1275, 2, { pose: "peito", olhar: -0.4 }], ["idosa", 780, 1250, 2, { dir: -1, pose: "maos", olhar: 0.5 }]].map(([n, x, y, s, o]) => [n, x, y, s, { cara: "surpresa", cima: 0.3, ...o }]))) + chuva(t, 30, 0.35) + rajada(t, 5);
   }, { som: [[0.2, "agua"], [1.1, "agua"], [1.6, "vento"]] }),

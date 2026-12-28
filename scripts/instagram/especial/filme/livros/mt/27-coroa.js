@@ -5,7 +5,7 @@ const planos = [
     return pretorio([640, 780, 1.1], t, "tarde", { semCortina: 1 }) + cam(c, clarao(x, 850, 480, 0.75) + sold(1, x - 270, 1200, 2, t, { dir: -1, anda: "anda", olhar: 0.4 }) + preso(x, 1215, 2.2, t, { dir: -1, anda: "anda" }) + sold(3, x + 280, 1200, 2, t, { dir: -1, anda: "anda", olhar: 0.4 }));
   }, { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"]] }),
   M27("27a", 27, "para o pretório", 0, { usa: ["15-coroa", "do pátio do Pretório", { v: 1, z: 1.05 }] }),
-  M27("27b", 27, "e reuniram em volta dele toda a coorte.", (t, d) => {
+  M27("27b", 27, "e reuniram em volta dele toda a tropa.", (t, d) => {
     const c = z27(t, d, 1.12, 1), u = sai(t / (d * 0.8));
     return patio(c, t, "tarde") + multiplica("#7a6a90", 0.2) + cam(c, vezes(8, (i) => sold(i, -300 + i * 240, 1080, 1.4, t, { dir: i < 4 ? 1 : -1, pose: "guarda27", mao: g(0, 6, 1, lanca27) })) + clarao(540, 880, 460, 0.95) + preso(540, 1180, 2, t, { olhar: 0, cima: 0 }) + vezes(4, (i) => { const l = i % 2 ? 1 : -1, k = Math.floor(i / 2), x = 540 + l * lerp(1100, 330 + k * 270, u); return sold(i + 1, x, 1255 + k * 14, 2.05, t, { dir: -l, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "cruzados" }); }));
   }, { som: [[0.2, "passos"], [0.9, "passos"]] }),
@@ -35,7 +35,7 @@ const planos = [
     const c = z27(t, d, 1, 1.07);
     return muro27(t) + multiplica("#5a4a78", 0.35) + cam(c, clarao(540, 760, 660, 0.9) + [[60, 1], [250, 1], [830, -1], [1020, -1]].map(([x, l], i) => sold(i + 1, x, i % 3 ? 1190 : 1235, i % 3 ? 1.9 : 2.15, t, { dir: l, pose: ["leva", "cochicha", "queixo", "leva"][i], fala: i % 3 ? 0 : [[0, 0], [0.3 + i * 0.2, 1]], olhar: 0.6, inclina: 5 })).join("") + rei27(540, 1215, 2.2, t, { dir: -1, pose: "cana27", mao: g(4, 10, 0.75, cana27(1, 4)), cara: "reza", olhar: 0 }));
   }, { som: [[0.3, "sombra"]] }),
-  M27("29c", 29, "“Deus te salve, rei dos judeus!”", (t, d) => {
+  M27("29c", 29, "“Salve, rei dos judeus!”", (t, d) => {
     const u = ease(t / d);
     return muro27(t) + multiplica("#7a5a78", 0.3 * (1 - u)) + clarao(540, 660, 1150, 0.95) + op(0.3 + 0.5 * u, raios(540, 660, 1400, t, 32, 0.8)) + rei27(540, 1490, lerp(3.2, 3.4, u), t, { dir: -1, pose: "cana27", mao: g(4, 10, 0.75, cana27(1, 4)), cara: [[0, "reza"], [0.9, "sereno"]], olhar: 0, cima: [[0, -0.3], [1.3, 0.2]] });
   }, { tr: "luz", pausa: 1, som: [[0.3, "coro"]] }),

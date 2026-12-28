@@ -12,7 +12,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return praca10([540, 780, 1.3], t) + cam(c, [[3, 130, 1250, 2], [2, 960, 1250, 2], [4, -200, 1240, 1.9], [0, 1280, 1240, 1.9]].map(([i, x, y, s]) => chefe(i, x, y, s, t, { dir: x < 540 ? 1 : -1, pose: "cochicha", fala: 0.6, cara: "serio", olhar: 0.7 })).join("") + chefe(1, 540, 1340, 2.7, t, { pose: [[0, "queixo"], [0.6, "pare"]], fala: [[0, 0], [0.5, 1]], cara: "bravo", olhar: [[0, -0.7], [0.8, 0.7]] }));
   }, { tr: "desliza" }),
-  cena(20, "20", "“Ele tem demônio e está fora de si.", (t, d) => {
+  cena(20, "20", "“Ele está possuído pelo demônio e fora de si.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return praca10([540, 780, 1.25], t) + cam(c, clarao(880, 720, 360, 0.7) + J(890, 1110, 1.7, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.3 }) + ov("pingo", 1060, 1130, 1.3, t, { dir: -1, cara: "riso" }) + P("homem", -180, 1300, 2.1, t, { pose: "tapa10", cara: "surpresa", olhar: 0.7, k: 5 }) + chefe(1, 330, 1370, 2.9, t, { pose: [[0, "pare"], [1.1, "tapa10"], [1.8, "pare"]], fala: 1, cara: "bravo", olhar: [[0, 0.8], [1, -0.5], [1.8, 0.8]] }));
   }, { som: [[0.3, "vento"]] }),
