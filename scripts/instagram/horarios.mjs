@@ -3,12 +3,12 @@ export const HORARIOS = [
   { slot: "data", brasilia: "07:10", cron: "10 10 * * *", recuperar: true },
   { slot: "santos", brasilia: "08:40", cron: "40 11 * * *", recuperar: true },
   { slot: "novena", brasilia: "10:10", cron: "10 13 * * *", recuperar: true },
-  { slot: "reflexao", brasilia: "11:10", cron: "10 14 * * *", recuperar: true },
-  { slot: "angelus", brasilia: "11:50", cron: "50 14 * * *", recuperar: false },
-  { slot: "conheca", brasilia: "12:40", cron: "40 15 * * *", recuperar: true },
+  { slot: "reflexao", brasilia: "10:55", cron: "55 13 * * *", recuperar: true },
+  { slot: "angelus", brasilia: "11:10", cron: "10 14 * * *", recuperar: false },
+  { slot: "conheca", brasilia: "18:40", cron: "40 21 * * *", recuperar: true },
   { slot: "misericordia", brasilia: "14:50", cron: "50 17 * * *", recuperar: false },
   { slot: "curiosidade", brasilia: "17:40", cron: "40 20 * * *", recuperar: true },
-  { slot: "capitulo", brasilia: "17:50", cron: "50 20 * * *", recuperar: false },
+  { slot: "capitulo", brasilia: "11:20", cron: "20 14 * * *", recuperar: false },
   { slot: "terco", brasilia: "20:10", cron: "10 23 * * *", recuperar: true },
   { slot: "noite", brasilia: "21:40", cron: "40 0 * * *", recuperar: false },
   { slot: "extra1", brasilia: "09:25", cron: null, recuperar: true, extra: true },
@@ -26,6 +26,6 @@ export const minutosDe = (hhmm) => {
   return h * 60 + m;
 };
 
-export const HORA_DO_CAPITULO = "18:40";
+export const HORA_DO_CAPITULO = "12:10";
 
 export const inicioDoCapitulo = (item) => minutosDe(item?.hora ?? HORA_DO_CAPITULO) - (item?.hora ? 60 : 50);

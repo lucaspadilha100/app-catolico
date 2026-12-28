@@ -1,15 +1,14 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
-import { curtosQueFaltam } from "../youtube/curtos.mjs";
+import { capituloDoDia, gradeDoDia } from "../redes/grade.mjs";
 import { canalDoTikTok, comoFoi, criarPost, guardarVideo, temChave } from "./buffer.mjs";
 
 const CONFIG = "docs/marca/filmes/tiktok.json";
 const PEDIDO = "docs/marca/filmes/tiktok-pedido.json";
 const DIAS_NO_REGISTRO = 30;
 const LEGENDA_MAXIMA = 2200;
-const NA_FILA = 8;
-const MINUTOS_ENTRE_POSTS = 40;
+const SEGUNDOS_MAXIMOS = 595;
 const MINUTO = 60000;
 
 export function legendaDoTikTok(legenda) {
@@ -20,9 +19,14 @@ export function legendaDoTikTok(legenda) {
   return `${corpo.slice(0, Math.max(corpo.lastIndexOf("\n"), corpo.lastIndexOf(". ") + 1))}\n\n${hashtags}`.trim();
 }
 
-export function horarios(quantos, ultimo, agora) {
-  const primeiro = Math.max(agora + 5 * MINUTO, ultimo + MINUTOS_ENTRE_POSTS * MINUTO);
-  return Array.from({ length: quantos }, (_, i) => new Date(primeiro + i * MINUTOS_ENTRE_POSTS * MINUTO).toISOString());
+export function videosQueFaltam(dias, enviados, agora = Date.now()) {
+  return dias.flatMap(({ data, publicados }) => {
+    const marcado = capituloDoDia(data);
+    const cabe = marcado?.tiktok === false ? null : marcado;
+    const feito = publicados.capitulo;
+    const capitulo = cabe && feito?.video && feito.duracao <= SEGUNDOS_MAXIMOS && gradeDoDia(data, { novena: feito }, null, agora).length ? [{ data, chave: "capitulo", item: feito, sai: 0 }] : [];
+    return [...capitulo, ...gradeDoDia(data, publicados, cabe, agora)].filter(({ chave }) => !enviados[`${data}/${chave}`]);
+  });
 }
 
 export const pedido = (canal, video, legenda, quando) => ({
@@ -65,22 +69,21 @@ async function principal(pasta, registroEm, teste) {
     .filter((f) => f.endsWith(".json"))
     .sort()
     .map((f) => ({ data: f.slice(0, 10), publicados: JSON.parse(readFileSync(join(pasta, f), "utf8")) }));
-  const marcados = Object.values(registro.enviados).map((e) => Date.parse(e.sai)).filter((t) => t > Date.now());
-  const faltam = teste ? [JSON.parse(readFileSync(PEDIDO, "utf8"))] : curtosQueFaltam(dias, registro.enviados).slice(0, Math.max(0, NA_FILA - marcados.length));
+  const faltam = teste ? [JSON.parse(readFileSync(PEDIDO, "utf8"))] : videosQueFaltam(dias, registro.enviados);
   if (!faltam.length) {
     console.log("TikTok: nada novo para enviar.");
     if (falhas) process.exitCode = 1;
     return;
   }
   const canal = await canalDoTikTok();
-  const quando = horarios(faltam.length, Math.max(0, ...marcados), Date.now());
-  for (const [i, { data, chave, item }] of faltam.entries()) {
+  for (const { data, chave, item, sai } of faltam) {
     try {
       const video = await guardarVideo(item.video, canal.organizacao, `${data}-${chave.replace(/\W/g, "-")}.mp4`);
-      const id = await criarPost(pedido(canal.id, video, item.legenda, teste ? null : quando[i]));
-      console.log(`TikTok: ${data}/${chave}, ${teste ? "rascunho no Buffer" : `sai ${quando[i]}`} (${id})`);
+      const quando = teste ? null : new Date(Math.max(sai, Date.now() + 5 * MINUTO)).toISOString();
+      const id = await criarPost(pedido(canal.id, video, item.legenda, quando));
+      console.log(`TikTok: ${data}/${chave}, ${teste ? "rascunho no Buffer" : `sai ${quando}`} (${id})`);
       if (teste) continue;
-      registro.enviados[`${data}/${chave}`] = { id, sai: quando[i] };
+      registro.enviados[`${data}/${chave}`] = { id, sai: quando };
       writeFileSync(registroEm, JSON.stringify(registro, null, 1));
     } catch (e) {
       falhas++;

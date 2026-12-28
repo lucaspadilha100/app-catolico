@@ -8,10 +8,10 @@ Pedido do dono (27/12/2026): "deixar o ano todo completo e depois só ver se sur
 | 05:40 | Evangelho do dia narrado, em Reels | o robô, na hora |
 | 08:40 | Santos do dia | o robô, na hora |
 | 10:10 | Evangelho do dia em desenho, dinâmico | roteiro próprio, montado na hora |
-| 12:40 | Santo do dia em Reels | o robô, na hora |
+| 18:40 | Santo do dia em Reels | o robô, na hora |
 | 13:40 | Frase em cena de filme, três por semana | arte pronta |
 | 17:40 | Reels curto em desenho, um assunto por dia | vídeo pronto |
-| 18:40 | A Bíblia em desenho, dia sim, dia não | desenho aprovado, montado na hora |
+| 12:10 | A Bíblia em desenho, dia sim, dia não | desenho aprovado, montado na hora |
 | 19:20 | Vídeo especial, só nas datas grandes | vídeo pronto |
 | 20:10 | Terço do dia | o robô, na hora |
 

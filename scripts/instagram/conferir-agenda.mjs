@@ -40,7 +40,7 @@ const itensDe = {};
 for (let d = de; d <= ate; d = mais(d, 1)) {
   itensDe[d] = especial(d);
   if (!curtos.has(d)) trecho("17:40 sem Reels", d);
-  if (!fila.some((c) => c.aprovado && (c.data === d || c.data === mais(d, 1) || c.data === mais(d, -1)))) trecho("18:40 sem capítulo (três dias seguidos)", d);
+  if (!fila.some((c) => c.aprovado && (c.data === d || c.data === mais(d, 1) || c.data === mais(d, -1)))) trecho("12:10 sem capítulo (três dias seguidos)", d);
 }
 for (let d = de; d <= ate; d = mais(d, 1)) {
   if (!itensDe[d].some((i) => i.slot === "extra2" || /frase/i.test(i.nome))) trecho("13:40 sem frase", d);

@@ -6,12 +6,12 @@ on:
     - cron: "10 10 * * *"
     - cron: "40 11 * * *"
     - cron: "10 13 * * *"
+    - cron: "55 13 * * *"
     - cron: "10 14 * * *"
-    - cron: "50 14 * * *"
-    - cron: "40 15 * * *"
+    - cron: "20 14 * * *"
     - cron: "50 17 * * *"
     - cron: "40 20 * * *"
-    - cron: "50 20 * * *"
+    - cron: "40 21 * * *"
     - cron: "10 23 * * *"
     - cron: "40 0 * * *"
   push:
@@ -175,7 +175,7 @@ jobs:
           case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in curiosidade|extra4|terco|"40 20 * * *"|"10 23 * * *") bash scripts/instagram/gravar-reels.sh "$D" ;; esac
 
       - name: Publicar
-        if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '50 20 * * *' }}
+        if: ${{ success() && steps.h.outputs.slot != 'capitulo' && steps.h.outputs.cron != '20 14 * * *' }}
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -190,7 +190,7 @@ jobs:
         env:
           D: ${{ steps.h.outputs.data }}
         run: |
-          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in conheca|extra2|misericordia|extra3|"40 15 * * *"|"50 17 * * *") bash scripts/instagram/gravar-reels.sh "$D" ;; esac
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in extra2|misericordia|extra3|"50 17 * * *") bash scripts/instagram/gravar-reels.sh "$D" ;; esac
 
       - name: Desenho do dia (evangelho)
         if: ${{ !cancelled() }}
@@ -230,7 +230,7 @@ jobs:
           TESTE: ${{ steps.h.outputs.teste }}
           CAPITULO: ${{ steps.h.outputs.capitulo }}
         run: |
-          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|misericordia|terco|noite|"50 17 * * *"|"50 20 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in capitulo|misericordia|terco|noite|"50 17 * * *"|"20 14 * * *"|"10 23 * * *"|"40 0 * * *") ;; *) exit 0 ;; esac
           [ -f ".ig/$D/dia.json" ] || exit 0
           node scripts/instagram/capitulo.mjs falta ".ig/$D" "$D" || exit 0
           [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }
@@ -256,6 +256,18 @@ jobs:
             git -C .ig commit -qm "Instagram: publicado ${{ steps.h.outputs.data }} ${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}"
             git -C .ig push origin HEAD:refs/heads/instagram
           fi
+
+      - name: Avisar o YouTube e o TikTok
+        if: ${{ !cancelled() && steps.h.outputs.teste != 'true' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          case "${{ steps.h.outputs.slot }}${{ steps.h.outputs.cron }}" in
+            novena|curiosidade|"10 13 * * *"|"40 20 * * *") r="youtube tiktok" ;;
+            capitulo|"20 14 * * *") r="tiktok" ;;
+            *) exit 0 ;;
+          esac
+          for w in $r; do gh workflow run $w.yml -R "$GITHUB_REPOSITORY" || echo "::warning::$w não foi avisado; sai no próximo horário dele."; done
 
       - name: Conferir o relógio
         if: always()

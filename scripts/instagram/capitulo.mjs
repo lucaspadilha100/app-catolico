@@ -18,6 +18,8 @@ const base = item && `${FILME}/livros/${item.capitulo}`;
 const capa = join(pasta, "capitulo-capa.jpg");
 const video = join(SAIDA, "filme.mp4");
 
+let duracao = 0;
+
 async function ateAHora() {
   const falta = Date.parse(`${data}T${SAI_AS}:00-03:00`) - Date.now();
   if (falta <= 0 || falta > 60 * 60000) return;
@@ -28,6 +30,7 @@ async function ateAHora() {
 function hospedar() {
   const leve = join(SAIDA, "instagram.mp4");
   const dur = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video]).toString());
+  duracao = Math.round(dur);
   const taxa = Math.min(8000, Math.floor((85e6 * 8) / dur / 1000) - 136);
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "20", "-maxrate", `${taxa}k`, "-bufsize", `${taxa}k`, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", leve]);
   const tamanho = statSync(leve).size;
@@ -64,10 +67,11 @@ if (acao === "publicar") {
   const url = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/${commit}/${basename(resolve(pasta))}/capitulo-capa.jpg`;
   const legenda = readFileSync(`${base}.txt`, "utf8").trim();
   console.log(`${item.capitulo}: ${mb.toFixed(0)} MB\nCapa: ${url}\nLegenda:\n${legenda}`);
-  const reel = await publicarReelDoEndereco(hospedar(), legenda, url, { soTeste: teste, segurar: ateAHora });
+  const endereco = hospedar();
+  const reel = await publicarReelDoEndereco(endereco, legenda, url, { soTeste: teste, segurar: ateAHora });
   if (teste) console.log("Teste: o Instagram recebeu e aceitou o vídeo; nada foi publicado.");
   else {
-    writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString() } }, null, 1));
+    writeFileSync(REGISTRO, JSON.stringify({ ...registro(), capitulo: { reel, nome: item.capitulo, em: new Date().toISOString(), video: endereco, legenda, duracao } }, null, 1));
     console.log(`Publicado ${data}/capitulo: reels ${reel}.`);
   }
 }

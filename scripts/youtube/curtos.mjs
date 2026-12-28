@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
+import { capituloDoDia, gradeDoDia } from "../redes/grade.mjs";
 import { enviarVideo, temChaves } from "./api.mjs";
 
 const SITE = "https://minhaigrejinha.vercel.app";
@@ -26,7 +27,7 @@ export function tituloDoCurto(chave, legenda, data) {
   return encurtar((base ?? "Minha Igrejinha").replace(/[<>]/g, "").replace(/\.$/, ""), TITULO_MAXIMO);
 }
 
-export function dadosDoCurto(chave, { legenda }, data, paraCriancas) {
+export function dadosDoCurto(chave, { legenda }, data, paraCriancas, sai = 0, agora = Date.now()) {
   if (typeof paraCriancas !== "boolean") throw new Error("falta decidir em docs/marca/filmes/youtube.json se é feito para crianças");
   const texto = legenda.replace(/ ?#crian[cç]as\b/giu, "");
   const hashtags = texto.match(/#[\p{L}\d_]+/gu) ?? [];
@@ -39,15 +40,13 @@ export function dadosDoCurto(chave, { legenda }, data, paraCriancas) {
       defaultLanguage: "pt-BR",
       defaultAudioLanguage: "pt-BR",
     },
-    status: { privacyStatus: "public", selfDeclaredMadeForKids: paraCriancas, embeddable: true, license: "youtube" },
+    status: { ...(sai > agora ? { privacyStatus: "private", publishAt: new Date(sai).toISOString() } : { privacyStatus: "public" }), selfDeclaredMadeForKids: paraCriancas, embeddable: true, license: "youtube" },
   };
 }
 
-export function curtosQueFaltam(dias, enviados) {
+export function curtosQueFaltam(dias, enviados, agora = Date.now()) {
   return dias.flatMap(({ data, publicados }) =>
-    Object.entries(publicados)
-      .filter(([chave, item]) => item.video && item.legenda && !enviados[`${data}/${chave}`])
-      .map(([chave, item]) => ({ data, chave, item })),
+    gradeDoDia(data, publicados, capituloDoDia(data), agora).filter(({ chave }) => !enviados[`${data}/${chave}`]),
   );
 }
 
@@ -65,17 +64,17 @@ async function principal(pasta, registroEm) {
   const temporarios = "/tmp/curtos";
   mkdirSync(temporarios, { recursive: true });
   let falhas = 0;
-  for (const { data, chave, item } of curtosQueFaltam(dias, registro.curtos)) {
+  for (const { data, chave, item, sai } of curtosQueFaltam(dias, registro.curtos)) {
     const arquivo = join(temporarios, "video.mp4");
     try {
       const r = await fetch(item.video);
       if (!r.ok) throw new Error(`o vídeo não abriu (${r.status})`);
       writeFileSync(arquivo, Buffer.from(await r.arrayBuffer()));
-      const dados = dadosDoCurto(chave, item, data, paraCriancas);
+      const dados = dadosDoCurto(chave, item, data, paraCriancas, sai);
       const { id } = await enviarVideo(arquivo, dados);
       registro.curtos[`${data}/${chave}`] = { id, em: new Date().toISOString() };
       writeFileSync(registroEm, JSON.stringify(registro, null, 1));
-      console.log(`YouTube: ${dados.snippet.title}. https://youtu.be/${id}`);
+      console.log(`YouTube: ${dados.snippet.title}, ${dados.status.publishAt ? `marcado para ${dados.status.publishAt}` : "público"}. https://youtu.be/${id}`);
     } catch (e) {
       falhas++;
       console.log(`::error::${data}/${chave}: ${e.message}`);

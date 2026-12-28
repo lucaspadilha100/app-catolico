@@ -23,7 +23,7 @@ Ajustes por cena em `trecho(..., { ajustes: { 24: { larga: [x, y, zoom] } } })`:
 Os 16 capítulos estão desenhados, com 1h37 no total, e o dono aprovou todos (25/12/2026). Saem de 28/12/2026 a 27/01/2027. A série da Semana Santa também está desenhada e aprovada (26/12/2026); a Paixão sai às 15h da Sexta-feira. O plano geral até junho está em `../instagram/PLANO-ATE-JUNHO-2027.md`.
 
 ## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não, começando já)
-A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 18:40 (o robô começa a montar às 17:50 e espera a hora).
+A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 12:10 (o robô começa a montar às 11:20 e espera a hora); `"hora"` troca a de um dia, `"tiktok": false` marca o capítulo de mais de 10 minutos, que não vai ao TikTok.
 
 | O quê | Vídeos | De | Até |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Os vídeos são gravados com antecedência e ficam guardados com a data marcada.
 - **O que acompanha cada capítulo:** vídeo em pé, vídeo deitado, as duas capas, a legenda do Instagram, título e descrição do YouTube, a data.
 - **Só entra na fila o que o dono assistiu e aprovou.**
 - **Instagram:** o capítulo vai pelo endereço (`video_url`), como os Reels diários. O robô faz uma cópia de até 90 MB (o GitHub recusa arquivo de 100 MB), guarda na referência `refs/capitulos/atual`, que cada capítulo substitui, e entrega o endereço ao Instagram. Limites deles: 15 minutos e 300 MB. A capa vai por `cover_url`, no ramo `instagram`. O envio direto do arquivo (`upload_type=resumable`) foi testado em 25/12/2026 e falha com qualquer tamanho, até com um Reels já publicado: não usar.
-- **YouTube:** o robô `.github/workflows/youtube.yml` (`scripts/youtube/`) grava o capítulo deitado até 4 dias antes, envia como privado e marca a estreia para as 18:40 do dia (`publishAt`). O que já foi fica em `refs/youtube/registro`. Precisa dos segredos `YT_CLIENT_ID`, `YT_CLIENT_SECRET` e `YT_REFRESH_TOKEN` no GitHub; sem eles, não faz nada. O aplicativo do Google tem de estar "em produção": em teste, a chave vence em 7 dias. Canal com telefone verificado, para a capa própria e para o filme com mais de 15 minutos. Teste com vídeo privado: mudar `youtube-pedido.json`.
+- **YouTube:** o robô `.github/workflows/youtube.yml` (`scripts/youtube/`) grava o capítulo deitado até 4 dias antes, envia como privado e marca a estreia para as 12:10 do dia (`publishAt`). O que já foi fica em `refs/youtube/registro`. Precisa dos segredos `YT_CLIENT_ID`, `YT_CLIENT_SECRET` e `YT_REFRESH_TOKEN` no GitHub; sem eles, não faz nada. O aplicativo do Google tem de estar "em produção": em teste, a chave vence em 7 dias. Canal com telefone verificado, para a capa própria e para o filme com mais de 15 minutos. Teste com vídeo privado: mudar `youtube-pedido.json`.
 - **O que pode parar o robô:** o GitHub desliga tarefa agendada de repositório público depois de 60 dias sem atividade. Os registros diários no ramo `instagram` são atividade, mas falta confirmar que contam. O relógio (`instagram-relogio.yml`) se religa sozinho. O token da Meta é de usuário do sistema e não vence.
 - **O que acaba se ninguém fizer mais:** curiosidades em 31/1. O desenho do Evangelho do dia tem roteiro caprichado até 28/2; depois, onde não houver roteiro, sai o desenho simples automático. Evangelho narrado, santos, terço e stories são gerados sem data para acabar.
 

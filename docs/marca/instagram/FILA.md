@@ -36,10 +36,10 @@ O dono não publica nada à mão. Horário de Brasília (o GitHub costuma atrasa
 | 07:10 | Data grande (Advento, Imaculada, Natal...), só no dia | a mesma |
 | 08:40 | Santos do dia (`src/divulgacao/santosDoDia.ts`): todo título de Nossa Senhora do dia, os santos com novena no app e os do calendário; sem nenhum deles, até 3 lembrados com foto, por ordem (santo, beato, venerável, servo de Deus) | um por santo |
 | 10:10 | Novena que começa hoje, só no dia | a mesma |
-| 11:10 | Reflexão do Evangelho, só aos domingos com reflexão | a mesma |
-| 11:50 | | Ângelus |
-| 18:40 | **Capítulo da Bíblia em desenho**, dia sim, dia não, pela `docs/marca/filmes/fila.json` (`scripts/instagram/capitulo.mjs`; plano em `docs/marca/filmes/PLANO.md`) | |
-| 12:40 | **Conheça o app** em Reels narrado (o vídeo do dia desta pasta `conheca/`, pela data no nome); dia sem vídeo na pasta (desde 14/12): **Reels do santo do dia** | |
+| 10:55 | Reflexão do Evangelho, só aos domingos com reflexão | a mesma |
+| 11:10 | | Ângelus |
+| 12:10 | **Capítulo da Bíblia em desenho**, dia sim, dia não, pela `docs/marca/filmes/fila.json` (`scripts/instagram/capitulo.mjs`; plano em `docs/marca/filmes/PLANO.md`) | |
+| 18:40 | **Conheça o app** em Reels narrado (o vídeo do dia desta pasta `conheca/`, pela data no nome); dia sem vídeo na pasta (desde 14/12): **Reels do santo do dia** | |
 | 14:50 | | Hora da Misericórdia |
 | 17:40 | O post do dia desta pasta `curiosidades/` (pela data no nome); de julho de 2027 em diante a pasta só tem o texto e o robô grava o Reels no dia | |
 | 20:10 | não sai no feed (decisão do dono, 27/12/2026: imagem parada quase sem reação) | Terço, com os 5 mistérios |
