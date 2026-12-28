@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "20 4 * * *"
     - cron: "20 9 * * *"
+    - cron: "25 14 * * *"
+    - cron: "25 18 * * *"
+    - cron: "55 22 * * *"
   push:
     branches: [main]
     paths: [docs/marca/filmes/youtube-pedido.json]
@@ -37,10 +40,21 @@ jobs:
           fi
           tem=$(git ls-remote origin refs/youtube/registro)
           if [ -n "$tem" ]; then
-            git fetch -q --depth 1 origin refs/youtube/registro
-            git show FETCH_HEAD:youtube.json > /tmp/youtube.json
+            git fetch -q --depth 1 origin +refs/youtube/registro:refs/youtube/lido
+            git show refs/youtube/lido:youtube.json > /tmp/youtube.json
           fi
           node scripts/youtube/capitulo.mjs falta /tmp/youtube.json && echo "vai=sim" >> "$GITHUB_OUTPUT" || true
+      - name: Vídeos do dia (Shorts)
+        if: env.TESTE != 'true'
+        continue-on-error: true
+        run: |
+          git fetch -q --depth 1 origin instagram
+          mkdir -p /tmp/publicados
+          for n in 1 0; do
+            d=$(TZ=America/Sao_Paulo date -d "$n day ago" +%F)
+            git show "FETCH_HEAD:$d/publicados.json" > "/tmp/publicados/$d.json" 2>/dev/null || rm -f "/tmp/publicados/$d.json"
+          done
+          node scripts/youtube/curtos.mjs /tmp/publicados /tmp/youtube.json
       - uses: actions/setup-node@v4
         if: steps.f.outputs.vai == 'sim'
         with:
@@ -57,9 +71,10 @@ jobs:
           /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
           PYTHON=/tmp/voz/bin/python node scripts/youtube/capitulo.mjs enviar /tmp/youtube.json
       - name: Registrar
-        if: always() && steps.f.outputs.vai == 'sim' && env.TESTE != 'true'
+        if: always() && env.TESTE != 'true'
         run: |
-          [ -f /tmp/youtube.json ] || exit 0
+          [ -s /tmp/youtube.json ] || exit 0
+          if [ "$(git show refs/youtube/lido:youtube.json 2>/dev/null)" = "$(cat /tmp/youtube.json)" ]; then exit 0; fi
           git config --global user.name "Minha Igrejinha"
           git config --global user.email "minhaigrejinha@users.noreply.github.com"
           b=$(git hash-object -w /tmp/youtube.json)

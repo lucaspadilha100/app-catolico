@@ -147,7 +147,7 @@ for (const s of [...atrasados, slot]) {
         }
       }
       if (video && !reel && !feed.length) throw new Error("o Reels não saiu e não há imagem para publicar no lugar");
-      const feito = { reel, feed: !reel && feed.length ? await publicarFeed(feed, item.legenda) : null, stories: [], em: new Date().toISOString() };
+      const feito = { reel, feed: !reel && feed.length ? await publicarFeed(feed, item.legenda) : null, stories: [], em: new Date().toISOString(), ...(reel ? { video, legenda: item.legenda } : {}) };
       for (const st of stories) {
         try {
           feito.stories.push(await publicarStory(st));

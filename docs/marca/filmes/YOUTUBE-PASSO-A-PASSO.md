@@ -9,3 +9,10 @@
 7. **GitHub:** Settings > Secrets and variables > Actions, no repositório do app: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`. Nunca no chat nem em arquivo.
 
 Desde 2/11/2026, vídeo enviado por projeto sem auditoria não fica mais preso em privado (histórico de revisões da YouTube Data API). Limite grátis: 100 envios por dia.
+
+## O que o robô envia
+- Capítulos deitados, marcados para a hora do Instagram: `scripts/youtube/capitulo.mjs`.
+- Todo vídeo que saiu em Reels, como Short, até algumas horas depois: `scripts/youtube/curtos.mjs`. O endereço do vídeo e a legenda vêm do `publicados.json` do dia (ramo `instagram`), de hoje e de ontem. O que já foi enviado fica em `refs/youtube/registro`, chave `curtos`.
+
+## TikTok
+O TikTok não aprova aplicativo que só posta na própria conta (Content Sharing Guidelines), e sem aprovação o vídeo sai privado. Caminho: Buffer, que tem API no plano grátis e aceita vídeo por endereço público (o mesmo do `publicados.json`). Chave só no segredo `BUFFER_API_KEY`.
