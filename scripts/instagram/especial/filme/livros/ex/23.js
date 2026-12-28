@@ -1,0 +1,25 @@
+// partes: 23-respiros 23-justica 23-descanso 23-festas 23-anjo
+const RE23 = PARTES["23-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 23.", limpo: 1, musica: "gloria", pausa: 1, som: [[0.3, "passaros"], [1.2, "risada"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 23", (t, d, x) => RE23[0].d(t, d, x)) },
+  ...trecho("23-justica", 1, 3, { tr: "luz", musica: "sereno" }),
+  ...trecho("23-justica", 4, 5, { tr: "luz", musica: "caminho" }),
+  respiro(3.8, RE23[1].d, { k: 1, tr: "funde", som: [[0.3, "risada"], [0.9, "passos"]] }),
+  ...trecho("23-justica", 6, 9, { tr: "luz", musica: "sereno" }),
+  respiro(3.4, RE23[2].d, { k: 2, tr: "funde", som: [[0.3, "risada"], [1.4, "risada"]] }),
+  ...trecho("23-descanso", 10, 11, { tr: "luz" }),
+  respiro(3.8, RE23[3].d, { k: 3, tr: "funde", som: [[0.3, "passaros"]] }),
+  ...trecho("23-descanso", 12, 12, { tr: "luz" }),
+  respiro(3.6, RE23[4].d, { k: 4, tr: "funde", som: [[0.5, "vento"]] }),
+  ...trecho("23-descanso", 13, 13, { tr: "luz" }),
+  ...trecho("23-festas", 14, 17, { tr: "luz", musica: "gloria" }),
+  respiro(4, RE23[5].d, { k: 5, tr: "funde", som: [[0.2, "risada"], [0.8, "passos"], [1.4, "passos"]] }),
+  ...trecho("23-festas", 18, 19, { tr: "luz" }),
+  respiro(3.6, RE23[6].d, { k: 6, tr: "funde", som: [[0.4, "risada"]] }),
+  ...trecho("23-anjo", 20, 22, { tr: "luz", musica: "sereno" }),
+  respiro(4, RE23[7].d, { k: 7, tr: "funde", som: [[0.3, "coro"], [0.8, "vento"]] }),
+  ...trecho("23-anjo", 23, 30, { tr: "luz" }),
+  respiro(3.6, RE23[8].d, { k: 8, tr: "funde", som: [[0.4, "risada"]] }),
+  ...trecho("23-anjo", 31, 33, { tr: "luz" }),
+  fimDoCapitulo((t, d) => RE23[9].d(t, d), "Continua no capítulo 24"),
+];
