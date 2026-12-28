@@ -1,0 +1,9 @@
+// inclui: 26-pecas.js
+const planos = [
+  { d: (t, d, x = 540, b = 0) => { const c = [540, 760 - b * 0.4, 1 + 0.05 * (t / d)]; return canaaG(c, t, { h: 0.44, arv: 0, meio: g(x, 1270, xG(1.3, 1.25), cova26(t, 1, 1)) + esguicho26(t, x, 1258, xG(1.3, 1.2)) + G24("isaacGrisalho", x - xG(300, 320), x - 320, 1268, xG(1.75, 1.7), t + 0.7, "abre riso 0.5 0.1") + G24("rebeca", x + xG(300, 320), x + 320, 1266, xG(1.65, 1.6), t + 0.7, "vira seguraG riso 0.5", { mao: g(0, 24, 0.75, cantaroG(1)) }) }); } },
+  { d: (t, d) => praca26(N24(440, 640, 1.05, 850)(t, d), t, { h: 0.74, acesa: 1, meio: g(xG(170, 0), 1240, 1.1, palmeira(t, 1)) + g(xG(930, 1130), 1250, 1.1, palmeira(t, 2)) + g(lerp(xG(180, 0), xG(620, 700), t / d), 1290, 1.1, ovelha(t)) + g(lerp(xG(30, -200), xG(470, 500), t / d), 1300, 0.95, ovelha(t, 1)) }) },
+  { d: (t, d) => canaaG(N24(440, 640, 1.05, 860)(t, d), t, { h: 0.62, arv: 0, meio: trigo26(t, xG(-60, -500), xG(1140, 1580), 1230, xG(12, 20), 1, { s: 1.25 }) + g(lerp(200, 800, t / d), 660, 0.9, ave(t, "#fff")) }) },
+  { d: (t, d) => canaaG(Z24(1.02, 1.12, 540, 870)(t, d), t, { h: 0.45, meio: g(540, 1260, 1.35, pocoG(t)) + g(xG(230, 100), 1300, 1.3, ovelha(t)) + g(xG(860, 1000), 1300, 1.3, viraG(cabraG(t, 1, { come: 1 }))) + g(540 + 160 * S(t), 640 + 60 * C(t * 1.4), 0.8, borboleta(t)) }) },
+  { d: (t, d) => noiteVivaG(Z24(1.02, 1.1, 540, 780)(t, d), t, { n: 260, tinta: 0.12, meio: tendaAbG(xG(250, 80), 1240, 1, t, { luz: 1, cor: 3 }) + g(xG(740, 820), 1280, 1, fogueiraG(t, 1)) + g(xG(520, 480), 1300, 1, ovelha(t * 0.3)), luzes: luaG(xG(760, 1000), 430, 64, t) + luz24(xG(740, 820), 1180, 260, 0.5) }) },
+  { d: (t, d) => bersaG(Z24(1.12, 1.02, 540, 850)(t, d), t, { h: 0.76, fundo: tendaAbG(xG(260, 20), 1140, 1, t, { cor: 3, luz: 1 }), meio: g(xG(600, 640), 1270, 1.25, pocoG(t)) + g(xG(880, 1080), 1295, 1.2, viraG(ovelha(t))) }) },
+];
