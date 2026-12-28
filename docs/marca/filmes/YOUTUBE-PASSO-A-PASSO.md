@@ -16,3 +16,5 @@ Desde 2/11/2026, vídeo enviado por projeto sem auditoria não fica mais preso e
 
 ## TikTok
 O TikTok não aprova aplicativo que só posta na própria conta (Content Sharing Guidelines), e sem aprovação o vídeo sai privado. Caminho: Buffer, que tem API no plano grátis e aceita vídeo por endereço público (o mesmo do `publicados.json`). Chave só no segredo `BUFFER_API_KEY`.
+
+O robô: `scripts/tiktok/enviar.mjs` e `.github/workflows/tiktok.yml`. Mesma fonte do YouTube (`publicados.json`), um vídeo a cada 40 minutos, até 8 na fila (o plano grátis guarda poucos). Só funciona com `"ligado": true` em `tiktok.json`; o do YouTube, em `youtube.json`. Teste: mudar `tiktok-pedido.json` deixa um rascunho no Buffer, sem publicar. O registro fica em `refs/tiktok/registro`.

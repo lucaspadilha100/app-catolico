@@ -1,0 +1,59 @@
+name: TikTok
+
+on:
+  schedule:
+    - cron: "35 9 * * *"
+    - cron: "40 12 * * *"
+    - cron: "40 15 * * *"
+    - cron: "40 18 * * *"
+    - cron: "10 22 * * *"
+    - cron: "10 1 * * *"
+  push:
+    branches: [main]
+    paths: [docs/marca/filmes/tiktok-pedido.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tiktok
+  cancel-in-progress: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      TESTE: ${{ github.event_name == 'push' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar ao Buffer
+        run: |
+          if [ -n "$(git ls-remote origin refs/tiktok/registro)" ]; then
+            git fetch -q --depth 1 origin +refs/tiktok/registro:refs/tiktok/lido
+            git show refs/tiktok/lido:tiktok.json > /tmp/tiktok.json
+          fi
+          git fetch -q --depth 1 origin instagram
+          mkdir -p /tmp/publicados
+          for n in 1 0; do
+            d=$(TZ=America/Sao_Paulo date -d "$n day ago" +%F)
+            git show "FETCH_HEAD:$d/publicados.json" > "/tmp/publicados/$d.json" 2>/dev/null || rm -f "/tmp/publicados/$d.json"
+          done
+          node scripts/tiktok/enviar.mjs /tmp/publicados /tmp/tiktok.json
+      - name: Registrar
+        if: always() && github.event_name != 'push'
+        run: |
+          [ -s /tmp/tiktok.json ] || exit 0
+          if [ "$(git show refs/tiktok/lido:tiktok.json 2>/dev/null)" = "$(cat /tmp/tiktok.json)" ]; then exit 0; fi
+          git config --global user.name "Minha Igrejinha"
+          git config --global user.email "minhaigrejinha@users.noreply.github.com"
+          b=$(git hash-object -w /tmp/tiktok.json)
+          a=$(printf '100644 blob %s\ttiktok.json\n' "$b" | git mktree)
+          c=$(git commit-tree "$a" -m "TikTok: vídeos enviados")
+          for i in 1 2 3 4 5; do
+            git push -q --force origin "$c:refs/tiktok/registro" && exit 0
+            sleep 15
+          done
+          exit 1
