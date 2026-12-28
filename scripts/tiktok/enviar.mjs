@@ -5,6 +5,7 @@ import { curtosQueFaltam } from "../youtube/curtos.mjs";
 import { canalDoTikTok, criarPost, guardarVideo, temChave } from "./buffer.mjs";
 
 const CONFIG = "docs/marca/filmes/tiktok.json";
+const PEDIDO = "docs/marca/filmes/tiktok-pedido.json";
 const DIAS_NO_REGISTRO = 30;
 const LEGENDA_MAXIMA = 2200;
 const NA_FILA = 8;
@@ -43,7 +44,7 @@ async function principal(pasta, registroEm, teste) {
     .sort()
     .map((f) => ({ data: f.slice(0, 10), publicados: JSON.parse(readFileSync(join(pasta, f), "utf8")) }));
   const marcados = Object.values(registro.enviados).map((e) => Date.parse(e.sai)).filter((t) => t > Date.now());
-  const faltam = teste ? curtosQueFaltam(dias, {}).slice(-1) : curtosQueFaltam(dias, registro.enviados).slice(0, Math.max(0, NA_FILA - marcados.length));
+  const faltam = teste ? [JSON.parse(readFileSync(PEDIDO, "utf8"))] : curtosQueFaltam(dias, registro.enviados).slice(0, Math.max(0, NA_FILA - marcados.length));
   if (!faltam.length) return console.log("TikTok: nada novo para enviar.");
   const canal = await canalDoTikTok();
   const quando = horarios(faltam.length, Math.max(0, ...marcados), Date.now());
