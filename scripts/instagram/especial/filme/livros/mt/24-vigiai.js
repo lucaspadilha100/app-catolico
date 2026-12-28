@@ -7,7 +7,7 @@ const planos = [
   A24(32, "e as folhas brotam,", [G, "e as folhas brotam,"]),
   A24(32, "sabeis que o verão está perto.", [G, "sabeis que o verão está perto."], { som: [[0.3, "passaros"]] }),
   A24(33, "Assim também vós: quando virdes tudo isto,", [G, "Assim também, quando virdes acontecer essas coisas,"], { tr: "desliza" }),
-  A24(33, "sabei que está perto, às portas.", [G, "sabei que ele está perto, já à porta."], { som: [[0.4, "porta"]] }),
+  A24(33, "sabei que está perto, às portas.", [G, "sabei que o Filho do Homem está perto, já à porta."], { som: [[0.4, "porta"]] }),
   A24(34, "Em verdade vos digo:", [G, "Em verdade vos digo:"], { tr: "funde" }),
   A24(34, "esta geração não passará", [G, "não passará esta geração"]),
   A24(34, "sem que todas estas coisas se cumpram.", [G, "sem que tudo isso se cumpra."], { som: [[0.4, "papel"]] }),

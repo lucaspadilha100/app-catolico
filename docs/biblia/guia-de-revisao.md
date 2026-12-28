@@ -50,6 +50,15 @@ tradição textual, vale a Vulgata (é a Bíblia que o Figueiredo traduziu).
 - **Fácil de entender, mas com respeito** (dono, 28/12/2026): "não é para deixar
   informal". Nada de tom de conversa ("olha", "todo mundo", "muita gente", "bem
   sério"); "Cuidado, não contes isso a ninguém" (Mc 1,44) é o tom certo.
+- **A frase se entende ouvindo UMA vez** (dono, 28/12/2026: a mãe dele se assustou
+  com "achou-se" no vídeo de Mt 1). Frase curta, na ordem natural; nada de "achou-se
+  ter concebido", "fá-lo-á", "dir-lhe-ei"; menos pronome grudado ("fazê-lo", "-lhe"):
+  diga o nome (Jesus, os discípulos, o dono). Depois de escrever, leia em voz alta.
+- **A Ave-Maria é só régua de leitura** (dono, 28/12/2026): compara-se versículo a
+  versículo para ACHAR onde o nosso trava ou confunde; a frase nova nasce do
+  Figueiredo e da Vulgata. Nunca copiar a frase dela, nem guardar o texto dela aqui.
+  Se o SENTIDO dela difere, valem o Figueiredo e a Vulgata.
+- **"Por amor de mim"** (Mc 10,29) fica; é preferido a "por causa de mim".
 
 ## Termos fixos
 - "nova aliança" (testamento do sangue: Mt 26,28; Mc 14,24; Lc 22,20; 1Cor 11,25);

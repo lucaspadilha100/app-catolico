@@ -13,7 +13,7 @@ const planos = [
   M22("a", 44, "Senta-te à minha direita,", [LD22, "‘Disse o Senhor ao meu Senhor: Senta-te à minha direita,"], { som: [[0.3, "coro"]] }),
   M22("a", 44, "até que eu faça dos teus inimigos", [LD22, "até que eu ponha os teus inimigos"], {}),
   M22("a", 44, "o apoio para os teus pés’?", [LD22, "como apoio para os teus pés.’"], { som: [[0.3, "coro"]] }),
-  M22("a", 45, "Se, pois, Davi o chama seu Senhor,", [ME22, "Se o próprio Davi o chama Senhor,"], { tr: "funde", som: [[0.4, "vento"]] }),
+  M22("a", 45, "Se, pois, Davi o chama seu Senhor,", [ME22, "Se o próprio Davi chama o Cristo de Senhor,"], { tr: "funde", som: [[0.4, "vento"]] }),
   M22("a", 45, "como é ele seu filho?”", [LD22, "Como, então, ele é seu filho?”"], { tr: "luz", som: [[0.3, "coro"]] }),
   M22("a", 46, "E ninguém foi capaz de lhe responder uma só palavra;", C22(gal21("tarde"), [1.04, 1.14], (t) => chefe(3, 260, 1290, 2.25, t, { pose: "maos", cara: "surpresa", olhar: 0.6 }) + chefe(1, 550, 1300, 2.3, t, { pose: "ombros15", cara: "surpresa", olhar: -0.4 }) + chefe(2, 840, 1290, 2.2, t, { dir: -1, pose: "tapa12", cara: "surpresa", olhar: 0.6 })), { tr: "funde", som: [[0.5, "vento"]] }),
   M22("a", 46, "e desde aquele dia", (t, d) => { const c = zum(t, d, 1.02, 1.1); return templo21("tarde")(c, t) + cam(c, sol20(840, 520, 70)(t), 0.15) + cam(c, bando(220 + t * 60, 520, t, 5, "#6a4058") + g(420, DEITADO ? 1080 : 1210, 1.2, pomba(t, 1)) + g(610, DEITADO ? 1090 : 1230, 1.2, pomba(t + 1, 2))); }, { som: [[0.3, "passaros"]] }),

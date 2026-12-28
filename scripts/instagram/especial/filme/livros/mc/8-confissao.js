@@ -42,7 +42,7 @@ const planos = [
     const u = sai(t / 0.7);
     return deserto([540 + t * 90, 780, 1.2 + t * 0.2], t, "tarde") + elias(400, 1260, 2.7, t, { pose: [[0, "abre"], [0.6, "ergue"]], cara: [[0, "surpresa"], [0.5, "riso"]], olhar: 0.6, cima: 0.8 }) + g(lerp(1300, 850, u), lerp(260, 600, u) + S(t * 6) * 16, [-2.6, 2.6], ave(t, "#2a2438") + g(66, 14, 0.7, pao())) + letreiro("Elias", 540, 380, 160, t, 0.25, "#fff", 0.03);
   }, { tr: "sobe", som: [[0.2, "passaros"]] }),
-  V8(2, 28, "e outros, como um dos profetas.”", (t, d) => {
+  V8(2, 28, "e outros, que és como um dos profetas.”", (t, d) => {
     const prof = [["idoso", 170, { tunica: "#7a9b5f", manto: "#d9b257" }], ["homem", 910, { tunica: "#5d86b5", manto: "#e8d9b8" }]];
     return sinagoga([540, 780, 1.1], t) + feixe(540, -100, 540, 1300, 130, 420, 0.5) + prof.map(([n, x, r], i) => P(n, x + (i ? 500 : -500) * (1 - sai((t - 0.2 - i * 0.25) / 0.45)), 1240, 2.15, t, { dir: i ? -1 : 1, roupa: r, pose: "apontaAlto", cara: "feliz", olhar: 0.6, k: i * 3 })).join("") + P("simeao", 540, 1215, 2.5, t, { roupa: { tunica: "#c9a27a", manto: "#8f4a3f", cabelo: "#b9b0a4", faixa: "#5a2e26", aureola: 0 }, pose: "oferece", cara: "serio", fala: 1, olhar: 0.3 }) + g(560, 1050, 1, rolo(t, 0.95, lerp(0.25, 1, sai((t - 0.1) / 0.5)), 5));
   }, { tr: "sobe", som: [[0.3, "sombra"]] }),
@@ -59,11 +59,11 @@ const planos = [
     const u = ease(t / 0.8), c = chaves(t, [[0, 480, 800, 1.05], [d, 510, 780, 1.16]]);
     return cesareia(c, t, "ouro") + cam(c, clarao(720, 800, 820 * u, 0.9) + raios(720, 800, 950 * u, t, 26, 0.6) + P("jesus", 760, 1190, 2.4, t, { dir: -1, pose: "maos", cara: [[0, "feliz"], [0.6, "riso"]], olhar: 0.6 }) + P("pedro", 215, 1230, 2.25, t, { ajoelha: [[0, 0], [0.4, 1]], pose: [[0, "peito"], [0.25, "estende"]], fala: 1, cara: "riso", olhar: 0.8, cima: 0.7 })) + faiscas(700, 760, t, 0.3, 24, 620);
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),
-  V8(5, 30, "E Jesus os proibiu severamente", (t, d) => {
+  V8(5, 30, "E Jesus ordenou severamente", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.1, t / d)], h = 0.55;
     return cesareia(c, t) + cam(c, ap("tiago", 140, 1220, 2.05, t, { pose: [[0, "alegria"], [h, "maos"]], cara: [[0, "riso"], [h, "surpresa"]], olhar: 0.7 }) + ap("joao", 315, 1190, 2, t, { pose: [[0, "alegria"], [h + 0.1, "maos"]], cara: [[0, "riso"], [h + 0.1, "surpresa"]], olhar: 0.7 }) + ap("andre", 950, 1220, 2.05, t, { dir: -1, pose: [[0, "alegria"], [h + 0.2, "maos"]], cara: [[0, "riso"], [h + 0.2, "surpresa"]], olhar: 0.7 }) + P("jesus", 640, 1200, 2.4, t, { dir: -1, pose: [[0, "maos"], [0.35, "firme"]], fala: 1, cara: "serio", olhar: [[0, 0.7], [1, 0.7], [1.5, -0.6]] }));
   }, { tr: "funde", som: [[0.1, "risada"]] }),
-  V8(5, 30, "de dizer isso dele a alguém.", (t, d) => cesareia([540, 760, 1.3], t) + [["filipe", 150, 1330, 2.4, 1], ["mateus", 930, 1330, 2.4, -1], ["joao", 390, 1440, 2.7, 1], ["pedro", 720, 1450, 2.8, -1]].map(([n, x, y, s, e], i) => ap(n, x, y, s, t, { dir: e, pose: [[0, "maos"], [0.15 + i * 0.22, "boca2"]], cara: "surpresa", olhar: [[0, 0.7], [1.2, 0.7], [1.6, -0.5]] })).join("") + g(540, 1300, 1.8, grilo(t)), { som: [[0.8, "risada"]] }),
+  V8(5, 30, "que não dissessem isso a ninguém.", (t, d) => cesareia([540, 760, 1.3], t) + [["filipe", 150, 1330, 2.4, 1], ["mateus", 930, 1330, 2.4, -1], ["joao", 390, 1440, 2.7, 1], ["pedro", 720, 1450, 2.8, -1]].map(([n, x, y, s, e], i) => ap(n, x, y, s, t, { dir: e, pose: [[0, "maos"], [0.15 + i * 0.22, "boca2"]], cara: "surpresa", olhar: [[0, 0.7], [1.2, 0.7], [1.6, -0.5]] })).join("") + g(540, 1300, 1.8, grilo(t)), { som: [[0.8, "risada"]] }),
   V8(6, 31, "Começou então a ensinar-lhes que era preciso", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1], [d, 540, 770, 1.14]]);
     return cesareia(c, t, "tarde") + cam(c, clarao(540, 850, 480, 0.6) + g(540, 1240, 1.4, pedra()) + P("jesus", 540, 1130, 2.25, t, { ajoelha: 0.6, pose: [[0, "abre"], [0.8, "maos"]], fala: [[0, 0], [0.7, 1]], cara: [[0, "feliz"], [0.9, "serio"]], olhar: S(t * 2) * 0.6 }) + [["andre", 120, 1225, 1], ["pedro", 310, 1255, 1], ["joao", 780, 1255, -1], ["tiago", 965, 1225, -1]].map(([n, x, y, e], i) => ap(n, x, y, 2, t, { dir: e, ajoelha: 1, pose: "maos", cara: [[0, "feliz"], [1 + i * 0.1, "surpresa"]], olhar: 0.7, cima: 0.5 })).join(""));
@@ -113,11 +113,11 @@ const planos = [
     return cesareia(c, t, "tarde") + cam(c, P("jesus", 720, 1200, 2.45, t, { dir: t < 0.35 ? 1 : -1, pose: [[0, "peito"], [0.4, "oferece"]], fala: [[0, 0], [0.6, 1]], cara: "serio", olhar: 0.7 }) + ap("pedro", 330, 1215, 2.2, t, { pose: [[0, "maos"], [0.6, "peito"]], cara: [[0, "surpresa"], [0.7, "triste"]], olhar: 0.7, cima: [[0, 0.3], [1, -0.3]] }));
   }),
   V8(8, 33, "“Afasta-te de mim, Satanás,", (t, d) => cesareia([560, 740, lerp(1.4, 1.6, t / d)], t, "tarde") + clarao(560, 740, 820, 0.7) + P("jesus", 560, lerp(1490, 1540, ease(t / d)), lerp(3.4, 3.8, ease(t / d)), t, { dir: -1, pose: [[0, "maos"], [0.3, "estende"]], fala: 1, cara: "serio", olhar: 0.5, cima: [[0, 0], [0.6, 0.35]] }) + rajada(t, 5), { som: [[0.1, "vento"]] }),
-  V8(8, 33, "porque não tens gosto pelas coisas de Deus,", (t, d) => {
+  V8(8, 33, "porque não pensas nas coisas de Deus,", (t, d) => {
     const u = ease(t / 0.8), c = [540, 780, 1.04];
     return cesareia(c, t, "ouro") + cam(c, clarao(780, 380, 720 * u, 1) + raios(780, 380, 900 * u, t, 24, 0.6) + P("jesus", 720, 1200, 2.4, t, { dir: -1, pose: "apontaAlto", fala: 1, cara: "serio", olhar: 0.6, cima: 0.2 }) + ap("pedro", 310, 1225, 2.2, t, { pose: "peito", cara: "triste", olhar: [[0, 0.6], [1, 0.6], [1.5, 0.4]], cima: [[0, -0.5], [0.8, -0.5], [1.4, 0.9]] }) + g(170 + t * 60, 520 + S(t * 4) * 20, 1.3, ave(t, "#fff")));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  V8(8, 33, "mas pelas dos homens.”", (t, d) => {
+  V8(8, 33, "mas nas coisas dos homens.”", (t, d) => {
     const h = d * 0.45, itens = [`<path d="M-70 16 L-84 -84 L-38 -42 L0 -100 L38 -42 L84 -84 L70 16Z" fill="${OURO}" stroke="#b5822a" stroke-width="6" stroke-linejoin="round"/>`, g(0, 20, 0.55, trono), `<circle r="46" fill="${OURO}" stroke="#b5822a" stroke-width="8"/><circle r="24" fill="none" stroke="#b5822a" stroke-width="6"/>`];
     return cesareia([540, 760, 1.3], t, "tarde") + ap("pedro", 545, 1480, 3.1, t, { pose: [[0, "maos"], [h, "peito"]], cara: "triste", olhar: [[0, -0.7], [h * 0.8, 0.7], [h + 0.4, 0]], cima: [[0, 0.8], [h, 0.8], [h + 0.5, -0.5]] }) + itens.map((q, i) => { const v = Math.max(0, t - h - i * 0.12), p = pop(t, 0.1 + i * 0.12, 0.3); return p <= 0 ? "" : g(260 + i * 280, (i === 1 ? 470 : 560) + S(t * 4 + i) * 10 - 0 + 0, 1.3 * p * Math.max(0.01, 1 - v * 2.4), q, v * 120); }).join("");
   }, { tr: "funde", som: [[0.3, "sombra"]] }),

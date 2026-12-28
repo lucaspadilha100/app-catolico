@@ -44,19 +44,19 @@ const planos = [
     return ret("#4a2f24") + cam(c, clarao(540, 700, 900, 0.7) + g(540, 760, [3.9, 3.9], rolo(9, 1, 1, 0)) + `<path d="M-150 1090 Q300 1050 700 1086 T1230 1070 V1262 H-150Z" fill="#e2bf80"/><path d="M-150 1090 Q300 1050 700 1086 T1230 1070" stroke="#a9782f" stroke-width="9" fill="none"/>` + g(1000, 1090, 1.2, palmeira(t)) + g(60, 1090, 0.9, palmeira(t, 2)) + elias(x, 1190, 2.2, t, { anda: "anda", pose: "lampada", cara: "serio", olhar: 0.7, mao: `<path d="M0 150 V-120 Q0 -170 44 -160" stroke="#7d5230" stroke-width="15" fill="none" stroke-linecap="round"/>` })) + letreiro("Elias", 540, 400, 150, t, 0.3, OURO, 0.06);
   }, { tr: "sobe", som: [[0.2, "passos"], [1, "passos"]] }),
 
-  Q(5, 12, "Ele lhes respondeu: “Elias, quando vier primeiro,", (t, d) => {
+  Q(5, 12, "Ele lhes respondeu: “Elias virá primeiro", (t, d) => {
     const c = chaves(t, [[0, 400, 780, 1.2], [d, 540, 780, 1.04]]);
     return colinas(c, t, "tarde") + cam(c, chao("#eac08a") + rocha(280, 1200, 1.3) + P("jesus", 290, 1180, 2.35, t, { pose: [[0, "maos"], [0.7, "estende"], [2, "prega"]], fala: 1, cara: "feliz", olhar: 0.7 }) + tres(t, [["pedro", 650, 1230, 2, { dir: -1, pose: [[0, "procura"], [1.4, "peito"]], cara: [[0, "surpresa"], [1.4, "feliz"]], olhar: 0.8, cima: 0.2 }], ["joao", 860, 1205, 2, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.8, cima: 0.2 }], ["tiago", 1070, 1230, 2, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.8, cima: 0.2 }]])) + g(lerp(1300, 700, t / d), 560 + S(t * 5) * 50, 1.2, borboleta(t, "#fff6d0"));
   }, { tr: "funde" }),
-  Q(5, 12, "restaurará todas as coisas.", (t, d) => {
+  Q(5, 12, "e restaurará todas as coisas.", (t, d) => {
     const c = [540, 790, lerp(1.08, 1, t / d)], ps = [[-120, 0], [0, 0], [120, 0], [-60, 1], [60, 1], [0, 2]], u = ease((t - 0.3) / 0.8);
     return deserto(c, t, "madrugada") + op(u, colinas(c, t, "ouro")) + cam(c, clarao(700, 940, 700 * u, 0.9) + ps.map(([x, l], i) => { const v = sai((t - 0.15 - i * 0.16) / 0.5); return g(lerp(700 + x * 3.4, 700 + x * 1.15, v), lerp(1230, 1190 - l * 84, v) - 260 * S(PI * v) * (1 - v * 0.4), 1.25, pedrinha(260 * (1 - v))); }).join("") + (t > 1.2 ? g(700, 985, 1.4 * pop(t, 1.2, 0.5), chama(t)) : "") + elias(260, 1210, 2.3, t, { pose: [[0, "abre"], [0.4, "ergue"]], cara: [[0, "serio"], [1.2, "riso"]], olhar: 0.7, cima: [[0, 0], [0.6, 0.6]], balanca: 0.8 }) + g(1030, 1180, 1.5 * ease((t - 0.7) / 0.8), arvore(t, 2)) + g(20, 1180, 1.4 * ease((t - 0.9) / 0.8), arvore(t, 5)) + vezes(6, (i) => g(420 + i * 130, 1310, 1.2 * pop(t, 1 + i * 0.08, 0.4), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3]))));
   }, { tr: "luz", som: [[0.3, "batida"], [0.8, "batida"], [1.3, "coro"]] }),
-  Q(6, 12, "E, como está escrito a respeito do Filho do Homem,", (t, d) => {
+  Q(6, 12, "E está escrito que o Filho do Homem", (t, d) => {
     const c = chaves(t, [[0, 540, 860, 1.22], [d, 540, 770, 1.04]]);
     return sinagoga(c, t) + multiplica("#5a4a70", 0.55) + cam(c, clarao(540, 900, 760, 0.9) + P("jesus", 540, 1180, 2.7, t, { pose: "abre", cara: "serio", olhar: [[0, -0.6], [d * 0.6, 0.5], [d, 0]], cima: [[0, -0.7], [d * 0.7, -0.7], [d * 0.9, 0.1]] }) + g(540, 1010, 1.35, rolo(t * 1.1, 1, 1, 6)) + g(140, 1140, 1.8, lamparina(t)) + g(910, 1140, 1.8, lamparina(t + 2)));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  Q(6, 12, "ele deve sofrer muito", (t, d) => {
+  Q(6, 12, "deve sofrer muito", (t, d) => {
     const x = lerp(230, 560, t / d), c = [540, 790, 1.03], q = Math.abs(S(t * 2.6));
     return ceu("tempestade") + cam(c, `<path d="M-900 1500 L1100 760 L2200 600 V2600 H-900Z" fill="#4d5266"/>`, 0.5) + cam(c, cruzes(1010, 830, 0.42, "#2a2d3e"), 0.5) + cam(c, `<path d="M-900 1320 L1900 1020 V2600 H-900Z" fill="#6b6472"/><path d="M-900 1320 L1900 1020 V1052 L-900 1360Z" fill="#8d8390"/>` + clarao(x, 860, 620, 0.85) + P("jesus", x, 1216 - (x - 230) * 0.107, 2.4, t, { anda: "anda", pose: "carrega", cara: "triste", olhar: 0.7, cima: 0.1, tomba: 8 + 6 * q, balanca: -1.6 })) + chuva(t, 60, 0.4) + rajada(t, 9);
   }, { tr: "funde", som: [[0, "vento"], [0.4, "sombra"]] }),

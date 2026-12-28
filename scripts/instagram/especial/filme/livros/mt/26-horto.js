@@ -13,7 +13,7 @@ const planos = [
   M26("c", 35, "não te negarei.”", 0, { usa: [G14, "não te negarei.”"] }),
   M26("c", 35, "E todos os outros discípulos disseram o mesmo.", 0, { usa: [G14, "E todos os outros diziam o mesmo."], tr: "funde" }),
   M26("d", 43, "Voltou outra vez e os encontrou dormindo,", 0, { usa: [G14, "Ao voltar, encontrou-os outra vez dormindo,"], tr: "funde", som: [[0.2, "passos"]] }),
-  M26("d", 43, "porque os seus olhos estavam pesados.", 0, { usa: [G14, "porque os seus olhos estavam pesados,"] }),
+  M26("d", 43, "porque os seus olhos estavam pesados.", 0, { usa: [G14, "porque estavam com os olhos pesados de sono."] }),
   M26("e", 44, "Deixou-os, afastou-se de novo", 0, { usa: [G14, "Foi outra vez orar,"], tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
   M26("e", 44, "e orou pela terceira vez,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 860);

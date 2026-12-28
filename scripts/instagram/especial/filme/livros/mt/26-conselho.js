@@ -29,7 +29,7 @@ const planos = [
   M26("e", 61, "e reconstruí-lo em três dias.’”", 0, { usa: [S14, "e em três dias construirei outro,"], tr: "funde" }),
   M26("f", 62, "Então o sumo sacerdote levantou-se", 0, { usa: [S14, "Então o sumo sacerdote se levantou"], tr: "funde", som: [[0.4, "batida"]] }),
   M26("f", 62, "e lhe disse: “Não respondes nada", 0, { usa: [S14, "e perguntou a Jesus: “Não respondes nada"] }),
-  M26("f", 62, "ao que estes depõem contra ti?”", 0, { usa: [S14, "ao que estes testemunham contra ti?”"] }),
+  M26("f", 62, "ao que estes depõem contra ti?”", 0, { usa: [S14, "a essas acusações contra ti?”"] }),
   M26("g", 63, "Mas Jesus ficou calado.", 0, { usa: [S14, "Mas ele ficou em silêncio"], tr: "funde", silencio: 1.2 }),
   M26("g", 63, "E o sumo sacerdote lhe disse:", 0, { usa: [S14, "O sumo sacerdote o interrogou de novo:"], tr: "funde" }),
   M26("g", 63, "“Eu te conjuro pelo Deus vivo", (t, d) => {
@@ -38,7 +38,7 @@ const planos = [
   }, { tr: "funde", som: [[0.4, "vento"]] }),
   M26("g", 63, "que nos digas se tu és o Cristo,", 0, { usa: [S14, "“És tu o Cristo,"] }),
   M26("g", 63, "o Filho de Deus.”", 0, { usa: [S14, "o Filho de Deus bendito?”"] }),
-  M26("h", 64, "Jesus respondeu: “Tu o disseste.", 0, { usa: [S14, "Jesus disse: “Eu o sou."], tr: "luz", som: [[0.3, "coro"]] }),
+  M26("h", 64, "Jesus respondeu: “Tu o disseste.", 0, { usa: [S14, "Jesus disse: “Eu sou."], tr: "luz", som: [[0.3, "coro"]] }),
   M26("h", 64, "Mas eu vos declaro: daqui a pouco", (t, d) => {
     const c = zum(t, d, 1.03, 1.1), u = ease(t / 1.2);
     return conselho(c, t) + cam(c, assembleia(t, (i) => ({ cara: "surpresa", olhar: 0.5 }))) + op(0.75 * u, feixe(540, -300, 540, 1280, 130, 560, 0.6)) + clarao(540, 760, 700, 0.6 + 0.3 * u) + cam(c, preso(540, 1290, 2.6, t, { cara: "sereno", fala: 1, olhar: S(t * 1.5) * 0.4, cima: [[0, 0], [0.8, 0.5]] }));

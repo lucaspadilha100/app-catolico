@@ -57,11 +57,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 820, 1.02], [d, 540, 800, 1.2]]), m = ease(t / (d * 0.75)), cor = `rgb(${n1(lerp(150, 122, m))},${n1(lerp(196, 63, m))},${n1(lerp(84, 138, m))})`;
     return vinha(c, t, "ouro", { torre: 0, frutos: 0 }) + clarao(lerp(100, 820, m), 480, 460, 0.9) + cam(c, videira(540, 1240, 2.5, t, 0, 1, 0) + [[-150, 800], [150, 790], [0, 650], [-90, 990], [120, 990]].map(([a, b], i) => g(540 + a, b, lerp(0.7, 1.6, ease((t - i * 0.08) / (d * 0.7))), uva(1, cor), S(t * 3 + i) * 5)).join("") + videira(60, 1230, 1.6, t, 3) + videira(1030, 1230, 1.6, t, 6) + g(260, 1270, 1.5, raposa(t, 0, { baixa: -26, susto: 1 }))) + `<g transform="translate(${n1(lerp(900, 640, m))} ${n1(520 + S(t * 4) * 40)})">${borboleta(t)}</g>`;
   }, { tr: "luz", som: [[0.2, "passaros"]] }),
-  V(5, 2, "enviou um servo aos lavradores,", (t, d) => {
+  V(5, 2, "o dono enviou um servo aos lavradores,", (t, d) => {
     const u = ease((t - 0.7) / (d - 0.7)), c = [540, 790, 1.06];
     return colinas(c, t) + cam(c, casarao(90, 1090, 1.05) + dono(260, 1220, 2.3, t, { pose: [[0, "oferece"], [0.7, "aponta"]], fala: 1, cara: "feliz", olhar: 0.7 }) + srv(0)(lerp(580, 980, u), 1230, 2.1, t, { dir: t < 0.7 ? -1 : 1, anda: t > 0.7 ? "anda" : 0, pose: "carrega", cara: "riso", olhar: 0.6 }) + g(lerp(t < 0.35 ? 430 : 580, lerp(580, 980, u), cl(t / 0.4)), 1080, 0.9, cestoUva(1, 0)) + g(lerp(760, 1130, u), 1280, 1.05, ovelha(t * 3)));
   }, { tr: "funde", som: [[0.8, "passos"], [1.4, "passos"]] }),
-  V(5, 2, "para receber deles a parte que lhe cabia", (t, d) => {
+  V(5, 2, "para receber a sua parte", (t, d) => {
     const x = lerp(150, 700, t / d), c = [lerp(300, 620, t / d), 790, 1.04];
     return vinha(c, t, "dia", { tx: 1150 }) + cam(c, sebe(1, 1090) + estrada("#ecd6a0", 1110) + srv(0)(x, 1215, 2.15, t, { anda: "anda", pose: "acena", cara: "riso", olhar: 0.6 }) + g(x - 120, 1130 + S(t * 8) * 10, 0.75, cestoUva(1, 0), -14 + S(t * 8) * 10) + vezes(3, (i) => { const v = (t * 0.8 + i / 3) % 1; return `<g opacity="${(1 - v).toFixed(2)}" transform="translate(${n1(x + 130 + v * 130)} ${n1(720 - v * 130 + S(v * 7) * 16)}) scale(1.5)"><ellipse cx="-6" cy="14" rx="11" ry="8" fill="#fff"/><path d="M4 14 V-26 q16 4 16 18" stroke="#fff" stroke-width="6" fill="none"/></g>`; }) + g(x + 330, 1290, 1.2, raposa(t, 0, { anda: 1 })));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.9, "passos"], [1.6, "passos"]] }),
@@ -85,11 +85,11 @@ const planos = [
     const u = ease((t - 0.9) / (d - 0.9)), c = [540, 795, 1.12];
     return colinas(c, t, "madrugada") + cam(c, casarao(60, 1090, 1.05, 0.8) + srv(0)(140, 1235, 1.9, t, { ajoelha: 1, pose: "maos", cara: "triste", olhar: 0.5, cima: 0.3, roupa: { faixas: 1 } }) + dono(395, 1225, 2.3, t, { pose: [[0, "maos"], [0.6, "ombro"], [1.2, "aponta"]], fala: [[0, 0], [0.5, 1]], cara: [[0, "triste"], [0.6, "serio"]], olhar: [[0, -0.7], [0.5, 0.7]] }) + srv(1)(lerp(690, 1000, u), 1235, 2.2, t, { dir: t < 0.9 ? -1 : 1, anda: t < 0.9 ? 0 : "anda", pose: "peito", cara: [[0, "serio"], [0.9, "feliz"]], olhar: 0.6 }));
   }, { tr: "funde", som: [[1, "passos"], [1.5, "passos"]] }),
-  V(7, 4, "e a este também feriram na cabeça", (t, d) => {
+  V(7, 4, "e eles o feriram na cabeça", (t, d) => {
     const c = chaves(t, [[0, 500, 830, 1.22], [d, 540, 810, 1.08]]), h = 0.5;
     return colinas(c, t, "tarde") + multiplica("#8a6a90", 0.25) + cam(c, estrada("#d9a980", 1130) + sebe(1, 1090) + g(430, 1255, 1.1, pedra()) + srv(1)(430, 1175, 2.35, t, { ajoelha: 1, pose: "coca", cara: "triste", cima: -0.3, tomba: S(t * 2) * 4, roupa: { faixas: 1 } }) + P("menina", lerp(1000, 700, sai(t / 0.8)), 1260, 2.6, t, { dir: -1, anda: t < h ? "corre" : 0, pose: t < h ? undefined : "oferece", cara: "triste", olhar: 0.7, cima: 0.4 }) + (t > h ? g(610, 1040, 0.9, `<path d="M-38 -30 H38 L28 34 H-28Z" fill="#c9663f"/><ellipse cy="-30" rx="38" ry="10" fill="#9fdcf7"/>`) : "") + g(180, 1290, 1.2, ovelha(t)));
   }, { som: [[0.1, "vento"], [0.5, "passos"]] }),
-  V(7, 4, "e cobriram de insultos.", (t, d) => {
+  V(7, 4, "e o cobriram de insultos.", (t, d) => {
     const c = [540, 800, 1.08], x = lerp(640, 860, t / d);
     return vinha(c, t, "tarde", { tx: 60 }) + multiplica("#7a5a80", 0.32) + cam(c, [0, 1, 2].map((i) => lav(i)(-40 + i * 185, 1100, 2, t, { pose: i === 1 ? "bate" : "grita", fala: 2, cara: "bravo", olhar: 0.8 })).join("") + sebe(1, 1190, -560, 11) + vezes(4, (i) => { const v = (t * 0.9 + i / 4) % 1; return rabisco(lerp(430, x + 30, v), 690 + i * 34 - 90 * S(v * PI), 0.7 + v * 0.5, i * 25, t); }) + srv(1)(x, 1245, 2.1, t, { anda: "anda", pose: "grita", cara: "triste", olhar: 0.3, cima: -0.6, roupa: { faixas: 1 } }));
   }, { som: [[0.1, "sombra"], [0.8, "passos"]] }),
@@ -97,7 +97,7 @@ const planos = [
     const u = t / d, c = [540, 790, 1.04], x = lerp(520, 830, u), s = lerp(1.5, 0.9, u), y = lerp(1170, 1040, u);
     return colinas(c, t, "noite") + estrelas(t, 50, 700) + multiplica("#3a4a90", 0.25) + cam(c, trilha("#7f86a8") + clarao(x + 60 * s, y - 180 * s, 260, 0.9) + srv(2)(x, y, s, t, { anda: "anda", pose: "lampada", cara: "feliz", olhar: 0.6, mao: g(-30, 6, 0.8, lamparina(t)) }) + casarao(-60, 1110, 1.1, 1, "#8f86a0") + dono(210, 1230, 2.2, t, { pose: [[0, "peito"], [0.8, "acena"]], cara: "triste", olhar: 0.7, cima: 0.1 }));
   }, { tr: "funde", som: [[0.3, "passos"], [1, "vento"]] }),
-  V(8, 5, "e a este mataram.", (t, d) => {
+  V(8, 5, "e eles o mataram.", (t, d) => {
     const q = cl((t - 0.2) / 0.5), a = cl(1 - (t - 0.8) / 0.5), c = chaves(t, [[0, 540, 830, 1.1], [d, 540, 860, 1.25]]);
     return colinas(c, t, "noite") + multiplica("#2a2a58", 0.45) + cam(c, `<path d="M-1300 1090 H2400 V2400 H-1300Z" fill="#4a4a5c"/>` + cerca(1110, 540, 0) + clarao(420, 1180, 420 * a, 0.9) + g(690, lerp(980, 1210, q * q), 1.25, cajado, lerp(8, 96, q * q)) + g(420, 1220, 1.7, lamparina(t, a), -14) + (a <= 0.3 ? fumaca(490, 1190, t, 0.6) : "")) + rajada(t, 5);
   }, { som: [[0.6, "batida"], [0.9, "vento"]] }),
@@ -105,23 +105,23 @@ const planos = [
     const x = t * 130, c = [520 + x, 790, 1.02];
     return colinas(c, t, "madrugada") + clarao(900, 760, 700, 0.6) + cam(c, estrada("#d9b6a0", 1090) + vezes(14, (i) => srv(i)(-560 + (i % 7) * 300 + (i > 6 ? 150 : 0) + x, i > 6 ? 1260 : 1120, i > 6 ? 1.95 : 1.6, t + i * 0.23, { anda: "anda", pose: ["carrega", "lampada", "peito"][i % 3], cara: "feliz", olhar: 0.6, mao: i % 3 === 1 ? g(0, 0, 0.9, cajado) : "" })));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.6, "passos"], [1.1, "passos"]] }),
-  V(8, 5, "a uns espancaram, a outros mataram.", (t, d) => {
+  V(8, 5, "espancaram uns e mataram outros.", (t, d) => {
     const c = chaves(t, [[0, 560, 780, 1.02], [d, 540, 800, 1.1]]), h = d * 0.35;
     return colinas(c, t, "noite") + multiplica("#2f2f60", 0.35) + cam(c, trilha("#7f86a8") + g(870, 1000, 0.55, cerca(0, 0, 0, "", -430, 430)) + vezes(7, (i) => { const some = h + i * 0.2, volta = i % 2, u = volta ? cl((t - some) / 1.2) : 0, q = cl(0.12 + i * 0.13 + t * 0.05 - u * 0.4), x = lerp(870, 640, q), y = lerp(1010, 1230, q) , a = volta ? 1 : cl(1 - (t - some) / 0.35); return clarao(x, y - 40, 85 * a, 0.9) + `<circle cx="${n1(x)}" cy="${n1(y - 40)}" r="${n1(4 + 9 * a)}" fill="${a > 0.1 ? "#ffe9ae" : "#55557a"}"/>` + (a < 0.2 ? fumaca(x, y - 50, t, 0.4, 3) : ""); }) + dono(260, 1240, 2.6, t, { pose: [[0, "procura"], [h + 0.5, "peito"]], cara: "triste", lagrima: 1, olhar: 0.7, cima: [[0, 0.3], [h + 0.6, -0.6]], inclina: [[h, 0], [h + 1, 10]] }));
   }, { tr: "funde", som: [[0.9, "sombra"], [1.6, "vento"]] }),
-  V(9, 6, "Restava-lhe ainda um filho,", (t, d) => {
+  V(9, 6, "O dono tinha ainda um filho,", (t, d) => {
     const u = sai((t - 0.2) / 0.8), c = chaves(t, [[0, 460, 800, 1.1], [d, 540, 800, 1.2]]);
     return casaDentro(c, t) + clarao(lerp(1300, 760, u), 780, 620, 0.7) + cam(c, dono(380, 1215, 2.4, t, { pose: [[0, "cobre"], [0.9, "maos"]], cara: [[0, "triste"], [1, "surpresa"], [1.4, "feliz"]], olhar: [[0, 0], [1, 0.7]], cima: [[0, -0.6], [1, 0.1]] }) + filho(lerp(1420, 670, u), 1220, 2.3, t, { dir: -1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "ombro", cara: "feliz", olhar: 0.7 }) + g(120, 1250, 1.3, gato(t)));
   }, { tr: "luz", musica: "sereno", som: [[0.3, "passos"]] }),
-  V(9, 6, "a quem muito amava.", (t, d) => {
+  V(9, 6, "que ele muito amava.", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.18, t / d)], y = 685 - 50 * Math.abs(S(t * 3));
     return vinha(c, t, "ouro", { tx: 960 }) + clarao(540, 760, 760, 0.8) + cam(c, dono(540, 1230, 2, t, { pose: "ergue", cara: "riso", cima: 0.9 }) + P("menino", 540, y, 1.8, t, { voa: 1, pose: "abre", cara: "riso", cima: -0.5, roupa: { tunica: "#3f7fc0", manto: "#3f7fc0", faixa: "#d9a03a", pele: 1, cabelo: "#5a3a1f" } }) + g(200, 1280, 1.4, raposa(t, 1)) + g(900, 1260, 1.2, cestoUva())) + [0, 1, 2].map((i) => { const v = (t * 0.5 + i / 3) % 1; return op(1 - v, coracao(300 + i * 240, 700 - 260 * v, 0.7, t)); }).join("");
   }, { tr: "funde", som: [[0.4, "risada"], [1.2, "coro"]] }),
-  V(9, 6, "Por último, enviou-o também a eles,", (t, d) => {
+  V(9, 6, "Por último, enviou também o filho,", (t, d) => {
     const h = d * 0.5, c = chaves(t, [[0, 540, 800, 1.24], [d, 540, 790, 1.08]]);
     return colinas(c, t, "madrugada") + clarao(900, 860, 640, 0.8) + cam(c, casarao(70, 1090, 1.1, 0.6) + (t < h ? filho(600, 1215, 2.35, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: 0.5 }) + dono(420, 1220, 2.45, t, { pose: "oferece", cara: "triste", olhar: 0.6, tomba: 6 }) : filho(lerp(600, 900, ease((t - h) / (d - h))), 1220, 2.25, t, { anda: "anda", cara: "riso", olhar: [[h, -0.6], [h + 0.6, 0.6]], pose: "lampada", mao: g(0, 0, 0.95, cajado) }) + dono(360, 1220, 2.45, t, { pose: "acena", cara: "feliz", olhar: 0.7 })));
   }, { tr: "funde", som: [[1.2, "passos"], [1.8, "passos"]] }),
-  V(9, 6, "dizendo: ‘Vão respeitar o meu filho.’", (t, d) => {
+  V(9, 6, "dizendo: ‘Eles vão respeitar o meu filho.’", (t, d) => {
     const c = [540, 760, lerp(1, 1.08, t / d)], x = lerp(640, 850, t / d), s = lerp(0.95, 0.55, t / d), y = lerp(1090, 1000, t / d);
     return colinas(c, t, "ouro") + cam(c, trilha("#f6e2ae") + clarao(x, y - 130, 260, 0.9) + filho(x, y, s, t, { anda: "anda", cara: "riso", olhar: 0.5, pose: "lampada", mao: g(0, 0, 0.9, cajado) }) + dono(270, 1410, 3.2, t, { pose: [[0, "abre"], [1, "peito"]], fala: 1, cara: "feliz", olhar: 0.7, cima: 0.1 })) + bando(300 + t * 120, 400, t, 4, "#fff");
   }, { som: [[0.6, "passos"], [1.4, "passos"]] }),
@@ -141,11 +141,11 @@ const planos = [
     const c = [540, 780, 1.02], u = pop(t, 0.05, 0.5);
     return ret("#5a4a6a") + clarao(540, 640, 900, 0.5) + g(540, 600, u, `<clipPath id="v12h"><rect x="-430" y="-340" width="860" height="560" rx="90"/></clipPath><rect x="-452" y="-362" width="904" height="604" rx="108" fill="#fff"/><g clip-path="url(#v12h)"><rect x="-430" y="-340" width="860" height="600" fill="#ffe0a0"/><path d="M-430 110 Q0 60 430 110 V260 H-430Z" fill="#84c072"/>${g(250, 150, 0.6, torre())}${vezes(5, (i) => videira(-370 + i * 130, 170, 0.62, t, i))}${lav(0)(0, 200, 1.25, t, { pose: "alegria", cara: "riso" })}${g(0, -160, 0.55, `<path d="M-60 0 L-72 -74 L-34 -40 L0 -92 L34 -40 L72 -74 L60 0Z" fill="${OURO}"/>`)}</g><circle cx="-300" cy="290" r="32" fill="#fff"/><circle cx="-340" cy="350" r="19" fill="#fff"/>`) + G(t, [[lav(0), 250, 1330, 1.9, { pose: "maos", cara: "riso", cima: 0.8 }], [lav(2), 540, 1330, 1.8, { pose: "aplaude", cara: "riso", cima: 0.8 }], [lav(1), 830, 1330, 1.9, { pose: "maos", cara: "riso", cima: 0.8 }]]);
   }, { som: [[0.1, "estouro"]] }),
-  V(12, 8, "Agarraram-no, mataram-no", (t, d) => {
+  V(12, 8, "Então agarraram o filho,", (t, d) => {
     const ab = 1 - ease((t - 0.35) / 0.45), l = cl(1 - (t - 0.8) / 0.7), q = cl((t - 0.7) / 0.5), c = chaves(t, [[0, 540, 830, 1.12], [d, 540, 850, 1.22]]);
     return colinas(c, t, "tempestade") + multiplica("#4a4068", 0.4) + cam(c, `<path d="M-1300 1090 H2400 V2400 H-1300Z" fill="#6a6070"/>` + cerca(1130, 540, ab, `<path d="M390 1130 V800 H690 V1130Z" fill="#2a2038"/>` + clarao(540, 960, 330 * l, 1) + (ab > 0.05 ? op(ab, [450, 640].map((x, i) => vulto(x, 1130, 0.85, t + i, { o: 0.9 })).join("")) : "")) + clarao(540, 1130, 420 * l, 0.6) + g(730, lerp(930, 1215, q * q), 1.2, cajado, lerp(6, 98, q * q))) + chuva(t, 40, 0.3);
   }, { tr: "funde", som: [[0.75, "porta"], [1.3, "trovao"]] }),
-  V(12, 8, "e o lançaram para fora da vinha.", (t, d) => {
+  V(12, 8, "o mataram e o lançaram para fora da vinha.", (t, d) => {
     const c = chaves(t, [[0, 440, 830, 1.1], [d, 600, 790, 1.04]]), u = ease(t / d);
     return cam(c, ceu("tempestade"), 0.08) + cam(c, clarao(860, 760, 420 + 200 * u, 0.95) + monte(980, 50, 1, "#4a4a68"), 0.4) + cam(c, `<path d="M520 1100 Q740 820 880 800 Q1040 820 1240 1100Z" fill="#3a3852"/>` + cruzes(880, 808, 0.75, "#2a2740"), 0.6) + cam(c, `<path d="M-1300 1080 Q540 1040 2400 1090 V2400 H-1300Z" fill="#5a5668"/>` + g(-150, 1130, 1.25, `<path d="M-900 0 V-250 H260 V0Z" fill="#a08c74"/>${vezes(12, (i) => `<rect x="${-840 + (i % 6) * 180 + (i > 5 ? 70 : 0)}" y="${i > 5 ? -110 : -210}" width="130" height="66" rx="16" fill="#fff" opacity=".12"/>`)}<path d="M-900 -250 H270" stroke="#857258" stroke-width="22"/>${[-500, -260, -20, 190].map((x, i) => g(x, -250, 0.8, moita(1, i))).join("")}`) + clarao(520, 1190, 420, 0.85) + g(520, 1235, 1.5, `<path d="M-190 10 Q-170 -70 -80 -60 Q-20 -110 60 -64 Q150 -80 190 6 Q90 34 -20 22 Q-120 34 -190 10Z" fill="#3f7fc0"/><path d="M-90 -50 Q-60 -10 -84 18 M10 -84 Q30 -30 10 22 M100 -66 Q90 -20 120 12" stroke="#2f619a" stroke-width="8" fill="none" stroke-linecap="round"/>`) + g(790, 1250, 1, cajado, 100)) + vezes(6, (i) => { const v = (t * 0.4 + i / 6) % 1; return g(300 + i * 90 + S(v * 6) * 70, 720 + v * 460, 0.9, `<path d="M0 -20 Q26 0 0 24 Q-26 0 0 -20Z" fill="#7f9a62"/>`, v * 260); });
   }, { som: [[0.2, "vento"], [1.2, "vento"]] }),
@@ -181,15 +181,15 @@ const planos = [
     const c = chaves(t, [[0, 540, 800, 1.18], [d, 540, 790, 1.04]]);
     return colinas(c, t, "ouro") + clarao(540, 240, 1000, 1) + raios(540, 240, 1200, t, 26, 0.5) + cam(c, povo(t, 1050, 1110, 2, 0.9, 1.05, { ...LARGO, bracos: 1, pula: 12 }) + G(t, [["mulher2", 215, 1215, 2.2, { pose: [[0, "maos"], [0.8, "ergue"]], cara: [[0, "surpresa"], [0.8, "riso"]], cima: 0.9 }], ["idoso", 865, 1215, 2.2, { pose: [[0, "peito"], [1, "abre"]], cara: [[0, "surpresa"], [1, "riso"]], cima: 0.9 }], ["menina", 410, 1270 + salto(t % 0.8, 0.1, 60, 0.45), 2.7, { pose: "alegria", cara: "riso", cima: 0.8 }], ["menino2", 670, 1270 + salto((t + 0.4) % 0.8, 0.1, 60, 0.45), 2.7, { pose: "alegria", cara: "riso", cima: 0.8 }]]));
   }, { som: [[0.4, "risada"]] }),
-  V(17, 12, "Procuravam um modo de prendê-lo,", (t, d) => {
+  V(17, 12, "Procuravam um modo de prender Jesus,", (t, d) => {
     const u = sai(t / 0.9), c = chaves(t, [[0, 420, 800, 1.18], [d, 560, 800, 1.06]]), p = PAL.dia;
     return portico(c, t) + cam(c, clarao(900, 820, 420, 0.6) + jesus(865, 1190, 2, t, { pose: "prega", fala: 1, cara: "feliz", olhar: 0.6 }) + P("menina", 1100, 1240, 2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.7 }) + P("idosa", 1270, 1200, 1.8, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.7 }) + chefe(2)(lerp(200, 395, u), 1190, 2.15, t, { pose: "boca", cara: "serio", olhar: 0.8, tomba: 8 }) + coluna(238, 1240, 1100, 190, p) + chefe(1)(lerp(-300, 75, u), 1230, 2.3, t, { pose: "carrega", cara: "serio", olhar: 0.8, tomba: 7 }) + g(lerp(-300, 75, u), 1000, 1.05, `<g fill="none" stroke="#c9a062" stroke-width="13"><ellipse rx="64" ry="40"/><ellipse rx="58" ry="46" transform="rotate(24)"/><ellipse rx="66" ry="36" transform="rotate(-20)"/><path d="M50 24 q40 40 20 90"/></g>`));
   }, { tr: "desliza", musica: "tenso", som: [[0.2, "passos"], [0.9, "sombra"]] }),
-  V(17, 12, "mas tiveram medo do povo,", (t, d) => {
+  V(17, 12, "mas tiveram medo do povo.", (t, d) => {
     const c = chaves(t, [[0, 540, 820, 1.2], [d, 540, 780, 1]]), u = (i) => pop(t, 0.1 + i * 0.06, 0.4);
     return patio(c, t) + cam(c, vezes(3, (r) => vezes(17, (j) => { const s = 1.05 + r * 0.2; return gentinha(-620 + j * 140 + (r % 2) * 70, 1000 + r * 55 + 160 * (1 - u(j % 7)), s, j + r * 20, t, { boca: "t", olhar: j < 8 ? 0.8 : -0.8 }); })) + G(t, [["homem", 90, 1210 + 200 * (1 - u(1)), 2.3, { pose: "quadril", cara: "serio" }], ["mulher2", 990, 1210 + 200 * (1 - u(3)), 2.3, { pose: "quadril", cara: "serio" }], ["homem2", -170, 1180 + 200 * (1 - u(5)), 2.2, { pose: "peito", cara: "serio" }], ["idosa", 1250, 1180 + 200 * (1 - u(2)), 2.2, { pose: "peito", cara: "serio" }]]) + chefe(1)(lerp(380, 440, sai(t)), 1260, 2, t, { pose: [[0, "carrega"], [0.4, "grita"]], cara: "surpresa", olhar: -0.7, tomba: S(t * 26) * 2 }) + chefe(0)(lerp(720, 650, sai(t)), 1260, 2, t, { dir: -1, pose: [[0, "maos"], [0.5, "peito"]], cara: "surpresa", olhar: -0.7, tomba: S(t * 26 + 1) * 2 }));
   }, { som: [[0.2, "estouro"], [0.6, "sombra"]] }),
-  V(18, 12, "porque perceberam que ele tinha contado", (t, d) => {
+  V(18, 12, "Eles tinham percebido que Jesus contou", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.1, t / d)];
     return patio(c, t, "tarde") + cam(c, chefe(0)(230, 1240, 2.3, t, { pose: [[0, "maos"], [1.2, "cobre"]], cara: [[0, "serio"], [1.2, "surpresa"]], olhar: 0.5, cima: 0.6 }) + chefe(3)(850, 1240, 2.3, t, { dir: -1, pose: [[0, "peito"], [1.5, "coca"]], cara: "surpresa", olhar: 0.5, cima: 0.6 }) + balao(540, 560, 1.5 * pop(t, 0.15, 0.4), `<clipPath id="v12q"><rect x="-134" y="-154" width="278" height="228" rx="60"/></clipPath><g clip-path="url(#v12q)"><rect x="-140" y="-160" width="300" height="250" fill="#ffe6b0"/><path d="M-140 40 H160 V90 H-140Z" fill="#84c072"/>${[-110, 125].map((x, i) => videira(x, 62, 0.42, t, i)).join("")}${lav(0)(-44, 78, 0.72, t, { pose: "nega", cara: "bravo" })}${lav(1)(54, 78, 0.72, t, { dir: -1, pose: "quadril", cara: "serio" })}</g>`));
   }, { tr: "funde", som: [[0.2, "estouro"]] }),
@@ -197,7 +197,7 @@ const planos = [
     const u = ease((t - 0.3) / 0.7), c = [540, 790, lerp(1.04, 1.14, t / d)], p = PAL.tarde;
     return ret(p.muro2) + cam(c, `<rect x="-1300" y="-900" width="3700" height="2020" fill="${p.muro}"/>${vezes(30, (i) => `<rect x="${-900 + (i % 10) * 290 + (Math.floor(i / 10) % 2) * 140}" y="${260 + Math.floor(i / 10) * 250}" width="250" height="150" rx="10" fill="${p.sombra}" opacity=".14"/>`)}` + clarao(150, 700, 900, 0.5) + g(690, 1120, 2.35, op(0.5, `<path d="M-64 0 Q-70 -90 -40 -160 H40 Q70 -90 64 0Z" fill="#4a3048"/><ellipse cy="-212" rx="60" ry="58" fill="#4a3048"/>` + op(1 - u, `<path d="M-70 -220 Q-76 -296 0 -298 Q76 -296 70 -220Z" fill="#4a3048"/>`) + op(u, `<path d="M-120 -232 Q0 -320 120 -232Z" fill="#4a3048"/><g transform="translate(96 -120) scale(.8)" style="filter:brightness(0)">${enxada}</g>`))) + lajes(1105, p) + chefe(1)(400, 1245, 2.4, t, { pose: [[0, "peito"], [0.9, "grita"]], cara: [[0, "serio"], [0.8, "surpresa"], [1.7, "bravo"]], olhar: [[0, -0.3], [0.7, 0.8]], tomba: t > 0.8 ? -5 : 0 }) + g(130, 1290, 1.3, pombinha(t, 1, { bica: 1 })));
   }, { som: [[0.7, "batida"]] }),
-  V(19, 12, "E, deixando-o, foram embora.", (t, d) => {
+  V(19, 12, "Então o deixaram e foram embora.", (t, d) => {
     const c = [540, 780, 1.03], x = t * 230;
     return patio(c, t, "tarde", { tx: 300 }) + cam(c, clarao(265, 800, 460, 0.6) + jesus(265, 1200, 2.2, t, { pose: [[0, "maos"], [0.8, "peito"]], cara: "serio", olhar: 0.7 }) + P("menino", 440, 1260, 2.2, t, { pose: "acena", cara: "feliz", olhar: 0.7 }) + P("mulher", 20, 1210, 1.9, t, { pose: "maos", cara: "surpresa", olhar: 0.7 }) + [[0, 640, 1200], [3, 830, 1230], [1, 1010, 1205]].map(([i, q, y]) => chefe(i)(q + x, y, 2.05, t, { anda: "anda", pose: "peito", cara: "bravo", olhar: 0.5, cima: 0.3 })).join("") + [0, 1, 2].map((i) => g(520 + x - i * 78, 1275 + (i % 2) * 16, 1, pombinha(t, i, { anda: 1 }))).join(""));
   }, { som: [[0.1, "passos"], [0.8, "passos"], [1.4, "risada"]] }),

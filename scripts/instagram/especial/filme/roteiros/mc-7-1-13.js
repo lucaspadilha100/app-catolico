@@ -61,11 +61,11 @@ const planos = [
     const c = [lerp(330, 760, ease(t / d)), 790, 1.06];
     return aldeia(c, t, "ouro", 0.5) + cam(c, P("mulher", 60, 1170, 1.95, t, { pose: "carrega", cara: "feliz", olhar: 0.6, mao: g(20, 30, 0.62, jarra("#d98a4a")) }) + P("idoso", 290, 1190, 2, t, { pose: "acena", cara: "riso", olhar: 0.4, k: 3 }) + P("menina2", 470, 1250, 2.1, t, { anda: 0, pose: "alegria", cara: "riso", olhar: 0.5, k: 5 }) + mestre(1, 680, 1180, 2.05, t, { pose: [[0, "peito"], [0.8, "acena"]], cara: "riso", olhar: -0.4 }) + P("homem2", 900, 1190, 2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.5, k: 7 }) + P("idosa", 1110, 1180, 1.9, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.4, k: 9 }) + g(lerp(200, 900, t / d), 1290, 1, galinha(t, 0, { corre: 1 })));
   }, { tr: "funde", som: [[0.2, "passaros"]] }),
-  M(3, "7,3", "observando a tradição dos antigos,", (t, d) => {
+  M(3, "7,3", "seguindo a tradição dos antigos,", (t, d) => {
     const c = [540, 790, 1.06], a = d * 0.25, b = d * 0.62, u = ease((t - a) / 0.4), v = ease((t - b) / 0.4), x = 330 + 250 * u + 215 * v, y = 985 + 75 * v - 40 * S(PI * (u % 1)) - 40 * S(PI * (v % 1));
     return casaDentro(c, t) + cam(c, clarao(540, 820, 600, 0.45) + P("idoso", 200, 1190, 2.25, t, { pose: [[0, "oferece"], [b, "peito"]], cara: "riso", olhar: 0.7 }) + P("homem", 530, 1200, 2.25, t, { pose: [[0, "maos"], [b, "oferece"], [b + 0.7, "peito"]], dir: 1, cara: "feliz", olhar: [[0, -0.8], [a + 0.3, -0.8], [b, 0.7]], cima: -0.2, k: 3 }) + P("menino", 880, 1245, 2.6, t, { dir: -1, pose: "oferece", cara: [[0, "feliz"], [b + 0.35, "surpresa"]], olhar: 0.6, cima: 0.4, tomba: v > 0.9 ? -8 + S(t * 14) * 4 : 0, k: 6 }) + g(x, y, 1.15, jarra(), v > 0.9 ? S(t * 14) * 5 : 0));
   }, { tr: "desliza", som: [[0.6, "passos"]] }),
-  M(3, "7,3", "não comem sem lavar as mãos muitas vezes.", (t, d) => {
+  M(3, "7,3", "só comem depois de lavar as mãos muitas vezes.", (t, d) => {
     const q = d / 3, w = t % q, lava = w < q * 0.62, c = [540, 780, 1.12];
     return casaDentro(c, t) + cam(c, P("mulher", 880, 1190, 2.35, t, { dir: -1, pose: "despeja", cara: "riso", olhar: 0.7, cima: -0.4, mao: g(-10, 30, 0.75, jarra("#d98a4a"), lava ? 100 : 40) }) + P("menino", 480, 1265, 3, t, { dir: lava ? 1 : -1, pose: lava ? "maos" : "estende", cara: lava ? (t > q * 2 ? "bravo" : "feliz") : "riso", olhar: lava ? 0.4 : 0.8, cima: lava ? -0.5 : 0, k: 6 }) + (lava ? aguaCai(640, 905, 525, 1050, t, 20) : "") + g(500, 1245, 1.25, metal()) + g(190, 1160, 1, mesa(170, g(0, -46, 1.5, pao()))) + (lava ? espuma(430, 570, 1075, t, 22, 6) : "") + bolhas(t, 6, 380, 640, 1040, 380));
   }, { som: [[0, "agua"], [0.9, "agua"], [1.8, "agua"]] }),
@@ -73,7 +73,7 @@ const planos = [
     const x = 420 + t * 170, c = [x + 60, 800, 1.06];
     return mercado(c, t) + cam(c, P("menino2", x + 330, 1250, 2.1, t, { anda: "corre", cara: "riso", olhar: 0.6, k: 4 }) + P("homem2", x, 1210, 2.2, t, { anda: "anda", pose: "carrega", cara: "feliz", olhar: 0.5, mao: g(30, 0, 0.85, cesto(vezes(4, (i) => `<circle cx="${-54 + i * 36}" cy="${-40 - (i % 2) * 14}" r="25" fill="${["#e2583e", "#f0a93a", "#7fb04a", "#8a4a9a"][i]}"/>`))) }) + g(x - 270, 1240, 1.35, ovelha(t * 3) + `<path d="M84 -50 Q150 -110 230 -120" stroke="#8a5a34" stroke-width="6" fill="none"/>`));
   }, { tr: "desliza", som: [[0, "passos"], [0.7, "passos"]] }),
-  M(4, "7,4", "não comem sem se purificar.", (t, d) => {
+  M(4, "7,4", "só comem depois de se purificar.", (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1.05], [d, 540, 790, 1.22]]), v = t > 0.4;
     return aldeia(c, t) + cam(c, P("mulher2", 870, 1160, 2.3, t, { dir: -1, pose: [[0, "maos"], [0.15, "despeja"]], cara: "riso", olhar: 0.7, cima: 0.1, mao: g(-10, 20, 0.95, jarra(), v ? 108 : 30) }) + P("homem2", 440, 1235, 2.45, t, { pose: [[0, "oferece"], [0.9, "grita"], [1.5, "oferece"]], cara: [[0, "feliz"], [0.45, "surpresa"], [1, "riso"]], olhar: 0.6, cima: -0.2 }) + (v ? aguaCai(600, 850, 545, 1000, t, 34) + respingo(540, 960, t, 0.45, 16, 190) + respingo(540, 960, t, 1.05, 16, 190) : "") + g(560, 1260, 1.35, metal()) + P("menino2", 130, 1270, 2.3, t, { pose: "cobre", cara: "riso", olhar: 0.8, k: 4 }));
   }, { som: [[0.4, "agua"], [1, "agua"], [1.3, "risada"]] }),
@@ -191,7 +191,7 @@ const planos = [
     const u = ease(t / 0.4), c = chaves(t, [[0, 540, 800, 1.2], [d, 540, 790, 1.02]]);
     return casaDentro(c, t) + cam(c, `<path d="M20 1140 V560 Q190 410 360 560 V1140Z" fill="#fbe3a8"/><path d="M20 1140 V560 Q190 410 360 560 V1140" fill="none" stroke="#8a5a34" stroke-width="24"/><g transform="translate(20 0) scale(${n1(1 - 0.82 * u)} 1)"><path d="M0 1140 V560 Q170 410 340 560 V1140Z" fill="#6b4426"/></g>` + pai(720, 1200, 2.15, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7, mao: g(-10, 10, 0.55, metal(0.8)) }) + mae(930, 1215, 2.05, t, { dir: -1, pose: [[0, "maos"], [0.6, "acena"], [1.5, "peito"]], cara: "riso", olhar: 0.7 }) + filho(lerp(130, 330, sai((t - 0.3) / 0.7)), 1215, 2.3, t, { anda: t > 0.3 && t < 0.9 ? "anda" : 0, pose: t < 0.9 ? undefined : "peito", cara: "serio", fala: [[0, 0], [1.3, 1]], olhar: [[0, 0.6], [1.3, 0.6], [1.7, -0.4]], cima: [[0, 0], [1.6, -0.5]] }));
   }, { som: [[0, "porta"], [0.4, "passos"]] }),
-  M(14, "7,11", "‘Aquilo com que eu poderia te ajudar", (t, d) => {
+  M(14, "7,11", "‘A ajuda que eu poderia te dar", (t, d) => {
     const h = d * 0.68, c = [540, 790, lerp(1, 1.18, t / d)], cai = (ini, x, o) => { const u = cl((t - ini) / 0.45); return u <= 0 || u >= 1 ? "" : g(x, lerp(560, 1080, u * u), 1.3, o, t * 260); };
     return sinagoga(c, t) + cam(c, clarao(560, 900, 520, 0.5) + g(560, 1240, [-2, 2], bau(t < h ? 1 : 1 - ease((t - h) / 0.18))) + cai(0.15, 520, pao(1)) + cai(0.55, 600, g(0, 0, 1, `<path d="M-50 24 Q-70 -40 -24 -60 H24 Q70 -40 50 24Z" fill="#a87f4a"/><path d="M-26 -60 H26" stroke="#6b4426" stroke-width="12"/>`)) + cai(0.95, 540, pao(1)) + cai(1.25, 600, `<rect x="-60" y="-24" width="120" height="48" rx="16" fill="#6fa0c0"/>`) + filho(200, 1230, 2.4, t, { pose: [[0, "ergue"], [h - 0.1, "estende"]], cara: "serio", olhar: 0.7, cima: [[0, 0.4], [h, -0.4]] }) + mestre(0, 940, 1210, 2.3, t, { dir: -1, pose: [[0, "maos"], [h, "peito"]], cara: "riso", olhar: 0.7, cima: -0.2 }) + (t > h ? poeirao(560, 1010, t, h + 0.1, 8, 1) : "")) + letras("Corban", 540, 380, 170, t, 0.3, OURO);
   }, { tr: "desliza", som: [[0.55, "batida"], [1.5, "porta"]] }),
@@ -199,11 +199,11 @@ const planos = [
     const v = ease((t - 0.7) / 0.5), c = chaves(t, [[0, 540, 790, 1], [d, 640, 790, 1.3]]);
     return casaDentro(c, t) + multiplica("#8078a0", 0.35) + cam(c, filho(330 - t * 110, 1210, 2.2, t, { dir: -1, anda: "anda", cara: "serio", olhar: -0.4, cima: -0.5 }) + mae(930, 1225, 2.2, t, { dir: -1, pose: [[0, "maos"], [1.2, "peito"]], cara: [[0, "feliz"], [0.8, "triste"]], lagrima: 1, olhar: 0.7 }) + pai(680, 1220, 2.3, t, { dir: -1, pose: "oferece", cara: [[0, "surpresa"], [1, "triste"]], olhar: [[0, 0.7], [0.8, 0.5]], cima: [[0, 0], [0.8, -0.6]] }) + g(480, 930, 1.1, metal(), -165 * v) + (v > 0.6 ? `<circle cx="480" cy="${n1(980 + 520 * cl(t - 1.05) ** 2)}" r="9" fill="#d99a4e"/><circle cx="500" cy="${n1(970 + 520 * cl(t - 1.25) ** 2)}" r="6" fill="#d99a4e"/>` : ""));
   }, { som: [[0.2, "passos"], [1, "sombra"]] }),
-  M(15, "7,12", "E já não o deixais fazer nada", (t, d) => {
+  M(15, "7,12", "E assim já não deixais que ele faça nada", (t, d) => {
     const x = 540 + S(t * 5.2) * 130, c = [540, 790, 1.08];
     return aldeia(c, t, "tarde") + cam(c, pai(250, 1090, 1.25, t, { cara: "triste", pose: "estende", olhar: 0.3 }) + mae(830, 1090, 1.2, t, { dir: -1, cara: "triste", pose: "estende", olhar: 0.3 }) + filho(x, 1185, 2.2, t, { dir: 1, anda: "corre", pose: "ergue", cara: "surpresa", olhar: S(t * 5.2 + 1) * 0.9, cima: 0.1, mao: g(-62, -20, 1.2, pao()) }) + mestre(0, x - 270, 1300, 2.35, t, { pose: "nega", cara: "bravo", olhar: 0.8 }) + mestre(2, x + 270, 1300, 2.35, t, { dir: -1, pose: "nega", cara: "bravo", olhar: 0.8 }));
   }, { tr: "desliza", som: [[0.1, "batida"], [0.8, "batida"]] }),
-  M(15, "7,12", "pelo seu pai ou pela sua mãe.", (t, d) => {
+  M(15, "7,12", "pelo pai ou pela mãe.", (t, d) => {
     const c = chaves(t, [[0, 500, 830, 1.5], [d, 540, 790, 1.12]]), u = ease((t - 0.4) / 0.7);
     return casaDentro(c, t, { noite: 1 }) + cam(c, pai(400, 1210, 2.25, t, { pose: [[0, "ora"], [0.5, "estende"]], cara: "triste", olhar: [[0, 0], [0.6, 0.6]], cima: -0.3 }) + mae(lerp(690, 630, u), 1215, 2.1, t, { dir: -1, pose: "peito", cara: [[0, "triste"], [1.1, "reza"]], lagrima: 1, olhar: 0.4, cima: -0.5, inclina: 14 * u }) + g(900, 1130, 1, mesa(130, g(0, -30, 1.4, lamparina(t, 0.65 + 0.2 * S(t * 9))) + g(-70, -30, 0.7, metal(0.6)))));
   }, { tr: "funde", som: [[0.2, "vento"]] }),

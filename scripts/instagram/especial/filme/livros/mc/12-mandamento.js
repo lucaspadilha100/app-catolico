@@ -7,19 +7,19 @@ const sinai = (c, t, n) => cam(c, ceu(n), 0.08) + cam(c, `<path d="M-1300 1300 L
 const portaDeLuz = (x, y, s, t, ab = 1) => g(x, y, s, clarao(0, -300, 620 * ab, 1) + raios(0, -300, 900 * ab, t, 26, 0.5) + `<path d="M-190 0 V-420 Q0 -640 190 -420 V0Z" fill="#fff8dc"/><path d="M-190 0 V-420 Q0 -640 190 -420 V0" fill="none" stroke="${OURO}" stroke-width="26"/><path d="M-190 0 H190 L300 90 H-300Z" fill="#fff6cf"/>` + vezes(5, (i) => estrelinha(-110 + i * 55, -200 - (i % 2) * 130, 0.7 + 0.2 * S(t * 3 + i), t * 30)));
 
 const planos = [
-  V(1, 28, "Aproximou-se então um dos escribas,", (t, d) => {
+  V(1, 28, "Um dos escribas", (t, d) => {
     const u = ease(t / (d * 0.85)), c = [540, 790, lerp(1.04, 1.14, t / d)];
     return portico(c, t) + cam(c, clarao(860, 800, 440, 0.6) + jesus(870, 1200, 2.2, t, { dir: -1, pose: "prega", fala: 1, cara: "feliz", olhar: 0.7 }) + TRES12.map((q, i) => q(1060 + i * 190, 1190 + i * 14, 1.95, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.6 })).join("") + bom(lerp(-160, 400, u), 1220, 2.3, t, { anda: u < 0.97 ? "anda" : 0, pose: "carrega", cara: "feliz", olhar: 0.7, mao: g(0, -20, 0.7, rolinho(1)) }) + g(lerp(-330, 180, u), 1280, 1.1, pombinha(t, 0, { anda: u < 0.97 })));
   }, { tr: "luz", som: [[0.2, "passos"], [0.8, "passos"]] }),
-  V(1, 28, "que os tinha ouvido discutir.", (t, d) => {
+  V(1, 28, "tinha ouvido a discussão", (t, d) => {
     const c = [lerp(480, 600, ease(t / d)), 790, 1.12];
     return portico(c, t) + cam(c, g(1010, 1110, 0.62, clarao(0, -300, 500, 0.6) + jesus(130, 0, 2.2, t, { dir: -1, pose: "abre", fala: Math.floor(t * 1.3) % 2, cara: "feliz" }) + TRES12[0](-190, 0, 2.1, t, { pose: "um", fala: 1 - Math.floor(t * 1.3) % 2, cara: "serio", olhar: 0.7 }), 0) + bom(330 + 60 * sai(t / 0.6), 1220, 2.5, t, { pose: "ouvido", cara: [[0, "surpresa"], [1.1, "feliz"]], olhar: 0.9, tomba: 7 }) + coluna(190, 1240, 1100, 170, PAL.dia) + g(180, 1290, 1.4, gato(t, 1)));
   }, { som: [[0.3, "sombra"]] }),
-  V(1, 28, "Vendo que Jesus lhes tinha respondido bem,", (t, d) => {
+  V(1, 28, "e viu que Jesus tinha respondido bem.", (t, d) => {
     const c = [540, 780, lerp(1.24, 1.36, t / d)];
     return portico(c, t, "ouro") + clarao(250, 700, 420, 0.5) + bom(770, 1430, 2.9, t, { dir: -1, pose: [[0, "maos"], [0.7, "peito"]], cara: [[0, "surpresa"], [0.7, "riso"]], olhar: 0.7, inclina: S(cl((t - 0.7) / 0.7) * PI * 2) * 9 }) + g(215, 1410, 1.5, jesus(0, 0, 1.8, t, { pose: "maos", cara: "feliz", olhar: 0.6 })) + [0, 1, 2].map((i) => { const v = (t * 0.7 + i / 3) % 1; return op(S(v * PI), estrelinha(620 + (i - 1) * 190, 560 - v * 120, 1.2, t * 60)); }).join("");
   }),
-  V(1, 28, "perguntou-lhe qual era o primeiro", (t, d) => {
+  V(1, 28, "Então se aproximou e perguntou a Jesus qual era o primeiro", (t, d) => {
     const c = [540, 790, lerp(1.08, 1.16, t / d)];
     return patio(c, t, "ouro") + cam(c, clarao(820, 800, 500, 0.7) + jesus(810, 1210, 2.45, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + bom(300, 1220, 2.35, t, { pose: [[0, "peito"], [0.4, "um"]], fala: 1, cara: "feliz", olhar: 0.7, cima: 0.1 }) + g(560, 1290, 1.1, pombinha(t, 0, { bica: 1 })));
   }, { tr: "funde" }),

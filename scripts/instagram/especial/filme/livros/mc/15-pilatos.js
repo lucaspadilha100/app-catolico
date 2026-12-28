@@ -12,7 +12,7 @@ const planos = [
     const u = t / d, c = [540, lerp(800, 730, u), lerp(1.12, 1, u)];
     return cam(c, ceu("madrugada"), 0.08) + op(1 - u, cam(c, estrelas(t, 30, 600), 0.1)) + cam(c, clarao(820, lerp(960, 860, u), 760, 1), 0.3) + cam(c, nuvens15(t, "#e8b4b4", 0.7), 0.2) + cam(c, monte(960, 50, 1, "#9a7f9c"), 0.4) + cam(c, g(480, 1060, 1.05, cidade15("#c79fa4", "#a5808e", 1 - u)), 0.65) + cam(c, `<path d="M-1200 1120 Q540 1070 2300 1130 V2400 H-1200Z" fill="#6f5a68"/>` + [[-330, 1.3], [80, 1.05], [1020, 1.15], [1400, 1.4]].map(([x, s], i) => g(x, 1150, s, oliveira15(t, i, ["#74806f", "#8b9180", "#a8a791"]))).join("")) + bando(200 + 380 * u, 420, t, 5, "#6a4a5a");
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  V15("1a", "os chefes dos sacerdotes reuniram-se em conselho", (t, d) => {
+  V15("1a", "os chefes dos sacerdotes se reuniram", (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1.14], [d, 540, 780, 1]]), e = (q) => sai((t - q) / 1.1);
     return conselho(c, t, [[1, 120, 1180, 1, 0.1], [3, 960, 1180, -1, 0.35], [0, 540, 1200, 1, 0]].map(([i, x, y, l, q]) => { const u = i ? e(q) : 1, px = x - l * 520 * (1 - u); return chefe(i, px, y, i ? 2 : 2.2, t, { dir: l, anda: u < 0.96 ? "anda" : 0, pose: i ? (u < 0.96 ? undefined : "maos") : [[0, "cruzados"], [1.2, "abre"]], olhar: i ? 0.6 : 0 }); }).join(""));
   }, { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
@@ -40,11 +40,11 @@ const planos = [
     return sala(c, t) + cam(c, pilatos(790, 1290, 2.65, t, { dir: -1, pose: [[0, "queixo"], [0.7, "aponta"]], fala: 1, olhar: 0.7, cima: [[0, 0.3], [0.8, -0.2]] }) + clarao(310, 760, 460, 0.55) + preso(310, 1300, 2.6, t, { olhar: 0.7 }));
   }),
   V15(2, "Ele respondeu: “Tu o dizes.”", (t, d) => sala([260, 700, 1.7], t) + clarao(300, 420, 900, 0.7) + feixe(60, 100, 620, 1500, 90, 460, 0.4) + preso(540, 1560, lerp(3.8, 4, ease(t / d)), t, { fala: [[0, 0], [d * 0.45, 1], [d * 0.92, 0]], olhar: [[0, 0.1], [0.8, 0.5]], cima: [[0, -0.2], [0.8, 0.1]] }), { tr: "funde", som: [[0.2, "coro"]] }),
-  V15(3, "E o sumo sacerdote", (t, d) => {
+  V15(3, "E os chefes dos sacerdotes", (t, d) => {
     const u = sai(t / 1), c = [540, 790, lerp(1.06, 1.16, t / d)];
     return pretorio(c, t, "dia") + cam(c, chefe(1, 170, 1210, 2, t, { olhar: 0.6, pose: "cruzados" }) + chefe(3, 940, 1210, 2, t, { dir: -1, olhar: 0.6, pose: "maos" }) + chefe(0, 550, lerp(1210, 1260, u), lerp(2.1, 2.5, u), t, { anda: u < 0.95 ? "anda" : 0, pose: [[0, "cruzados"], [0.9, "oferece"]], olhar: 0.4, mao: g(-20, -16, 1, rolinho(0, 0, 1, -8)) }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  V15(3, "o acusava de muitas coisas.", (t, d) => {
+  V15(3, "o acusavam de muitas coisas.", (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1.12], [d, 540, 790, 1]]);
     return pretorio(c, t, "dia") + multiplica("#7a6a9a", 0.35) + cam(c, chefe(0, 900, 1190, 2.2, t, { dir: -1, pose: [[0, "aponta"], [1, "prega"]], fala: 1, olhar: 0.7 }) + chefe(4, 1110, 1220, 2, t, { dir: -1, pose: "maos", olhar: 0.6 }) + chefe(2, 190, 1190, 2.05, t, { pose: [[0, "prega"], [1.1, "aponta"]], fala: 1, olhar: 0.7 }) + chefe(1, -40, 1220, 2, t, { pose: "cruzados", olhar: 0.7 }) + clarao(540, 820, 480, 0.85) + preso(540, 1220, 2.35, t, { olhar: 0, cima: -0.1 }));
   }, { som: [[0.5, "sombra"]] }),
@@ -66,15 +66,15 @@ const planos = [
     return colinas(c, t, "ouro") + clarao(540, 640, 900, 0.8) + feixe(540, 60, 540, 1260, 90, 330, 0.5) + cam(c, g(520, 1100, 3, ovelha(t * 0.45, 1)));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
   V15(5, "de modo que Pilatos ficou admirado.", (t, d) => sala([640, 720, 1.6], t) + pilatos(560, 1540, lerp(3.5, 3.8, ease(t / d)), t, { dir: -1, pose: [[0, "maos"], [0.9, "queixo"]], cara: [[0, "serio"], [0.5, "surpresa"]], olhar: [[0, 0.7], [1.2, 0.2], [2, 0.7]], cima: [[0, 0], [0.8, 0.2]] }), { tr: "funde" }),
-  V15(6, "Por ocasião da festa,", (t, d) => {
+  V15(6, "No dia da festa,", (t, d) => {
     const x = t * 60, c = [500 + x, 780, 1.02];
     return viela(c, t, "ouro") + cam(c, vezes(9, (i) => `<path d="M${-500 + i * 260} 470 Q${-370 + i * 260} ${560 + S(t * 1.6 + i) * 8} ${-240 + i * 260} 470" stroke="#7d9a5a" stroke-width="13" fill="none"/>${vezes(3, (j) => g(-435 + i * 260 + j * 65, 512 + (j === 1 ? 14 : 0), 0.34, flor(t, i + j, ["#ff9bb0", "#fff1a0", "#fff"][j])))}`) + [["idosa", 40, 1.75], ["homem", 250, 1.85], ["menina2", 420, 1.9], ["mulher2", 610, 1.8], ["homem2", 830, 1.85], ["menino", 1010, 1.9], ["pastor", 1240, 1.8], ["mulher", -200, 1.8]].map(([n, px, s], i) => P(n, px + x * 1.6, 1190 + (i % 2) * 34, s, t, { anda: "anda", cara: "feliz", olhar: 0.5, k: i * 1.6 })).join(""));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passaros"]] }),
-  V15(6, "Pilatos costumava soltar-lhes um dos presos,", (t, d) => {
+  V15(6, "Pilatos costumava soltar um dos presos,", (t, d) => {
     const u = ease((t - 0.5) / 1.1), c = [540, 790, lerp(1.1, 1, t / d)];
     return cela(c, t, clarao(980, 860, 720 * u, 0.9) + P("homem", lerp(330, 640, ease((t - 1) / 1.6)), 1200, 2.2, t, { anda: t > 1.1 ? "anda" : 0, pose: t > 1.1 ? undefined : "maos", cara: [[0, "triste"], [0.9, "surpresa"], [1.6, "feliz"]], olhar: 0.6, k: 2, roupa: { tunica: "#a89a80", manto: "#7f8896", cabelo: "#5a4a3a", longo: 1 } }) + sold(1, 960, 1200, 2.05, t, { dir: -1, pose: [[0, "cruzados"], [0.4, "estende"]], olhar: 0.6 }), { abre: u });
   }, { tr: "funde", som: [[0.6, "porta"]] }),
-  V15(6, "aquele que eles pedissem.", (t, d) => {
+  V15(6, "aquele que o povo pedisse.", (t, d) => {
     const u = sai(t / 0.9), c = [540, 790, lerp(1, 1.1, t / d)];
     return viela(c, t, "ouro") + cam(c, clarao(540, 860, 560, 0.7) + P("homem", lerp(300, 440, u), 1220, 2.3, t, { anda: u < 0.95 ? "anda" : 0, pose: "abraca", cara: "riso", olhar: 0.7, k: 2, roupa: { tunica: "#a89a80", manto: "#7f8896", cabelo: "#5a4a3a", longo: 1 } }) + P("mulher", lerp(880, 720, u), 1220, 2.2, t, { dir: -1, pose: "abraca", cara: "riso", olhar: 0.7 }) + P("menina", lerp(700, 585, u), 1280, 2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, cima: 0.7, k: 4 }));
   }, { som: [[0.2, "passos"]] }),
@@ -98,11 +98,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 830, 1.14], [d, 540, 780, 1]]), sobe = 60 * (1 - sai(t / d));
     return pretorio(c, t, "dia") + cam(c, sold(0, 380, 1060, 1.7, t, { pose: "cruzados" }) + sold(2, 700, 1060, 1.7, t, { dir: -1, pose: "cruzados" }) + g(0, sobe, 1, plateia(t * 1.6, FILAS)));
   }, { tr: "funde", som: [[0, "passos"], [0.5, "passos"]] }),
-  V15(8, "e começou a pedir a graça", (t, d) => {
+  V15(8, "e começou a pedir a Pilatos o favor", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return pretorio([540, 740, 1.2], t, "dia") + cam(c, [["idoso", 110, 1190, 1.95], ["mulher", 330, 1230, 2], ["homem2", 560, 1200, 2.05], ["mulher2", 790, 1230, 2], ["homem", 1000, 1190, 2], ["idosa", -130, 1220, 1.9], ["pastor", 1220, 1220, 1.95]].map(([n, x, y, s], i) => P(n, x, y, s, t, { pose: i % 2 ? "ora" : "oferece", cara: "feliz", fala: i % 3 === 0 ? 1 : 0, olhar: 0.3, cima: 0.7, k: i * 1.7 })).join(""));
   }),
-  V15(8, "que ele sempre lhes concedia.", (t, d) => {
+  V15(8, "que ele sempre fazia.", (t, d) => {
     const u = sai(t / 0.9), c = [540, 790, 1.05];
     return pretorio(c, t, "dia") + cam(c, pilatos(540, lerp(1030, 1060, u), lerp(1.8, 2.1, u), t, { anda: u < 0.94 ? "anda" : 0, pose: [[0, "maos"], [1, "pare"]], cara: "feliz", olhar: S(t * 1.6) * 0.5, cima: -0.3 }) + sold(1, 250, 1060, 1.7, t, { pose: "cruzados" }) + sold(3, 830, 1060, 1.7, t, { dir: -1, pose: "cruzados" }) + plateia(t, FILAS, { k: 5 }));
   }, { som: [[0.2, "passos"]] }),
@@ -129,7 +129,7 @@ const planos = [
     const x = lerp(140, 460, ease(t / d)), c = [540, 790, 1.06];
     return pretorio(c, t, "tempestade") + cam(c, P("homem", 700, 1190, 2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6, k: 2 }) + P("mulher", 930, 1200, 2, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.6 }) + chefe(1, x, 1230, 2.2, t, { anda: t < d * 0.7 ? "anda" : 0, pose: "cochicha", fala: 1, olhar: 0.8 }) + chefe(4, 1130, 1250, 2.1, t, { dir: -1, pose: "cochicha", fala: 1, olhar: 0.8 }) + P("homem2", -60, 1200, 1.95, t, { pose: "maos", cara: "surpresa", olhar: 0.7, k: 5 }));
   }, { som: [[0.1, "passos"]] }),
-  V15(11, "a pedir que lhes soltasse antes Barrabás.", (t, d) => {
+  V15(11, "a pedir que Pilatos soltasse Barrabás, e não Jesus.", (t, d) => {
     const c = chaves(t, [[0, 540, 830, 1.1], [d, 540, 790, 1]]);
     return pretorio(c, t, "tempestade", { semCortina: 1, porta: "#2a1c33" }) + cam(c, op(ease((t - 0.8) / 0.8), barrabas(540, 1030, 1.75, t, { pose: "cruzados", olhar: 0 }) + vezes(8, (i) => `<rect x="${385 + i * 42}" y="560" width="12" height="470" fill="#15162c"/>`)) + chefe(0, 190, 1062, 1.85, t, { pose: "aponta", fala: 1, olhar: 0.6 }) + chefe(3, 900, 1062, 1.85, t, { dir: -1, pose: "aponta", fala: 1, olhar: 0.6 }) + plateia(t, FILAS, { k: 9, bracos: lerp(0, 0.6, t / d) }));
   }, { som: [[0.8, "sombra"]] }),

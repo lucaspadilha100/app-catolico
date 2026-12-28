@@ -103,7 +103,7 @@ const planos = [
     const h = d * 0.4, u = ease((t - h) / 0.35);
     return aldeia([540, 760, 1.35], t, "tarde") + P("homem", 140, 1400, 2.5, t, { pose: "peito", cara: "serio", olhar: 0.8 }) + P("mulher2", 960, 1400, 2.5, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.8 }) + g(545 - 130 * u, lerp(1130, 1190, u), 1.5, rolo(t, 0.95, 1 - 0.9 * u, 4), -24 * u) + moco(560, 1470, 3.1, t, { pose: [[0, "oferece"], [h, "peito"]], cara: [[0, "feliz"], [h, "triste"]], olhar: [[0, 0], [h * 0.7, -0.8], [h + 0.3, 0.8]] }) + (u < 0.5 ? g(560, 1160, 1.35, rolo(t, 0.95, 1 - 0.9 * u, 4)) : "");
   }, { som: [[0.8, "batida"]] }),
-  V8(5, 38, "também o Filho do Homem se envergonhará dele,", (t, d) => {
+  V8(5, 38, "também o Filho do Homem se envergonhará dessa pessoa,", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1.12], [d, 540, 790, 1.02]]), u = ease(t / d);
     return colinas(c, t, "madrugada") + multiplica("#4a4a80", 0.35) + cam(c, clarao(760, 840, 560, 0.9) + P("jesus", lerp(740, 780, u), 1190, 2.4, t, { dir: 1, pose: "peito", cara: "triste", olhar: [[0, -0.6], [d * 0.5, 0.3]], cima: [[0, 0], [d * 0.5, -0.5]], inclina: 7 * u }) + moco(lerp(290, 220, u), 1235, 2.1, t, { pose: [[0, "maos"], [d * 0.5, "estende"]], cara: "triste", olhar: 0.8, cima: 0.4 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

@@ -32,7 +32,7 @@ const planos = [
     const u = pop(t, 0.5, 0.45), c = [540, 800, 1.06];
     return atrio(c, t) + cam(c, chefe(0, 320, 1235, 2.5, t, { pose: [[0, "ombros"], [0.7, "prega"]], fala: 1, cara: "bravo", olhar: 0.7 }) + chefe(1, 60, 1210, 2.1, t, { pose: "cruzados", cara: "serio", olhar: 0.7 }) + P("jesus", 900, 1215, 2.2, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 })) + bolha(620, 400, 0.94 * u, pequeno(t, 0, 0, "a11", g(0, 120, 0.95, mesaCaida()) + vezes(5, (i) => moeda11(-150 + i * 75, 122, 0.8)) + g(110, -40 - 30 * S(t * 3), 0.7, ave(t)) + g(-110, -70 + 20 * S(t * 3 + 1), 0.6, ave(t, "#fff", 2)), "#ffe9c4"), -1);
   }, { som: [[0.5, "batida"]] }),
-  V11(28, 28, "Quem te deu esse poder de fazê-las?”", (t, d) => {
+  V11(28, 28, "Quem te deu poder para fazê-las?”", (t, d) => {
     const c = chaves(t, [[0, 380, 790, 1.2], [d, 560, 790, 1.05]]);
     return atrio(c, t) + cam(c, clarao(560, 860, 480, 0.7) + chefe(1, 170, 1230, 2.35, t, { pose: [[0, "ombros"], [d * 0.45, "apontaAlto"]], fala: 1, cara: "serio", olhar: 0.7 }) + chefe(4, 960, 1230, 2.3, t, { dir: -1, pose: "ombros", cara: "bravo", olhar: 0.7, fala: [[0, 0], [d * 0.5, 1]] }) + P("jesus", 565, 1190, 2.3, t, { pose: "peito", cara: "feliz", olhar: [[0, -0.7], [d * 0.6, 0.7]] })) + pergunta(300, 360, 170, t, 0.3) + pergunta(830, 360, 170, t, 0.8);
   }, { som: [[0.3, "batida"], [0.9, "batida"]] }),
@@ -69,19 +69,19 @@ const planos = [
     const u = pop(t, 0.35, 0.45), c = [540, 800, 1.08];
     return galeria(c, t) + cam(c, chefe(3, 190, 1235, 2.3, t, { pose: [[0, "cochicha"], [0.4, "apontaAlto"]], fala: 1, cara: "serio", olhar: 0.7 }) + chefe(0, 900, 1235, 2.3, t, { dir: -1, pose: "queixo", cara: "serio", olhar: 0.7, cima: 0.5 }) + chefe(2, 545, 1240, 1.8, t, { pose: "maos", cara: "surpresa", olhar: 0, cima: 0.8 })) + bolha(600, 420, 0.98 * u, pequeno(t, 0, 0, "d11", ceuAberto(t, 60) + g(60, 190, 1.05, boneco({ tipo: "joao", pose: "abre", cara: "riso" }, t))), -1);
   }, { som: [[0.4, "vento"]] }),
-  V11(31, 31, "ele vai dizer: ‘Então por que não crestes nele?’", (t, d) => {
+  V11(31, 31, "ele vai dizer: ‘Então por que não acreditastes nele?’", (t, d) => {
     const c = [540, 800, lerp(1.05, 1.14, t / d)], h = d * 0.55;
     return galeria(c, t) + cam(c, chefe(4, 130, 1235, 2.35, t, { pose: [[0, "prega"], [h, "ombros"]], fala: 1, cara: [[0, "serio"], [h, "surpresa"]], olhar: 0.7 }) + chefe(1, 380, 1205, 2.1, t, { pose: [[0, "maos"], [h, "cobre8"]], cara: [[0, "serio"], [h, "triste"]], olhar: 0.5 })) + bolha(760, 470, 1.15 * pop(t, 0.3, 0.4), pequeno(t, 0, 0, "e11", clarao(0, -10, 240, 0.8) + g(0, 330, 1.5, boneco({ tipo: "jesus", pose: "oferece", cara: "feliz", fala: 1, olhar: S(t * 2) * 0.4 }, t)), "#ffe9ae"), -1) + (t > h ? pergunta(930, 830, 170, t, h) : "");
   }, { som: [[1.6, "batida"]] }),
-  V11(32, 32, "Se dissermos que vinha dos homens,", (t, d) => {
+  V11(32, 32, "E não podemos dizer que vinha dos homens,", (t, d) => {
     const u = pop(t, 0.35, 0.45), c = [540, 800, 1.08];
     return galeria(c, t) + cam(c, chefe(1, 170, 1235, 2.3, t, { pose: [[0, "queixo"], [0.4, "oferece"]], fala: 1, cara: "serio", olhar: 0.7 }) + chefe(2, 530, 1240, 1.8, t, { pose: "maos", cara: "serio", olhar: 0.3, cima: 0.7 }) + chefe(0, 880, 1235, 2.3, t, { dir: -1, pose: "nega", cara: "surpresa", olhar: 0.6 })) + bolha(600, 420, 0.98 * u, pequeno(t, 0, 0, "f11", `<path d="M-220 80 H220 V160 H-220Z" fill="#dcc98c"/>` + homens11(t)), -1);
   }, { tr: "funde", som: [[0.5, "batida"]] }),
-  V11(32, 32, "temos medo do povo.”", (t, d) => {
+  V11(32, 32, "pois temos medo do povo.”", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.16], [d, 540, 780, 1]]);
     return atrio(c, t, "tarde") + cam(c, povo(t, 980, 1130, 4, 0.9, 1.35, { ...LADOS, boca: "t" }) + [[1, 400, 1250], [4, 690, 1250], [0, 545, 1290]].map(([i, x, y], j) => chefe(i, x + S(t * 34 + j) * 2.5, y, 1.95, t, { pose: j === 2 ? "cobre8" : "carrega", cara: "surpresa", olhar: S(t * 6 + j) * 0.9, tomba: (545 - x) * -0.03 })).join("") + gota(620, 700, t) + gota(330, 720, t, 1));
   }, { som: [[0.3, "sombra"], [1, "risada"]] }),
-  V11(32, 32, "Pois todos consideravam João um profeta.", (t, d) => {
+  V11(32, 32, "É que todos consideravam João um profeta.", (t, d) => {
     const c = chaves(t, [[0, 540, 830, 1.15], [d, 540, 770, 1]]);
     return rio11(c, t, "ouro") + clarao(540, 640, 800, 0.9) + raios(540, 640, 1200, t, 26, 0.45) + cam(c, `<path d="M330 1160 Q360 1030 540 1020 Q720 1030 760 1160Z" fill="#9a8f86"/>` + joaoB(540, 1045, 2.2, t, { pose: [[0, "apontaAlto"], [1.2, "abre"]], fala: 1, cara: "riso", olhar: S(t * 2.4) * 0.6, balanca: 0.6 }) + povo(t, 1180, 1240, 2, 1, 1.15, { ...LADOS, cada: (j) => ({ bracos: j % 3 === 0, pula: 8 }) }) + [["mulher", 110, 1], ["homem2", 300, 1], ["idosa", 790, -1], ["menino", 960, -1]].map(([n, x, e], i) => P(n, x, 1310, TIPOS[n].crianca ? 2.2 : 1.9, t, { dir: e, pose: ["ora", "maos", "peito", "maos"][i], cara: "riso", olhar: 0.7, cima: 0.7, k: i * 2 })).join(""));
   }, { tr: "luz", musica: "sereno", som: [[0.2, "agua"], [0.7, "coro"]] }),

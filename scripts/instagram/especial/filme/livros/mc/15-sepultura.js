@@ -4,19 +4,19 @@ const TARDINHA = (k = 0.35) => multiplica("#8a7ab8", k);
 const carrega15 = (x, y, s, t, o = {}) => arimateia(x, y, s, t, { pose: "oferece", ...o }) + g(x + 34 * s * (o.dir ?? 1), y - 98 * s, [0.78 * s * (o.dir ?? 1), 0.78 * s], envolto(1, -3));
 
 const planos = [
-  V15("42", "Já era tarde,", (t, d) => {
+  V15("42", "Já era tarde.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1.05, 1, u)];
     return calvario(c, t, "tarde", { luz: [250, lerp(700, 820, u), 700] }) + cam(c, tresCruzes(540, 990, 0.6, t, { cabeca: 16, quieto: 1 })) + multiplica("#8a7ab8", 0.3 * u) + bando(700 - 200 * u, 420, t, 5, "#5a3c50");
   }, { musica: "noite", tr: "funde", som: [[0.3, "vento"]] }),
-  V15("42", "pois era o dia da preparação,", (t, d) => {
+  V15("42", "Era o dia da preparação,", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.08, t / d)];
     return casaDentro(c, t) + multiplica("#c9a0b0", 0.35) + cam(c, clarao(540, 860, 620, 0.5) + P("mulher", 300, 1200, 2.1, t, { k: 3, pose: "oferece", cara: "sereno", olhar: 0.6, cima: -0.4 }) + P("menina", 830, 1220, 2.1, t, { dir: -1, k: 5, pose: "oferece", cara: "sereno", olhar: 0.6, cima: -0.2 }) + g(570, 1140, 1.2, mesa(210)) + g(520, 1096, 1.1, paes(4)) + g(700, 1096, 1.1, jarro("#a8643a", 0)));
   }, { tr: "funde" }),
-  V15("42", "isto é, a véspera do sábado,", (t, d) => {
+  V15("42", "isto é, a véspera do sábado.", (t, d) => {
     const u = ease((t - 0.4) / 0.9), c = [540, 780, lerp(1, 1.1, t / d)];
     return casaDentro(c, t, { noite: 1 }) + multiplica("#5a4a88", 0.35 * (1 - u)) + cam(c, clarao(540, 900, 700 * u, 0.9) + `<rect x="-900" y="1070" width="2900" height="70" rx="12" fill="#7d5230"/><rect x="-900" y="1138" width="2900" height="1200" fill="#4a2e1c"/><path d="M170 1070 H910 L950 1210 H130Z" fill="#fffaf0"/>` + g(420, 1070, 2.3, vela15(t, u)) + g(660, 1070, 2.3, vela15(t + 1, ease((t - 0.8) / 0.9))) + g(540, 1064, 1, paes(3)));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),
-  V15("43a", "quando veio José de Arimateia,", (t, d) => {
+  V15("43a", "Então veio José de Arimateia,", (t, d) => {
     const x = 330 + t * 90, c = [540, 780, 1.03];
     return viela(c, t, "tarde") + TARDINHA(0.25) + cam(c, clarao(x, 860, 480, 0.6) + arimateia(x, 1215, 2.2, t, { anda: "anda", olhar: 0.5, cara: "sereno" })) + letras("José de Arimateia", 540, 400, 92, t, 0.5, "#fff0d0");
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),
@@ -43,11 +43,11 @@ const planos = [
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, pilatos(300, 1210, 2.2, t, { pose: [[0, "aponta"], [1, "maos"]], olhar: 0.7, fala: [[0, 1], [0.8, 0]] }) + centuriao(lerp(1250, 800, u), 1215, 2.25, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "noPeito", cara: "triste", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.4, "passos"]] }),
   V15("44b", "e lhe perguntou se ele já estava morto.", (t, d) => sala([620, 740, 1.45], t, "tarde", { vista: "tarde" }) + pilatos(270, 1420, 2.7, t, { pose: "oferece", cara: "triste", fala: 1, olhar: 0.7, cima: 0.1 }) + centuriao(800, 1420, 2.75, t, { dir: -1, pose: "noPeito", cara: "triste", olhar: [[0, 0.6], [1.4, 0.2]], cima: [[0, 0], [1.4, -0.7]], inclina: [[1.2, 0], [1.9, 9]] })),
-  V15("45", "Informado pelo centurião,", (t, d) => {
+  V15("45", "O centurião confirmou,", (t, d) => {
     const c = [540, 780, lerp(1, 1.08, t / d)];
     return sala([700, 760, 1.5], t, "tarde", { vista: "tarde" }) + cam(c, clarao(540, 760, 560, 0.5) + centuriao(540, 1390, 2.9, t, { semElmo: 1, pose: "noPeito", cara: "triste", fala: 1, olhar: 0.5, cima: 0.1 }));
   }, { tr: "funde" }),
-  V15("45", "deu o corpo a José.", (t, d) => {
+  V15("45", "e Pilatos deu o corpo a José.", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, clarao(720, 860, 500, 0.7) + pilatos(300, 1210, 2.25, t, { pose: "leva", cara: "triste", olhar: 0.7, fala: [[0, 1], [0.9, 0]] }) + arimateia(740, 1220, 2.3, t, { dir: -1, pose: "noPeito", cara: "sereno", olhar: 0.5, cima: [[0, 0.1], [0.9, -0.6]], inclina: [[0.6, 0], [1.2, 12]] }));
   }),
@@ -83,7 +83,7 @@ const planos = [
     const c = [540, 790, lerp(1.02, 1.09, t / d)];
     return horto([300, 790, 1.2], t, "tarde") + TARDINHA(0.4) + cam(c, clarao(540, 900, 600, 0.7) + dama(0, 390, 1240, 2.4, t, { cara: "triste", lagrima: 1, pose: "noPeito", olhar: 0.6, cima: 0.1 }) + dama(1, 700, 1245, 2.35, t, { cara: "triste", pose: "abraca", olhar: 0.6, cima: 0.1 }));
   }, { musica: "sereno", tr: "funde", som: [[0.3, "vento"]] }),
-  V15("47", "observavam onde ele era colocado.", (t, d) => {
+  V15("47", "observavam onde o corpo de Jesus era colocado.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1.05, 0.98, u)];
     return horto(c, t, "madrugada", { tumulo: [720, 1160, 1.2, 0, 0], semCruz: 0 }) + multiplica("#6a6aa8", 0.35) + cam(c, clarao(695, 1010, 460 * ease(u), 0.35) + clarao(840, 380, 220, 0.9) + `<path d="M840 330 L850 370 L890 380 L850 390 L840 430 L830 390 L790 380 L830 370Z" fill="#fff6d2"/>` + dama(0, 150, 1250, 1.65, t, { cara: "triste", pose: "noPeito", olhar: 0.7 }) + dama(1, 345, 1260, 1.6, t, { cara: "triste", pose: "ora", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.6, "coro"]] }),

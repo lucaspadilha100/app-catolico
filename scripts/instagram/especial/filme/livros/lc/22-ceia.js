@@ -73,13 +73,13 @@ const planos = [
     const u = ease((t - 0.2) / 1.2), v = ease((t - 0.9) / 1);
     return `<rect x="-900" y="-300" width="2900" height="2700" fill="#efe3c8"/>` + vezes(16, (i) => `<path d="M${-880 + i * 190} -300 V2400" stroke="#d9c8a2" stroke-width="6" opacity=".6"/>`) + `<path d="M-900 480 H2000 M-900 1080 H2000" stroke="#b5454a" stroke-width="12" opacity=".75"/>` + clarao(200, 700, 700, 0.8) + multiplica("#5a4a78", 0.3) + clarao(200, 700, 560, 0.6) + maozona(lerp(60, 330, u), 700, 8, 1.5, TM, PM) + maozona(lerp(1200, 800, v), lerp(960, 880, v), 184, 1.5, "#6f6c56", PELE[1]);
   }, { som: [[1.2, "sombra"]] }),
-  L22(23, 22, "O Filho do Homem vai, de fato,", CEI("O Filho do Homem vai,"), { tr: "funde" }),
+  L22(23, 22, "O Filho do Homem vai, de fato,", CEI("O Filho do Homem vai partir,"), { tr: "funde" }),
   L22(23, 22, "segundo o que foi determinado.", CEI("conforme está escrito a seu respeito.")),
   L22(23, 22, "Mas ai daquele homem", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return salaPerto(t, { luz: 0.3 }) + multiplica("#5a4a78", 0.3) + clarao(330, 800, 760, 0.7) + cam(c, J(330, 1440, 2.95, t, { pose: [[0, "maos"], [0.6, "peito"]], fala: 1, cara: "triste", lagrima: 1, olhar: [[0, 0], [0.8, 0.7]] }) + ap("judas", 900, 1420, 2.5, t, { dir: -1, pose: "abraca", cara: "triste", olhar: [[0, 0.5], [0.9, -0.3]], cima: [[0, 0], [0.9, -0.7]] }));
   }, { tr: "funde" }),
-  L22(23, 22, "por quem ele será entregue!”", CEI("por quem o Filho do Homem será entregue!")),
+  L22(23, 22, "por quem ele será entregue!”", CEI("o Filho do Homem!")),
   L22(24, 23, "Então começaram a perguntar entre si", (t, d) => {
     const c = zum(t, d, 1.14, 1.02, 540, 850);
     return ceia22(t, c, { pose: "maos", cara: "triste", olhar: 0, cima: -0.3 }, (n, i) => ({ ...aflitos(n, i), dir: i % 2 ? 1 : -1, olhar: 0.7, fala: n === "judas" ? 0 : [[0, 0], [0.4 + (i % 4) * 0.5, 1], [1 + (i % 4) * 0.5, 0]] }), {});

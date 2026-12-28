@@ -47,7 +47,7 @@ const planos = [
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1, 1.08);
     return ruaDoCantaro(c, t) + cam(c, dupla(lerp(-60, 110, u), 1220, 1.95, t, { anda: u < 0.95 ? "anda" : 0, cara: [[0, "feliz"], [0.8, "surpresa"]], olhar: 0.7, cima: 0.2 }, 260) + comCantaro(lerp(1200, 820, u), 1220, 1.95, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, cara: "riso", olhar: 0.7 }));
   }, { som: [[0.1, "passos"], [0.7, "passos"]] }),
-  V(5, 13, "segui-o.", (t, d) => {
+  V(5, 13, "ide atrás dele.", (t, d) => {
     const x = 640 + t * 150, c = [540, 780, 1.05];
     return ruaDoCantaro([540 + t * 60, 780, 1.05], t) + cam(c, comCantaro(x + 200, 1215, 1.85, t, { anda: "anda", cara: "feliz", olhar: 0.5 }) + ap("pedro", x - 150, 1225, 1.9, t, { anda: "anda", cara: "riso", olhar: 0.6, cima: 0.3 }) + ap("joao", x - 370, 1230, 1.85, t, { anda: "anda", cara: "riso", olhar: 0.6, cima: 0.3 }) + P("menino", x - 560, 1255, 1.8, t, { anda: "anda", pose: "procura", cara: "riso", olhar: 0.6 }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.6, "passos"]] }),
@@ -123,16 +123,16 @@ const planos = [
   V(12, 19, "“Sou eu?”", (t, d) => cenaculo([540, 720, 1.4], t) + multiplica("#5a4a78", 0.2) + clarao(400, 800, 700, 0.6) + ap("pedro", 540, 1480, 3.35, t, { pose: [[0, "maos"], [0.2, "peito"]], fala: 1, cara: "triste", olhar: -0.7, cima: 0.2 })),
   V(13, 20, "Jesus lhes respondeu: “É um dos doze,", (t, d) => ceia(t, zum(t, d, 1.16, 1.04, 540, 850), { pose: [[0, "maos"], [0.9, "acolhe"]], fala: [[0, 0], [1, 1]], cara: "triste", olhar: [[0, -0.6], [1.5, 0.6]] }, tristes), { tr: "funde" }),
   V(13, 20, "que põe comigo a mão no prato.", (t, d) => { const u = ease((t - 0.2) / 0.9); return mesaDeCima(t, 1) + maozona(lerp(120, 330, u), lerp(800, 850, u), 20, 1.1, TM, PM) + maozona(lerp(960, 760, ease((t - 0.7) / 0.9)), lerp(960, 900, ease((t - 0.7) / 0.9)), 172, 1.1, "#6f6c56", PELE[1], { polegarBaixo: 1 }); }, { som: [[1.2, "sombra"]] }),
-  V(14, 21, "O Filho do Homem vai,", (t, d) => {
+  V(14, 21, "O Filho do Homem vai partir,", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1, 1.06, u)];
     return cam(c, ceu("madrugada"), 0.08) + clarao(620, 640, 760, 0.95) + cam(c, monte(1000, 40, 1, "#6a5a8a"), 0.35) + cam(c, `<path d="M-900 1080 Q300 1040 620 860 Q900 1040 2100 1080 V2400 H-900Z" fill="#5a4a72"/><path d="M604 868 Q700 960 520 1040 Q300 1130 420 1290 Q500 1500 440 2400 H1000 Q900 1500 700 1300 Q560 1140 680 1060 Q780 960 636 868Z" fill="#f0d59a" opacity=".85"/>` + g(620, 880, 0.8, cruz(1, "#4a3450", "#3a2842"))) + cam(c, clarao(390, 1040, 320, 0.8) + J(lerp(340, 420, u), lerp(1260, 1190, u), lerp(1.8, 1.5, u), t, { anda: "anda", cara: "serio", olhar: 0.3, cima: 0.3 }));
   }, { tr: "luz", som: [[0.2, "vento"]] }),
   V(14, 21, "conforme está escrito a seu respeito.", (t, d) => ret("#5a3b34") + clarao(540, 760, 1100, 1) + raios(540, 760, 1200, t, 26, 0.4) + g(540, 780, lerp(2, 2.15, t / d), rolo(t * 0.8, 1, lerp(0.25, 1, sai(t / 0.8)), 6)) + poeira(t, 26), { tr: "luz", som: [[0.3, "coro"]] }),
-  V(15, 21, "Mas ai daquele homem", (t, d) => {
+  V(15, 21, "Mas ai daquele que vai entregar", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return cenaculo(c, t, { semLampada: 1, luz: 0.2 }) + multiplica("#3a3560", 0.5) + cam(c, clarao(250, 880, 560, 0.85) + J(240, 1240, 2.35, t, { pose: [[0, "maos"], [0.6, "estende"]], fala: 1, cara: "triste", olhar: 0.7 }) + ap("judas", 860, 1240, 2.2, t, { dir: 1, pose: "abraca", cara: "triste", olhar: -0.5, cima: -0.7, inclina: 5 }));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),
-  V(15, 21, "por quem o Filho do Homem será entregue!", (t, d) => cenaculo([700, 720, 1.4], t, { semLampada: 1, luz: 0.2 }) + multiplica("#3a3560", 0.55) + clarao(-60, 700, 640, 0.6) + ap("judas", 560, 1480, lerp(3.3, 3.5, ease(t / d)), t, { pose: "peito", cara: "triste", olhar: [[0, -0.8], [1, -0.8], [1.5, 0.3]], cima: [[0, 0.1], [1.4, -0.9]], inclina: 5 }) + vezes(1, () => ""), {}),
+  V(15, 21, "o Filho do Homem!", (t, d) => cenaculo([700, 720, 1.4], t, { semLampada: 1, luz: 0.2 }) + multiplica("#3a3560", 0.55) + clarao(-60, 700, 640, 0.6) + ap("judas", 560, 1480, lerp(3.3, 3.5, ease(t / d)), t, { pose: "peito", cara: "triste", olhar: [[0, -0.8], [1, -0.8], [1.5, 0.3]], cima: [[0, 0.1], [1.4, -0.9]], inclina: 5 }) + vezes(1, () => ""), {}),
   V(16, 21, "Melhor seria para esse homem não ter nascido.”", (t, d) => cenaculo([540, 720, 1.45], t) + multiplica("#4a3a68", 0.3) + clarao(540, 760, 900, 0.75) + J(540, 1500, lerp(3.55, 3.75, ease(t / d)), t, { pose: "peito", cara: "triste", lagrima: 1, olhar: [[0, 0.5], [1.4, 0]], cima: [[0, 0], [1.6, -0.6]] }), { som: [[0.5, "vento"]] }),
   V(17, 22, "Enquanto comiam, Jesus tomou o pão,", (t, d) => ceia(t, zum(t, d, 1.02, 1.2, 540, 850), { pose: [[0, "maos"], [0.9, "mostra"]], cara: "feliz", cima: -0.3 }, (n, i) => ({ ...tristes(n, i), cara: [[0, "triste"], [1.2, "feliz"]], olhar: 0.8 }), { sobre: g(540, lerp(1020, 915, ease((t - 0.9) / 0.6)), 0.8, t < 0.7 ? chato(1.2) : azimo(1)) + clarao(540, 920, 200 * ease((t - 1) / 0.8), 0.7) }), { tr: "luz", musica: "gloria" }),
   V("17a", 22, "abençoou-o,", (t, d) => perto(t) + feixe(540, -200, 540, 1300, 120, 520, 0.7) + clarao(540, 600, 900, 0.7) + J(540, 1440, 3.1, t, { pose: "mostra", cara: "feliz", cima: 0.9 }) + pontoLuz(t, 540, 1050, 270, 0.7) + g(540, 1048, 1.45, azimo()), { tr: "luz", som: [[0.2, "coro"]] }),

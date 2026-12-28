@@ -3,8 +3,8 @@ const CE22 = "12-cesar", MO22 = "20-moeda";
 const planos = [
   M22("a", 15, "Então os fariseus se retiraram", (t, d) => { const c = vai(t, d, 480, 620, 1.03), x = 60 * t; return templo21("tarde")(c, t) + cam(c, chefe(1, 640 + x, 1262, 2.15, t, { anda: "anda", cara: "serio", olhar: 0.6 }) + chefe(3, 380 + x, 1255, 2.1, t, { anda: "anda", cara: "serio", olhar: 0.6 }) + largo20(chefe(2, 120 + x, 1262, 2.05, t, { anda: "anda", cara: "serio", olhar: 0.6 }))); }, { tr: "funde", som: [[0.2, "passos"], [0.6, "passos"]] }),
   M22("a", 15, "e combinaram entre si", C22(gal21("tarde"), [1.05, 1.16], (t) => chefe(0, 270, 1300, 2.35, t, { pose: "cochicha", cara: "serio", olhar: 0.7 }) + chefe(2, 830, 1300, 2.3, t, { dir: -1, pose: "ouvido11", cara: "serio", olhar: 0.6 }) + chefe(3, 550, 1310, 2.4, t, { pose: "queixo", fala: 1, cara: "serio", olhar: S(t * 2.2) * 0.7 })), { som: [[0.4, "sombra"]] }),
-  M22("a", 15, "como o apanhariam em alguma palavra.", [CE22, "para apanhá-lo em alguma palavra."], { som: [[0.4, "vento"]] }),
-  M22("a", 16, "Mandaram-lhe os seus discípulos, junto com os herodianos,", [CE22, "Enviaram-lhe alguns fariseus e herodianos"], { tr: "funde", som: [[0.4, "passos"]] }),
+  M22("a", 15, "como o apanhariam em alguma palavra.", [CE22, "para apanhá-lo em alguma coisa que dissesse."], { som: [[0.4, "vento"]] }),
+  M22("a", 16, "Mandaram-lhe os seus discípulos, junto com os herodianos,", [CE22, "Enviaram a Jesus alguns fariseus e herodianos,"], { tr: "funde", som: [[0.4, "passos"]] }),
   M22("a", 16, "que lhe disseram:", [CE22, "Eles chegaram e lhe disseram:"], { som: [[0.2, "passos"]] }),
   M22("a", 16, "“Mestre, sabemos que és verdadeiro,", [CE22, "“Mestre, sabemos que és sincero"], {}),
   M22("a", 16, "que ensinas o caminho de Deus segundo a verdade", [CE22, "mas ensinas o caminho de Deus segundo a verdade."], { tr: "luz", som: [[0.3, "coro"]] }),

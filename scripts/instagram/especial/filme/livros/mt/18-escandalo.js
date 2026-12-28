@@ -1,8 +1,8 @@
 // inclui: 18-pecas.js
 const planos = [
-  M18("f", 6, "Mas quem escandalizar", null, { usa: ["../mc/9-sal", "E quem escandalizar"], tr: "funde", musica: "noite", som: [[0.6, "passos"]] }),
+  M18("f", 6, "Mas quem escandalizar", null, { usa: ["../mc/9-sal", "Se alguém escandalizar"], tr: "funde", musica: "noite", som: [[0.6, "passos"]] }),
   M18("f", 6, "um destes pequeninos que creem em mim,", null, { usa: ["../mc/9-sal", "um destes pequeninos que creem em mim,"], tr: "luz", som: [[0.4, "risada"]] }),
-  M18("f", 6, "melhor lhe seria que lhe pendurassem ao pescoço", null, { usa: ["../mc/9-sal", "melhor seria que lhe amarrassem ao pescoço"], tr: "funde", som: [[0.5, "batida"]] }),
+  M18("f", 6, "melhor lhe seria que lhe pendurassem ao pescoço", null, { usa: ["../mc/9-sal", "seria melhor para ele que lhe amarrassem ao pescoço"], tr: "funde", som: [[0.5, "batida"]] }),
   M18("f", 6, "uma pedra de moinho", null, { usa: ["../mc/9-sal", "uma pedra de moinho"], som: [[0.2, "batida"], [0.8, "batida"]] }),
   M18("f", 6, "e o lançassem no fundo do mar.", null, { usa: ["../mc/9-sal", "e o lançassem no mar."], tr: "funde", som: [[0.7, "agua"]] }),
   M18("g", 7, "Ai do mundo por causa dos escândalos!", (t, d) => { const c = vai(t, d, 470, 600, 1.04); return mirante19("noite", { cidade: [760, 900, 1.2], luz: 0.6 })(c, t) + cam(c, luz18(270, 860, 420, 0.7) + J(270, 1250, 2.2, t, { dir: 1, pose: "peito", cara: "triste", olhar: 0.7 }) + crianca18(480, 1280, 1.8, t, { dir: 1, pose: "maos", cara: "triste", olhar: 0.5 })); }, { tr: "funde", som: [[0.3, "vento"]] }),

@@ -60,15 +60,15 @@ const planos = [
     const c = [540, 780, lerp(1, 1.09, t / d)], b = 60 * S(t * 3.2);
     return calvario([540, 980, 1.7], t, "noite", { semCidade: 1 }) + cam(c, clarao(540, 860, 620, 0.6) + `<path d="M-900 1070 H2000 V2400 H-900Z" fill="#3f3a5a"/><path d="M-900 1070 H2000 V1098 H-900Z" fill="#5a5478"/>` + `<ellipse cx="540" cy="862" rx="230" ry="56" fill="#6b4a30"/><ellipse cx="540" cy="866" rx="200" ry="42" fill="#7a2f42"/>` + g(540, 838 + b * 0.5, 1.7, esponja()) + `<path d="M1700 420 Q1000 420 ${n1(640)} ${n1(745 + b * 0.5)}" stroke="#5f7088" stroke-width="150" stroke-linecap="round" fill="none"/><path d="M690 ${n1(735 + b * 0.5)} L586 ${n1(800 + b * 0.5)}" stroke="${PELE[1]}" stroke-width="92" stroke-linecap="round"/>` + `<path d="M310 866 Q330 1070 420 1082 H660 Q750 1070 770 866 Q730 922 540 922 Q350 922 310 866Z" fill="#a8693f"/><path d="M322 940 Q540 1000 758 940" stroke="#7d4a2a" stroke-width="13" fill="none"/>`);
   }, { som: [[0.3, "agua"]] }),
-  V15("36", "colocou-a numa cana", (t, d) => {
+  V15("36", "prendeu-a numa cana", (t, d) => {
     const u = sai(t / 0.6), c = [540, 790, lerp(1.02, 1.08, t / d)];
     return calvario(c, t, "noite", { semCidade: 1, luz: [260, 540, 560] }) + cam(c, crucificado(230, 950, 0.7, t, {}) + clarao(720, 860, 520, 0.5) + P("homem", 680, 1230, 2.4, t, { k: 2, pose: "leva", cara: "serio", olhar: 0.7, cima: 0.5, mao: g(0, 0, 0.55, vara(330) + op(u, esponja(-340 - 60 * (1 - u), 1))) }));
   }, { tr: "funde" }),
-  V15("36", "e lhe dava de beber, dizendo:", (t, d) => {
+  V15("36", "e deu de beber a Jesus, dizendo:", (t, d) => {
     const u = ease(t / 1), c = [540, 760, lerp(1.02, 1.08, t / d)];
     return calvario(c, t, "noite", { luz: [540, 500, 760] }) + cam(c, crucificado(540, 1000, 1.1, t, { cabeca: 9 }) + vulto(P("homem", 830, 1150, 1.35, t, { dir: -1, k: 2, pose: "ergue", cima: 0.7 }), "#1b1d3c") + g(712, 830, 0.72, vara(430) + esponja(-440, 1), lerp(24, -8, u)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  V15("36", "“Deixai, vejamos se Elias", (t, d) => calvario([600, 780, 1.35], t, "noite", { semCidade: 1, luz: [840, 440, 600] }) + crucificado(880, 960, 0.72, t, {}) + clarao(400, 900, 600, 0.4) + P("homem", 400, 1420, 2.9, t, { k: 2, pose: "pare", fala: 1, cara: "surpresa", olhar: [[0, -0.5], [1, 0.7]], cima: [[0, 0], [1, 0.7]] }), { tr: "funde" }),
+  V15("36", "“Esperai, vejamos se Elias", (t, d) => calvario([600, 780, 1.35], t, "noite", { semCidade: 1, luz: [840, 440, 600] }) + crucificado(880, 960, 0.72, t, {}) + clarao(400, 900, 600, 0.4) + P("homem", 400, 1420, 2.9, t, { k: 2, pose: "pare", fala: 1, cara: "surpresa", olhar: [[0, -0.5], [1, 0.7]], cima: [[0, 0], [1, 0.7]] }), { tr: "funde" }),
   V15("36", "vem tirá-lo daí.”", (t, d) => {
     const u = ease(t / d), c = chaves(t, [[0, 540, 760, 1.05], [d, 540, 700, 1.05]]);
     return calvario(c, t, "breu", { treva: 0.6, luzTreva: [540, 480, 620, 0.8], nuvem: "#2f3868" }) + estrelas(t, 26, 700) + cam(c, crucificado(540, 1000, 1, t, { mad: "#1c1a33" }) + vulto([[90, "homem", 1], [270, "idoso", 1], [820, "homem2", -1], [1000, "mulher", -1]].map(([x, n, l], i) => P(n, x, 1240, 1.5, t, { dir: l, k: i * 2, cima: 0.9, pose: "maos" })).join(""), "#2a3060"));
@@ -115,18 +115,18 @@ const planos = [
     const c = [540, 780, lerp(1.08, 1, t / d)];
     return calvario(c, t, "tarde", { luz: [540, 640, 900] }) + cam(c, tresCruzes(540, 985, 0.62, t) + vulto([0, 1, 2].map((i) => dama(i, [190, 380, 860][i], 1300, 1.35, t, { pose: "noPeito" })).join("") + dama(0, -90, 1290, 1.3, t) + dama(1, 1190, 1290, 1.3, t), "#3a2438"));
   }, { tr: "funde" }),
-  V15("40", "Entre elas, Maria Madalena,", (t, d) => calvario([420, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(0, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", lagrima: 1, pose: "noPeito", olhar: 0.6, cima: 0.6 }) + letras("Maria Madalena", 540, 420, 100, t, 0.35, "#fff0d0"), { tr: "funde" }),
-  V15("40", "Maria, mãe de Tiago Menor e de José,", (t, d) => calvario([560, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(1, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", pose: "ora", olhar: 0.6, cima: 0.6 }) + letras("Maria, mãe de Tiago", 540, 420, 84, t, 0.2, "#fff0d0")),
-  V15("40", "e Salomé,", (t, d) => calvario([700, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(2, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", pose: "noPeito", olhar: 0.6, cima: 0.6 }) + letras("Salomé", 540, 420, 120, t, 0.1, "#fff0d0")),
-  V15("41", "que seguiam Jesus quando ele estava na Galileia", (t, d) => {
+  V15("40", "Entre elas estavam Maria Madalena;", (t, d) => calvario([420, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(0, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", lagrima: 1, pose: "noPeito", olhar: 0.6, cima: 0.6 }) + letras("Maria Madalena", 540, 420, 100, t, 0.35, "#fff0d0"), { tr: "funde" }),
+  V15("40", "Maria, mãe de Tiago Menor e de José;", (t, d) => calvario([560, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(1, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", pose: "ora", olhar: 0.6, cima: 0.6 }) + letras("Maria, mãe de Tiago", 540, 420, 84, t, 0.2, "#fff0d0")),
+  V15("40", "e Salomé.", (t, d) => calvario([700, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(2, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", pose: "noPeito", olhar: 0.6, cima: 0.6 }) + letras("Salomé", 540, 420, 120, t, 0.1, "#fff0d0")),
+  V15("41", "Elas seguiam Jesus quando ele estava na Galileia", (t, d) => {
     const x = 760 + t * 60, c = [540 + t * 40, 790, 1.03];
     return memoria(daGalileia(c, t) + cam(c, clarao(x, 840, 480, 0.6) + J(x, 1200, 2.15, t, { anda: "anda", cara: "feliz", olhar: [[0, 0.4], [1.2, -0.5]] }) + [0, 1, 2].map((i) => dama(i, x - 270 - i * 225, 1215 + (i % 2) * 14, 1.95, t, { anda: "anda", cara: "feliz", olhar: 0.6, cima: 0.2 })).join("")));
   }, { tr: "luz", som: [[0.2, "passos"], [1, "passaros"]] }),
-  V15("41", "e lhe davam assistência com o necessário.", (t, d) => {
+  V15("41", "e o ajudavam com o que era preciso.", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.1, t / d)];
     return memoria(casaDentro(c, t) + cam(c, clarao(560, 820, 560, 0.5) + J(860, 1200, 2.3, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7 }) + dama(0, 430, 1200, 2.1, t, { cara: "feliz", pose: "oferece", olhar: 0.7, mao: g(-8, -14, 0.8, paes(3)) }) + dama(2, 160, 1215, 2, t, { cara: "feliz", pose: "jarro", olhar: 0.7, mao: g(-40, 30, 0.8, jarro("#a8643a", 1)) }) + dama(1, -90, 1215, 2, t, { cara: "feliz", pose: "maos", olhar: 0.6 })));
   }, { tr: "funde" }),
-  V15("41", "E muitas outras,", (t, d) => {
+  V15("41", "Estavam ali também muitas outras,", (t, d) => {
     const c = [540, 790, lerp(1.1, 1, t / d)], f = ["mulher", "idosa", "mulher2", "menina2"];
     return calvario(c, t, "tarde", { luz: [540, 520, 800] }) + cam(c, vezes(7, (i) => P(f[i % 4], -150 + i * 230, 1130, 1.5, t, { k: i * 2.1, cara: "triste", pose: "noPeito", cima: 0.4 })) + TRES(1235, 1.75, t) + P("mulher2", 20, 1235, 1.75, t, { k: 11, cara: "triste", pose: "ora", cima: 0.4 }) + P("idosa", 1060, 1235, 1.75, t, { k: 13, cara: "triste", pose: "ora", cima: 0.4 }));
   }, { tr: "funde" }),

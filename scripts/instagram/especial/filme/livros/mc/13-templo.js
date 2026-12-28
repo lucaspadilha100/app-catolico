@@ -21,11 +21,11 @@ const planos = [
     const c = chaves(t, [[0, 420, 800, 1.1], [d, 620, 770, 1]]);
     return porta(c, t, "dia") + cam(c, ap("filipe", 710, 1200, 1.95, t, { pose: "maos", cara: "surpresa", olhar: 0.6, cima: 0.7 }) + clarao(330, 860, 460, 0.7) + P("jesus", 340, 1225, 2.3, t, { pose: [[0, "maos"], [0.3, "apontaAlto"]], fala: 1, cara: "feliz", olhar: 0.7, cima: 0.4 })) + bando(620 + t * 130, 420, t, 5, "#fff");
   }),
-  V13(2, 2, "Não ficará pedra sobre pedra", (t, d) => {
+  V13(2, 2, "Não ficará pedra sobre pedra:", (t, d) => {
     const c = [540, 800, lerp(1.02, 1.12, t / d)], gir = S(t * 9) * 1.6 * cl(t / 0.8);
     return morro(c, t, "tarde", { s: 1.1, x: 760 }) + cam(c, clarao(560, 1000, 520, 0.6) + vezes(6, (i) => g(560 + S(t * 7 + i) * i * 3.4 * cl(t / 0.6), 1220 - i * 92, 1, `<rect x="${-120 + i * 9}" y="-88" width="${240 - i * 18}" height="88" rx="22" fill="${["#b5a48a", "#c9b898", "#a8977e"][i % 3]}"/><rect x="${-120 + i * 9}" y="-24" width="${240 - i * 18}" height="24" rx="12" fill="#000" opacity=".12"/>`, gir * i * 0.7)) + P("menino", 250, 1250, 2.2, t, { pose: "ergue", cara: "surpresa", olhar: 0.7, cima: 0.7 }) + P("menina2", 870, 1250, 2.2, t, { dir: -1, pose: "grita", cara: "surpresa", olhar: 0.7, cima: 0.7 }));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
-  V13(2, 2, "que não seja derrubada.”", (t, d) => {
+  V13(2, 2, "tudo será derrubado.”", (t, d) => {
     const c = [540, 800, 1.12], h = 0.25;
     return morro(c, t, "tarde", { s: 1.1, x: 760 }) + cam(c, vezes(6, (i) => { const v = Math.max(0, t - h - (5 - i) * 0.05), l = i % 2 ? 1 : -1, y0 = 1220 - i * 92, y = Math.min(1200 + (i % 3) * 22, y0 + 1100 * v * v), k = cl((y - y0) / Math.max(1, 1200 - y0)); return g(560 + l * (30 + i * 34) * k, i ? y : 1210, 1, `<rect x="${-120 + i * 9}" y="-88" width="${240 - i * 18}" height="88" rx="22" fill="${["#b5a48a", "#c9b898", "#a8977e"][i % 3]}"/><rect x="${-120 + i * 9}" y="-24" width="${240 - i * 18}" height="24" rx="12" fill="#000" opacity=".12"/>`, l * k * 16); }) + po11(560, 1240, t, h + 0.35, 13, 1.7, "#f3dcb8") + P("menino", 150, 1250, 2.2, t, { dir: 1, pose: "cobre8", cara: "surpresa", olhar: 0.7 }) + P("menina2", 960, 1250, 2.2, t, { dir: -1, pose: "grita", cara: "surpresa", olhar: 0.7 }) + (t > 1.2 ? g(560, 1130, 0.2 + 0.9 * pop(t, 1.2, 0.4), flor(t, 1, "#ff9b9b", 1.6)) : ""));
   }, { som: [[0.45, "batida"], [0.65, "batida"], [0.8, "estouro"]] }),

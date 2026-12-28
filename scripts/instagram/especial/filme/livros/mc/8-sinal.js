@@ -61,15 +61,15 @@ const planos = [
     const h = d * 0.5, c = chaves(t, [[0, 540, 780, 1], [d, 540, 790, 1.14]]);
     return noMar(c, t, "dia", aBordo(t, [["andre", -200, { pose: [[0, "rema"], [h + 0.15, "abre"]], cara: [[0, "feliz"], [h + 0.1, "surpresa"]], olhar: 0.7 }], ["pedro", -78, { pose: [[0, "rema"], [h, "cobre"]], cara: [[0, "riso"], [h, "surpresa"]], cima: t > h ? 0.6 : 0, voa: 0 }], ["tiago", 78, { dir: -1, pose: [[0, "rema"], [h + 0.25, "maos"]], cara: [[0, "feliz"], [h + 0.2, "surpresa"]], olhar: 0.7 }], ["joao", 196, { dir: -1, pose: [[0, "acena"], [h + 0.3, "cobre"]], cara: [[0, "riso"], [h + 0.3, "surpresa"]], olhar: 0.7 }]]));
   }, { tr: "funde", som: [[0.2, "agua"], [1.1, "batida"]] }),
-  V8(4, 14, "de levar pão,", (t, d) => {
+  V8(4, 14, "de levar pão", (t, d) => {
     const c = chaves(t, [[0, 640, 830, 1.05], [d, 560, 880, 1.22]]);
     return praia(c, t, "dia") + cam(c, g(880 + t * 40, 930 + S(t * 3) * 4, 0.34, barco(t, vezes(3, (i) => ap(["pedro", "andre", "joao"][i], -140 + i * 130, -30, 1.1, t, { dir: -1, pose: "abre", cara: "surpresa" })), {})) + g(400, 1230, 1.35, pedra()) + g(400, 1075, 1.35, cestao(vezes(8, (i) => g(-66 + (i % 5) * 33, -166 - Math.floor(i / 5) * 28, 0.8, pao(), (sem(i) - 0.5) * 60)))) + g(200, 1290, 1.7, gaivota(t, 0, { baixa: -26 })) + g(700, 1250, 1.8, vira(gaivota(t, 2)) + g(-76, -112, 0.75, pao(), S(t * 4 + 2) * 12)) + g(420, 760 + S(t * 6) * 10, 1.1, ave(t, "#fff", 1)));
   }, { tr: "desliza", som: [[0.2, "passaros"], [0.8, "risada"]] }),
-  V8(4, 14, "e no barco não tinham consigo", (t, d) => {
+  V8(4, 14, "e só tinham um pão", (t, d) => {
     const c = [540, 790, 1.04], coisas = [`<ellipse rx="40" ry="28" fill="none" stroke="#d9b070" stroke-width="14"/>`, `<path d="M-30 -40 H30 L20 34 H-20Z" fill="#c9663f"/>`, `<path d="M-50 -8 Q-10 -28 50 -8 Q54 18 0 18 Q-54 18 -50 -8Z" fill="#8a5a34"/>`, g(0, 0, 0.8, peixe(1))];
     return noMar(c, t, "dia", ap("tome", -190, -10, 1.02, t, { pose: "despeja", cara: "surpresa", cima: -0.6, tomba: 14 + S(t * 14) * 4 }) + ap("pedro", -60, 26, 1.02, t, { pose: "despeja", cara: "serio", cima: -0.8, tomba: 10 - S(t * 14) * 4 }) + ap("filipe", 80, -10, 1.02, t, { dir: -1, pose: "alegria", cara: "surpresa", olhar: S(t * 7) * 0.8, cima: -0.4 }) + ap("joao", 200, -30, 1.02, t, { dir: -1, pose: "maos", cara: "surpresa", cima: -0.5, tomba: 8 }) + vezes(8, (i) => { const v = (t * 1.1 + i / 8) % 1, l = i % 2 ? 1 : -1; return g((i % 4) * 90 - 130 + l * 120 * v, -250 - 260 * 4 * v * (1 - v) - 20 * v, 0.72, coisas[i % 4], t * 300 + i * 80); }));
   }, { tr: "funde", som: [[0.2, "batida"], [0.8, "batida"], [1.3, "agua"]] }),
-  V8(4, 14, "mais do que um só.", (t, d) => {
+  V8(4, 14, "no barco.", (t, d) => {
     const u = sai(t / 0.4), l = [["andre", 110, 1350, 1], ["tiago", 970, 1350, -1], ["filipe", 290, 1430, 1], ["joao", 800, 1430, -1]];
     return mar([540, 760, 1.2], t, { ceu: "dia" }) + clarao(540, 640, 480 * u, 1) + raios(540, 640, 720 * u, t, 22, 0.55) + l.map(([n, x, y, e], i) => ap(n, x, y, 2.5, t, { dir: e, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.9 })).join("") + ap("pedro", 545, 1530, 2.7, t, { pose: "ergue", cara: [[0, "surpresa"], [d * 0.6, "riso"]], cima: 1 }) + g(540, lerp(900, 655, u), 2.3, pao(), S(t * 4) * 6);
   }, { som: [[0.15, "coro"]] }),
@@ -90,7 +90,7 @@ const planos = [
     const v = (i) => Math.floor(t * 3) % 4 === i;
     return mar([540, 760, 1.25], t, { ceu: "tarde" }) + [["tiago", 190, 1400, 2.7, 1, 0], ["filipe", 890, 1400, 2.7, -1, 1], ["andre", 390, 1480, 2.9, 1, 2], ["pedro", 720, 1480, 2.9, -1, 3]].map(([n, x, y, s, e, i]) => ap(n, x, y, s, t, { dir: e, pose: v(i) ? "boca" : "maos", fala: v(i) ? 1 : 0, cara: v(i) ? "serio" : "surpresa", olhar: 0.8, inclina: 7, tomba: 5 })).join("");
   }, { tr: "desliza", som: [[0.2, "agua"], [1, "risada"]] }),
-  V8(6, 16, "“É porque não temos pão.”", (t, d) => {
+  V8(6, 16, "“Ele diz isso porque não temos pão.”", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return noMar(c, t, "tarde", aBordo(t, [["filipe", -200, { pose: "barriga", cara: "triste", olhar: 0.6 }], ["pedro", -62, { pose: "despeja", cara: "triste", fala: 1, cima: -0.5, olhar: 0.4, mao: g(0, 26, 0.62, saco8, 180) }], ["andre", 74, { dir: -1, pose: "maos", cara: "triste", olhar: 0.6 }], ["joao", 200, { dir: -1, pose: "barriga", cara: "triste", olhar: 0.7 }]])) + cam(c, vezes(3, (i) => { const u = t * 0.9 - i * 0.25; return u > 0 && u < 1 ? `<circle cx="${430 + i * 14}" cy="${n1(960 + 170 * u * u)}" r="8" fill="#d99a4e"/>` : ""; }));
   }, { som: [[0.7, "trovao"]] }),
@@ -119,7 +119,7 @@ const planos = [
     const u = ease((t - 0.45) / (d - 0.5)), c = [540, 780, 1.02];
     return noMar(c, t, "tarde", aBordo(t, [["andre", -205, { pose: "maos", cara: "surpresa", olhar: 0.5, cima: 0.9 }], ["pedro", -85, { pose: "coca", cara: "surpresa", olhar: 0.5, cima: 0.9 }], ["joao", 45, { pose: "maos", cara: "surpresa", olhar: 0.4, cima: 0.9 }], ["jesus", 180, { dir: -1, pose: "apontaAlto", fala: 1, cara: "feliz", olhar: 0.5, cima: 0.7 }]])) + g(540 * (1 - u), 460 * (1 - u) - 60 * u, u, sonho8(t, 1, colinas([540, 760, 1], t, "dia")));
   }, { som: [[0.5, "vento"]] }),
-  V8(8, 19, "de quando parti cinco pães", (t, d) => {
+  V8(8, 19, "de quando reparti cinco pães", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.14, t / d)], h = d * 0.45, u = sai((t - h) / 0.35);
     return colinas(c, t, "dia") + clarao(540, 700, 760, 0.6) + cam(c, vezes(8, (i) => g(-420 + i * 270, 1190 + (i % 2) * 40, 0.7, flor(t, i, ["#ff8fa6", "#fff1a0", "#b9a2ff"][i % 3]))) + P("jesus", 540, 1210, 2.4, t, { pose: [[0, "carrega"], [h, "parte1"]], cara: "feliz", cima: 0.4 }) + (t < h ? g(540, 985, 1.15, bandeja(cinco(1))) : g(540, 1130, 1.15, bandeja(g(0, 0, 1, [[-84, 0], [0, 0], [84, 0], [-42, -44]].map(([a, b], i) => g(a, b, 1, pao(), (sem(i) - 0.5) * 16)).join(""))))) + (u > 0 ? [-1, 1].map((l) => g(540 + l * lerp(20, 150, u), 850, 1.5, vira(pedaco(1), l), l * 14)).join("") : "")) + (u > 0 ? faiscas(540, 830, t, h, 18, 420) : "");
   }, { tr: "luz", som: [[0.8, "batida"]] }),
@@ -135,7 +135,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 860, 1.25], [d, 540, 790, 0.98]]), l = [...vezesL(3, (i) => [270 + i * 270, DEITADO ? 900 : 1010]), ...vezesL(4, (i) => [135 + i * 270, DEITADO ? 990 : 1130]), ...vezesL(5, (i) => [90 + i * 225, DEITADO ? 1080 : 1255])], q = (i) => 0.05 + i * (d * 0.6) / 12;
     return colinas(c, t, "dia") + cam(c, ap("andre", 340, DEITADO ? 860 : 960, 1.9, t, { pose: [[0, "conta"], [d * 0.68, "alegria"]], cara: [[0, "surpresa"], [d * 0.68, "riso"]], cima: -0.3 }) + ap("pedro", 740, DEITADO ? 860 : 960, 1.95, t, { dir: -1, pose: [[0, "maos"], [d * 0.68, "alegria"]], cara: "riso", cima: -0.2 }) + l.map(([x, y], i) => { const v = cl((t - q(i)) / 0.18); return t < q(i) ? "" : g(x, y - 420 * (1 - v * v), 0.78, cheio(t, i)); }).join(""));
   }, { tr: "luz", som: [[0.2, "batida"], [0.7, "batida"], [1.2, "batida"]] }),
-  V8(10, 20, "“E quando parti sete pães", (t, d) => {
+  V8(10, 20, "“E quando reparti sete pães", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.14, t / d)], h = d * 0.45, u = sai((t - h) / 0.35);
     return ermo(c, t, "ouro") + clarao(540, 700, 760, 0.6) + cam(c, P("jesus", 540, 1210, 2.4, t, { pose: [[0, "carrega"], [h, "parte1"]], cara: "feliz", cima: 0.4 }) + (t < h ? g(540, 985, 1.15, bandeja(sete(1))) : g(540, 1130, 1.15, bandeja(sete(1, 6)))) + (u > 0 ? [-1, 1].map((l) => g(540 + l * lerp(20, 150, u), 850, 1.5, vira(pedaco(1), l), l * 14)).join("") : "")) + (u > 0 ? faiscas(540, 830, t, h, 18, 420) : "");
   }, { tr: "luz", som: [[0.8, "batida"]] }),

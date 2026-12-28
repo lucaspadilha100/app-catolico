@@ -70,7 +70,7 @@ const parte: ParteDasReflexoes = {
     "MAT 1:16.18-21.24a": {
       paragrafos: [
         "O Evangelho apresenta José como “esposo de Maria, da qual nasceu Jesus”. Ele estava desposado com Maria e descobre que ela concebeu antes de viverem juntos. Por ser justo e não a querer expor à vergonha, José decide deixá-la em segredo.",
-        "Enquanto pensa nisso, o anjo lhe fala em sonho: “José, filho de Davi, não temas receber Maria, tua mulher.” O filho dela é obra do Espírito Santo, e José lhe dará o nome de Jesus, “porque ele salvará o seu povo dos pecados deles”. Ao despertar, José faz como o anjo mandou. Não diz uma palavra no Evangelho; responde com a obediência.",
+        "Enquanto pensa nisso, o anjo lhe fala em sonho: “José, filho de Davi, não temas receber Maria, tua mulher.” O filho dela é obra do Espírito Santo, e José lhe dará o nome de Jesus, “porque ele salvará o seu povo dos seus pecados”. Ao despertar, José faz como o anjo mandou. Não diz uma palavra no Evangelho; responde com a obediência.",
         "Deus confiou a José o que tinha de mais precioso: o seu Filho e a Virgem Maria. Por isso a Igreja o venera como seu protetor, e o Beato Pio IX o declarou Padroeiro da Igreja Católica. Pais de família, trabalhadores, quem precisa decidir sem enxergar tudo encontram nele um modelo: homem justo e silencioso, que escuta Deus e age. Podemos pedir a São José que nos ensine a cuidar do que Deus nos confiou.",
       ],
       pergunta: "O que Deus me confiou para cuidar, como confiou Jesus e Maria a José?",
@@ -469,7 +469,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 1:1-17": {
       paragrafos: [
-        "A genealogia de Jesus abre o Evangelho de Mateus. São três séries de catorze gerações: de Abraão a Davi, de Davi à deportação para a Babilônia, e da deportação até Cristo. Mateus quer mostrar que Jesus é o filho de Abraão, herdeiro da promessa, e o filho de Davi, o rei esperado.",
+        "A genealogia de Jesus abre o Evangelho de Mateus. São três séries de catorze gerações: de Abraão a Davi, de Davi ao exílio na Babilônia, e do exílio até Cristo. Mateus quer mostrar que Jesus é o filho de Abraão, herdeiro da promessa, e o filho de Davi, o rei esperado.",
         "Na lista aparecem nomes que surpreendem. Junto com patriarcas e reis, há mulheres estrangeiras, como Raab e Rute, e histórias marcadas pelo pecado, como a de Davi com “aquela que tinha sido mulher de Urias”. Deus não escolheu uma família perfeita. Entrou numa história verdadeira, com luzes e sombras, para salvá-la por dentro.",
         "Nestes dias que antecedem o Natal, a lista de nomes nos lembra que Deus é fiel ao longo do tempo. Cumpre as promessas, ainda que demore, ainda que os homens falhem. A nossa história pessoal, com seus capítulos difíceis, também pode ser lugar da ação de Deus.",
       ],
@@ -477,15 +477,15 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 1:18-24": {
       paragrafos: [
-        "Maria estava desposada com José e, antes de viverem juntos, concebeu por obra do Espírito Santo. José, homem justo, não quer difamá-la e resolve deixá-la em segredo. Enquanto pensa nisso, o anjo lhe aparece em sonho e diz: “não temas receber Maria, tua mulher”.",
-        "O anjo revela o nome do menino, Jesus, “porque ele salvará o seu povo dos pecados deles”. E Mateus lembra a profecia: a virgem dará à luz um filho, que será chamado Emanuel, “Deus conosco”. A Igreja professa que Jesus foi concebido pelo Espírito Santo no seio da Virgem Maria (CIC 496-497). José acolhe esse mistério e assume o lugar de pai, dando ao menino o nome e a descendência de Davi.",
-        "Às portas do Natal, José nos ensina a esperar como ele: confiando em Deus quando os planos mudam, escutando no silêncio, obedecendo sem demora. Ao despertar, “José fez como o anjo do Senhor lhe tinha mandado”. O Deus conosco quer ser recebido também na nossa casa.",
+        "Maria estava comprometida em casamento com José e, antes de viverem juntos, concebeu por obra do Espírito Santo. José, homem justo, não quer expor Maria à vergonha e resolve se separar dela em segredo. Enquanto pensa nisso, o anjo lhe aparece em sonho e diz: “não temas receber Maria, tua mulher”.",
+        "O anjo revela o nome do menino, Jesus, “porque ele salvará o seu povo dos seus pecados”. E Mateus lembra a profecia: a virgem dará à luz um filho, que será chamado Emanuel, “Deus conosco”. A Igreja professa que Jesus foi concebido pelo Espírito Santo no seio da Virgem Maria (CIC 496-497). José acolhe esse mistério e assume o lugar de pai, dando ao menino o nome e a descendência de Davi.",
+        "Às portas do Natal, José nos ensina a esperar como ele: confiando em Deus quando os planos mudam, escutando no silêncio, obedecendo sem demora. Quando acordou, “José fez o que o anjo do Senhor tinha mandado”. O Deus conosco quer ser recebido também na nossa casa.",
       ],
       pergunta: "Estou disposto, como José, a receber Jesus quando Deus muda os meus planos?",
     },
     "MAT 1:1-25": {
       paragrafos: [
-        "O Evangelho começa pela genealogia de Jesus: de Abraão a Davi, de Davi à deportação para a Babilônia, da deportação até José, “esposo de Maria, da qual nasceu Jesus, que se chama o Cristo”. Séculos de espera, gerações de fé e de pecado, e Deus sempre fiel à sua promessa.",
+        "O Evangelho começa pela genealogia de Jesus: de Abraão a Davi, de Davi ao exílio na Babilônia, do exílio até José, “esposo de Maria, da qual nasceu Jesus, que é chamado o Cristo”. Séculos de espera, gerações de fé e de pecado, e Deus sempre fiel à sua promessa.",
         "Depois vem o modo como Jesus foi concebido: por obra do Espírito Santo, no seio da Virgem Maria. José, homem justo, recebe em sonho a palavra do anjo e acolhe Maria como esposa. O menino se chamará Jesus, porque salvará o povo dos seus pecados, e Emanuel, “Deus conosco”. A Igreja professa que Maria foi virgem antes do parto, no parto e depois do parto, para sempre (CIC 499-500).",
         "No Natal, toda essa longa história chega ao seu ponto mais alto. Deus não ficou longe: entrou numa família, numa linhagem, numa casa. Podemos preparar o coração como José preparou a casa, com fé e silêncio, para que o Deus conosco encontre lugar entre nós.",
       ],

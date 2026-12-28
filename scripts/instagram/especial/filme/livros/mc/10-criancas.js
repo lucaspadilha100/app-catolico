@@ -5,15 +5,15 @@ const cavalinho = `<path d="M0 0 L-150 60" stroke="#8a5a34" stroke-width="13" st
 const pipa = (t) => `<path d="M0 -60 L44 0 L0 70 L-44 0Z" fill="#e2583e"/><path d="M0 -60 L44 0 L0 0Z M0 70 L-44 0 L0 0Z" fill="#f6c95c"/><path d="M0 70 Q${n1(S(t * 5) * 30)} 120 0 160 T${n1(S(t * 5 + 1) * 24)} 250" stroke="#fff" stroke-width="6" fill="none"/>`;
 
 const planos = [
-  V10(1, 13, "Traziam-lhe crianças", (t, d) => {
+  V10(1, 13, "Traziam crianças", (t, d) => {
     const u = t / d, x = lerp(140, 430, u), c = [lerp(480, 560, u), 780, 1];
     return estrada(c, t) + cam(c, g(1040, 1130, 1.7, arvore(t, 1)) + P("mulher", x - 330, 1185, 1.95, t, { anda: "anda", cara: "riso", olhar: 0.7, colo: { acordado: 1 } }) + P("homem2", x - 40, 1190, 2.05, t, { anda: "anda", pose: "ergue", cara: "riso", olhar: 0.5 }) + g(x - 40, 562 - Math.abs(S(t * 8.5)) * 14, 1.42, boneco({ tipo: "menino2", pose: "abre", cara: "riso", olhar: 0.5, voa: 1, k: 3, tomba: S(t * 5) * 7 }, t)) + P("idosa", x + 250, 1195, 1.9, t, { anda: "anda", pose: "estende", cara: "riso", olhar: 0.6 }) + cr(1, x + 440, 1235, 2, t, { anda: "corre" }) + cr(0, x - 200, 1260, 2.05, t, { anda: "corre", pose: "oferece", mao: g(0, 0, 0.8, cavalinho) }) + g(x + 610, 1250 - Math.abs(S(t * 8)) * 24, 1.05, cabra(t, 1, { anda: 1 }))) + bando(900 - t * 90, 400, t, 4, "#fff");
   }, { tr: "luz", musica: "caminho", som: [[0.1, "passos"], [0.8, "risada"]] }),
-  V10(1, 13, "para que as tocasse,", (t, d) => {
+  V10(1, 13, "para que Jesus as tocasse,", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1], [d, 520, 800, 1.14]]), u = ease(t / 0.9);
     return estrada(c, t) + cam(c, clarao(820, 840, 460, 0.55) + P("jesus", 850, 1200, 2.4, t, { dir: -1, pose: [[0, "maos"], [0.9, "oferece"]], cara: "riso", olhar: 0.7, cima: -0.2 }) + P("mulher", lerp(-60, 330, u), 1205, 2.1, t, { anda: u < 0.96 ? "anda" : 0, pose: "oferece", cara: "riso", olhar: 0.7 }) + g(lerp(-60, 330, u) + 215, 1010 + S(t * 3) * 6, 1.6, vira(nenem(t, { acordado: 1, manta: "#ffd9a0", pele: PELE[0] }))) + cr(3, lerp(-200, 130, u), 1260, 2.1, t, { anda: u < 0.96 ? "corre" : 0, pose: u < 0.96 ? undefined : "alegria", olhar: 0.7, cima: 0.5 }));
   }, { som: [[0.8, "risada"]] }),
-  V10(1, 13, "mas os discípulos repreendiam os que as traziam.", (t, d) => {
+  V10(1, 13, "mas os discípulos repreendiam quem as trazia.", (t, d) => {
     const c = chaves(t, [[0, 640, 790, 1.12], [d, 520, 790, 1]]), h = d * 0.35, u = ease((t - h) / 0.4);
     return estrada(c, t) + cam(c, ap("andre", 890, 1185, 2.05, t, { dir: -1, pose: "nega", fala: 1, cara: "serio", olhar: 0.7 }) + ap("pedro", 660, 1210, 2.2, t, { dir: -1, pose: [[0, "abre"], [h, "nega"]], fala: 1, cara: "bravo", olhar: 0.7, cima: -0.2 }) + ap("tiago", 1080, 1210, 2, t, { dir: -1, pose: "cruza", cara: "serio", olhar: 0.7 }) + P("mulher", 170 - 60 * u, 1195, 2, t, { pose: "maos", cara: [[0, "surpresa"], [h, "triste"]], olhar: 0.7, colo: { acordado: 1 } }) + cr(0, 360 - 50 * u, 1255, 2.1, t, { cara: [[0, "surpresa"], [h, "triste"]], pose: "peito", olhar: 0.7, cima: 0.7 }) + cr(3, -60 - 40 * u, 1255, 2, t, { cara: "triste", pose: "maos", olhar: 0.7, cima: 0.6 }) + g(470, 1290, 1.15, galinha(t, 0, { corre: 1, susto: 1 })));
   }, { tr: "desliza", som: [[0.2, "batida"], [1.2, "batida"]] }),

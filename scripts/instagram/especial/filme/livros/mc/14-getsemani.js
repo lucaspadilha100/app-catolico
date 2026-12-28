@@ -94,7 +94,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.1);
     return getsemani(c, t, { semArvore: 1 }) + luar(0.35) + cam(c, halo(360, 1240, 2.3, 0.7) + J(330, 1240, 2.3, t, { pose: [[0, "peito"], [0.3, "estende"]], fala: 1, cara: "serio", olhar: 0.7 }) + ap("pedro", 660, 1235, 2.05, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.7 }) + ap("tiago", 860, 1220, 1.95, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + ap("joao", 1040, 1235, 1.95, t, { dir: -1, pose: "ora", cara: "triste", olhar: 0.7 }) + g(540, 1240, 1.2, lamparina(t)));
   }),
-  V(9, 35, "Adiantando-se um pouco,", (t, d) => {
+  V(9, 35, "Jesus avançou um pouco,", (t, d) => {
     const u = t / d, x = lerp(500, 780, u), c = [lerp(520, 620, u), 780, 1.03];
     return getsemani(c, t, { lua: [780, 340, 74] }) + luar(0.35) + cam(c, g(1090, 1200, 1.1, rocha()) + halo(x, 1210, 1.9, 0.65) + J(x, 1210, lerp(1.95, 1.8, u), t, { anda: "anda", cara: "triste", olhar: 0.4, cima: -0.4 }) + sentadosLonge(t, 130));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),
@@ -102,11 +102,11 @@ const planos = [
     const u = ease((t - 0.1) / 1), c = zum(t, d, 1.02, 1.14, 560, 900);
     return getsemani(c, t, { semArvore: 1, lua: [780, 340, 74] }) + luar(0.35) + cam(c, doCeu(600, 1200, t, 0.45 * u) + g(960, 1200, 1.05, rocha()) + clarao(560, 1080, 420, 0.6) + J(lerp(430, 400, u), 1220, 2.1, t, { ajoelha: [[0, 0], [0.6, 1]], tomba: 60 * ease((t - 0.45) / 0.8), pose: [[0, "maos"], [0.5, "chao"]], cara: [[0, "triste"], [0.9, "reza"]], cima: -0.4 }));
   }, { som: [[0.8, "vento"]] }),
-  V(9, 35, "e orava para que, se fosse possível,", (t, d) => {
+  V(9, 35, "e orava.", (t, d) => {
     const c = zum(t, d, 1.12, 1.02, 540, 860);
     return getsemani(c, t, { lua: [240, 360, 70] }) + luar(0.32) + cam(c, doCeu(560, 1220, t, 0.8) + clarao(560, 1040, 440, 0.6) + g(800, 1215, 1.25, rocha()) + deJoelhos(510, 1220, 2.3, t, { cara: "triste", fala: 1, olhar: 0.4, cima: 0.7 }));
   }, { tr: "funde" }),
-  V(9, 35, "aquela hora passasse longe dele.", (t, d) => {
+  V(9, 35, "Pedia que, se fosse possível, aquela hora passasse longe dele.", (t, d) => {
     const u = t / d;
     return cam([540, 740, 1], ceu("noite"), 1) + estrelas(t, 110, 1300) + lua(540, 560, 130, 0.65) + op(0.95, nuvem(lerp(-520, 760, u), 600, 2.1, 0.92, "#2f3b6c") + nuvem(lerp(-900, 420, u), 480, 1.7, 0.9, "#3a477c")) + cam([540, 740, 1], [-360, 60, 1010, 1440].map((x, i) => g(x, 1270, 2.3, oliveira(t, i, 1))).join("") + `<path d="M-900 1240 Q540 1180 2300 1240 V2400 H-900Z" fill="#26335a"/>` + halo(540, 1260, 1.2, 0.6) + deJoelhos(540, 1230, 1.2, t, { cima: 0.6, cara: "reza" }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
@@ -159,11 +159,11 @@ const planos = [
     const c = chaves(t, [[0, 760, 800, 1.12], [d * 0.6, 560, 820, 1.06], [d, 560, 830, 1.1]]);
     return getsemani(c, t, { semArvore: 1 }) + luar(0.36) + cam(c, g(60, 1200, 2.7, oliveira(t, 2, 1)) + sono("tiago", 180, 1240, 1.95, t, { inclina: 16 }) + sono("pedro", 390, 1255, 2.05, t, { inclina: 14 }) + sono("joao", 590, 1240, 1.95, t, { inclina: -16 }) + halo(930, 1215, 2.1, 0.7) + J(930, 1215, 2.15, t, { dir: -1, anda: t < d * 0.35 ? "anda" : 0, pose: t < d * 0.35 ? undefined : "maos", cara: "triste", olhar: 0.7, cima: -0.3 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  V(15, 40, "porque os seus olhos estavam pesados,", (t, d) => {
+  V(15, 40, "porque estavam com os olhos pesados de sono.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return jardimPerto(t, 400) + luar(0.34) + cam(c, clarao(540, 900, 560, 0.5) + ap("tiago", 160, 1400, 2.5, t * 0.6, { ajoelha: 0.6, pose: "maos", cara: [[0, "triste"], [0.7, "dorme"]], inclina: 12 }) + ap("joao", 900, 1400, 2.5, t * 0.6, { dir: -1, ajoelha: 0.6, pose: "maos", cara: "dorme", inclina: 14 }) + ap("pedro", 530, 1430, 2.8, t, { ajoelha: 0.6, pose: [[0, "maos"], [0.4, "coca"], [1.3, "maos"]], cara: [[0, "dorme"], [0.5, "triste"], [1.4, "dorme"]], inclina: [[0, 12], [0.5, 0], [1.6, 12]] }));
   }),
-  V(15, 40, "e não sabiam o que lhe responder.", (t, d) => {
+  V(15, 40, "E não sabiam o que lhe responder.", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return getsemani(c, t, { semArvore: 1 }) + luar(0.34) + cam(c, halo(820, 1220, 2.2, 0.7) + J(820, 1225, 2.2, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + ap("tiago", 70, 1240, 1.95, t, { ajoelha: 1, pose: "maos", cara: "triste", olhar: [[0, 0.6], [0.8, -0.4]], cima: -0.7 }) + ap("joao", 270, 1250, 2, t, { ajoelha: 1, pose: "peito", cara: "triste", olhar: [[0, 0.6], [1.1, -0.2]], cima: -0.7 }) + ap("pedro", 480, 1240, 2.05, t, { ajoelha: 1, pose: "queixo", cara: "triste", olhar: [[0, 0.7], [0.9, 0]], cima: [[0, 0.3], [0.9, -0.8]] }));
   }),
@@ -171,12 +171,12 @@ const planos = [
     const u = ease(t / (d * 0.6)), c = zum(t, d, 1, 1.07);
     return getsemani(c, t, { lua: [800, 340, 66] }) + luar(0.34) + cam(c, sono("tiago", 700, 1235, 1.9, t, { inclina: -14, dir: 1 }) + sono("joao", 880, 1245, 1.9, t, { inclina: 15 }) + sono("pedro", 1060, 1235, 1.95, t, { inclina: -12 }) + halo(lerp(-60, 330, u), 1220, 2.2, 0.75) + J(lerp(-60, 330, u), 1220, 2.2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "peito", fala: [[0, 0], [d * 0.7, 1]], cara: "serio", olhar: 0.7, cima: -0.2 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
-  V(16, 41, "“Dormi agora e descansai.", (t, d) => {
+  V(16, 41, "“Podeis dormir agora e descansar.", (t, d) => {
     const c = zum(t, d, 1.04, 1.12, 540, 860);
     return getsemani(c, t, { semArvore: 1 }) + luar(0.32) + cam(c, clarao(540, 940, 520, 0.6) + J(540, 1200, 2.2, t, { pose: "acolhe", fala: 1, cara: "feliz", olhar: [[0, -0.5], [1, 0.5]], cima: -0.4 }) + sono("pedro", 190, 1270, 2, t, { inclina: 14 }) + sono("joao", 890, 1270, 2, t, { inclina: -14 }) + sono("tiago", 1080, 1255, 1.9, t, { inclina: 12 })) + folhas(t, 8, "#6f8a90");
   }),
-  V(16, 41, "Basta. Chegou a hora:", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 820, 0.65) + J(540, 1490, lerp(3.35, 3.55, ease(t / d)), t, { pose: "maos", fala: 1, cara: "serio", olhar: [[0, 0], [0.8, 0.8]], cima: [[0, 0], [0.8, 0.3]] }), { som: [[0.8, "batida"]] }),
-  V(16, 41, "o Filho do Homem vai ser entregue", (t, d) => {
+  V(16, 41, "Basta.", (t, d) => jardimPerto(t, 640) + luar(0.28) + clarao(540, 780, 820, 0.65) + J(540, 1490, lerp(3.35, 3.55, ease(t / d)), t, { pose: "maos", fala: 1, cara: "serio", olhar: [[0, 0], [0.8, 0.8]], cima: [[0, 0], [0.8, 0.3]] }), { som: [[0.8, "batida"]] }),
+  V(16, 41, "Chegou a hora: o Filho do Homem vai ser entregue", (t, d) => {
     const c = zum(t, d, 1, 1.08), u = t / d;
     return jerusalem(c, t, "noite", { lua: [800, 330, 66], semTrilha: 1 }) + luar(0.2) + cam(c, vezes(11, (i) => { const v = cl(u * 0.7 + 0.35 - i * 0.055); return v <= 0.02 ? "" : g(lerp(560, 330, v) + 70 * S(v * 6), lerp(900, 1130, v), lerp(0.18, 0.5, v), chama(t + i)); }) + halo(800, 1330, 2.4, 0.6) + J(800, 1330, 2.4, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.7 }));
   }, { tr: "funde", musica: "tenso", som: [[0.4, "passos"], [1.2, "passos"]] }),

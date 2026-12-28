@@ -3,11 +3,11 @@ const canto = (c, t, n = "ouro", o = {}) => horto(c, t, n, { tumulo: [-60, 1145,
 const regador = `<path d="M-44 -66 H44 L36 14 H-36Z" fill="#b5794a"/><path d="M-44 -66 Q0 -130 44 -66" stroke="#8a5a34" stroke-width="10" fill="none"/>`;
 
 const planos = [
-  Q(36, "Mc 16,9", "Tendo ressuscitado de manhã, no primeiro dia da semana,", (t, d) => {
+  Q(36, "Mc 16,9", "Jesus ressuscitou de manhã, no primeiro dia da semana,", (t, d) => {
     const u = ease(t / d), c = [lerp(480, 560, u), 790, 1.03], x = lerp(560, 680, u);
     return canto(c, t, "ouro", { sol: [900, lerp(820, 680, u)] }) + cam(c, vezes(11, (i) => { const q = -300 + i * 150; return g(q, 1320 + (i % 2) * 20, 1.6 * cl((x + 80 - q) / 180), flor(t, i, ["#ff8fa6", "#fff1a0", "#b9a2ff", "#fff"][i % 4])); }) + jesus(x, 1230, 2.3, t, { anda: "anda", cara: "riso", olhar: S(t * 2) * 0.5, luz: 0.8 })) + bando(200 + 500 * u, 380, t, 5, "#fff");
   }, { tr: "luz", musica: "sereno", som: [[0.3, "passaros"], [1.4, "coro"]] }),
-  Q(36, "Mc 16,9", "Jesus apareceu primeiro a Maria Madalena,", (t, d) => {
+  Q(36, "Mc 16,9", "e apareceu primeiro a Maria Madalena,", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return canto(c, t) + cam(c, g(1230, 1160, 1.9, arvore(t, 2)) + clarao(870, 920, 400, 0.7) + jesus(870, 1200, 1.95, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, luz: 0.5 }) + dama(0, 270, 1250, 2.2, t, { dir: -1, pose: "nosOlhos", cara: "triste", lagrima: 1, olhar: 0.2, cima: -0.5 }) + florido(t, 1330));
   }, { tr: "funde" }),

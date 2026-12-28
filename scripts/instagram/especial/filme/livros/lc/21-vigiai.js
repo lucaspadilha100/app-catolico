@@ -15,7 +15,7 @@ const planos = [
     const c = [540, 800, lerp(1.04, 1.12, t / d)];
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(540, 960, 480, 0.75) + g(540, 1000, 1, contas(t)) + P("mulher2", 540, 1200, 2.5, t, { pose: "queixo", cara: "triste", olhar: S(t * 2) * 0.6, cima: 0.2 }) + g(540, 1130, 1.2, mesa(380)) + g(300, 1092, 1, vezes(7, (i) => moeda((i % 4) * 34, -8 - (i > 3 ? 20 : 0), 0.9))) + g(800, 1090, 1.5, lamparina(t)));
   }),
-  L21(1, 34, "e para que aquele dia não vos apanhe de surpresa.", POR("para que não aconteça que, vindo de repente,"), { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
+  L21(1, 34, "e para que aquele dia não vos apanhe de surpresa.", POR("Que ele não venha de repente"), { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
   L21(2, 35, "Pois, como um laço, ele prenderá", (t, d) => {
     const u = cl((t - 0.7) / 1.1), v = ease(u), c = [540, 800, lerp(1.1, 1.02, t / d)], r = lerp(190, 60, ease((t - 0.8) / 0.6));
     return campo(c, t, "tarde") + cam(c, `<ellipse cx="540" cy="1090" rx="${n1(r)}" ry="${n1(r * 0.3)}" fill="none" stroke="#8a5a2e" stroke-width="15"/><path d="M${n1(540 + r)} 1090 Q820 1140 1010 1030 L1180 900" stroke="#8a5a2e" stroke-width="15" fill="none"/>${vezes(6, (i) => `<circle cx="${480 + i * 24}" cy="${1096 + (i % 2) * 10}" r="6" fill="#e6c07a"/>`)}` + (u <= 0 ? g(540, 1092, 1.6, pombinha(t, 0, { bica: 1 })) : g(lerp(540, 300, v), lerp(1000, 520, v), 1.25, ave(t * 1.4, "#fff", 0))));

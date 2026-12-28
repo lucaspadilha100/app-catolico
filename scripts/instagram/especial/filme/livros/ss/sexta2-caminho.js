@@ -29,7 +29,7 @@ const planos = comPausas([
   ])),
   V2("Is 53,7", "ficará mudo e não abrirá a boca.", (t, d) => viela([620, 740, 1.5], t, "tarde") + multiplica("#8a6a90", 0.3) + vulto(sold(1, 60, 1360, 2.7, t, { pose: "apontaAlto", fala: 1, olhar: 0.6 }) + P("homem", 1090, 1380, 2.7, t, { dir: -1, pose: "prega", k: 4 }), "#5a3f58") + clarao(570, 740, 780, 0.9) + comMadeiro(570, 1500, 3.1) + jesus2(570, 1500, lerp(3.1, 3.25, ease(t / d)), t, { pose: "segura", cara: "triste", olhar: [[0, 0.3], [1.2, 0]], cima: [[0, 0], [1.2, -0.35]] }), { tr: "luz", pausa: 1, som: [[0.1, "sombra"]] }),
 
-  V2("Mc 15,21", "Passava por ali um homem de Cirene,", (t, d) => {
+  V2("Mc 15,21", "Um homem de Cirene,", (t, d) => {
     const x = 860 - t * 95, c = [540, 790, lerp(1.02, 1.06, t / d)];
     return LADEIRA(c, t, "tarde", { luz: [260, 520, 760] }) + cam(c, jesusVulto(230 + t * 26, 1120, 0.95, t, { anda: "anda", pose: "segura", tomba: 4, cor: "#6b4450" }) + vulto(comMadeiro(230 + t * 26, 1120, 0.95) + sold(1, 420 + t * 26, 1108, 0.9, t, { anda: "anda" }), "#6b4450") + cireneu2(x, 1230, 2.15, t, { dir: -1, anda: "anda", olhar: 0.5, cara: [[0, "sereno"], [1.2, "surpresa"]] }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
@@ -38,11 +38,11 @@ const planos = comPausas([
     const c = [540, 790, lerp(1.02, 1.1, t / d)], r = (x, tu, k, o) => P("menino2", x, 1240, 2.4, t, { k, cara: "feliz", ...o, roupa: { tunica: tu, manto: tu, pele: 2, cabelo: "#17100a", faixa: "#5a3a2a" } });
     return memoria(lavoura2(c, t) + cam(c, clarao(540, 860, 620, 0.5) + simao(540, 1210, 2.3, t, { pose: "acolhe2", cara: "feliz", olhar: S(t * 2) * 0.7, cima: -0.3 }) + r(270, "#c9583f", 2, { pose: "abraca", olhar: 0.7, cima: 0.6 }) + r(815, "#3f8fa0", 5, { dir: -1, pose: "abraca", olhar: 0.7, cima: 0.6 }))) + letras("Alexandre", 260, 420, 82, t, 0.15, "#fff") + letras("Rufo", 850, 420, 82, t, 0.75, "#fff");
   }, { tr: "luz" }),
-  V2("Mc 15,21", "que vinha do campo,", (t, d) => {
+  V2("Mc 15,21", "vinha do campo e passava por ali.", (t, d) => {
     const x = 420 + t * 90, c = [lerp(500, 570, t / d), 790, 1.04];
     return lavoura2(c, t) + cam(c, cireneu2(x, 1220, 2.1, t, { anda: "anda", cara: "sereno", olhar: 0.4 })) + bando(820 - t * 60, 420, t, 4, "#8a5a50");
   }, { tr: "funde", som: [[0.1, "passaros"]] }),
-  V2("Mc 15,21", "e o obrigaram a carregar", (t, d) => {
+  V2("Mc 15,21", "Eles o obrigaram a carregar", (t, d) => {
     const u = sai(t / 0.6), c = [540, 790, lerp(1.04, 1.12, t / d)];
     return LADEIRA(c, t, "tarde", { luz: [820, 520, 700] }) + cam(c, vulto(vezes(4, (i) => P(["mulher", "homem", "idoso", "mulher"][i], [-330, -140, 1190, 1380][i], 1160, 1.6, t, { k: i * 2, pose: "maos", dir: i > 1 ? -1 : 1 })), "#6b4450") + simao(360, 1225, 2.3, t, { pose: [[0, "maos"], [0.4, "peito"]], cara: "surpresa", olhar: [[0, 0.7], [1, 0.3]] }) + sold(1, lerp(960, 760, u), 1225, 2.25, t, { dir: -1, pose: [[0, "leva"], [0.8, "aponta"]], fala: 1, olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),

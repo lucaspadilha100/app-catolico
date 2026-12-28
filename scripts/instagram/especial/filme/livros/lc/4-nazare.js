@@ -59,7 +59,7 @@ const planos = [
     const x = 180 + Math.min(t, 1.2) * 150, u = ease((t - 0.9) / 0.35), c = vem(t, d, 1, 1.1);
     return nazare(c, t, "tarde") + cam(c, porta(t, 790, 1180, 1.35, 1 - u) + (u < 0.9 ? op(1 - u, P("homem2", 790, 1165, 1.6, t, { dir: -1, pose: "nega", cara: "bravo", olhar: 0.6 })) : "") + P("idoso", x, 1225, 2.2, t, { anda: t < 1.2 ? "anda" : 0, pose: t < 1.2 ? undefined : "cajado4", cara: [[0, "feliz"], [1, "surpresa"]], olhar: 0.7, roupa: { tunica: "#c9a06a", manto: "#8a6a48", faixa: "#5a4028", calvo: 0, longo: 1, cabelo: "#f1ece0", pele: 1 } }) + (t >= 1.2 ? cajado(x + 180, 1160, 1.25) : cajado(x + 130, 1160, 1.25)));
   }, { tr: "funde", som: [[0, "passos"], [0.9, "porta"]] }),
-  JA(2, 24, "na sua pátria.", ["mc-6-1-6", "na sua terra,"], { som: [[0.2, "batida"], [0.5, "batida"]] }),
+  JA(2, 24, "na sua pátria.", ["mc-6-1-6", "menos na sua terra,"], { som: [[0.2, "batida"], [0.5, "batida"]] }),
   N4(3, 25, "Em verdade vos digo que havia", (t, d) => {
     const c = vem(t, d, 1.1, 1);
     return sinagoga(c, t) + cam(c, clarao(540, 780, 620, 0.7) + P("jesus", 540, 1170, 2.4, t, { pose: [[0, "maos"], [0.4, "apontaAlto"]], fala: 1, cara: "sereno", olhar: S(t * 2) * 0.5 }) + P("menino", 230, 1290, 2, t, { ajoelha: 1, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.7 }) + P("menina2", 850, 1290, 2, t, { dir: -1, ajoelha: 1, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.7, k: 3 }) + P("fariseu", -40, 1210, 2, t, { pose: "bracos", cara: "serio", olhar: 0.7, k: 4 }) + P("homem", 1120, 1210, 2, t, { dir: -1, pose: "bracos", cara: "serio", olhar: 0.7, k: 6 }));

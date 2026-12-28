@@ -23,7 +23,7 @@ POSES.salpica = (t) => ({ d: [92, -150 + S(t * 12) * 7], e: [-58, -84] });
 POSES.prova = (t) => ({ d: [36, -168 + S(t * 5) * 4], e: [-58, -84], frente: 1 });
 
 const planos = [
-  Q(1, 42, "E quem escandalizar", (t, d) => {
+  Q(1, 42, "Se alguém escandalizar", (t, d) => {
     const x = lerp(330, 780, t / d), c = [540, 790, 1.03];
     return colinas(c, t, "tarde") + multiplica("#8a7a9a", 0.3) + cam(c, chao() + P("menino", -90 + 60 * t, 1200, 1.8, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + fulano(x, 1200, 2.3, t, { anda: "anda", cara: "serio", olhar: [[0, 0.6], [d * 0.6, -0.7]], cima: [[0, -0.3], [d * 0.6, 0]] }) + g(420, 1262, 0.75, pedra(0.8)));
   }, { tr: "funde", musica: "noite", som: [[0.1, "batida"], [0.6, "passos"]] }),
@@ -31,7 +31,7 @@ const planos = [
     const c = [540, 790, lerp(1.04, 1.14, t / d)];
     return colinas(c, t, "ouro") + cam(c, clarao(540, 860, 720, 0.9) + P("jesus", 540, 1160, 2.4, t, { pose: "abre", cara: "riso", olhar: S(t * 1.5) * 0.4, cima: -0.5 }) + [["menina", 110, 1], ["menino2", 320, 1], ["menina2", 770, -1], ["menino", 970, -1]].map(([p, x, l], i) => P(p, x, 1235 + (i % 2) * 12, 2.1, t, { dir: l, pose: i % 2 ? "alegria" : "maos", cara: "riso", olhar: 0.6, cima: 0.5, k: i * 2 })).join(""));
   }, { tr: "luz", som: [[0.4, "risada"]] }),
-  Q(2, 42, "melhor seria que lhe amarrassem ao pescoço", (t, d) => {
+  Q(2, 42, "seria melhor para ele que lhe amarrassem ao pescoço", (t, d) => {
     const u = ease(t / (d * 0.75)), c = [540, 800, lerp(1.02, 1.14, t / d)], L = 1200;
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(540, 860, 620, 0.5) + g(540, 1235, 1.5, pedra(1.4)) + g(540, 900, 1.12, mo()) + `<path d="M-500 640 Q0 800 300 850 T540 900 M540 900 Q720 960 820 1080 T1700 1230" fill="none" stroke="#5c3b22" stroke-width="38" stroke-linecap="round" stroke-dasharray="${L * 1.6}" stroke-dashoffset="${n1(L * 1.6 * (1 - u))}"/><path d="M-500 640 Q0 800 300 850 T540 900 M540 900 Q720 960 820 1080 T1700 1230" fill="none" stroke="#d9b071" stroke-width="26" stroke-linecap="round" stroke-dasharray="${L * 1.6}" stroke-dashoffset="${n1(L * 1.6 * (1 - u))}"/>` + g(540, 900, pop(t, d * 0.7, 0.3), `<circle r="40" fill="#c99a58" stroke="#5c3b22" stroke-width="7"/><path d="M-24 -14 Q0 12 26 -12 M-22 16 Q4 -6 24 18" stroke="#8a6234" stroke-width="7" fill="none" stroke-linecap="round"/>`));
   }, { tr: "funde", som: [[0.5, "batida"]] }),
@@ -135,11 +135,11 @@ const planos = [
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return casaDentro(c, t) + cam(c, clarao(560, 900, 640, 0.8) + P("mulher", 230, 1190, 2.3, t, { pose: "salpica", cara: "riso", olhar: 0.7, cima: -0.3 }) + P("menino", 900, 1200, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }) + g(560, 1160, 1, mesa(420, g(-60, -50, 1.5, `<path d="M-110 -30 H110 Q100 50 0 54 Q-100 50 -110 -30Z" fill="#a8643a"/><ellipse cy="-30" rx="110" ry="22" fill="#e0a04a"/><circle cx="-40" cy="-32" r="13" fill="#d9603f"/><circle cx="20" cy="-28" r="13" fill="#7fae5a"/><circle cx="60" cy="-34" r="11" fill="#d9603f"/>`) + g(240, -34, 1, saleiro()))) + cristais(470, 880, t, 12, 70, 170) + vezes(3, (i) => `<path d="M${450 + i * 60} ${n1(1000 - ((t * 60 + i * 30) % 90))} q-20 -30 0 -60 q20 -30 0 -60" stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" opacity=".45"/>`));
   }, { tr: "funde", musica: "gloria", som: [[0.4, "risada"]] }),
-  Q(13, 50, "mas, se perder o sabor,", (t, d) => {
+  Q(13, 50, "mas, se ele perder o sabor,", (t, d) => {
     const h = d * 0.42;
     return casaDentro([540, 740, 1.35], t) + clarao(500, 800, 800, 0.6) + P("idoso", 440, 1460, 3.2, t, { pose: t < h ? "prova" : "maos", cara: [[0, "feliz"], [h, "serio"], [h + 0.45, "surpresa"]], olhar: [[0, 0.3], [h, -0.7], [h + 0.4, 0.8]], cima: -0.2 }) + P("menina2", 860, 1450, 2.9, t, { dir: -1, pose: "maos", cara: [[0, "riso"], [h + 0.5, "surpresa"]], olhar: 0.7, cima: 0.4 }) + (t < h ? cristais(565, 960, t, 6, 40, 90) : "");
   }, { som: [[1, "batida"]] }),
-  Q(13, 50, "com que o temperareis?", (t, d) => {
+  Q(13, 50, "como lhe dareis sabor outra vez?", (t, d) => {
     const c = [540, 790, lerp(1.1, 1.02, t / d)];
     return casaDentro(c, t) + cam(c, clarao(540, 880, 640, 0.6) + P("idoso", 140, 1200, 2.1, t, { pose: "procura", cara: "surpresa", olhar: S(t * 3) * 0.8, cima: 0.4 }) + P("menina2", 350, 1215, 2, t, { pose: "nega", cara: "surpresa", olhar: 0.6 }) + P("menino", 730, 1215, 2, t, { dir: -1, pose: "nega", cara: "surpresa", olhar: 0.6 }) + P("mulher", 940, 1200, 2.1, t, { dir: -1, pose: "procura", cara: "surpresa", olhar: S(t * 3 + 2) * 0.8, cima: 0.4 }) + g(540, 1180, 1, mesa(330, g(0, -40, 1.3, `<path d="M-70 -34 H70 Q66 34 0 38 Q-66 34 -70 -34Z" fill="#c9663f"/><path d="M-60 -34 Q-30 -76 0 -82 Q30 -76 60 -34Z" fill="#b8b0a8"/><ellipse cy="-34" rx="70" ry="13" fill="#b8b0a8"/>`))));
   }, { som: [[0.5, "risada"]] }),

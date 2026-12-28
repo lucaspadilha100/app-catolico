@@ -38,15 +38,15 @@ const planos = [
     const u = ease(t / d);
     return parede(t) + clarao(540, 640, 1100, 0.9) + op(0.35 + 0.4 * u, raios(540, 640, 1300, t, 28, 0.8)) + rei15(540, 1500, lerp(3.4, 3.6, u), t, { pose: "maos", cara: [[0, "reza"], [0.8, "sereno"]], olhar: 0, cima: [[0, -0.3], [1.2, 0.15]] });
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  V15(19, "Batiam-lhe na cabeça com uma cana,", (t, d) => {
+  V15(19, "Batiam na cabeça dele com uma cana,", (t, d) => {
     const u = cl((t - 0.3) / 0.6), c = [540, 800, lerp(1, 1.1, t / d)];
     return patio(c, t, "tarde") + multiplica("#6a5a80", 0.5) + cam(c, clarao(340, 960, 460, 0.6) + g(lerp(560, 470, u), lerp(860, 1075, u * u) - 40 * Math.abs(S(u * 9)) * (1 - u), 1.5, cana(1, lerp(-20, -92, u))) + sold(1, 800, 1200, 2.35, t, { pose: [[0, "maos"], [0.7, "nosOlhos"]], cara: "triste", olhar: [[0, -0.5], [0.8, 0.7]], cima: -0.4, inclina: 7 }));
   }, { tr: "funde", som: [[0.7, "sombra"]] }),
-  V15(19, "cuspiam-lhe no rosto", (t, d) => {
+  V15(19, "cuspiam no seu rosto", (t, d) => {
     const c = [540, 780, lerp(1, 1.07, t / d)];
     return parede(t) + vulto(P("soldado", lerp(-80, 20, t / d), 1500, 3.4, t, { pose: "cruzados", olhar: 0.7 }) + P("soldado", lerp(1180, 1070, t / d), 1500, 3.4, t, { dir: -1, pose: "cruzados", olhar: 0.7 }), "#8a5f58") + clarao(540, 760, 760, 0.95) + rei15(540, 1530, 3.4, t, { cara: "reza", inclina: [[0, 0], [d, 5]], cima: -0.2 });
   }, { som: [[0.2, "vento"]] }),
-  V15(19, "e, pondo-se de joelhos, inclinavam-se diante dele.", (t, d) => {
+  V15(19, "e, de joelhos, inclinavam-se diante dele.", (t, d) => {
     const u = ease((t - 0.4) / 0.9), c = [540, 790, lerp(1.12, 1, t / d)];
     return patio(c, t, "tarde") + multiplica("#8a7a9a", 0.3) + cam(c, clarao(540, 700, 640, 1) + raios(540, 660, 800, t, 24, 0.35) + g(540, 1130, 1.5, bloco15()) + rei15(540, 1085, 2.2, t, { olhar: [[0, -0.3], [d, 0.3]] }) + [-230, 50, 1030, 1310].map((x, i) => sold(i, x, 1235, 1.95, t, { dir: x < 540 ? 1 : -1, ajoelha: [[0.3 + i * 0.1, 0], [1.1 + i * 0.1, 1]], pose: "noPeito", tomba: 13 * u, cima: -0.7 })).join(""));
   }, { tr: "funde", som: [[0.8, "batida"]] }),
@@ -54,15 +54,15 @@ const planos = [
     const c = [540, 780, lerp(1.1, 1, t / d)], v = t * 150;
     return patio(c, t, "tarde", { luz: 0.6 }) + multiplica("#6a5a88", 0.45) + cam(c, vulto(P("soldado", 60 - v, 1150, 1.7, t, { dir: -1, anda: "anda" }) + P("soldado", 1020 + v, 1150, 1.7, t, { anda: "anda", k: 3 }), "#4a3040") + clarao(540, 860, 560, 0.9) + rei15(540, 1200, 2.15, t, { cara: "reza", olhar: 0, inclina: 4 }) + g(300, 1080, 0.95, cana(1, 84))) + poeira(t, 22);
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  V15("20a", "tiraram-lhe a púrpura,", (t, d) => {
+  V15("20a", "tiraram o manto de púrpura", (t, d) => {
     const u = cl((t - 0.1) / 1), c = [540, 800, lerp(1, 1.1, t / d)];
     return patio([540, 860, 1.25], t, "tarde") + multiplica("#7a6a90", 0.35) + cam(c, clarao(540, 900, 520, 0.6) + (u < 1 ? g(540 + S(t * 4) * 50, lerp(330, 1010, u * u), [1.7, lerp(1.7, 0.9, u * u)], pano15("#6a2f86", "#4f2068", 1, t)) : g(540, 1120, 1.9, `<path d="M-130 16 Q-120 -40 -60 -36 Q0 -64 60 -34 Q122 -38 134 14 Q0 44 -130 16Z" fill="#6a2f86"/><path d="M-94 -8 Q-10 20 100 -8 M-40 -34 Q0 -10 50 -32" stroke="#4f2068" stroke-width="8" fill="none" stroke-linecap="round"/>`)) + poeirinha(540, 1120, t, 1.05));
   }, { som: [[0.3, "vento"]] }),
-  V15("20a", "vestiram-lhe as suas próprias roupas", (t, d) => {
+  V15("20a", "e vestiram Jesus com as roupas dele.", (t, d) => {
     const u = ease((t - 0.3) / 0.8), c = [540, 790, 1.06];
     return patio(c, t, "tarde") + cam(c, clarao(420, 800, 620, 0.9) + sold(1, lerp(860, 760, u), 1210, 2.05, t, { dir: -1, pose: "oferece", cara: "triste", olhar: 0.7 }) + (u < 0.98 ? calmo(P("jesus", 400, 1210, 2.35, t, { cara: "sereno", pose: "maos", olhar: 0.6, roupa: { manto: "#f7f1e6" } })) + g(lerp(640, 420, u), lerp(1000, 960, u), lerp(1, 1.5, u), pano15("#b5332f", "#8f2624", 1, t)) : J(400, 1210, 2.35, t, { pose: "maos", olhar: 0.6 })));
   }, { tr: "funde" }),
-  V15("20a", "e o levaram para fora, para crucificá-lo.", (t, d) => {
+  V15("20a", "Então o levaram para fora, para crucificá-lo.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1, 1.1, u)], x = lerp(400, 560, u), s = lerp(1.75, 1.45, u), y = lerp(1180, 1130, u);
     return ret("#4a3444") + cam(c, `<rect x="-1200" y="-300" width="3500" height="1500" fill="#5f4350"/>${vezes(45, (i) => `<rect x="${-1100 + (i % 9) * 390 + (Math.floor(i / 9) % 2) * 180}" y="${100 + Math.floor(i / 9) * 210}" width="360" height="180" rx="18" fill="#fff" opacity=".05"/>`)}<path d="M150 1130 V620 Q540 60 930 620 V1130Z" fill="url(#ceu-ouro)"/><path d="M150 1130 V620 Q540 60 930 620 V1130" fill="none" stroke="#3a2634" stroke-width="40"/><path d="M-1200 1126 H2300 V2400 H-1200Z" fill="#7a5560"/><path d="M190 1126 H890 L1180 2300 H-100Z" fill="#e8b98a"/>` + clarao(540, 760, 760, 1) + raios(540, 720, 1100, t, 24, 0.35) + halo(x, y - 226 * s, 82 * s) + vulto(P("soldado", x - 165 * s, y, s * 0.86, t, { anda: "anda", k: 2 }) + P("soldado", x + 165 * s, y - 8, s * 0.86, t, { anda: "anda", k: 5 }) + P("jesus", x, y, s, t, { anda: "anda", pose: "maos", roupa: { aureola: 0 } }), "#3a2438"));
   }, { tr: "funde", som: [[0.1, "porta"], [0.8, "passos"]] }),

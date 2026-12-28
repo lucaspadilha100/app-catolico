@@ -84,11 +84,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1.25], [d, 540, 780, 1]]);
     return mar(c, t, { tempestade: 1 }) + clarao(540, 640, 1000, 0.9) + raios(540, 640, 1200, t, 26, 0.6) + cam(c, `<path d="M-900 1160 Q540 1090 2000 1160 V2400 H-900Z" fill="#5a4f5e"/>` + P("jesus", 540, 1180, 2.45, t, { pose: [[0, "peito"], [0.6, "abre"]], cara: "feliz", balanca: 1.2, olhar: 0 }) + [[60, 1.4], [1020, 1.4]].map(([x, s], i) => g(x, 1250, [s * 1.3, s * 0.5], vulto(t, i * 3))).join("")) + vezes(3, (i) => { const v = (t * 0.9 + i / 3) % 1; return `<circle cx="540" cy="660" r="${n1(260 + 620 * v)}" fill="none" stroke="#fff3c8" stroke-width="${n1(14 * (1 - v))}" opacity="${(0.6 * (1 - v)).toFixed(2)}"/>`; });
   } },
-  { f: 6, ref: "Mc 3,12", t: "Mas ele os repreendia severamente", som: [[0.35, "vento"], [0.8, "vento"]], d: (t, d) => {
+  { f: 6, ref: "Mc 3,12", t: "Mas ele os repreendia severamente,", som: [[0.35, "vento"], [0.8, "vento"]], d: (t, d) => {
     const v = ease((t - 0.45) / 0.9);
     return praia([460, 740, 1.4], t, "noite") + multiplica("#4a4a80", 0.5 * (1 - v)) + clarao(380, 700, 700 + 400 * v, 0.8) + [[830, 760, 1.6], [980, 1000, 1.9], [760, 1130, 1.7]].map(([x, y, s], i) => op(1 - v, g(x + v * 620, y - v * 160, s * (1 - 0.4 * v), vulto(t, i * 2), 30 * v))).join("") + P("jesus", 380, 1500, 3.4, t, { pose: [[0, "peito"], [0.35, "aponta"]], fala: [[0, 0], [0.35, 1]], cara: "serio", olhar: 0.8, balanca: -0.8 }) + (v > 0 && v < 1 ? vezes(8, (i) => `<path d="M${n1(560 + v * 500 + i * 30)} ${540 + i * 90} q70 ${n1(S(t * 6 + i) * 24)} 200 0" stroke="#fff3c8" stroke-width="9" fill="none" stroke-linecap="round" opacity=".6"/>`) : "");
   } },
-  { f: 6, ref: "Mc 3,12", t: "para que não o dessem a conhecer.", tr: "funde", som: [[0.2, "agua"]], d: (t, d) => {
+  { f: 6, ref: "Mc 3,12", t: "para que não dissessem quem ele era.", tr: "funde", som: [[0.2, "agua"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1], [d, 540, 800, 1.22]]);
     return praia(c, t, "ouro") + cam(c, clarao(540, 860, 520, 0.7) + P("jesus", 540, 1190, 2.3, t, { pose: [[0, "abre"], [0.45, "nega"], [1.25, "peito"]], cara: "feliz", olhar: [[0, -0.6], [1, -0.6], [1.4, 0.6]], cima: -0.1 }) + P("menino2", 200, 1250, 2.2, t, { pose: [[0, "alegria"], [0.8, "cobre"]], cara: [[0, "riso"], [0.8, "surpresa"]], olhar: 0.7, cima: 0.4 }) + P("menina", 880, 1250, 2.2, t, { dir: -1, pose: [[0, "alegria"], [1, "cobre"]], cara: [[0, "riso"], [1, "surpresa"]], olhar: 0.7, cima: 0.4, k: 5 }) + g(t < 1.1 ? 720 - t * 60 : 654, 1310, 0.95, siri(t < 1.1 ? t : 1.1)));
   } },

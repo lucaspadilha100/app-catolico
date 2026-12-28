@@ -29,7 +29,7 @@ const planos = [
     return calvario([700, 960, 1.6], t, "noite", { semCidade: 1 }) + cam(c, clarao(540, 820, 560, 0.7) + `<path d="M-900 1090 H2000 V2400 H-900Z" fill="#3f3a5a"/><path d="M-900 1090 H2000 V1118 H-900Z" fill="#5a5478"/>` + g(830, 1092, 1.3, jarra2("#8a5a3a")) + g(lerp(560, 480, u), lerp(1040, 760, u), 2, esponja2()) + mao27(lerp(470, 390, u), lerp(1060, 790, u), -1, "#5f7088", PELE[3], 1.1));
   }),
   M27(48, 48, "ensopou-a em vinagre,", 0, { usa: ["15-morte", "ensopou uma esponja em vinagre,", { v: 1, z: 1.06 }], som: [[0.3, "agua"]] }),
-  M27(48, 48, "colocou-a numa cana", 0, { usa: ["15-morte", "colocou-a numa cana", { v: 1, z: 1.05 }] }),
+  M27(48, 48, "colocou-a numa cana", 0, { usa: ["15-morte", "prendeu-a numa cana", { v: 1, z: 1.05 }] }),
   M27(48, 48, "e lhe dava de beber.", (t, d) => {
     const u = ease(t / 1), c = z27(t, d, 1.05, 1.15, 540, 640);
     return calvario(c, t, "noite", { luz: [540, 480, 800], semCidade: 1 }) + cam(c, clarao(540, 540, 420, 0.7) + cruz2(540, 1000, 1.15, t, { cabeca: -9 }) + vulto(P("homem", 230, 1160, 1.4, t, { pose: "ergue", cima: 0.7 }), "#1b1d3c") + g(352, 830, 0.78, vara2(430) + esponja2(-440, 1), lerp(-24, 12, u)));
@@ -110,14 +110,14 @@ const planos = [
     const c = z27(t, d, 1.05, 1);
     return calvario([700, 780, 1.05], t, "tarde", { luz: [820, 620, 900] }) + cam(c, tresCruzes(830, 960, 0.42, t, { quieto: 1 }) + clarao(330, 940, 480, 0.5) + [[0, 130], [1, 330], [2, 520]].map(([i, x], k) => dama(i, x, 1230 + (k % 2) * 14, 1.9, t, { cara: "triste", pose: ["noPeito", "ora", "abraca"][k], olhar: 0.7, cima: 0.4 })).join(""));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  M27(55, 55, "muitas mulheres que tinham seguido Jesus", 0, { usa: ["15-morte", "E muitas outras,", { v: 1, z: 1.05 }] }),
-  M27(55, 55, "desde a Galileia,", 0, { usa: ["15-morte", "que seguiam Jesus quando ele estava na Galileia", { v: 1, z: 1.05 }], tr: "luz", som: [[0.2, "passos"], [0.8, "passaros"]] }),
+  M27(55, 55, "muitas mulheres que tinham seguido Jesus", 0, { usa: ["15-morte", "Estavam ali também muitas outras,", { v: 1, z: 1.05 }] }),
+  M27(55, 55, "desde a Galileia,", 0, { usa: ["15-morte", "Elas seguiam Jesus quando ele estava na Galileia", { v: 1, z: 1.05 }], tr: "luz", som: [[0.2, "passos"], [0.8, "passaros"]] }),
   M27(55, 55, "servindo-o no que precisava.", (t, d) => {
     const c = z27(t, d, 1.02, 1.08);
     return memoria(praia(c, t, "dia") + cam(c, clarao(540, 860, 620, 0.6) + J(300, 1210, 2.2, t, { pose: "acolhe2", cara: "feliz", olhar: 0.6 }) + dama(0, 610, 1220, 2, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7, mao: g(-6, -10, 0.55, pao27()) }) + dama(2, 860, 1225, 1.95, t, { dir: -1, pose: "jarro27", cara: "feliz", olhar: 0.6, mao: g(-38, 30, 0.5, jarra2("#c2703f")) })));
   }, { pausa: 0.6 }),
-  M27(56, 56, "Entre elas estavam Maria Madalena,", 0, { usa: ["15-morte", "Entre elas, Maria Madalena,", { z: 1 }], tr: "funde" }),
-  M27(56, 56, "Maria, mãe de Tiago e de José,", 0, { usa: ["15-morte", "Maria, mãe de Tiago Menor e de José,", { z: 1 }] }),
+  M27(56, 56, "Entre elas estavam Maria Madalena,", 0, { usa: ["15-morte", "Entre elas estavam Maria Madalena;", { z: 1 }], tr: "funde" }),
+  M27(56, 56, "Maria, mãe de Tiago e de José,", 0, { usa: ["15-morte", "Maria, mãe de Tiago Menor e de José;", { z: 1 }] }),
   M27(56, 56, "e a mãe dos filhos de Zebedeu.", (t, d) => calvario([700, 740, 1.4], t, "tarde", { semCidade: 1, luz: [820, 460, 700] }) + dama(2, 540, 1500, lerp(3.2, 3.35, t / d), t, { cara: "triste", pose: "noPeito", olhar: 0.6, cima: 0.6 }) + letras("Mãe de Tiago e João", 540, 420, 88, t, 0.2, "#fff0d0"), { pausa: 0.9 }),
 ];
 const pao27 = () => g(0, 0, 1, `<path d="M-90 10 Q-96 -54 -30 -60 H30 Q96 -54 90 10 Q0 34 -90 10Z" fill="#d99a4e"/><path d="M-46 -40 l14 34 M-6 -48 l12 38 M36 -44 l10 34" stroke="#b5743a" stroke-width="8" stroke-linecap="round"/>`);

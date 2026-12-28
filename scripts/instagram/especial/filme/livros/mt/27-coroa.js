@@ -64,6 +64,6 @@ const planos = [
     const c = z27(t, d, 1.02, 1.08);
     return patio(c, t, "tarde") + cam(c, clarao(540, 820, 700, 0.95) + roupas0(930, 1130) + jesus2(500, 1225, 2.5, t, { pose: [[0, "maos"], [0.6, "peito"]], olhar: [[0, 0], [1, 0.2]], cima: [[0, -0.3], [1, 0.5]] }));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  M27(31, 31, "e o levaram para crucificá-lo.", 0, { usa: ["15-coroa", "e o levaram para fora, para crucificá-lo.", { v: 1, z: 1.05 }], pausa: 1, som: [[0.1, "porta"], [0.8, "passos"]] }),
+  M27(31, 31, "e o levaram para crucificá-lo.", 0, { usa: ["15-coroa", "Então o levaram para fora, para crucificá-lo.", { v: 1, z: 1.05 }], pausa: 1, som: [[0.1, "porta"], [0.8, "passos"]] }),
 ];
 const roupas0 = (x, y) => g(x, y, 1.1, `<rect x="-150" y="0" width="300" height="38" rx="10" fill="#b58a5c"/><path d="M-124 38 H-92 V110 H-124Z M92 38 H124 V110 H92Z" fill="#8a6240"/><path d="M-110 0 Q-90 -46 -20 -40 Q50 -54 104 -20 L96 30 Q40 14 -20 34 Q-80 20 -110 0Z" fill="${ESCARLATE.manto}"/>`);

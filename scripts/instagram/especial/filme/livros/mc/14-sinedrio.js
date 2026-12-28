@@ -97,7 +97,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return conselho([540, 740, 1.25], t) + cam(c, halo(800, 1340, 2.5, 0.9) + preso(810, 1340, 2.5, t, { dir: -1, olhar: 0.6 }) + chefe(0, 270, 1340, 2.5, t, { pose: [[0, "maos"], [0.7, "acolhe"]], fala: [[0, 0], [0.8, 1]], olhar: 0.7 }));
   }),
-  V(9, 60, "ao que estes testemunham contra ti?”", (t, d) => {
+  V(9, 60, "a essas acusações contra ti?”", (t, d) => {
     const c = chaves(t, [[0, 420, 780, 1.08], [d, 660, 780, 1.08]]);
     return conselho(c, t) + cam(c, [0, 1, 2, 3].map((k, i) => teste(k, -60 + i * 260, 1260 + (i % 2) * 20, 2.05, t, { pose: i % 2 ? "maos" : "peito", cara: i % 2 ? "firme" : "serio", olhar: 0.7 })).join("") + chefe(0, 1010, 1270, 2.3, t, { dir: -1, pose: "acolhe", fala: 1, olhar: 0.7 }));
   }),
@@ -115,7 +115,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return conselho([540, 740, 1.25], t, { semLuz: 1 }) + contra(0.25) + cam(c, clarao(690, 780, 700, 0.9) + preso(700, 1370, 2.75, t, { dir: -1, olhar: [[0, 0.6], [1, 0]], cima: [[0, 0], [1, 0.3]] }) + chefe(0, 160, 1370, 2.4, t, { pose: "oferece", fala: [[0, 1], [d - 0.4, 0]], olhar: 0.7 }));
   }),
-  V(12, 62, "Jesus disse: “Eu o sou.", (t, d) => { const u = ease((t - 0.4) / 0.9); return conselho([540, 720, 1.4], t, { semLuz: 1 }) + clarao(540, 740, 1000 * (0.7 + 0.5 * u), 1) + raios(540, 740, 1500 * u, t, 34, 0.55) + feixe(540, -200, 540, 1400, 130, 620, 0.5 * u) + preso(540, 1500, lerp(3.3, 3.5, ease(t / d)), t, { cara: [[0, "serio"], [0.7, "feliz"]], fala: [[0, 0], [0.7, 1], [d - 0.3, 0]], olhar: 0, cima: 0.2 }); }, { tr: "luz", musica: "gloria", som: [[0.5, "coro"]] }),
+  V(12, 62, "Jesus disse: “Eu sou.", (t, d) => { const u = ease((t - 0.4) / 0.9); return conselho([540, 720, 1.4], t, { semLuz: 1 }) + clarao(540, 740, 1000 * (0.7 + 0.5 * u), 1) + raios(540, 740, 1500 * u, t, 34, 0.55) + feixe(540, -200, 540, 1400, 130, 620, 0.5 * u) + preso(540, 1500, lerp(3.3, 3.5, ease(t / d)), t, { cara: [[0, "serio"], [0.7, "feliz"]], fala: [[0, 0], [0.7, 1], [d - 0.3, 0]], olhar: 0, cima: 0.2 }); }, { tr: "luz", musica: "gloria", som: [[0.5, "coro"]] }),
   V(12, 62, "E vereis o Filho do Homem", (t, d) => {
     const u = ease(t / (d * 0.8)), c = [540, lerp(860, 760, u), 1.03];
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, 560, 1200, 1) + raios(540, 560, 1700 * u, t, 36, 0.6) + cam(c, nuvens(t, lerp(900, 1060, u), 9, "#ffe3b0"), 0.7) + cam(c, J(540, lerp(1130, 1180, u), lerp(1.2, 1.9, u), t, { pose: "abre", cara: "feliz", roupa: { tunica: "#ffffff", manto: "#fffbea", faixa: "#ffe28a" } }) + nuvens(t, 1230));
@@ -144,7 +144,7 @@ const planos = [
     const c = zum(t, d, 1.08, 1);
     return sessao(t, c, (i) => ({ pose: "queixo", olhar: S(t * 2 + i * 2) * 0.8 })) + cam(c, chefe(0, 540, 1245, 2.15, t, { pose: [[0, "maos"], [0.3, "acolhe"]], fala: 1, olhar: S(t * 3) * 0.8 }));
   }),
-  V(15, 64, "E todos o julgaram réu de morte.", (t, d) => {
+  V(15, 64, "E todos o julgaram merecedor da morte.", (t, d) => {
     const c = zum(t, d, 1, 1.1), u = (i) => cl((t - 0.2 - i * 0.12) * 3);
     return conselho(c, t, { semLuz: 1 }) + contra(0.55) + cam(c, op(0.85, recorte(vezes2(9, (i) => -330 + i * 217).map((x, i) => chefe(i + 1, x, 1120, 1.55, t, { pose: u(i) > 0.5 ? "alto" : "maos" })).join(""), "#231d3a")) + feixe(540, -200, 540, 1240, 90, 330, 0.5) + halo(540, 1245, 2.1, 1) + preso(540, 1245, 2.1, t, { cara: "triste", olhar: 0, cima: [[0, 0], [1.2, 0.6]] }));
   }, { tr: "funde", som: [[0.4, "sombra"], [1.1, "trovao"]] }),

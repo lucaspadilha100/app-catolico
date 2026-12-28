@@ -35,15 +35,15 @@ const planos = [
     const x = 330 + t * 130, c = [x + 110, 790, 1];
     return cam(c, ceu("dia"), 0.08) + cam(c, nuvem(-60 + t * 14, 300, 1) + nuvem(820 + t * 9, 230, 0.8), 0.2) + cam(c, monte(960, 60, 1, "#a9d08a"), 0.5) + cam(c, `<path d="M-1200 1070 H2600 V2400 H-1200Z" fill="#9ccf78"/>` + caminhoClaro + vezes(5, (i) => g(-620 + i * 190, 1080, 1, casa(200, 230 + (i % 2) * 60, ["#e8cfa6", "#f1dcb8", "#dfc297"][i % 3]))) + vezes(6, (i) => g(620 + i * 260, 1090, 0.9, arvore(t, i))) + g(x - 330 - Math.abs(S(t * 2)) * 30, 1280, 1.2, galinha(t, 0, { corre: 1 })) + cego(x - 60, 1215, 2.1, t, { anda: "anda", pose: "segue", cara: "dorme", cima: 0.2 }) + P("jesus", x + 245, 1205, 2.2, t, { anda: "anda", pose: "puxa", cara: "feliz", olhar: [[0, 0.5], [d * 0.4, -0.7]] }));
   }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "passaros"]] }),
-  V8(3, 23, "Cuspiu nos seus olhos,", (t, d) => {
+  V8(3, 23, "Cuspiu nos olhos dele,", (t, d) => {
     const u = ease((t - 0.3) / 0.5);
     return campo([540, 740, 1.4], t) + clarao(480, 900, 520, 0.7) + cego(380, 1530, 3.7, t, { cara: "reza", cima: 0.3, balanca: 0.4 }) + P("jesus", lerp(1010, 945, u), 1500, 3.4, t, { dir: -1, pose: [[0, "maos"], [0.3, "toca"]], cara: "feliz", olhar: 0.7, inclina: 8 * u, tomba: 4 * u }) + (u > 0.8 ? vezes(6, (i) => { const v = cl((t - 0.8 - i * 0.07) / 0.7); return `<path d="M${n1(420 + i * 26 + (sem(i) - 0.5) * 40)} ${n1(905 + sem(i + 2) * 40 + 120 * v)} q9 18 0 26 q-14 -8 0 -26Z" fill="#c9ecfb" opacity="${(1 - v).toFixed(2)}"/>`; }) : "");
   }, { tr: "funde" }),
-  V8(3, 23, "impôs-lhe as mãos", (t, d) => {
+  V8(3, 23, "pôs as mãos sobre ele", (t, d) => {
     const u = ease((t - 0.15) / 0.6), c = [540, 790, 1.12];
     return campo(c, t) + cam(c, clarao(420, 740, 560 * u, 1) + raios(420, 740, 800 * u, t, 22, 0.55) + cego(360, 1225, 2.2, t, { ajoelha: 1, pose: "maos", cara: "reza", cima: 0.4 }) + P("jesus", 650, 1200, 2.6, t, { dir: -1, pose: "impoe", cara: "feliz", olhar: 0.6, cima: -0.5, inclina: 5 }));
   }, { tr: "luz", som: [[0.1, "coro"]] }),
-  V8(3, 23, "e perguntou se ele via alguma coisa.", (t, d) => {
+  V8(3, 23, "e perguntou se via alguma coisa.", (t, d) => {
     const c = chaves(t, [[0, 560, 790, 1.06], [d, 520, 800, 1.16]]), b = `translate(${n1(565 + S(t * 3) * 34)} ${n1(500 + C(t * 4) * 34)})`;
     return campo(c, t) + cam(c, cego(330, 1210, 2.4, t, { pose: [[0, "maos"], [d * 0.5, "estende"]], cara: "reza", cima: 0.4 }) + P("jesus", 800, 1200, 2.5, t, { dir: -1, pose: "oferece", fala: 1, cara: "feliz", olhar: 0.7, inclina: 5 }) + `<g transform="${b} scale(1.5)">${borboleta(t, "#ff9d4a")}</g>`);
   }, { tr: "funde", som: [[0.4, "passaros"]] }),

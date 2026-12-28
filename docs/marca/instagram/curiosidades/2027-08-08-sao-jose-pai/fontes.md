@@ -1,6 +1,6 @@
 # Fontes: Quem deu o nome a Jesus? (Reels de 08/08/2027, Dia dos Pais)
 
-- **O anjo e o nome:** Mt 1,20-21.25. "tu o chamarás pelo nome de Jesus" é trecho do v. 21 da Bíblia do app, sem mudar palavra.
+- **O anjo e o nome:** Mt 1,20-21.25. "tu lhe darás o nome de Jesus" é trecho do v. 21 da Bíblia do app, sem mudar palavra.
 - **Dar o nome era assumir como filho:** Francisco, Patris corde (08/12/2020), introdução: José "Teve a coragem de assumir a paternidade legal de Jesus, a quem deu o nome revelado pelo anjo"; "Entre os povos antigos, como se sabe, dar o nome a uma pessoa ou a uma coisa significava conseguir um título de pertença". A frase "este menino é meu filho" resume isso com as nossas palavras. https://www.vatican.va/content/francesco/pt/apost_letters/documents/papa-francesco-lettera-ap_20201208_patris-corde.html Conferido em 27/12/2026.
 - **José deu o nome na circuncisão:** Redemptoris custos, n. 12: ao dar o nome, José declara a paternidade legal e, "pronunciando esse nome, proclamou a missão deste menino, de ser o Salvador". Lido por WebFetch em 27/12/2026, no endereço do n. 21, abaixo.
 - **Jesus quer dizer "Deus salva":** Catecismo, 430. https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html Conferido em 27/12/2026.

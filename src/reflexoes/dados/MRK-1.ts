@@ -62,22 +62,22 @@ const parte: ParteDasReflexoes = {
     "MRK 2:13-17": {
       paragrafos: [
         "Jesus passa e vê Levi sentado no posto de cobrança de impostos. Os cobradores de impostos eram malvistos: trabalhavam para os romanos e muitas vezes cobravam mais do que deviam. Jesus diz apenas: “Segue-me.” E Levi se levanta e o segue.",
-        "Depois, na casa de Levi, muitos publicanos e pecadores se sentam à mesa com Jesus e os discípulos. Os escribas e os fariseus se escandalizam. Jesus responde: “Não são os sãos que precisam de médico, mas os doentes.” Ele não aprova o pecado, mas se aproxima do pecador para curá-lo. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846).",
+        "Depois, na casa de Levi, muitos publicanos e pecadores se sentam à mesa com Jesus e os discípulos. Os escribas e os fariseus se escandalizam. Jesus responde: “Quem precisa de médico não é quem tem saúde, são os doentes.” Ele não aprova o pecado, mas se aproxima do pecador para curá-lo. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846).",
         "É fácil nos colocarmos entre os justos que reparam nos outros. Mas a boa notícia só alcança quem se reconhece doente. Antes de julgar quem está longe da Igreja, lembremos que também nós fomos chamados quando ainda estávamos sentados no nosso posto. A mesa de Jesus continua aberta, e o médico continua passando.",
       ],
       pergunta: "Reconheço que preciso do médico, ou ainda me coloco entre os que não precisam?",
     },
     "MRK 2:18-22": {
       paragrafos: [
-        "Os discípulos de João e os fariseus jejuavam, e perguntam por que os discípulos de Jesus não jejuam. Jesus responde com a imagem de uma festa de casamento: “Podem os convidados das bodas jejuar enquanto o Esposo está com eles?” Os profetas falavam de Deus como esposo do seu povo. Jesus se apresenta como esse Esposo que chegou.",
-        "Ele não acaba com o jejum. Diz que virão dias em que o Esposo será tirado, “e então, naqueles dias, eles jejuarão”. Por isso a Igreja jejua, sobretudo na Quaresma e na Sexta-feira Santa, recordando a Paixão. Jesus fala também do remendo novo na roupa velha e do vinho novo que precisa de odres novos. O que ele traz não cabe num coração que só quer acrescentar um pouco de religião à vida de sempre.",
+        "Os discípulos de João e os fariseus jejuavam, e perguntam por que os discípulos de Jesus não jejuam. Jesus responde com a imagem de uma festa de casamento: “Por acaso os convidados do casamento podem jejuar enquanto o Esposo está com eles?” Os profetas falavam de Deus como esposo do seu povo. Jesus se apresenta como esse Esposo que chegou.",
+        "Ele não acaba com o jejum. Diz que virão dias em que o Esposo será tirado. “Então, naqueles dias, eles jejuarão.” Por isso a Igreja jejua, sobretudo na Quaresma e na Sexta-feira Santa, recordando a Paixão. Jesus fala também do remendo novo na roupa velha e do vinho novo que precisa de odres novos. O que ele traz não cabe num coração que só quer acrescentar um pouco de religião à vida de sempre.",
         "Às vezes queremos um Jesus que não mude nada em nós, um remendo para tapar um buraco. Mas ele é vinho novo e pede um coração renovado. Penitência e alegria andam juntas na vida cristã: jejuamos porque esperamos o Esposo, e nos alegramos porque ele já está conosco, sobretudo na Eucaristia.",
       ],
       pergunta: "Que odre velho em mim precisa ser renovado para receber a vida nova de Jesus?",
     },
     "MRK 2:23-28": {
       paragrafos: [
-        "Num sábado, os discípulos atravessam as plantações e apanham espigas. Os fariseus reclamam: isso não é permitido no dia de descanso. Jesus lembra Davi, que, com fome, comeu os pães reservados aos sacerdotes. E conclui: “O sábado foi feito por causa do homem, e não o homem por causa do sábado.”",
+        "Num sábado, os discípulos atravessam as plantações e apanham espigas. Os fariseus reclamam: isso não é permitido no dia de descanso. Jesus lembra Davi, que, com fome, comeu os pães reservados aos sacerdotes. E conclui: “O sábado foi feito para o homem, e não o homem para o sábado.”",
         "O dia do Senhor é um presente de Deus, para o descanso e o culto, e não um peso que esmaga a pessoa (CIC 2173). Jesus vai além: “o Filho do Homem é senhor também do sábado”. Ele tem autoridade sobre a lei porque é o próprio Senhor que a deu. Para os cristãos, o domingo, dia da Ressurreição, realiza plenamente o sentido do sábado (CIC 2175).",
         "Este texto ajuda a viver bem o domingo. Não como uma lista de proibições, nem como um dia qualquer, mas como tempo dado por Deus para estarmos com ele na Missa, com a família e com quem precisa. Guardar o domingo é deixar Deus devolver ao homem o descanso e a dignidade.",
       ],
@@ -157,7 +157,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 4:35-41": {
       paragrafos: [
-        "Ao cair da tarde, Jesus propõe atravessar o mar. Levanta-se uma grande tempestade, as ondas enchem o barco de água, e Jesus dorme na popa, sobre um travesseiro. Os discípulos o acordam com uma queixa: “Mestre, não te importa que pereçamos?”",
+        "Ao cair da tarde, Jesus propõe atravessar o mar. Levanta-se uma grande tempestade, as ondas enchem o barco de água, e Jesus dorme na popa, sobre um travesseiro. Os discípulos o acordam com uma queixa: “Mestre, não te importa que estejamos morrendo?”",
         "Jesus se levanta, repreende o vento e diz ao mar: “Cala-te, emudece!” Faz-se uma grande calmaria. Depois pergunta aos discípulos: “Por que sois tão medrosos? Ainda não tendes fé?” Eles ficam tomados de temor e se perguntam quem é este a quem até o vento e o mar obedecem. Na Escritura, só Deus manda no mar. O milagre revela quem está no barco com eles.",
         "Há tempestades em que parece que Deus dorme e não se importa. A queixa dos discípulos também é oração, e Jesus não a rejeita. Mas ele nos convida a uma fé que não depende da calmaria. Se ele está no barco, o barco não afunda. A Igreja, que o Catecismo compara a uma nau (CIC 845), é sacudida muitas vezes na história e atravessa o mar com o Senhor dentro.",
       ],
@@ -174,15 +174,15 @@ const parte: ParteDasReflexoes = {
     "MRK 5:21-43": {
       paragrafos: [
         "Jairo, chefe da sinagoga, se lança aos pés de Jesus: a filha está morrendo. No caminho, uma mulher que sofria havia doze anos de hemorragia toca por trás a roupa de Jesus, pensando: “Se eu tocar ao menos na sua roupa, ficarei curada.” E fica curada. Jesus para e procura quem o tocou. Ela conta toda a verdade, tremendo, e ouve: “Filha, a tua fé te salvou. Vai em paz.”",
-        "Enquanto isso, chega a notícia de que a menina morreu. Jesus diz a Jairo: “Não tenhas medo; somente crê.” Na casa, entre choro e zombaria, toma a mão da menina e diz: “Talitha cumi.” Ela se levanta e começa a andar. Duas mulheres, doze anos de sofrimento e doze anos de vida: Jesus vence a doença e a morte.",
-        "Muitos tocavam Jesus no meio do aperto, mas só uma o tocou com fé. Também nós estamos perto dele na Missa, na comunhão, nas orações de sempre. A diferença está na fé com que nos aproximamos. E quando tudo parece perdido, como para Jairo, Jesus repete: não tenhas medo, somente crê.",
+        "Enquanto isso, chega a notícia de que a menina morreu. Jesus diz a Jairo: “Não tenhas medo; basta crer.” Na casa, entre choro e zombaria, toma a mão da menina e diz: “Talitha cumi.” Ela se levanta e começa a andar. Duas mulheres, doze anos de sofrimento e doze anos de vida: Jesus vence a doença e a morte.",
+        "Muitos tocavam Jesus no meio do aperto, mas só uma o tocou com fé. Também nós estamos perto dele na Missa, na comunhão, nas orações de sempre. A diferença está na fé com que nos aproximamos. E quando tudo parece perdido, como para Jairo, Jesus repete: não tenhas medo, basta crer.",
       ],
       pergunta: "Com que fé eu me aproximo de Jesus quando o recebo na comunhão?",
     },
     "MRK 6:1-6": {
       paragrafos: [
         "Jesus volta à sua terra e ensina na sinagoga. Os conterrâneos ficam admirados, mas logo se fecham: “Não é este o carpinteiro, o filho de Maria?” Conheciam a família, o ofício, a casa. Justamente por isso não aceitavam que Deus falasse por meio dele. Os que o texto chama de irmãos de Jesus são parentes próximos, como a Igreja sempre ensinou (CIC 500).",
-        "Jesus diz que um profeta só não é honrado na sua terra e entre os seus. E o texto acrescenta algo duro: ele não pôde fazer ali milagre algum, a não ser curar alguns poucos doentes. Não por falta de poder, mas porque Deus não força a porta de quem não crê. Jesus “se admirava da falta de fé deles”, e seguiu pregando nas aldeias vizinhas.",
+        "Jesus diz que um profeta é honrado em toda parte, menos na sua terra e entre os seus. E o texto acrescenta algo duro: ele não pôde fazer ali milagre algum, a não ser curar alguns poucos doentes. Não por falta de poder, mas porque Deus não força a porta de quem não crê. Jesus “se admirava da falta de fé deles”, e seguiu pregando nas aldeias vizinhas.",
         "O risco de Nazaré é o de quem acha que já conhece Jesus. Crescemos ouvindo o Evangelho, e ele pode ficar familiar demais. Deus também nos fala por meio de pessoas simples e conhecidas: alguém da família, o padre da paróquia, um vizinho. Peçamos um coração que não se feche ao que vem de perto.",
       ],
       pergunta: "Será que alguma familiaridade com a fé me impede de me surpreender com Jesus?",
@@ -230,7 +230,7 @@ const parte: ParteDasReflexoes = {
     "MRK 7:14-23": {
       paragrafos: [
         "Jesus chama a multidão e ensina: o que entra no homem não o torna impuro; o que sai dele, isso sim. Os discípulos não entendem, e ele explica em casa: a comida vai para o ventre, não para o coração. Com isso, Jesus mostra que as regras sobre alimentos puros e impuros não prendem mais quem o segue (CIC 582).",
-        "Depois diz de onde vem o mal: “é de dentro, do coração dos homens, que saem os maus pensamentos”, e enumera adultérios, roubos, avarezas, fraudes, inveja, soberba e outras coisas. O pecado não é sujeira que vem de fora; nasce no coração, na liberdade de cada um (CIC 1853).",
+        "Depois diz de onde vem o mal: “é de dentro, do coração dos homens, que saem os maus pensamentos”, e enumera adultérios, roubos, avareza, fraudes, inveja, soberba e outras coisas. O pecado não é sujeira que vem de fora; nasce no coração, na liberdade de cada um (CIC 1853).",
         "É mais confortável culpar o mundo, os outros, as circunstâncias. Jesus nos leva a olhar para dentro. Não é para nos desanimar, mas para nos levar ao lugar certo da cura. Só Deus pode purificar o coração, e ele o faz pela sua graça, na oração, na Confissão e na Eucaristia. Um bom exame de consciência começa por aí.",
       ],
       pergunta: "Qual destes males eu reconheço que nasce do meu próprio coração?",
@@ -238,7 +238,7 @@ const parte: ParteDasReflexoes = {
     "MRK 7:24-30": {
       paragrafos: [
         "Jesus vai à região de Tiro e Sidônia, terra de pagãos, e uma mulher estrangeira se lança aos seus pés: a filha está possuída por um espírito impuro. A resposta de Jesus parece dura: “não é bom tirar o pão dos filhos e jogá-lo aos cães.” Os filhos eram o povo de Israel, a quem a promessa foi feita primeiro.",
-        "A mulher não se ofende nem desiste. Responde com humildade e inteligência: “É verdade, Senhor; mas também os cachorrinhos, debaixo da mesa, comem das migalhas que os filhos deixam cair.” Jesus atende: “Por causa do que disseste, vai.” E ela encontra a filha livre. A fé dessa mãe anuncia que a salvação é para todos os povos.",
+        "A mulher não se ofende nem desiste. Responde com humildade e inteligência: “É verdade, Senhor; mas também os cachorrinhos, debaixo da mesa, comem das migalhas que os filhos deixam cair.” Jesus atende: “Pela resposta que deste, podes ir.” E ela encontra a filha livre. A fé dessa mãe anuncia que a salvação é para todos os povos.",
         "Esta mulher ensina a rezar com perseverança. Não exige nem discute, mas também não larga. Aceita as migalhas, porque sabe que até as migalhas de Deus bastam. Quem reza por um filho em perigo entende essa mãe. Deus às vezes deixa a nossa fé ser provada para que ela cresça.",
       ],
       pergunta: "Por quem eu preciso continuar rezando, com humildade e sem desistir?",
@@ -254,7 +254,7 @@ const parte: ParteDasReflexoes = {
     "MRK 8:1-10": {
       paragrafos: [
         "Mais uma vez uma multidão está com Jesus há três dias, sem ter o que comer. Agora é ele quem toma a iniciativa: “Tenho compaixão desta multidão.” Sabe que alguns vieram de longe e podem desmaiar pelo caminho se forem mandados em jejum para casa.",
-        "Os discípulos parecem ter esquecido o que já viram: “De onde alguém poderá conseguir pão para saciá-los aqui, neste lugar deserto?” Jesus pergunta quantos pães têm. São sete. Ele dá graças, parte e entrega aos discípulos para distribuírem. Todos comem, ficam saciados e sobram sete cestos. O pão passa pelas mãos de Jesus antes de chegar ao povo pelas mãos dos discípulos.",
+        "Os discípulos parecem ter esquecido o que já viram: “Como alguém poderá conseguir pão para toda essa gente aqui, neste lugar deserto?” Jesus pergunta quantos pães têm. São sete. Ele dá graças, parte e entrega aos discípulos para distribuírem. Todos comem, ficam saciados e sobram sete cestos. O pão passa pelas mãos de Jesus antes de chegar ao povo pelas mãos dos discípulos.",
         "Jesus conhece o cansaço de quem caminha com ele e não quer que ninguém desfaleça no caminho. Por isso nos deu o Pão da Eucaristia, alimento para a viagem. Como os discípulos, às vezes esquecemos o que Deus já fez e voltamos a duvidar. A memória das graças passadas fortalece a fé para as necessidades de agora.",
       ],
       pergunta: "Tenho buscado no Pão da Eucaristia a força para o caminho?",
@@ -286,7 +286,7 @@ const parte: ParteDasReflexoes = {
     "MRK 8:27-33": {
       paragrafos: [
         "No caminho de Cesareia de Filipe, Jesus pergunta o que os homens dizem dele. As respostas são respeitosas: João Batista, Elias, um dos profetas. Depois pergunta aos discípulos: “E vós, quem dizeis que eu sou?” Pedro responde: “Tu és o Cristo.”",
-        "Pedro acertou o nome, mas não entendeu o caminho. Quando Jesus anuncia que o Filho do Homem vai sofrer muito, ser rejeitado, morrer e ressuscitar, Pedro o chama à parte para repreendê-lo. A resposta de Jesus é forte: “Afasta-te de mim, Satanás, porque não tens gosto pelas coisas de Deus, mas pelas dos homens.” Sem perceber, Pedro repetia a tentação de um Messias sem cruz.",
+        "Pedro acertou o nome, mas não entendeu o caminho. Quando Jesus anuncia que o Filho do Homem vai sofrer muito, ser rejeitado, morrer e ressuscitar, Pedro o chama à parte para repreendê-lo. A resposta de Jesus é forte: “Afasta-te de mim, Satanás, porque não pensas nas coisas de Deus, mas nas coisas dos homens.” Sem perceber, Pedro repetia a tentação de um Messias sem cruz.",
         "A pergunta de Jesus é feita a cada um de nós, e não à multidão. Responder bem não é só repetir o Credo, mas aceitar o Cristo inteiro, também o crucificado. Muitas vezes queremos um Deus que resolva os problemas sem passar pela cruz. Pedro precisou aprender, e aprendeu. Nós também podemos.",
       ],
       pergunta: "Quem é Jesus para mim quando chega a cruz?",
@@ -318,7 +318,7 @@ const parte: ParteDasReflexoes = {
     "MRK 9:38-40": {
       paragrafos: [
         "João conta a Jesus que viram um homem expulsando demônios em seu nome e o proibiram, porque “ele não nos segue”. Parece zelo: para eles, o bem só valeria se viesse do grupo deles.",
-        "Jesus corrige: “Não o proibais.” Quem faz um milagre em seu nome não vai falar mal dele logo depois. E acrescenta: “Quem não é contra vós é a vosso favor.” O Espírito de Deus não está preso aos nossos limites. A Igreja reconhece que elementos de santificação e de verdade podem existir também fora dos seus limites visíveis, e que eles vêm de Cristo e chamam à unidade (CIC 819).",
+        "Jesus corrige: “Não o proibais.” Quem faz um milagre em seu nome não vai falar mal dele logo depois. E acrescenta: “Quem não é contra vós está do vosso lado.” O Espírito de Deus não está preso aos nossos limites. A Igreja reconhece que elementos de santificação e de verdade podem existir também fora dos seus limites visíveis, e que eles vêm de Cristo e chamam à unidade (CIC 819).",
         "Nas paróquias, nos movimentos e nas famílias, é fácil olhar com desconfiança para quem faz o bem de outro jeito. Jesus nos ensina a nos alegrarmos com o bem, venha de onde vier, sem perder a fidelidade à Igreja. A pergunta não é se a pessoa é dos nossos, mas se está servindo a Cristo.",
       ],
       pergunta: "Tenho me alegrado com o bem que os outros fazem, mesmo quando não são do meu grupo?",
@@ -373,7 +373,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 16:9-15": {
       paragrafos: [
-        "Este trecho reúne as aparições de Jesus ressuscitado. Primeiro a Maria Madalena, que vai anunciar aos que estavam tristes, e eles não acreditam. Depois a dois discípulos que iam a caminho, e também a eles não dão crédito. Por fim, Jesus aparece aos onze à mesa e repreende “a incredulidade e a dureza de coração deles”.",
+        "Este trecho reúne as aparições de Jesus ressuscitado. Primeiro a Maria Madalena, que vai anunciar aos que estavam tristes, e eles não acreditam. Depois a dois discípulos que iam a caminho, e também a eles não dão crédito. Por fim, Jesus aparece aos onze à mesa e repreende “a falta de fé e a dureza de coração deles”.",
         "Os primeiros a ouvir a notícia da Ressurreição foram também os primeiros a duvidar. O Evangelho não esconde isso. Mostra que a fé dos apóstolos não nasceu de credulidade fácil, mas do encontro real com o Ressuscitado (CIC 644). E, mesmo depois de repreendê-los, Jesus os envia: “Ide por todo o mundo e pregai o Evangelho a toda criatura.”",
         "Maria Madalena, de quem Jesus tinha expulsado sete demônios, é a primeira testemunha. Deus escolhe os pequenos e os que foram muito perdoados. Também nós somos chamados a crer no testemunho dos que viram e a levar adiante a notícia, mesmo sendo fracos. Jesus confia a sua Ressurreição a discípulos que ainda estão aprendendo a crer.",
       ],
@@ -533,7 +533,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 16:1-7": {
       paragrafos: [
-        "Passado o sábado, Maria Madalena, Maria, mãe de Tiago, e Salomé vão bem cedo ao sepulcro com aromas para embalsamar Jesus. No caminho se preocupam: “Quem vai remover para nós a pedra da entrada do sepulcro?” Ao chegar, veem que a pedra, muito grande, já foi removida.",
+        "Passado o sábado, Maria Madalena, Maria, mãe de Tiago, e Salomé vão bem cedo ao sepulcro com perfumes para embalsamar Jesus. No caminho se preocupam: “Quem vai remover para nós a pedra da entrada do sepulcro?” Ao chegar, veem que a pedra, muito grande, já foi removida.",
         "Dentro, um jovem vestido de branco lhes diz: “Não tenhais medo. Procurais Jesus Nazareno, que foi crucificado. Ele ressuscitou, não está aqui.” O Crucificado é o Ressuscitado: é o mesmo Jesus. E as mulheres recebem uma missão: avisar os discípulos “e a Pedro”. Pedro, que o negara, é lembrado pelo nome. Jesus vai adiante deles para a Galileia, onde tudo começou.",
         "Muitas vezes vamos ao encontro de Deus como aquelas mulheres, preocupados com pedras grandes demais para nós. Na noite da Páscoa, a Igreja anuncia que a pedra já foi removida. Nenhum pecado, nenhuma morte, nenhuma tristeza é maior do que a vitória de Cristo. E ele nos espera na nossa Galileia, na vida de todos os dias.",
       ],
@@ -549,7 +549,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 2:23-3:6": {
       paragrafos: [
-        "São duas cenas em dia de sábado. Na primeira, os discípulos apanham espigas ao passar pelas plantações, e os fariseus reclamam. Jesus lembra Davi e declara: “O sábado foi feito por causa do homem, e não o homem por causa do sábado.” Na segunda, na sinagoga, um homem com a mão seca está diante de todos, e alguns observam Jesus para acusá-lo.",
+        "São duas cenas em dia de sábado. Na primeira, os discípulos apanham espigas ao passar pelas plantações, e os fariseus reclamam. Jesus lembra Davi e declara: “O sábado foi feito para o homem, e não o homem para o sábado.” Na segunda, na sinagoga, um homem com a mão seca está diante de todos, e alguns observam Jesus para acusá-lo.",
         "Jesus pergunta se no sábado é permitido fazer o bem ou o mal, salvar uma vida ou tirá-la. Ninguém responde. Ele se entristece com a dureza dos corações e diz ao homem: “Estende a tua mão.” A mão fica curada. Em vez de alegria, a cura provoca um plano para matá-lo. Jesus se revela “senhor também do sábado”: o dia de Deus é para o bem do homem.",
         "Para nós, o domingo é o dia do Senhor, o dia da Ressurreição. Guardá-lo é participar da Missa, descansar, estar com a família e praticar as obras de misericórdia (CIC 2185). Não é peso nem lista de proibições, mas presente. E a pergunta de Jesus fica para cada um: neste dia, faço o bem ou me fecho em mim mesmo?",
       ],

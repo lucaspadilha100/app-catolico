@@ -4,7 +4,7 @@ const lavoura = (c, t, n = "dia") => { const q = COLINA[n]; return cam(c, ceu(n)
 const cireneu = (x, y, s, t, o = {}) => simao(x, y, s, t, { mao: g(6, 0, 0.9, enxada(1, 12)), pose: "leva", ...o });
 
 const planos = [
-  V15("21a", "Passava por ali um homem de Cirene,", (t, d) => {
+  V15("21a", "Um homem de Cirene,", (t, d) => {
     const x = 260 + t * 120, c = [lerp(500, 600, t / d), 780, 1.02];
     return lavoura(c, t) + cam(c, cireneu(x, 1215, 2.05, t, { anda: "anda", cara: "feliz", olhar: 0.5 })) + bando(700 - t * 60, 400, t, 4, "#fff");
   }, { musica: "caminho", tr: "funde", som: [[0.2, "passos"], [0.8, "passaros"]] }),
@@ -13,11 +13,11 @@ const planos = [
     const c = [540, 790, lerp(1.02, 1.1, t / d)], r = (x, tu, k, o) => P("menino2", x, 1240, 2.5, t, { k, cara: "riso", ...o, roupa: { tunica: tu, manto: tu, pele: 2, cabelo: "#17100a", faixa: "#5a3a2a" } });
     return memoria(casaDentro(c, t) + cam(c, clarao(540, 860, 560, 0.5) + simao(540, 1200, 2.4, t, { pose: "abre", cara: "riso", olhar: S(t * 2.4) * 0.7 }) + r(230, "#c9583f", 2, { pose: "abraca", olhar: 0.7, cima: 0.6 }) + r(850, "#3f8fa0", 5, { dir: -1, pose: "alegria", olhar: 0.7, cima: 0.6 }))) + letras("Alexandre", 260, 420, 82, t, 0.15, "#fff") + letras("Rufo", 850, 420, 82, t, 0.75, "#fff");
   }, { tr: "funde" }),
-  V15("21a", "que vinha do campo,", (t, d) => {
+  V15("21a", "vinha do campo e passava por ali.", (t, d) => {
     const x = 520 + t * 50, c = [lerp(520, 570, t / d), 790, 1.04];
     return lavoura(c, t, "ouro") + clarao(240, 520, 700, 0.7) + cam(c, cireneu(x, 1215, 2.1, t, { dir: 1, anda: "anda", cara: "feliz", olhar: 0.4, cima: [[0, 0.5], [1, 0]] }) + g(160, 1230, 1.15, ovelha(t)) + g(-60, 1235, 1.1, ovelha(t, 2)));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  V15("21b", "e o obrigaram a carregar", (t, d) => {
+  V15("21b", "Eles o obrigaram a carregar", (t, d) => {
     const u = sai(t / 0.6), c = [540, 790, lerp(1.04, 1.12, t / d)];
     return viela(c, t, "tempestade") + cam(c, vulto(P("homem", 1010, 1170, 1.7, t, { dir: -1, k: 2 }) + P("mulher", 1190, 1170, 1.7, t, { dir: -1, k: 5 }) + P("idoso", -120, 1170, 1.7, t, { k: 3 }), "#5a5670") + simao(400, 1210, 2.3, t, { pose: [[0, "maos"], [0.4, "peito"]], cara: "surpresa", olhar: 0.7 }) + sold(0, lerp(900, 750, u), 1210, 2.25, t, { dir: -1, pose: "leva", fala: 1, olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "batida"]] }),

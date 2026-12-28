@@ -39,7 +39,7 @@ const planos = [
   L23(25, 17, "por ocasião da festa.", POV("Por ocasião da festa,"), { pausa: 0.5, som: [[0.2, "passos"]] }),
   L23(26, 18, "Por isso todo o povo gritou a uma só voz:", POV("Todos responderam: “Seja crucificado!”"), { tr: "funde", musica: "tenso", som: [[1.3, "trovao"]] }),
   L23(26, 18, "“Mata este,", POV("e a fazer morrer Jesus."), { som: [[0.2, "sombra"]] }),
-  L23(26, 18, "e solta-nos Barrabás!”", PIL15("a pedir que lhes soltasse antes Barrabás."), { pausa: 0.5 }),
+  L23(26, 18, "e solta-nos Barrabás!”", PIL15("a pedir que Pilatos soltasse Barrabás, e não Jesus."), { pausa: 0.5 }),
   L23(27, 19, "Barrabás tinha sido preso", POV("Naquela ocasião, tinha ele um preso famoso,"), { tr: "funde", som: [[0.3, "sombra"]] }),
   L23(27, 19, "por causa de uma revolta acontecida na cidade", PIL15("porque num motim tinha"), { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"]] }),
   L23(27, 19, "e por causa de um homicídio.", PIL15("cometido um assassinato."), { tr: "funde", pausa: 0.6, som: [[0.5, "vento"]] }),

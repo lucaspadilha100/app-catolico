@@ -62,11 +62,11 @@ const planos = [
     const c = [540, 790, lerp(1.04, 1.16, t / d)];
     return aldeia(c, t, "tarde") + escuro(0.35) + cam(c, P("menina", 60, 1180, 1.9, t, { pose: "alegria", fala: 1, cara: "riso", olhar: 0.5 }) + P("menino2", 235, 1215, 1.9, t, { pose: "abre", fala: 1, cara: "riso", olhar: 0.5, k: 4 }) + fumaca(730, 1090, 1.35, t, ease(t / 0.9) * 0.95) + rapaz(730, 1225, 2.6, t, { pose: [[0, "maos"], [d * 0.45, "grita"], [d * 0.75, "peito"]], cara: "triste", olhar: [[0, -0.7], [d * 0.6, -0.7], [d, 0.2]], cima: [[0, 0.1], [d, -0.6]] }));
   }, { tr: "luz", musica: "tenso", som: [[0.3, "sombra"]] }),
-  Q(5, 18, "Onde quer que o pegue, joga-o no chão,", (t, d) => {
+  Q(5, 18, "Quando o espírito se apodera dele, joga o rapaz no chão,", (t, d) => {
     const h = 0.8, u = ease((t - h) / 0.7), c = [540, 790, 1.06];
     return aldeia(c, t, "tarde") + escuro(0.35 + 0.25 * u) + cam(c, fumaca(560, 1090, 1.5, t * 1.5, u) + rapaz(560, 1215, 2.3, t, { ajoelha: [[0, 0], [h, 0], [h + 0.6, 1]], pose: [[0, "carrega"], [h, "cobre"]], cara: [[0, "feliz"], [h - 0.2, "surpresa"], [h + 0.3, "triste"]], cima: -0.3 }) + g(lerp(565, 760, u), lerp(1000, 1235, u * u), 0.95, cesto(), 118 * u) + vezes(6, (i) => { const v = ease((t - h - i * 0.05) / 0.9); return g(lerp(540 + i * 12, 720 + i * 66, v), t < h ? 960 - (i % 2) * 16 : lerp(960, 1262, v) - 120 * S(PI * v), 1.05, macieira, v * 420); }) + pai(lerp(-260, 180, sai((t - h) / 1.1)), 1225, 2.35, t, { anda: t < h + 1.1 ? "corre" : 0, pose: [[0, "estende"], [h + 0.6, "oferece"]], cara: "surpresa", olhar: 0.8 })) + (t > h ? rajada(t, 8) + folhas(t, 8) : "");
   }, { som: [[0.5, "vento"], [0.95, "sombra"]] }),
-  Q(5, 18, "e o rapaz espuma pela boca, range os dentes", (t, d) => {
+  Q(5, 18, "e ele espuma pela boca, range os dentes", (t, d) => {
     const h = d * 0.5, s = lerp(2.9, 3.3, ease(t / d));
     return aldeia([540, 740, 1.4], t) + clarao(820, 800, 700, 0.6) + P("jesus", 870, 1450, 2.9, t, { dir: -1, pose: [[0, "peito"], [h, "estende"]], cara: "triste", olhar: 0.7 }) + pai(310, 1470 + (s - 2.9) * 120, s, t, { pose: [[0, "maos"], [h, "cobre"], [d - 0.6, "peito"]], fala: t < h ? 1 : 0, cara: "triste", lagrima: 1, olhar: 0.6, cima: [[0, 0.1], [h, -0.7]] });
   }, { tr: "funde" }),
@@ -74,7 +74,7 @@ const planos = [
     const u = ease(t / (d * 0.9)), c = [540, 780, lerp(1.02, 1.12, t / d)];
     return casaDentro(c, t) + escuro(0.3 + 0.25 * u) + cam(c, g(860, 890, 1.35, planta(t, u)) + `<rect x="700" y="1000" width="330" height="26" rx="10" fill="#6b4426"/><path d="M740 1020 V1190 M990 1020 V1190" stroke="#6b4426" stroke-width="20"/>` + rapaz(430, 1225, 2.7, t, { ajoelha: [[0, 0], [d * 0.7, 1]], pose: "carrega", cara: "triste", olhar: 0.7, cima: [[0, 0.2], [d, -0.7]], tomba: 8 * u }));
   }, { som: [[0.2, "vento"]] }),
-  Q(6, 18, "Pedi aos teus discípulos que o expulsassem,", (t, d) => {
+  Q(6, 18, "Pedi aos teus discípulos que expulsassem o espírito,", (t, d) => {
     const v = 0.6 + 0.4 * S(t * 6), c = [540, 790, 1.04];
     return aldeia(c, t) + escuro(0.35) + cam(c, fumaca(540, 1080, 1.4, t, 0.95) + rapaz(540, 1200, 2, t, { ajoelha: 1, pose: "cobre", cara: "triste" }) + P("andre", 190, 1215, 2.2, t, { pose: [[0, "peito"], [0.4, "impoe"]], fala: 1, cara: "serio", olhar: 0.8 }) + P("homem2", 890, 1215, 2.2, t, { dir: -1, pose: [[0, "peito"], [0.6, "impoe"]], fala: 1, cara: "serio", olhar: 0.8, roupa: { barba: 1 } }) + clarao(470, 800, 170 * v * cl(t - 0.4), 0.8) + clarao(610, 800, 170 * v * cl(t - 0.6), 0.8) + pai(-90, 1190, 2, t, { pose: "ora", cara: "triste", olhar: 0.8 }));
   }, { tr: "desliza", som: [[0.4, "vento"]] }),
@@ -191,11 +191,11 @@ const planos = [
     const u = ease(t / (d * 0.9)), c = [540, 800, 1.06];
     return aldeia(c, t, "tempestade") + op(u, aldeia(c, t, "ouro")) + fumaca(lerp(820, 1500, u), lerp(620, 260, u), lerp(1.6, 0.5, u), t * 2, 1 - 0.8 * u, 1.4) + cam(c, clarao(540, 900, 500 + 500 * u, 0.9) + pai(970, 1190, 2.1, t, { dir: -1, ajoelha: 1, pose: "ora", cara: "surpresa", olhar: 0.6, cima: [[0, 0.8], [d, 0.2]] }) + erguido(830, 1255, 2.2, t, 0, { cara: "reza", pose: "peito" }) + P("jesus", 370, 1215, 2.6, t, { pose: [[0, "estende"], [0.7, "abre"]], fala: 1, cara: "serio", olhar: 0.7, cima: [[0, 0.6], [d, 0]] }));
   }, { som: [[0.2, "vento"], [1, "coro"]] }),
-  Q(21, 26, "Então, dando grandes gritos", (t, d) => {
+  Q(21, 26, "Então o espírito deu grandes gritos, sacudiu o rapaz com força", (t, d) => {
     const [x, y] = treme(t, 6), c = [540 + x, 780 + y, 1.04];
     return aldeia(c, t, "tempestade") + escuro(0.45) + cam(c, vezes(3, (i) => g(-160 + i * 620, 1130, 1.35, arvore(t, i), -16 + S(t * 9 + i) * 5)) + vezes(5, (i) => { const u = (t * 0.9 + i / 5) % 1; return `<circle cx="600" cy="640" r="${n1(90 + 620 * u)}" fill="none" stroke="#cfd3ee" stroke-width="${n1(22 * (1 - u) + 3)}" opacity="${(0.8 * (1 - u)).toFixed(2)}"/>`; }) + fumaca(600, 760, 1.9, t * 2.6, 1, S(t * 5)) + P("idoso", 180, 1225, 2.1, t, { pose: "cobre", cara: "surpresa", olhar: 0.4, cima: 0.6, tomba: -10, balanca: -2 }) + P("mulher2", 890, 1225, 2.1, t, { dir: -1, pose: "cobre", cara: "surpresa", olhar: 0.4, cima: 0.6, tomba: 10, balanca: 2 })) + rajada(t * 1.5, 14) + folhas(t * 1.8, 16);
   }, { som: [[0, "trovao"], [0.4, "vento"]] }),
-  Q(21, 26, "e sacudindo-o com força, saiu dele.", (t, d) => {
+  Q(21, 26, "e saiu dele.", (t, d) => {
     const h = d * 0.5, u = ease((t - h) / 0.8), c = [540, 790, 1.05];
     return aldeia(c, t, "tempestade") + op(u, aldeia(c, t, "ouro")) + escuro(0.45 * (1 - u)) + cam(c, clarao(540, 940, 400 + 700 * u, 0.9) + raios(540, 1000, 1100 * u, t, 24, 0.6) + fumaca(lerp(680, 980, u), lerp(1130, 380, u), 1.7 * (1 - 0.5 * u), t * 2.4, 1 - u, S(t * 7) * 0.8) + pai(330, 1200, 2.4, t, { ajoelha: 1, pose: "maos", cara: [[0, "triste"], [h + 0.4, "surpresa"]], olhar: 0.7, cima: [[0, -0.2], [h, -0.2], [h + 0.5, 0.7]] }) + erguido(650, 1245, 2.35, t, 0, { cara: "reza", pose: "peito" })) + op(1 - u, rajada(t * 1.4, 10)) + (t > h ? vezes(3, (i) => g(620 + (i - 1) * (60 + (t - h) * 240), 720 - (t - h) * (240 + i * 50), 0.7, ave(t, "#fff", i))) : "");
   }, { som: [[0, "vento"], [1.2, "coro"]] }),
@@ -233,11 +233,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 780, 1.22], [d, 540, 790, 1]]);
     return casaDentro(c, t, { noite: 1 }) + cam(c, vezes(3, (i) => fumaca(760 + i * 150, 900 - i * 60, 0.8 + 0.3 * i, t + i, ease((t - 0.9) / 0.8) * 0.75, -0.4)) + clarao(420, 860, 700, 0.8) + P("jesus", 400, 1220, 2.6, t, { pose: [[0, "maos"], [1, "aponta"]], fala: 1, cara: "serio", olhar: 0.6 }) + joao(80, 1240, 2, t, { pose: "peito", cara: "surpresa", olhar: 0.8, cima: 0.2 }) + P("andre", 930, 1240, 2.05, t, { dir: -1, pose: [[0, "maos"], [1.2, "grita"]], cara: "surpresa", olhar: 0.7, cima: 0.2 }));
   }, { tr: "funde" }),
-  Q(26, 29, "não se pode expulsar", (t, d) => {
+  Q(26, 29, "só pode ser expulsa", (t, d) => {
     const e = S(t * 5), c = [540, 790, 1.05];
     return aldeia(c, t, "noite", 0.6) + cam(c, fumaca(700 + e * 30, 1100, 1.9, t * 1.2, 1) + P("andre", 430 + e * 30, 1220, 2.2, t, { pose: "oferece", cara: "bravo", olhar: 0.8, tomba: 14 + e * 4 }) + P("tiago", 150 + e * 24, 1240, 2.15, t, { pose: "oferece", cara: "serio", olhar: 0.8, tomba: 14 + e * 4, k: 4 }));
   }, { som: [[0.1, "sombra"]] }),
-  Q(26, 29, "senão pela oração", (t, d) => {
+  Q(26, 29, "pela oração", (t, d) => {
     const u = ease((t - 0.2) / (d * 0.7)), c = [540, 790, lerp(1, 1.1, t / d)];
     return aldeia(c, t, "noite", 0.6) + op(u * 0.8, aldeia(c, t, "madrugada", 0.6)) + cam(c, fumaca(lerp(760, 1500, u), 900, 1.7 * (1 - 0.6 * u), t, 1 - u, 1) + clarao(540, 880, 300 + 700 * u, 0.9) + raios(540, 700, 1100 * u, t, 24, 0.45) + P("andre", 190, 1240, 2.1, t, { ajoelha: 1, pose: "ora", cara: "reza" }) + P("tiago", 880, 1240, 2.1, t, { dir: -1, ajoelha: 1, pose: "ora", cara: "reza", k: 4 }) + P("jesus", 540, 1215, 2.5, t, { ajoelha: 1, pose: [[0, "ora"], [d * 0.5, "ergue"]], cara: [[0, "reza"], [d * 0.6, "feliz"]], cima: 0.8 }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

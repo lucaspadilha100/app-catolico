@@ -16,8 +16,8 @@ const planos = [
   }),
   L21(2, 5, "Jesus lhes respondeu:", TEM("Jesus lhe respondeu:"), { tr: "desliza" }),
   L21(2, 6, "“Quanto a estas coisas que vedes,", TEM("“Vês todos esses grandes edifícios?")),
-  L21(2, 6, "virão dias em que não ficará pedra sobre pedra", TEM("Não ficará pedra sobre pedra"), { tr: "funde" }),
-  L21(2, 6, "que não seja derrubada.”", TEM("que não seja derrubada.”")),
+  L21(2, 6, "virão dias em que não ficará pedra sobre pedra", TEM("Não ficará pedra sobre pedra:"), { tr: "funde" }),
+  L21(2, 6, "que não seja derrubada.”", TEM("tudo será derrubado.”")),
   L21(3, 7, "Então lhe perguntaram:", (t, d) => ensina21(chaves(t, [[0, 700, 790, 1.1], [d, 500, 790, 1.06]]), t, "ouro", { fala: 0, olhar: [[0, 0.5], [1.1, -0.5]] }, { cara: "surpresa" }), { tr: "funde" }),
   L21(3, 7, "“Mestre, quando será isso?", (t, d) => {
     const c = [540, 780, lerp(1.06, 1.14, t / d)];
@@ -61,20 +61,20 @@ const planos = [
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return atrio(c, t, "tarde") + cam(c, clarao(540, 850, 620, 0.9) + ap("pedro", 235, 1225, 2.15, t, { pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + ap("joao", 850, 1225, 2.15, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + P("jesus", 540, 1225, 2.45, t, { pose: "maos", fala: 1, cara: "feliz", olhar: [[0, -0.6], [1, 0.6]] }));
   }, { tr: "funde" }),
-  L21(11, 12, "eles vos prenderão e vos perseguirão,", DOR("e, por minha causa, sereis levados"), { musica: "tenso", som: [[0.3, "passos"]] }),
-  L21(11, 12, "entregando-vos às sinagogas", DOR("Pois vos entregarão aos tribunais,"), { som: [] }),
-  L21(11, 12, "e às prisões,", DOR("sereis açoitados nas sinagogas"), { som: [[0.3, "porta"]] }),
-  L21(11, 12, "levando-vos diante de reis e governadores", DOR("diante de governadores e reis,"), { som: [] }),
+  L21(11, 12, "eles vos prenderão e vos perseguirão,", DOR("Por minha causa,"), { musica: "tenso", som: [[0.3, "passos"]] }),
+  L21(11, 12, "entregando-vos às sinagogas", DOR("Pois vos entregarão aos tribunais"), { som: [] }),
+  L21(11, 12, "e às prisões,", DOR("e sereis açoitados nas sinagogas."), { som: [[0.3, "porta"]] }),
+  L21(11, 12, "levando-vos diante de reis e governadores", DOR("sereis levados diante de governadores e reis,"), { som: [] }),
   L21(11, 12, "por causa do meu nome.", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.12, t / d)], u = ease(t / (d * 0.6));
     return cam(c, ret("#2d2748"), 0.05) + clarao(540, 560, 900, 0.6 * u) + raios(540, 520, 1100, t, 26, 0.3 * u) + cam(c, `<path d="M-1200 1120 H2300 V2400 H-1200Z" fill="#3b3560"/>`) + op(0.35 + 0.65 * u, cam(c, P("jesus", 540, 1080, 1.9, t, { pose: "abre", cara: "feliz", olhar: 0, cima: -0.5 }))) + cam(c, clarao(540, 1000, 520, 0.7) + ap("tiago", 215, 1255, 2.05, t, { pose: "peito", cara: "reza", cima: 0.5 }) + ap("andre", 865, 1255, 2.05, t, { dir: -1, pose: "ora", cara: "reza", cima: 0.5 }));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  L21(12, 13, "Isso vos dará ocasião de dar testemunho.", DOR("para dardes testemunho de mim diante deles."), { tr: "funde", som: [] }),
+  L21(12, 13, "Isso vos dará ocasião de dar testemunho.", DOR("para dar testemunho de mim diante deles."), { tr: "funde", som: [] }),
   L21(13, 14, "Gravai, pois, nos vossos corações", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)], b = (x, i) => coracao(x, 930, 0.62 * pop(t, 0.5 + i * 0.35, 0.4), t);
     return campo(c, t, "ouro") + cam(c, clarao(540, 850, 620, 0.9) + ap("pedro", 200, 1235, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.2 }) + ap("joao", 880, 1235, 2.2, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.2 }) + P("jesus", 540, 1225, 2.45, t, { pose: "peito", fala: 1, cara: "feliz", olhar: [[0, -0.5], [1.2, 0.5]] }) + clarao(200, 930, 170, cl(t - 0.4)) + clarao(880, 930, 170, cl(t - 0.8)) + b(200, 0) + b(880, 1));
   }, { tr: "funde", musica: "sereno" }),
-  L21(13, 14, "que não deveis preparar antes a vossa defesa.", DOR("não vos preocupeis de antemão"), { som: [] }),
+  L21(13, 14, "que não deveis preparar antes a vossa defesa.", DOR("não vos preocupeis"), { som: [] }),
   L21(14, 15, "Porque eu vos darei palavras", (t, d) => {
     const u = ease((t - 0.3) / 1.2), c = [540, 790, lerp(1.04, 1.1, t / d)];
     return campo(c, t, "ouro", { atras: raios(300, 700, 1300, t, 28, 0.35) }) + cam(c, clarao(300, 820, 560, 0.95) + P("jesus", 300, 1225, 2.5, t, { pose: "estende", fala: 1, cara: "riso", olhar: 0.7 }) + ap("andre", 800, 1235, 2.25, t, { dir: -1, pose: "recebe21", cara: "feliz", olhar: 0.7, cima: 0.2 }) + vezes(9, (i) => { const q = cl(u * 1.6 - i * 0.07); return q <= 0 || q >= 1 ? "" : estrelinha(lerp(440, 760, q), 900 - S(q * PI) * 150 + S(i * 2) * 26, 1.1, t * 60 + i * 30); }) + clarao(780, 940, 240 * u, 0.9));
@@ -85,8 +85,8 @@ const planos = [
   }),
   L21(14, 15, "a que nenhum dos vossos inimigos", DOR("Dizei o que vos for inspirado naquela hora,"), { tr: "funde", som: [] }),
   L21(14, 15, "poderá resistir nem contradizer.", DOR("pois não sereis vós que falareis,"), { som: [[0.2, "coro"]] }),
-  L21(15, 16, "Sereis entregues pelos vossos pais, irmãos,", DOR("e o pai, o filho."), { tr: "funde", som: [] }),
-  L21(15, 16, "parentes e amigos,", DOR("O irmão entregará o irmão à morte,"), { som: [] }),
+  L21(15, 16, "Sereis entregues pelos vossos pais, irmãos,", DOR("e o pai entregará o filho."), { tr: "funde", som: [] }),
+  L21(15, 16, "parentes e amigos,", DOR("O irmão entregará à morte o próprio irmão,"), { som: [] }),
   L21(15, 16, "e farão morrer alguns de vós.", DOR("e os farão morrer."), { som: [] }),
   L21(16, 17, "Sereis odiados por todos por causa do meu nome.", DOR("E sereis odiados por todos por causa do meu nome."), { tr: "funde", som: [] }),
   L21(17, 18, "Mas não se perderá um só cabelo", (t, d) => {

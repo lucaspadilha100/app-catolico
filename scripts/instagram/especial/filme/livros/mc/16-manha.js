@@ -12,7 +12,7 @@ const planos = [
     const c = chaves(t, [[0, 470, 760, 1.08], [d * 0.5, 600, 760, 1.08], [d, 610, 760, 1.12]]);
     return cidade([540, 700, 1.35], t, "noite") + multiplica("#4a5aa8", 0.25) + clarao(540, 900, 800, 0.85) + cam(c, dama(1, 290, 1340, 2.85, t, { pose: "peito", cara: "feliz", olhar: [[0, 0], [1, 0.7]] }) + dama(2, 810, 1330, 2.85, t, { dir: -1, pose: "maos", cara: [[0, "feliz"], [1.1, "riso"]], olhar: [[0, 0.7], [1.2, 0]] }));
   }, {}),
-  N(1, 1, "compraram aromas", (t, d) => {
+  N(1, 1, "compraram perfumes", (t, d) => {
     const c = [510, 780, lerp(1, 1.08, t / d)];
     return cidade(c, t, "noite") + multiplica("#4a5aa8", 0.2) + cam(c, clarao(640, 860, 760, 0.95) + `<path d="M330 1140 V560 M1130 1140 V560" stroke="#6b4426" stroke-width="22"/>` + P("idoso", 820, 1160, 2.1, t, { dir: -1, pose: "oferece", cara: "riso", fala: 1, olhar: 0.7, mao: g(0, -20, 1, jarro("#b06a94", 0.8)) }) + g(730, 1130, 1, `<rect x="-400" y="-120" width="800" height="150" rx="14" fill="#a56d3f"/><rect x="-420" y="-140" width="840" height="36" rx="12" fill="#c98a4f"/>${[-330, -210, 230, 340].map((x, i) => g(x, -186, 1, jarro(["#5f9fb0", "#d98a4a", "#7a9b5f", "#c94f5c"][i], 0.95))).join("")}${vezes(6, (i) => { const u = (t * 0.5 + i / 6) % 1; return `<path d="M${n1(-330 + (i % 4) * 190)} ${n1(-270 - u * 150)} q26 -30 0 -60 t0 -60" stroke="${["#ffe28a", "#f6b7d0", "#b9e3c0"][i % 3]}" stroke-width="12" fill="none" stroke-linecap="round" opacity="${(0.8 * S(u * PI)).toFixed(2)}"/>`; })}`) + `<path d="M280 570 L390 410 H1070 L1180 570Z" fill="#c2384a"/><path d="M390 410 L280 570 H400 L470 410Z M570 410 L535 570 H690 L690 410Z M810 410 L845 570 H980 L920 410Z" fill="#fff3da"/>` + dama(0, 170, 1230, 2.3, t, { pose: [[0, "peito"], [0.9, "leva"]], cara: "feliz", olhar: 0.7 }) + dama(1, -120, 1210, 2.1, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + g(1290, 1230, [-1.35, 1.35], jumento(t)));
   }, { tr: "desliza", som: [[0.4, "batida"]] }),
@@ -93,7 +93,7 @@ const planos = [
     const c = chaves(t, [[0, 800, 860, 1.2], [d, 800, 900, 1.4]]);
     return ret("#c3a9a4") + dentro(c, t, { semPanos: 1 }) + cam(c, feixe(800, 200, 800, 1010, 130, 300, 0.75) + clarao(800, 960, 560, 0.9) + g(755, 992, 1.7, lencois) + vezes(3, (i) => g(560 + i * 240, 1200, 1.1 * pop(t, 0.4 + i * 0.25, 0.5), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i])))) + poeira(t, 30);
   }, { som: [[0.3, "vento"]] }),
-  N(7, 7, "Mas ide e dizei aos seus discípulos e a Pedro", (t, d) => {
+  N(7, 7, "Mas ide dizer aos discípulos dele e a Pedro", (t, d) => {
     const c = [540, 780, lerp(1, 1.06, t / d)];
     return dentro([700, 780, 1.05], t, { panos: 1190 }) + cam(c, anjo(300, 1040, 2.3, t, { pose: "aponta", cara: "riso", fala: 1, olhar: 0.7 })) + sonho(800, 590, 0.95 * pop(t, 0.4, 0.5), "s16b", `<rect x="-300" y="-220" width="600" height="440" fill="#e8b98a"/><rect x="-300" y="110" width="600" height="120" fill="#a56f42"/>${apostolo(1, -170, 190, 1.05, t, { pose: "peito", cara: "triste" })}${apostolo(3, 180, 190, 1.05, t, { dir: -1, pose: "peito", cara: "triste" })}${apostolo(0, 0, 250, 1.4, t, { pose: "maos", cara: "triste", cima: -0.5, lagrima: 1 })}`);
   }, { tr: "luz" }),
@@ -113,7 +113,7 @@ const planos = [
     const c = [lerp(600, 420, t / d), 780, 1.03], x = 600 - t * 290;
     return jardim(c, t, "ouro", { tumulo: [820, 1150, 1.4, 1, 0.7], cruz: -200 }) + cam(c, [2, 1, 0].map((i) => dama(i, x + i * 230 - 60, 1240 + (i % 2) * 24, 1.95, t, { dir: -1, anda: "corre", cara: "surpresa", olhar: 0.7, tomba: 8 })).join("") + vezes(8, (i) => { const u = (t * 1.4 + i / 8) % 1; return op((1 - u) * 0.6, `<circle cx="${n1(x + 120 + i * 80 + u * 60)}" cy="${n1(1250 - u * 40)}" r="${n1(16 + u * 20)}" fill="#fff3d0"/>`); }));
   }, { tr: "desliza", musica: "caminho", som: [[0, "passos"], [0.5, "passos"], [1, "passos"]] }),
-  N(8, 8, "porque estavam tomadas de sobressalto e de pavor.", (t, d) => {
+  N(8, 8, "porque estavam trêmulas e apavoradas.", (t, d) => {
     const [a, b] = treme(t, 3), c = [540, 780, lerp(1.06, 1.16, t / d)];
     return jardim([540 - t * 220, 780, 1.1], t, "ouro", { semCruz: 1 }) + `<g transform="translate(${n1(a)} ${n1(b)})">` + cam(c, dama(1, 180, 1270, 2.4, t, { dir: -1, anda: "corre", pose: "cobre", cara: "surpresa", olhar: -0.6 }) + dama(0, 540, 1250, 2.5, t, { dir: -1, anda: "corre", pose: "peito", cara: "surpresa", olhar: 0.6 }) + dama(2, 900, 1270, 2.4, t, { dir: -1, anda: "corre", pose: "tapa", cara: "surpresa", olhar: 0.7 })) + "</g>" + rajada(t, 5);
   }, { som: [[0.1, "vento"], [0.6, "passos"], [1.4, "passos"]] }),

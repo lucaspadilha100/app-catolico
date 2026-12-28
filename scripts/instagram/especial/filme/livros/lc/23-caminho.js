@@ -1,9 +1,9 @@
 // inclui: 23-monte-pecas.js
 const planos = [
   L23(40, 26, "Enquanto o levavam,", CAM("Carregando a sua cruz,"), { tr: "funde", musica: "caminho", som: [[0.2, "passos"], [1.1, "vento"]] }),
-  L23(40, 26, "pegaram um homem de Cirene, chamado Simão,", CAM("Passava por ali um homem de Cirene,"), { tr: "funde", som: [[0.2, "passos"]] }),
-  L23(40, 26, "que vinha do campo,", CAM("que vinha do campo,"), { tr: "funde", som: [[0.1, "passaros"]] }),
-  L23(41, 26, "e puseram a cruz sobre ele,", CAM("e o obrigaram a carregar"), { tr: "funde", som: [[0.2, "passos"]] }),
+  L23(40, 26, "pegaram um homem de Cirene, chamado Simão,", CAM("Um homem de Cirene,"), { tr: "funde", som: [[0.2, "passos"]] }),
+  L23(40, 26, "que vinha do campo,", CAM("vinha do campo e passava por ali."), { tr: "funde", som: [[0.1, "passaros"]] }),
+  L23(41, 26, "e puseram a cruz sobre ele,", CAM("Eles o obrigaram a carregar"), { tr: "funde", som: [[0.2, "passos"]] }),
   L23(41, 26, "para que a carregasse atrás de Jesus.", CAM("a cruz de Jesus."), { tr: "luz", pausa: 0.9, som: [[0.2, "coro"], [1.3, "passos"]] }),
   L23(42, 27, "Uma grande multidão do povo o seguia,", CAM("Uma grande multidão do povo o seguia,"), { tr: "funde", som: [[0.1, "passos"], [1.2, "passos"]] }),
   L23(42, 27, "e também mulheres, que batiam no peito,", CAM("e também mulheres, que batiam no peito,"), { som: [[0.3, "sombra"]] }),

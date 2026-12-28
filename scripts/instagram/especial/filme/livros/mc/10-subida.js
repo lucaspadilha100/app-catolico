@@ -17,7 +17,7 @@ const planos = [
     const x = 520 + 60 * t, c = [x, 790, 1.05];
     return estrada(c, t, "ouro") + clarao(1000, 720, 760, 0.8) + cam(c, [["andre", -330, 1.35], ["joao", -470, 1.3], ["tiago", -600, 1.35]].map(([n, dx, s], i) => ap(n, x + dx, 1140 + (i % 2) * 12, s, t, { anda: "anda", cara: "serio", olhar: 0.7 })).join("") + P("jesus", x + 60, 1215, 2.7, t, { anda: "anda", cara: "serio", olhar: 0.7, cima: 0.3 })) + folhasAoVento(t, 5);
   }, { som: [[0.1, "passos"], [0.8, "passos"]] }),
-  V10(2, 32, "Eles estavam espantados", (t, d) => {
+  V10(2, 32, "Os discípulos estavam espantados", (t, d) => {
     const c = chaves(t, [[0, 330, 790, 1.24], [d, 750, 790, 1.24]]);
     return estrada(c, t, "tarde", "#e6bd86") + cam(c, [["pedro", 130, "abre"], ["andre", 330, "maos"], ["joao", 540, "cobre"], ["mateus", 750, "peito"], ["simao", 960, "queixo"]].map(([n, x, p], i) => ap(n, x, 1205 + (i % 2) * 26, 2.2, t, { anda: "anda", pose: p, cara: "surpresa", olhar: i % 2 ? 0.7 : -0.6 })).join(""));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
@@ -25,11 +25,11 @@ const planos = [
     const x = 480 + 50 * t, c = [x, 790, 1.04], q = S(t * 34) * 2.5;
     return estrada(c, t, "tarde", "#c99a78") + multiplica("#5a5590", 0.35) + cam(c, [["tadeu", -400], ["filipe", -270], ["tome", -140], ["menor", 0], ["andre", 140], ["pedro", 290]].map(([n, dx], i) => ap(n, x + dx + q * (i % 2 ? 1 : -1), 1200 + (i % 2) * 26, 1.9, t * 0.8, { anda: "anda", pose: i % 2 ? "abraca" : "maos", cara: i % 2 ? "surpresa" : "triste", olhar: S(t * 3 + i) * 0.8 })).join("") + g(x + 440, 1255, 1.2, galinha(t, 0, { corre: 1, susto: 1 }))) + rajada(t, 6) + folhasAoVento(t, 8);
   }, { som: [[0.1, "vento"], [0.7, "passos"]] }),
-  V10(3, 32, "Tomando outra vez os doze à parte,", (t, d) => {
+  V10(3, 32, "Jesus chamou outra vez os doze à parte", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.16], [d, 540, 790, 1]]), u = (i) => sai((t - i * 0.04) / 0.7);
     return colinas(c, t, "tarde") + g(1010, 1130, 3.2, arvore(t, 2, "#6f8f4a", "#5a7a3c")) + cam(c, NOMES.slice(0, 7).map((n, i) => ap(n, lerp(i < 3 ? -260 : 1340, 90 + i * 150, u(i)), 1085 + (i % 2) * 16, 1.4, t, { dir: i < 3 ? 1 : -1, anda: u(i) < 0.96 ? "anda" : 0, cara: "serio", olhar: 0.5, cima: -0.2 })).join("") + P("jesus", 540, 1185, 2.05, t, { pose: [[0, "abre"], [0.9, "maos"]], cara: [[0, "feliz"], [1.2, "serio"]], olhar: S(t * 2) * 0.5 }) + NOMES.slice(7).map((n, i) => ap(n, lerp(i < 2 ? -260 : 1340, [60, 250, 800, 940, 1060][i], u(i + 6)), 1300 - (i % 2) * 20, 1.65, t, { dir: i < 2 ? 1 : -1, anda: u(i + 6) < 0.96 ? "anda" : 0, cara: "surpresa", olhar: 0.7, cima: 0.4 })).join(""));
   }, { tr: "funde", musica: "tenso", som: [[0.2, "passos"]] }),
-  V10(3, 32, "começou a dizer-lhes o que lhe ia acontecer:", (t, d) => colinas([540, 740, 1.45], t, "tarde") + multiplica("#5a5090", 0.25 * ease(t / d)) + clarao(560, 740, 800, 0.6) + ap("pedro", 130, 1480, 2.4, t, { pose: "queixo", cara: "serio", olhar: 0.7, cima: 0.6 }) + ap("joao", 990, 1480, 2.4, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.7, cima: 0.6 }) + P("jesus", 560, 1500, lerp(3.2, 3.4, t / d), t, { pose: [[0, "maos"], [1, "peito"]], fala: [[0, 0], [0.7, 1]], cara: "serio", olhar: [[0, -0.6], [1.5, 0.6]] })),
+  V10(3, 32, "e começou a dizer o que ia acontecer com ele:", (t, d) => colinas([540, 740, 1.45], t, "tarde") + multiplica("#5a5090", 0.25 * ease(t / d)) + clarao(560, 740, 800, 0.6) + ap("pedro", 130, 1480, 2.4, t, { pose: "queixo", cara: "serio", olhar: 0.7, cima: 0.6 }) + ap("joao", 990, 1480, 2.4, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.7, cima: 0.6 }) + P("jesus", 560, 1500, lerp(3.2, 3.4, t / d), t, { pose: [[0, "maos"], [1, "peito"]], fala: [[0, 0], [0.7, 1]], cara: "serio", olhar: [[0, -0.6], [1.5, 0.6]] })),
   V10(4, 33, "“Eis que subimos a Jerusalém,", (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1.02], [d, 530, 740, 1.25]]);
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(720, 640, 760, 0.8), 0.4) + cam(c, monte(1030, 40, 1, "#a8644a"), 0.5) + cam(c, cidade(720, 960, 0.95, 1), 0.8) + cam(c, monte(1160, 14, 2, "#7d5a3c") + P("jesus", 270, 1210, 2.4, t, { pose: [[0, "parado"], [0.4, "aponta"]], fala: 1, cara: "serio", olhar: 0.8, cima: 0.3 }));
@@ -126,12 +126,12 @@ const planos = [
     const u = ease((t - 0.3) / 0.6), c = [540, 790, lerp(1.02, 1.12, t / d)];
     return colinas(c, t, "ouro") + clarao(540, 700, 900, 0.8) + cam(c, op(u, cruzes(540, 1090, 1.75, "#c98f3a")) + ap("tiago", 310, 1210, 2.35, t, { pose: "alto", cara: "feliz", olhar: 0.4, cima: 0.7, mao: g(0, 20, 0.62, palma(1, S(t * 2) * 5)) }) + ap("joao", 770, 1215, 2.3, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: 0.4, cima: 0.7 }) + g(770, 1010, 0.62, calice(1, 1))) + faiscas(540, 640, t, 0.6, 20, 460);
   }, { tr: "luz" }),
-  V10(15, 40, "Mas sentar-se à minha direita ou à minha esquerda", (t, d) => {
+  V10(15, 40, "Mas o lugar à minha direita ou à minha esquerda", (t, d) => {
     const h = d * 0.5, c = chaves(t, [[0, 460, 790, 1.1], [h, 460, 790, 1.14], [h + 0.5, 620, 790, 1.14]]);
     return reino(c, t) + cam(c, g(540, 1180, 1.4, trono) + clarao(540, 940, 460, 0.8) + lugar(210, 1190, 1.15, t, 0.45 + 0.55 * pop(t, 0.6, 0.5)) + lugar(870, 1190, 1.15, t, 0.45 + 0.55 * pop(t, h + 0.1, 0.5)) + ap("tiago", 400, 1260, 1.75, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.8, cima: 0.3 }) + ap("joao", 680, 1260, 1.7, t, { pose: "maos", cara: "surpresa", olhar: 0.8, cima: 0.3 }));
   }, { tr: "luz", som: [[0.6, "batida"], [2, "batida"]] }),
   V10(15, 40, "não cabe a mim conceder;", (t, d) => estrada([540, 730, 1.45], t, "ouro") + clarao(540, 720, 700, 0.6) + P("jesus", 540, 1520, lerp(3.3, 3.6, t / d), t, { pose: [[0, "maos"], [0.6, "peito"]], fala: 1, cara: "feliz", olhar: [[0, -0.6], [0.8, 0.5]], cima: [[0, 0], [1, 0.6]] }), { tr: "funde" }),
-  V10(15, 40, "esse lugar é daqueles para quem foi preparado.”", (t, d) => {
+  V10(15, 40, "ele é daqueles para quem foi preparado.”", (t, d) => {
     const u = sai(t / 0.9), c = chaves(t, [[0, 540, 560, 1.18], [d, 540, 770, 1]]);
     return reino(c, t) + cam(c, feixe(540, -300, 540, 1200, 100, 480 * u, 0.9) + clarao(540, 200, 900, 1) + raios(540, 200, 1100, t, 26, 0.6) + [-1, 1].map((l, i) => lugar(540 + l * 290, 1180, 1.4, t, pop(t, 0.35 + i * 0.35, 0.5))).join("")) + faiscas(540, 900, t, 0.8, 30, 560);
   }, { tr: "luz", som: [[0.3, "coro"]] }),
@@ -147,15 +147,15 @@ const planos = [
     const u = sai((t - 0.2) / 0.8), c = [540, 790, 1.05];
     return estrada(c, t, "ouro") + cam(c, clarao(540, 820, 560, 0.6) + P("jesus", 540, 1140, 2.3, t, { pose: [[0, "abre"], [1, "maos"]], cara: "feliz", fala: [[0, 0], [1.1, 1]], olhar: S(t * 2.4) * 0.6 }) + [["mateus", -130, 1], ["pedro", 70, 1], ["tiago", 280, 1], ["joao", 800, -1], ["andre", 1010, -1], ["simao", 1210, -1]].map(([n, x, e], i) => ap(n, x - e * 240 * (1 - u), 1230 + (i % 2) * 24, 1.95, t, { dir: e, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "maos", cara: "triste", olhar: 0.5, cima: [[0, -0.7], [1.3, 0.5]] })).join(""));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  V10(17, 42, "“Sabeis que os que têm autoridade entre os povos", (t, d) => {
+  V10(17, 42, "“Sabeis que os que têm autoridade sobre os povos", (t, d) => {
     const c = chaves(t, [[0, 540, 700, 1.3], [d, 540, 790, 1.02]]), b = 20 * S(cl((t - 0.7) / 0.5) * PI / 2);
     return palacio(c, t) + cam(c, g(540, 1130, 1.5, trono) + P("rei", 540, 1100, 1.8, t, { pose: [[0, "parado"], [0.7, "apontaAlto"]], cara: "serio", cima: 0.6, olhar: 0.2 }) + [100, 980, -130, 1210].map((x, i) => servo(i, x, 1225, 1.75, t, { dir: x > 540 ? -1 : 1, pose: "peito", cara: "serio", olhar: 0.4, cima: -0.8, tomba: b })).join(""));
   }, { tr: "sobe", som: [[0.6, "batida"]] }),
-  V10(17, 42, "os dominam,", (t, d) => {
+  V10(17, 42, "dominam esses povos,", (t, d) => {
     const x = 60 + t * 130, c = [540 + x, 790, 1.04], b = Math.abs(S(t * 8.5)) * 12;
     return ermo(c, t, "ouro") + cam(c, [-1, 1].map((l) => servo(l, x + 540 + l * 200, 1200, 1.95, t, { anda: "anda", pose: "ergue", cara: "serio", olhar: 0.5, tomba: 3 })).join("") + `<rect x="${n1(x + 190)}" y="${n1(690 - b)}" width="700" height="34" rx="12" fill="#8a5a34"/><rect x="${n1(x + 360)}" y="${n1(650 - b)}" width="360" height="46" rx="12" fill="#a8323f"/>` + P("rei", x + 540, 662 - b, 1.25, t, { ajoelha: 0.6, pose: "aponta", cara: "serio", olhar: 0.6, cima: 0.3 }) + g(x + 930, 1250, 1.1, galinha(t, 0, { corre: 1, susto: 1 })));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.7, "passos"]] }),
-  V10(17, 42, "e que os seus príncipes têm poder sobre eles.", (t, d) => {
+  V10(17, 42, "e que os seus chefes têm poder sobre eles.", (t, d) => {
     const h = d * 0.55, c = [540, 780, 1.04], n = Math.min(9, 3 + Math.floor((t / d) * 8));
     return palacio(c, t) + cam(c, P("mago3", 880, 1195, 2.2, t, { dir: -1, pose: [[0, "peito"], [0.6, "aponta"]], cara: "serio", olhar: 0.6, cima: -0.1, roupa: { coroa: 1 } }) + servo(0, 330 + S(t * 9) * 8, 1215, 2.05, t, { pose: "ergue", cara: t < h ? "serio" : "surpresa", olhar: S(t * 7) * 0.8, cima: 0.8, tomba: S(t * 7) * 4 }) + g(330 + S(t * 9) * 14, 652, 0.95, pilhaPratos(t, n)) + servo(1, 60, 1230, 1.9, t, { pose: "carrega", cara: "triste", olhar: 0.6 }) + g(60, 1060, 0.9, saco2()));
   }, { tr: "desliza", som: [[0.7, "batida"], [1.6, "batida"]] }),

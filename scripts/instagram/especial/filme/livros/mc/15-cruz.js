@@ -7,15 +7,15 @@ const inscricao = (s, txt = 1) => g(0, 0, s, `<rect x="-330" y="-105" width="660
 const pergaminho = (t, s, u) => g(0, 0, s, rolo(t, 1, u, 6));
 
 const planos = [
-  V15("24a", "Depois de o crucificarem,", (t, d) => {
+  V15("24a", "Depois de crucificarem Jesus,", (t, d) => {
     const u = ease(t / (d * 0.9)), c = [540, 780, lerp(1.02, 1.1, t / d)];
     return calvario(c, t, "tarde", { luz: [540, 620, 900] }) + cam(c, g(0, 0, 1, clarao(540, 560, 700 * u, 0.8)) + crucificado(540, 1000, 1.15, t, { halo: u, quieto: 1 }) + vulto(P("mulher", 250, 1180, 1.25, t, { pose: "ora", inclina: 6, cima: 0.5 }) + P("homem", -30, 1195, 1.3, t, { pose: "noPeito", inclina: 6, k: 4 }) + P("idosa", 930, 1180, 1.2, t, { dir: -1, pose: "ora", inclina: 6, k: 6 }), "#33202f"));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
-  V15("24a", "repartiram as suas roupas,", (t, d) => {
+  V15("24a", "repartiram as roupas dele,", (t, d) => {
     const c = [540, 800, lerp(1.02, 1.12, t / d)], a = ease((t - 0.5) / 0.7);
     return calvario(c, t, "tarde", { luz: [540, 640, 800] }) + cam(c, sold(0, 230, 1190, 2.1, t, { ajoelha: 1, pose: "oferece", olhar: 0.7, cima: -0.4 }) + sold(3, 850, 1190, 2.1, t, { dir: -1, ajoelha: 1, pose: "oferece", olhar: 0.7, cima: -0.4 }) + g(540, 1130, 1.1, bloco15()) + g(lerp(540, 420, a), 1010 - 30 * S(a * PI), 1.15, dobradas(1, { semManto: 1 })) + g(lerp(540, 660, a), lerp(1010, 1014, a) - 60 * S(a * PI), 1.15, dobradas(1, { semBranca: 1 })));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  V15("24a", "tirando a sorte sobre elas", (t, d) => {
+  V15("24a", "tirando a sorte", (t, d) => {
     const c = [540, 780, lerp(1, 1.1, t / d)], v = cl((t - 0.2) / 0.9);
     return calvario([540, 1000, 1.8], t, "tarde", { semCidade: 1 }) + cam(c, clarao(540, 860, 620, 0.6) + `<path d="M-900 1020 H2000 V2400 H-900Z" fill="#b79c78"/><path d="M-900 1020 H2000 V1048 H-900Z" fill="#d4bc98"/>` + g(180, 1020, 1.5, dobradas()) + `<path d="M1700 560 Q1180 600 ${n1(lerp(900, 960, v))} ${n1(lerp(800, 720, v))}" stroke="#a8352c" stroke-width="170" stroke-linecap="round" fill="none"/><circle cx="${n1(lerp(890, 950, v))}" cy="${n1(lerp(815, 735, v))}" r="66" fill="${PELE[1]}"/>` + [0, 1, 2].map((i) => dado(lerp(850, 420 + i * 130, sai(v)), lerp(850, 985, cl(v * 2)) - 120 * Math.abs(S(v * 7 + i)) * (1 - v), 1.5, (1 - v) * 500 + [8, -10, 14][i])).join(""));
   }, { som: [[0.5, "batida"]] }),
@@ -31,11 +31,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 700, 1.2]]);
     return calvario(c, t, "ouro", { luz: [540, 560, 1000] }) + cam(c, raios(540, 480, 900, t, 26, 0.35) + crucificado(540, 1000, 1.15, t, { rosto: 1, pele: "#d9a981", cabelo: "#5c3a1f", mad: "#6f4a30", pano: "#fdf6ea", tabua: "#d9b27a" }) + vulto(P("mulher", 170, 1190, 0.95, t, { ajoelha: 1, pose: "ora", inclina: 8 }) + P("homem2", 900, 1190, 0.95, t, { dir: -1, pose: "noPeito", inclina: 8, k: 4 }), "#5f3c34"));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  V15("26", "A causa da sua condenação", (t, d) => {
+  V15("26", "O motivo da condenação", (t, d) => {
     const c = [540, 780, lerp(1, 1.08, t / d)], q = t * 5;
     return ret("#6e5a52") + cam(c, clarao(540, 700, 900, 0.7) + `<path d="M-900 900 H2000 V2400 H-900Z" fill="#8a6f5a"/><path d="M-900 900 H2000 V930 H-900Z" fill="#a88a70"/>` + g(500, 800, 1.35, inscricao(1, 0), -3) + `<path d="M210 770 Q260 730 330 772 T440 770" stroke="#3a2212" stroke-width="13" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="${n1(100 * ease(t / d))} 100"/>` + g(470 + S(q) * 12 + 70 * ease(t / d), 790 + C(q) * 8, 1, `<path d="M0 0 L140 -190" stroke="#c9a062" stroke-width="17" stroke-linecap="round"/><path d="M-16 24 Q-6 -10 10 -16 L20 -2 Q12 14 -16 24Z" fill="#3a2212"/><path d="M96 -120 Q300 40 1300 190" stroke="#a8352c" stroke-width="150" stroke-linecap="round" fill="none"/><circle cx="100" cy="-120" r="62" fill="${PELE[3]}"/>`));
   }, { tr: "funde" }),
-  V15("26", "estava escrita na inscrição:", (t, d) => {
+  V15("26", "estava escrito na inscrição:", (t, d) => {
     const c = chaves(t, [[0, 540, 900, 1.5], [d, 540, 500, 1.5]]);
     return calvario(c, t, "tarde", { luz: [540, 460, 900] }) + cam(c, crucificado(540, 1010, 1.15, t, {}));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
@@ -78,8 +78,8 @@ const planos = [
     const u = 1 - ease(t / (d * 0.7)), c = [540, 780, lerp(1, 1.04, t / d)], v = 1 - u;
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 640, 1100 * v + 200, 1) + raios(540, 640, 1300 * v, t, 30, 0.5), 0.4) + cam(c, templo15(u, t) + `<path d="M-1200 1110 H2300 V2400 H-1200Z" fill="#d9b070"/>` + [0, 1, 2].map((i) => { const q = pop(t, 0.2 + i * d * 0.2, 0.4); return clarao(330 + i * 210, 330, 110 * q, 0.9) + `<circle cx="${330 + i * 210}" cy="330" r="${n1(38 * Math.max(0, q))}" fill="#fff6d2"/>`; }).join(""));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
-  V15("30", "salva-te a ti mesmo,", (t, d) => calvario([600, 760, 1.3], t, "tarde", { luz: [820, 440, 800], semCidade: 1 }) + crucificado(830, 1040, 1, t, {}) + pass(1, 270, 1430, 2.5, t, { pose: [[0, "maos"], [0.4, "abre"]], fala: 1, olhar: 0.7, cima: 0.5 }), { tr: "funde" }),
-  V15("30", "descendo da cruz!”", (t, d) => {
+  V15("30", "salva-te a ti mesmo", (t, d) => calvario([600, 760, 1.3], t, "tarde", { luz: [820, 440, 800], semCidade: 1 }) + crucificado(830, 1040, 1, t, {}) + pass(1, 270, 1430, 2.5, t, { pose: [[0, "maos"], [0.4, "abre"]], fala: 1, olhar: 0.7, cima: 0.5 }), { tr: "funde" }),
+  V15("30", "e desce da cruz!”", (t, d) => {
     const c = chaves(t, [[0, 540, 960, 1.45], [d, 540, 560, 1.35]]);
     return calvario(c, t, "tarde", { luz: [540, 520, 1000] }) + cam(c, feixe(540, -100, 540, 1000, 90, 260, 0.5) + crucificado(540, 1000, 1.15, t, {}));
   }, { tr: "funde", som: [[0.5, "vento"]] }),

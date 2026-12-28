@@ -27,6 +27,6 @@ const planos = [
     const c = zoom2(t, d, 1.02, 1.07);
     return calvario([560, 760, 1.25], t, "tarde", { luz: [560, 440, 760], semCidade: 1 }) + cam(c, clarao(560, 880, 620, 0.5) + crucificado(545, 770, 0.34, 0, { quieto: 1, cabeca: 17 }) + [["homem2", 150, 1, { tunica: "#8fae72", manto: "#7a4a6a", barba: 1 }], ["homem", 390, 1, { tunica: "#c9a25a", manto: "#4f7f6a", pele: 1 }], ["idoso", 700, -1, { tunica: "#efe6d2", manto: "#8a7a5a" }], ["homem", 940, -1, { tunica: "#a86a8a", manto: "#e0c890", cabelo: "#6b4a2a", pele: 0 }], ["mulher2", 1310, -1, undefined], ["idosa", -190, 1, undefined]].map(([n, x, l, roupa], i) => P(n, x, 1245 + (i % 2) * 24, 1.85, t, { dir: l, k: i * 2 + 1, cara: "triste", lagrima: i % 3 === 0 ? 1 : 0, pose: ["noPeito", "maos", "ora"][i % 3], olhar: 0.6, cima: 0.6, ...(roupa ? { roupa } : {}) })).join(""));
   }, { tr: "funde" }),
-  L23(76, 49, "e as mulheres que o tinham seguido desde a Galileia", MO15("que seguiam Jesus quando ele estava na Galileia"), { tr: "luz" }),
+  L23(76, 49, "e as mulheres que o tinham seguido desde a Galileia", MO15("Elas seguiam Jesus quando ele estava na Galileia"), { tr: "luz" }),
   L23(76, 49, "estavam também observando essas coisas a distância.", MO15("olhando de longe."), { tr: "funde", pausa: 1, som: [[0.3, "vento"]] }),
 ];

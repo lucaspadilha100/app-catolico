@@ -53,7 +53,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "MRK 2:13-17" },
         {
           texto:
-            "Jesus disse que não são os sãos que precisam de médico, mas os doentes. Ele se aproximou dos enfermos e dos pecadores e curou muitos deles, sinal de que Deus visitava o seu povo (CIC 1503). Os médicos santos que hoje veneramos aprenderam com ele a não fugir de quem sofre. Também nós somos doentes que precisam de Cristo, e ele não se cansa de vir ao nosso encontro. Peçamos a graça de reconhecer a nossa necessidade de Deus.",
+            "Jesus disse que quem precisa de médico não é quem tem saúde, são os doentes. Ele se aproximou dos enfermos e dos pecadores e curou muitos deles, sinal de que Deus visitava o seu povo (CIC 1503). Os médicos santos que hoje veneramos aprenderam com ele a não fugir de quem sofre. Também nós somos doentes que precisam de Cristo, e ele não se cansa de vir ao nosso encontro. Peçamos a graça de reconhecer a nossa necessidade de Deus.",
         },
         { linhas: ["Jesus, médico das almas e dos corpos, vinde ao nosso encontro. Curai o que está ferido em nós e chamai-nos de novo a seguir-vos. Amém."] },
       ],

@@ -14,8 +14,8 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), u = ease(t / 0.9);
     return horto(c, t, { luar: 0.35, lua: [900, 560, 60] }) + cam(c, tropa(t, [[60, "t"], [300, ""], [800, ""], [1020, "t"]], 1130, 1.25, () => ({ anda: "anda", olhar: 0 })) + ap("judas", 540, lerp(1170, 1235, u), lerp(1.9, 2.25, u), t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "abraca", cara: "triste", olhar: 0.3, cima: -0.4 })) + nome("Judas", 540, 360, t, 0.5);
   }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
-  V(1, 43, "um dos doze,", (t, d) => jardimPerto(t, 400) + luar(0.35) + fogoLonge(100, 0.4) + ap("judas", 540, 1480, lerp(3.2, 3.35, ease(t / d)), t, { pose: "peito", cara: "triste", olhar: [[0, 0.7], [0.7, 0.2]], cima: [[0, 0], [0.8, -0.8]], inclina: 4 }), { som: [[0.3, "sombra"]] }),
-  V(1, 43, "e com ele uma grande multidão", (t, d) => {
+  V(1, 43, "um dos doze.", (t, d) => jardimPerto(t, 400) + luar(0.35) + fogoLonge(100, 0.4) + ap("judas", 540, 1480, lerp(3.2, 3.35, ease(t / d)), t, { pose: "peito", cara: "triste", olhar: [[0, 0.7], [0.7, 0.2]], cima: [[0, 0], [0.8, -0.8]], inclina: 4 }), { som: [[0.3, "sombra"]] }),
+  V(1, 43, "Com ele vinha uma grande multidão", (t, d) => {
     const c = chaves(t, [[0, 380, 780, 1], [d, 700, 780, 1.04]]);
     return horto(c, t) + cam(c, tropa(t, vezes2(9, (i) => [-420 + i * 230, i % 3 === 1 ? "t" : ""]), 1100, 1.35, () => ({ anda: "anda", olhar: 0.4 })) + tropa(t + 2, vezes2(8, (i) => [-380 + i * 260, i % 3 === 2 ? "t" : ""]), 1235, 1.75, () => ({ anda: "anda", olhar: 0.4 })));
   }, { som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
@@ -36,7 +36,7 @@ const planos = [
     return horto(c, t, { luar: 0.4 }) + fogoLonge(540, 0.35) + cam(c, ap("judas", 420, 1240, 2.2, t, { pose: [[0, "maos"], [0.6, "peito"]], fala: [[0, 0], [0.8, 1]], cara: "triste", olhar: 0.6, cima: -0.2 }) + tropa(t, [[720, ""], [960, "t"], [1200, ""], [140, ""], [-120, "t"]], 1210, 1.9, (i) => ({ dir: i < 3 ? -1 : 1, olhar: 0.7 })));
   }, { tr: "funde" }),
   V(2, 44, "“Aquele a quem eu beijar, é esse.", (t, d) => jardimPerto(t, 640) + luar(0.42) + fogoLonge(1100, 0.45) + ap("judas", 430, 1460, 3, t, { pose: "peito", fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.7], [1.2, -0.3]], cima: [[0, 0], [1.3, -0.7]] }) + guarda(0, 1010, 1440, 2.7, t, { dir: -1, pose: "queixo", olhar: 0.7 })),
-  V(2, 44, "Prendei-o e levai-o com cuidado.”", (t, d) => {
+  V(2, 44, "Prendei-o e levai-o bem vigiado.”", (t, d) => {
     const u = ease((t - 0.3) / 0.8);
     return jardimPerto(t, 640) + luar(0.45) + fogoLonge(540, 0.6) + maozona(lerp(60, 330, u), 860, 14, 1.15, "#4c5248", PELE[1]) + maozona(lerp(1030, 760, u), 900, 168, 1.15, "#6a6f5a", PELE[2], { polegarBaixo: 1 }) + g(545, 880, 2.6, corda(t));
   }, { som: [[0.5, "sombra"]] }),
@@ -57,7 +57,7 @@ const planos = [
     return horto(c, t, { luar: 0.35 }) + cam(c, halo(540, 1225, 2.3, 0.9) + tropa(t, [[-180, "t"], [1260, "t"]], 1200, 1.85, () => ({ olhar: 0 })) + J(540, 1225, 2.3, t, { pose: "maos", cara: "serio", olhar: 0 }) + guarda(2, lerp(40, 215, u), 1240, 2, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.4 ? undefined : "estende", olhar: 0.7 }) + guarda(1, lerp(1040, 865, u), 1240, 2, t, { dir: -1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.4 ? undefined : "estende", olhar: 0.7 }));
   }, { som: [[0.2, "passos"], [0.9, "batida"]] }),
   V(4, 46, "e o prenderam.", (t, d) => jardimPerto(t, 640) + luar(0.32) + clarao(540, 800, 760, 0.7) + preso(540, 1450, lerp(3.05, 3.2, ease(t / d)), t, { cara: "serio", olhar: 0, cima: [[0, -0.5], [0.8, 0.3]] }), { som: [[0.2, "sombra"]] }),
-  V(5, 47, "Um dos que estavam ali puxou da espada,", (t, d) => {
+  V(5, 47, "Um dos que estavam ali tirou a espada,", (t, d) => {
     const c = zum(t, d, 1.04, 1.1, 540, 700), u = sai((t - 0.6) / 0.35);
     return horto(c, t, { luar: 0.4, lua: [540, 470, 150] }) + cam(c, clarao(540, 940, 560, 0.7) + tropa(t, [[-220, "t"], [1290, "t"]], 1200, 1.7, () => ({ cara: "surpresa", olhar: 0.6 })) + recorte(P("homem", 540, 1250, 2.2, t, { pose: [[0, "peito"], [0.6, "alto"]], mao: g(0, 0, 0.9, espada(1.2)) }), "#10163a")) + (u > 0 && u < 1 ? raios(745, 520, 260 * u, t, 12, 1 - u) : "") + estrelinha(760, 430, 1.9 * Math.max(0, S((t - 0.7) * 5)), t * 60);
   }, { som: [[0.6, "batida"]] }),
@@ -100,12 +100,12 @@ const planos = [
     const c = [540, 780, lerp(1.06, 1, t / d)], u = t / d;
     return horto(c, t, { semArvore: 0, luar: 0.42 }) + cam(c, [["pedro", 1], ["simao", -1], ["tadeu", 1], ["menor", -1], ["bartolomeu", 1]].map(([n, l], i) => { const s = lerp(1.15, 0.6, u) * (1 - i * 0.05); return ap(n, 540 + l * (90 + i * 60 + 430 * u), lerp(1210, 1100, u) + i * 8, s, t, { dir: l, anda: "corre", cara: "surpresa" }); }).join("") + clarao(540, 1050, 240, 0.5) + g(540, 1070, 1.5, lamparina(t, 0.35), -34)) + chuvaDeFolhas(t);
   }, { som: [[0.1, "passos"], [0.6, "passos"], [1.1, "vento"]] }),
-  V(10, 51, "Um jovem o seguia,", (t, d) => {
+  V(10, 51, "Um jovem seguia Jesus,", (t, d) => {
     const u = t / d, c = [lerp(480, 580, u), 780, 1.03];
     return horto(c, t, { semArvore: 0 }) + cam(c, tropa(t, [[860 + u * 120, "t"], [1040 + u * 120, ""], [1230 + u * 120, "t"]], 1090, 1.15, () => ({ anda: "anda" })) + clarao(980 + u * 120, 900, 260, 0.5) + clarao(lerp(240, 400, u), 1000, 340, 0.45) + jovem(lerp(230, 400, u), 1235, 1.95, t, { anda: "anda", cara: "triste", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "passos"], [0.9, "passos"]] }),
   V(10, 51, "coberto apenas com um lençol sobre o corpo nu.", (t, d) => jardimPerto(t, 640) + luar(0.36) + fogoLonge(1000, 0.4) + jovem(540, 1450, lerp(2.9, 3.05, ease(t / d)), t, { pose: [[0, "abraca"], [1.4, "peito"]], cara: "surpresa", olhar: [[0, 0.7], [1, -0.7], [1.8, 0.7]] }) + g(540, 1450, lerp(2.9, 3.05, ease(t / d)), `<path d="M-52 -128 Q0 -94 54 -130 M-40 -96 Q6 -70 48 -98 M-30 -60 Q8 -40 40 -62" stroke="#c9bfab" stroke-width="6" fill="none" stroke-linecap="round"/>`)),
-  V(10, 51, "E o agarraram.", (t, d) => {
+  V(10, 51, "E os homens o agarraram.", (t, d) => {
     const u = ease(t / 0.45);
     return getsemani([540, 900, 1.7], t, { semArvore: 1, semLua: 1 }) + luar(0.35) + clarao(540, 780, 620, 0.5) + g(780, 900, 1, `<path d="M-330 -60 Q-160 -150 40 -190 Q260 -230 1000 -260 V400 Q300 330 40 190 Q-140 100 -330 60Z" fill="#f4efe4"/><path d="M-250 -40 Q40 -90 420 -170 M-250 10 Q60 10 460 20 M-250 40 Q40 110 400 220" stroke="#cfc6b4" stroke-width="12" fill="none" stroke-linecap="round"/>`, S(t * 12) * 2) + maozona(lerp(60, 400, u), 890, 4, 1.35, "#4c5248", PELE[1]);
   }, { som: [[0.3, "batida"]] }),

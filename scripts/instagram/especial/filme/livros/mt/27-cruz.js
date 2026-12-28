@@ -9,7 +9,7 @@ const planos = [
     const c = z27(t, d, 1, 1.07);
     return lavoura2([620, 780, 1.15], t, "ouro") + cam(c, clarao(540, 820, 520, 0.6) + simao(540, 1420, 2.9, t, { pose: "noPeito", olhar: [[0, 0.6], [1, -0.4]], cima: 0.1 }) + letras("Simão de Cirene", 540, 400, 96, t, 0.3, "#fff"));
   }, { tr: "luz", som: [[0.3, "passaros"]] }),
-  M27("32b", 32, "e o obrigaram a carregar a cruz", 0, { usa: ["sexta2-caminho", "e o obrigaram a carregar", { v: 1, z: 1.05 }], tr: "funde" }),
+  M27("32b", 32, "e o obrigaram a carregar a cruz", 0, { usa: ["sexta2-caminho", "Eles o obrigaram a carregar", { v: 1, z: 1.05 }], tr: "funde" }),
   M27("32b", 32, "de Jesus.", (t, d) => {
     const c = z27(t, d, 1.02, 1.1);
     return LADEIRA([540, 790, 1.15], t, "tarde") + cam(c, clarao(660, 820, 760, 1) + raios(660, 780, 900, t, 26, 0.3) + juntos2(730, 1240, 1.8, t, { anda: 0, olhar: -0.6, simao: { olhar: 0.7, cima: 0.2, cara: "triste" } }));

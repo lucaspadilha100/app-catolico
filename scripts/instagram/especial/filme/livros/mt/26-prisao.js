@@ -8,7 +8,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12), u = ease(t / 1);
     return noJardim(c, t, { luar: 0.35, lua: [900, 520, 60] }) + cam(c, tropa2(t, [[40, "t"], [290, "l"], [800, "r"], [1040, "tr"], [-230, ""], [1300, "p"]], 1130, 1.3, () => ({ anda: "anda", olhar: 0 })) + judas26(540, lerp(1170, 1250, u), lerp(1.9, 2.35, u), t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "abraca", olhar: [[0, 0.3], [1.2, -0.3]], cima: -0.5 }));
   }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
-  M26("a", 47, "e com ele uma grande multidão", 0, { usa: [P14, "e com ele uma grande multidão"], som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
+  M26("a", 47, "e com ele uma grande multidão", 0, { usa: [P14, "Com ele vinha uma grande multidão"], som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
   M26("a", 47, "com espadas e paus:", 0, { usa: [P14, "armada de espadas e paus,"], som: [[0.3, "batida"]] }),
   M26("a", 47, "eram os servidores enviados", (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.1], [d, 640, 800, 1.1]]);
@@ -38,7 +38,7 @@ const planos = [
     const u = ease(t / 0.8), c = zum(t, d, 1.02, 1.12);
     return getsemani([540, 900, 1.7], t, { semArvore: 1, semLua: 1 }) + luar(0.42) + cam(c, clarao(600, 860, 620, 0.55) + g(700, 1080, 3, `<path d="M-15 -34 H15 L9 120 L0 138 L-9 120Z" fill="#5a3a24"/><path d="M-15 -34 H15 L14 -14 H-14Z M-11 74 H11 L10 92 H-10Z" fill="${OURO}"/><path d="M-30 -44 H30" stroke="#b5822a" stroke-width="13" stroke-linecap="round"/><path d="M0 -44 V-90" stroke="#4a2f1c" stroke-width="15" stroke-linecap="round"/><circle cy="-94" r="11" fill="#b5822a"/>`, 24) + maozona(lerp(120, 585, u), lerp(1000, 880, u), -6, 1.2, "#3b4270", PELE[1]));
   }, { som: [[0.5, "batida"]] }),
-  M26("d", 51, "desembainhou-a", 0, { usa: [P14, "Um dos que estavam ali puxou da espada,"], som: [[0.6, "batida"]] }),
+  M26("d", 51, "desembainhou-a", 0, { usa: [P14, "Um dos que estavam ali tirou a espada,"], som: [[0.6, "batida"]] }),
   M26("d", 51, "e, ferindo um servo do sumo sacerdote,", 0, { usa: [P14, "feriu um servo do sumo sacerdote"], som: [[0.1, "vento"], [0.4, "batida"]] }),
   M26("d", 51, "cortou-lhe uma orelha.", 0, { usa: [P14, "e lhe cortou uma orelha."], som: [[0.45, "batida"]] }),
   M26("e", 52, "Então Jesus lhe disse:", (t, d) => {
@@ -65,7 +65,7 @@ const planos = [
     return ret("#f0d391") + clarao(540, 300, 1500, 1) + raios(540, 240, 1900, t, 40, 0.6) + cam(c, legioes26(t, t / 0.9, 190) + [[170, 1130, 1], [910, 1130, -1], [540, 1180, 1], [-200, 1170, 1], [1280, 1170, -1]].map(([x, y, l], i) => P("anjo", x, y + S(t * 1.5 + i) * 9, 1.75, t, { dir: l, voa: 1, pose: i % 2 ? "ora" : "peito", cara: "feliz", olhar: 0.3, cima: 0.2, k: i * 1.7 + 1 })).join("")) + nuvens(t, 1230, 9);
   }, { tr: "luz", som: [[0.2, "coro"]], silencio: 0.8 }),
   M26("g", 54, "Como, então, se cumpririam as Escrituras,", (t, d) => escritura(t, d, "e26", `<rect x="-250" y="-200" width="500" height="400" fill="#4a3f74"/><circle cy="-30" r="230" fill="url(#clarao)"/><path d="M-250 120 Q0 40 250 120 V200 H-250Z" fill="#6f5a7a"/>${g(0, 100, 0.72, cruz())}`), { tr: "funde", musica: "noite", som: [[0.3, "papel"]] }),
-  M26("g", 54, "que dizem que assim deve acontecer?”", 0, { usa: ["14-ceia", "O Filho do Homem vai,"], tr: "funde", som: [[0.4, "vento"]] }),
+  M26("g", 54, "que dizem que assim deve acontecer?”", 0, { usa: ["14-ceia", "O Filho do Homem vai partir,"], tr: "funde", som: [[0.4, "vento"]] }),
   M26("h", 55, "Naquela hora, Jesus disse à multidão:", 0, { usa: [P14, "Jesus lhes disse:"], tr: "funde" }),
   M26("h", 55, "“Viestes armados de espadas e paus", 0, { usa: [P14, "“Viestes prender-me com espadas e paus,"] }),
   M26("h", 55, "para me prender, como se eu fosse um ladrão.", 0, { usa: [P14, "como se eu fosse um ladrão?"] }),

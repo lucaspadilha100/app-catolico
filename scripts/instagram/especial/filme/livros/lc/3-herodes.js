@@ -8,8 +8,8 @@ const salaH = (c, t) => palacio(c, t) + multiplica("#5a4a90", 0.3) + cam(c, [-33
 const saco = (s = 1) => g(0, 0, s, `<path d="M-54 14 Q-74 -50 -24 -72 H24 Q74 -50 54 14 Q0 30 -54 14Z" fill="#8a5a34"/><path d="M-28 -72 H28" stroke="${OURO}" stroke-width="12"/><circle cy="-20" r="17" fill="${OURO}"/>`);
 const planos = [
   JA(1, 19, "Mas o tetrarca Herodes, que era repreendido por João", ["mc-6-14-29", "João dizia a Herodes:"], { tr: "luz", som: [[0.2, "passos"]] }),
-  JA(1, 19, "por causa de Herodíades,", ["mc-6-14-29", "por causa de Herodíades,"]),
-  JA(1, 19, "mulher de seu irmão,", ["mc-6-14-29", "mulher de seu irmão Filipe,"], { larga: [540, 840, 0.86] }),
+  JA(1, 19, "por causa de Herodíades,", ["mc-6-14-29", "por causa de Herodíades."]),
+  JA(1, 19, "mulher de seu irmão,", ["mc-6-14-29", "Ela era mulher de Filipe, irmão de Herodes,"], { larga: [540, 840, 0.86] }),
   H3(1, 19, "e de todos os males que tinha feito,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return salaH(c, t) + cam(c, g(930, 1220, 1.9, saco()) + g(1060, 1240, 1.5, saco()) + P("homem", 300, 1270, 1.95, t, { ajoelha: 1, pose: "ora", cara: "triste", olhar: 0.6, cima: 0.6 }) + P("idosa", 130, 1230, 1.9, t, { pose: "noPeito", cara: "triste", olhar: 0.6, cima: 0.4 }) + rei6(660, 1230, 2.5, t, { pose: [[0, "peito"], [0.9, "nega"]], cara: "bravo", olhar: [[0, -0.6], [0.9, 0.5]], cima: 0.1 }));

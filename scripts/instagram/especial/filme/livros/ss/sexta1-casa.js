@@ -75,7 +75,7 @@ const planos = [
     return sessao(t, c, () => ({ olhar: 0.7 })) + cam(c, halo(740, 1235, 1.95, 0.9) + PR(740, 1235, 1.95, t, { dir: -1, olhar: 0.5 }) + chefe(0, lerp(150, 340, ease(t / 1)), 1235, 2, t, { anda: t < 1 ? "anda" : 0, pose: t < 1 ? undefined : "maos", olhar: 0.7 }));
   }, { som: [[0.1, "passos"]] }),
   S1(23, 21, "Mc 14,60", "“Não respondes nada", (t, d) => conselho([540, 740, 1.4], t) + clarao(960, 780, 620, 0.4) + chefe(0, 470, 1470, 2.95, t, { pose: "acolhe", fala: 1, olhar: 0.7 })),
-  S1(24, 21, "Mc 14,60", "ao que estes testemunham contra ti?”", (t, d) => {
+  S1(24, 21, "Mc 14,60", "a essas acusações contra ti?”", (t, d) => {
     const c = chaves(t, [[0, 400, 780, 1.08], [d, 680, 780, 1.08]]);
     return conselho(c, t) + cam(c, [0, 1, 2, 3].map((k, i) => teste(k, -60 + i * 260, 1260 + (i % 2) * 20, 2.05, t, { pose: i % 2 ? "maos" : "peito", cara: "serio", olhar: [0.7, -0.4, 0.3, -0.6][i], cima: -0.3 })).join("") + chefe(0, 1010, 1270, 2.3, t, { dir: -1, pose: "acolhe", fala: 1, olhar: 0.7 }));
   }),
@@ -88,7 +88,7 @@ const planos = [
     const u = ease(t / d);
     return conselho([540, 740, 1.35], t, { semLuz: 1 }) + contra(0.25) + clarao(760, 780, 760, 0.55 + 0.35 * u) + PR(770, 1420, lerp(2.7, 2.85, u), t, { dir: -1, olhar: [[0, 0.6], [2, 0.1]], cima: [[0, 0], [2, 0.4]] }) + chefe(0, lerp(190, 230, u), 1430, 2.7, t, { pose: "oferece", fala: [[0, 1], [d - 0.4, 0]], olhar: 0.7 });
   }, { pausa: 0.7 }),
-  S1(28, 28, "Mc 14,62", "Jesus disse: “Eu o sou.", (t, d) => { const u = ease((t - 0.8) / 1); return conselho([540, 720, 1.4], t, { semLuz: 1 }) + clarao(540, 740, 1000 * (0.7 + 0.5 * u), 1) + raios(540, 740, 1500 * u, t, 34, 0.5) + feixe(540, -200, 540, 1400, 130, 620, 0.5 * u) + PR(540, 1500, lerp(3.3, 3.5, ease(t / d)), t, { fala: [[0, 0], [1.2, 1], [d - 0.3, 0]], olhar: 0, cima: 0.15 }); }, { tr: "luz", musica: "gloria", som: [[0.9, "coro"]] }),
+  S1(28, 28, "Mc 14,62", "Jesus disse: “Eu sou.", (t, d) => { const u = ease((t - 0.8) / 1); return conselho([540, 720, 1.4], t, { semLuz: 1 }) + clarao(540, 740, 1000 * (0.7 + 0.5 * u), 1) + raios(540, 740, 1500 * u, t, 34, 0.5) + feixe(540, -200, 540, 1400, 130, 620, 0.5 * u) + PR(540, 1500, lerp(3.3, 3.5, ease(t / d)), t, { fala: [[0, 0], [1.2, 1], [d - 0.3, 0]], olhar: 0, cima: 0.15 }); }, { tr: "luz", musica: "gloria", som: [[0.9, "coro"]] }),
   S1(29, 29, "Mc 14,62", "E vereis o Filho do Homem", (t, d) => {
     const u = ease(t / d), c = [540, lerp(860, 760, u), 1.03];
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, 560, 1200, 1) + raios(540, 560, 1700 * u, t, 36, 0.6) + cam(c, nuvens(t, lerp(900, 1060, u), 9, "#ffe3b0"), 0.7) + cam(c, J(540, lerp(1130, 1180, u), lerp(1.2, 1.9, u), t, { pose: "abre", cara: "feliz", roupa: GLORIA }) + nuvens(t, 1230));

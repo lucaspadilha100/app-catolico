@@ -5,11 +5,11 @@ const bancaDeImposto = (c = "", s = 1) => g(0, 0, s, `<path d="M-200 0 V-128 H20
 const pilhas = (l) => l.map(([x, n]) => vezes(n, (i) => `<ellipse cx="${x}" cy="${-156 - i * 11}" rx="26" ry="9" fill="#e6e2d8" stroke="#9a9488" stroke-width="4"/>`)).join("");
 
 const planos = [
-  V(1, 13, "Enviaram-lhe alguns fariseus e herodianos", (t, d) => {
+  V(1, 13, "Enviaram a Jesus alguns fariseus e herodianos,", (t, d) => {
     const c = chaves(t, [[0, 300, 800, 1.12], [d, 640, 800, 1.04]]), u = ease((t - 0.7) / (d - 0.5));
     return portico(c, t) + cam(c, chefe(0)(130, 1190, 2.2, t, { pose: [[0, "peito"], [0.4, "aponta"]], fala: 1, cara: "serio", olhar: 0.7 }) + QUATRO.map(([q, i]) => q(lerp(380 + i * 190, 640 + i * 190, u), 1210 + (i % 2) * 30, 2, t, { dir: t < 0.7 ? -1 : 1, anda: t > 0.7 ? "anda" : 0, pose: ["peito", "maos", "peito", "maos"][i], cara: i % 2 ? "feliz" : "serio", olhar: 0.6, k: i * 2.1 })).join("") + g(lerp(250, 470, u), 1290, 1.1, pombinha(t, 1, { anda: t > 0.7 })));
   }, { tr: "luz", som: [[0.8, "passos"], [1.5, "passos"]] }),
-  V(1, 13, "para apanhá-lo em alguma palavra.", (t, d) => {
+  V(1, 13, "para apanhá-lo em alguma coisa que dissesse.", (t, d) => {
     const c = chaves(t, [[0, 540, 830, 1.1], [d, 540, 850, 1.24]]), a = lerp(1, 0.3, ease((t - 1.1) / 0.3)), foge = t > 1.15, v = cl((t - 1.15) / 0.8);
     return portico(c, t) + cam(c, chefe(1)(190, 1170, 2.2, t, { pose: "oferece", cara: [[0, "serio"], [1.3, "surpresa"]], olhar: 0.7, cima: -0.6, tomba: 6 }) + herodiano(900, 1170, 2.2, t, { dir: -1, pose: "maos", cara: [[0, "riso"], [1.3, "surpresa"]], olhar: 0.7, cima: -0.6, tomba: 6 }) + `<path d="M330 900 Q400 1060 ${n1(540 - 130 * a)} 1236" stroke="#c9a062" stroke-width="12" fill="none"/><ellipse cx="540" cy="1240" rx="${n1(140 * a)}" ry="${n1(40 * a)}" fill="none" stroke="#c9a062" stroke-width="14"/>` + vezes(5, (i) => `<circle cx="${500 + i * 20}" cy="${1236 + (i % 2) * 10}" r="6" fill="#e0b050"/>`) + g(lerp(lerp(700, 540, cl(t / 0.7)), 540, v), 1232 - 860 * v, 1.55, vira(pombinha(t, 0, { anda: t < 0.7, bica: 1, voa: foge }), foge ? 1 : -1)));
   }, { som: [[1.15, "vento"], [1.5, "risada"]] }),

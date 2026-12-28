@@ -184,3 +184,7 @@ O dono aprovou a lista de `docs/biblia/trocas-propostas.md`. Foram aplicadas nos
 ## Releitura do Novo Testamento de 28/12/2026
 
 O dono aprovou 297 versículos reescritos porque quem ouve uma vez não entendia (lista completa, com o antes, o depois e o motivo, em `docs/biblia/releitura-nt/aplicar.json`). Aplicados no app, nos desenhos ainda não publicados, nas vozes e nas legendas. Os 35 que encostam em ponto de fé (`esperam.json`) não mudam sem o sim do dono.
+
+## Marcos e Mateus 1, versículo a versículo (28/12/2026)
+
+A pedido do dono, comparados com a Ave-Maria só para achar onde o nosso texto trava quem ouve; 198 versículos reescritos a partir do Figueiredo e da Vulgata (antes e depois em `docs/biblia/releitura-nt/marcos.json`). Mc 15,3 passou ao plural ("os chefes dos sacerdotes o acusavam"), como a Vulgata, o grego e o v. 4. Mc 4,12 não mudou: encosta em ponto de fé.

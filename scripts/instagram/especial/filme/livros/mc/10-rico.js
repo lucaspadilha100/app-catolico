@@ -17,7 +17,7 @@ const planos = [
     const x = lerp(430, 620, t / d), c = [540, 780, 1.03];
     return estrada(c, t, "madrugada") + clarao(1000, 780, 560, 0.7) + cam(c, g(210, 1130, 1.9, casa(380, 380, "#f1dcb8", { luz: 1 })) + P("mulher", 130, 1190, 1.9, t, { pose: "acena", cara: "riso", olhar: 0.7 }) + P("jesus", x, 1200, 2.35, t, { anda: "anda", cara: "riso", olhar: [[0, 0.5], [0.4, -0.7]], cima: -0.3 }) + P("menino2", x - 215, 1255, 2.05, t, { anda: "corre", pose: "estende", cara: "riso", olhar: 0.7, cima: 0.5 }) + P("menina", x - 390, 1260, 2, t, { anda: "corre", pose: "acena", cara: "riso", olhar: 0.7, cima: 0.4, k: 4 }));
   }, { tr: "luz", musica: "caminho", som: [[0.2, "porta"], [0.8, "risada"]] }),
-  V10(1, 17, "para pôr-se a caminho,", (t, d) => {
+  V10(1, 17, "para seguir viagem,", (t, d) => {
     const x = 420 + 130 * t, c = [x + 100, 790, 1.02];
     return estrada(c, t) + cam(c, juntos(t, x, 1200, 1.85, [["tadeu", -480, -10], ["simao", -330, 20], ["andre", -170, -10], ["pedro", 0, 20], ["jesus", 230, 0]]) + g(x + 440, 1240 - Math.abs(S(t * 8)) * 24, 1.05, ovelha(t * 3))) + bando(700 - 80 * t, 400, t, 5, "#fff");
   }, { tr: "desliza", som: [[0.1, "passos"], [0.9, "passos"]] }),
@@ -94,7 +94,7 @@ const planos = [
     return colinas(c, t, "ouro") + clarao(760, 640, 820, 0.9) + cam(c, `<path d="M380 1400 Q520 1240 640 1120 Q720 1030 800 960 H840 Q800 1060 760 1140 Q720 1240 860 1420Z" fill="#f6e2b4"/>` + P("jesus", 660, 1185, 2.5, t, { pose: [[0, "acena"], [0.7, "puxa"]], fala: 1, cara: "riso", olhar: -0.7 }) + rico(180, 1235, 2.25, t, { pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.2 })) + bando(60 + 160 * t, 380, t, 5, "#fff");
   }, { tr: "funde", som: [[0.4, "vento"]] }),
 
-  V10(9, 22, "Ao ouvir essas palavras, o homem ficou desgostoso", (t, d) => {
+  V10(9, 22, "Ao ouvir essas palavras, o homem ficou abatido", (t, d) => {
     const h = d * 0.45, u = ease((t - h) / 0.8);
     return estrada([540, 740, 1.45], t, "tarde") + multiplica("#7a6a9a", 0.4 * u) + clarao(960, 700, 600, 0.6 * (1 - 0.4 * u)) + rico(500, 1530, 3.6, t, { pose: [[0, "maos"], [h, "peito"]], cara: [[0, "surpresa"], [h, "triste"]], olhar: [[0, 0.6], [h, 0.6], [h + 0.8, -0.4]], cima: [[0, 0.4], [h, 0.2], [h + 0.8, -0.8]], inclina: [[0, 0], [h, 0], [h + 0.8, 9]] });
   }, { tr: "funde", som: [[1.5, "sombra"]] }),
@@ -183,7 +183,7 @@ const planos = [
     return estrada(c, t, "ouro") + cam(c, vezes(9, (i) => `<ellipse cx="${n1(x + 180 - i * 90)}" cy="${1240 + (i % 2) * 18}" rx="19" ry="8" fill="#b98f56" opacity=".5"/>`) + juntos(t, x, 1195, 1.75, [["simao", -560, 0], ["filipe", -430, 25], ["joao", -300, 0], ["tiago", -170, 25], ["andre", -40, 0], ["pedro", 100, 25], ["jesus", 330, 5, { olhar: [[0, 0.5], [0.4, -0.7]], cara: "riso" }]]));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.8, "passos"]] }),
   V10(18, 29, "Jesus respondeu: “Em verdade vos digo:", (t, d) => estrada([540, 750, 1.35], t, "ouro") + clarao(560, 740, 820, 0.7) + ap("pedro", 170, 1440, 2.6, t, { pose: "maos", cara: "feliz", olhar: 0.7, cima: 0.3 }) + ap("joao", 960, 1430, 2.4, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7, cima: 0.3 }) + P("jesus", 590, 1480, 3.2, t, { dir: -1, pose: [[0, "peito"], [0.9, "maos"], [1.8, "peito"]], fala: 1, cara: "feliz", olhar: [[0, 0.6], [1.6, -0.6]] }), { tr: "funde" }),
-  V10(18, 29, "não há ninguém que tenha deixado casa,", (t, d) => {
+  V10(18, 29, "todo aquele que deixou casa,", (t, d) => {
     const x = lerp(430, 760, t / d), c = [lerp(440, 620, t / d), 780, 1.03];
     return estrada(c, t, "madrugada") + clarao(1100, 800, 700, 0.8) + cam(c, g(130, 1130, 1.75, casa(360, 360, "#f1dcb8", { luz: 1 })) + g(-150, 1140, 1.7, arvore(t, 2)) + P("homem2", x, 1215, 2.3, t, { anda: "anda", pose: "lampada", cara: "feliz", olhar: [[0, -0.7], [0.9, 0.6]], mao: g(0, 40, 0.8, BASTAO) }) + g(x - 190, 1250, 1.1, ovelha(t * 3)));
   }, { tr: "funde", som: [[0.3, "porta"], [0.9, "passos"]] }),
@@ -199,7 +199,7 @@ const planos = [
     const x = 420 + 90 * t, c = [x + 120, 790, 1.03];
     return mercado(c, t) + cam(c, clarao(x + 80, 860, 480, 0.8) + P("homem2", x, 1225, 2.3, t, { anda: "anda", pose: "parte1", fala: 1, cara: "riso", olhar: 0.5 }) + g(x, 955, 0.72, rolo(t * 1.6, 1, 1, 6)) + P("menina", x + 370, 1260, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }) + P("idoso", x - 300, 1215, 1.95, t, { anda: "anda", pose: "maos", cara: "riso", olhar: 0.7 }) + P("mulher2", x + 550, 1215, 1.9, t, { dir: -1, pose: "ouvido", cara: "feliz", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0.6, "passaros"]] }),
-  V10(19, 30, "que não receba cem vezes mais,", (t, d) => {
+  V10(19, 30, "receberá cem vezes mais,", (t, d) => {
     const c = chaves(t, [[0, 540, 900, 1.9], [d * 0.3, 540, 900, 1.8], [d, 540, 760, 0.94]]);
     return colinas(c, t, "ouro") + cam(c, `<path d="M-1200 1010 Q500 930 2300 1010 V2400 H-1200Z" fill="#84c072"/>` + vezes(58, (i) => { const r = Math.floor(i / 12), q = i % 12, x = -520 + q * 190 + (r % 2) * 95, y = 990 + r * 62, a = i === 41 ? 1 : pop(t, d * 0.25 + (Math.abs(x - 540) / 1500 + sem(i) * 0.2) * 0.9, 0.35); return a <= 0 ? "" : g(x, y, (0.42 + r * 0.09) * a, casa(200, 190 + (i % 3) * 40, ["#f1dcb8", "#e8cfa6", "#f7e6c6", "#eed6ae"][i % 4], { luz: 0.7 })); }) + P("homem2", 540, 1262, 1.6, t, { pose: [[0, "maos"], [d * 0.35, "abre"], [d * 0.6, "alegria"]], cara: [[0, "feliz"], [d * 0.3, "surpresa"], [d * 0.6, "riso"]], olhar: S(t * 4) * 0.7 }));
   }, { tr: "luz", som: [[0.6, "estouro"], [1, "estouro"], [1.4, "coro"]] }),

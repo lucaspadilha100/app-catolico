@@ -14,7 +14,7 @@ const planos = [
   L22(10, 10, "“Assim que entrardes na cidade,", CEI("“Ide à cidade.")),
   L22(11, 10, "virá ao vosso encontro", CEI("virá ao vosso encontro;"), { tr: "funde", som: [[0.2, "passos"]] }),
   L22(11, 10, "um homem carregando um cântaro de água.", CEI("Um homem levando um cântaro de água"), { som: [[0.3, "agua"]] }),
-  L22(11, 10, "Segui-o até a casa em que ele entrar.", CEI("segui-o."), { som: [[0.2, "passos"]] }),
+  L22(11, 10, "Segui-o até a casa em que ele entrar.", CEI("ide atrás dele."), { som: [[0.2, "passos"]] }),
   L22(12, 11, "E direis ao dono da casa:", CEI("Onde ele entrar, dizei ao dono da casa:"), { tr: "funde", som: [[0.3, "porta"]] }),
   L22(12, 11, "‘O Mestre te manda perguntar:", CEI("‘O Mestre pergunta:")),
   L22(12, 11, "Onde está a sala que me dás,", CEI("Onde é a sala em que poderei comer a Páscoa")),
