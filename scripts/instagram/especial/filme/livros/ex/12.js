@@ -1,0 +1,27 @@
+// partes: 12-respiros 12-cordeiro 12-ceia 12-passagem 12-festa 12-anciaos 12-meianoite 12-massa 12-partida 12-rito
+const RE12 = PARTES["12-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 12.", limpo: 1, musica: "noite", pausa: 1, som: [[0.3, "vento"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 12", (t, d, x) => RE12[0].d(t, d, x)) },
+  ...trecho("12-cordeiro", 1, 6, { tr: "luz", musica: "sereno" }),
+  respiro(3.8, RE12[1].d, { k: 1, tr: "funde", som: [[0.4, "vento"]] }),
+  ...trecho("12-ceia", 7, 11, { tr: "luz", musica: "noite" }),
+  ...trecho("12-passagem", 12, 13, { tr: "luz" }),
+  respiro(4.4, RE12[2].d, { k: 2, tr: "funde", som: [[0.2, "vento"]] }),
+  ...trecho("12-festa", 14, 20, { tr: "luz", musica: "caminho" }),
+  respiro(3.6, RE12[3].d, { k: 3, tr: "funde", som: [[0.4, "passos"]] }),
+  ...trecho("12-anciaos", 21, 28, { tr: "luz", musica: "sereno" }),
+  respiro(4.4, RE12[4].d, { k: 4, tr: "funde", som: [[0.4, "vento"]] }),
+  ...trecho("12-meianoite", 29, 30, { tr: "luz", musica: "noite" }),
+  respiro(5, RE12[5].d, { k: 5, tr: "funde" }),
+  ...trecho("12-meianoite", 31, 33, { tr: "luz" }),
+  ...trecho("12-massa", 34, 36, { tr: "luz", musica: "caminho" }),
+  respiro(3.6, RE12[6].d, { k: 6, tr: "funde", som: [[0.5, "porta"], [1.4, "risada"]] }),
+  ...trecho("12-partida", 37, 39, { tr: "luz", musica: "gloria" }),
+  respiro(3.8, RE12[7].d, { k: 7, tr: "funde", som: [[0.6, "risada"]] }),
+  ...trecho("12-partida", 40, 42, { tr: "luz", musica: "caminho" }),
+  respiro(3.8, RE12[8].d, { k: 8, tr: "funde", som: [[0.4, "vento"]] }),
+  ...trecho("12-rito", 43, 49, { tr: "luz", musica: "sereno" }),
+  ...trecho("12-rito", 50, 51, { tr: "luz", musica: "gloria" }),
+  respiro(4.2, RE12[9].d, { k: 9, tr: "funde", som: [[0.3, "passos"]] }),
+  fimDoCapitulo((t, d) => RE12[9].d(t + 4.2, d + 4.2), "Continua no capítulo 13"),
+];

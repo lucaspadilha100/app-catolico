@@ -1,0 +1,9 @@
+// inclui: elenco-4.js
+const M = "moisesVelho", A = "aaraoVelho", V = { mao: VARA_EX3 };
+const r = (d) => ({ d, t: "" });
+const planos = [
+  r((t, d, x) => { const L = LARGO_G, k = [540, 860, 1.03 + 0.05 * cl(t / 5)], y = L ? 1250 : 1400; return NOITEX4({ u: 0.15, lua: L ? [240, 330] : 0 })(k, t) + cam(k, clarao(x - 120, y - 190, 420, 0.55) + kG(M, x + 10, y, L ? 1.7 : 1.68, t, { pose: "cajadoG", ...V, cara: "triste", olhar: -0.2 }) + multiplica("#b9b4dc", 0.5)); }),
+  r(cenaG(VILA({ h: 0.8, luz: 0.6 }), [1.0, 1.08, 540, 880], (t) => [g(vG(540, 540), 1250, 1.15, baldePedraEx3(1, "#5f9fc0")), kG("egipcia1", vG(280, 230), 1250, 1.5, t, { pose: "puxaBaldeEx", cara: "sereno", olhar: 0.6 }), kG("hebreia3", vG(810, 850), 1250, 1.5, t, { dir: -1, pose: "maos", cara: "sereno", olhar: 0.6 }), g(vG(960, 1060), 1262, 0.9, jarraBarroEx(1))], { h: 0.76 })),
+  r((t, d) => { const k = [540, 860, 1.0 + 0.07 * cl(t / 4)]; return RIOX({ h: 0.97, estr: 1, lua: [vG(620, 620), 430], juncos: 0, my: 1210 })(k, t) + cam(k, vezes(9, (i) => `<path d="M${n1(620 - 60 + i * 6 + S(t * 2 + i) * 14)} ${900 + i * 30} h${n1(120 - i * 9)}" stroke="#f6f1dc" stroke-width="8" stroke-opacity="${n1(6 - i * 0.4) / 10}" stroke-linecap="round"/>`) + g(vG(260, 160) + t * 22, 1090, 0.9, barcoPapiroG(t, 1, kG("egipcio1", -30, -40, 0.72, t, { pose: "abracoG", cara: "triste" }) + g(120, -70, 0.7, lamparina(t, 1)))) + clarao(vG(370, 270) + t * 22, 1010, 180, 0.6)); }),
+  r((t, d) => { const k = [540, 860, 1.02 + 0.05 * cl(t / 7)]; return VILA({ h: 0.97, luz: 0.9, lua: [vG(840, 1180), 420] })(k, t) + cam(k, costasEx(M, vG(430, 440) + t * 6, 1262 - t * 9, 1.4 - t * 0.03, t, { anda: "anda", pose: "cajadoG", ...V }) + costasEx(A, vG(680, 700) + t * 4, 1254 - t * 9, 1.36 - t * 0.03, t, { anda: "anda" }) + clarao(560, 1180, 420, 0.25)); }),
+];
