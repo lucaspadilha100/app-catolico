@@ -1,0 +1,9 @@
+// inclui: 30-pecas.js
+const planos = [
+  { d: (t, d, x = 540, b = 0) => { const s = b ? 1.75 : 1.95; return canaaG([540, 760 - b * 0.4, 1 + 0.05 * (t / d)], t, { h: 0.36, seco: 0.05, arv: 0, fundo: g(x - (b ? 330 : 520), 1130, 1.35, amendoa30(t)) + g(x + (b ? 350 : 440), 1134, 1.2, amendoa30(t + 2)), meio: q30("jaco", x + (b ? 150 : 170), 1310, s, t, { dir: -1, pose: "ombro17G", cara: "feliz", cima: -0.3, olhar: 0.4 }) + q30("raquel", x - 80, 1320, s, t, { pose: "carrega", colo: nenemJ2("jose"), cara: "feliz", cima: -0.2 }) + g(x - (b ? 330 : 400), 1330, 1.25, ovelhaMalhadaJ2(t, 1)) + g(x + (b ? 370 : 440), 1335, 1.7, BICHO_G.cordeiroM(t, 4)) }); } },
+  { d: (t, d) => noite30(t, d, costas21G("raquel", xG(330, 290), 1310, 1.85, t, { olhar: 0.4, maos: [[34, -108], [-34, -108]] }) + redomaG(xG(740, 830), 1200, 170, 350, "#8a7a9a", { luz: 1 }), { rx: xG(1040, 1330), ceu: luaG(xG(300, 160), 420, 64, t) }) },
+  { d: (t, d) => trigal30(t, d, "", { h: 0.72, sol: [xG(760, 1050), 700], frente: 1, fy: 1360, c: panG(t, d, 480, 610, 1.08, xG(900, 900)) }) },
+  { d: (t, d) => patio30(t, d, q30("raquel", xG(690, 740), 1310, 2, t, { dir: -1, pose: "ventre17G", cara: "sereno", cima: 0.4 }) + g(xG(300, 240), 1290, 1.4, cestoMandJ2(1)), { h: 0.86, lua: [xG(780, 1050), xG(340, 270)], jx: xG(300, 200) }) },
+  { d: (t, d) => pasto30(t, d, tresArvores30(t) + rebanhoG(t, lerp(xG(60, -320), xG(140, -240), t / d), lerp(xG(820, 1000), xG(900, 1080), t / d), 1290, xG(4, 7), { tipos: OV29, anda: 1, s: 1.15 }), { h: 0.34, cerca: 0 }) },
+  { d: (t, d) => canaaG(zumG(t, d, 1.02, 1.1, 540, xG(870, 890)), t, { h: 0.7, seco: 0.15, arv: 0, sol: [xG(820, 1100), 680], fundo: tendas30(t), meio: rebanhoG(t, xG(420, 440), xG(1040, 1420), 1250, xG(5, 8), { tipos: MISTOS_J2, s: 1.05, dy: 60 }) + q30("jaco", xG(230, 180), 1310, 1.9, t, { pose: "bastaoG", mao: cajadoAbG, cara: "feliz", olhar: 0.4 }) }) },
+];

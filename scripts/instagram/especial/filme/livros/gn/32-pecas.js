@@ -1,0 +1,31 @@
+// inclui: 31-pecas.js
+// Gênesis 32: os anjos em Manaim, o medo de Esaú, os presentes e a luta no vau do Jaboc
+const V32 = planosG(32), f32 = (v, t, d, o = {}) => V32(v, "", t, d, o);
+const cz32 = (t, d, o) => o.c ?? zumG(t, d, o.z0 ?? 1.02, o.z1 ?? 1.12, o.x ?? 540, o.y ?? xG(860, 930));
+const ondas32 = (t, y, n = 12, cor = "#d8f2fb") => vezes(n, (i) => `<path d="M${n1(-700 + (i % 6) * 420 + ((t * 26 + (i > 5 ? 200 : 0)) % 420))} ${y + Math.floor(i / 6) * 40 + (i % 3) * 12} q34 -11 68 0 t68 0" stroke="${cor}" stroke-width="6" fill="none" stroke-linecap="round" opacity=".7"/>`);
+const junco32 = (t, x, y, s, k = 0) => g(x, y, s, vezes(6, (i) => `<path d="M${-30 + i * 12} 0 Q${n1(-34 + i * 13 + S(t * 1.6 + i + k) * 6)} -60 ${n1(-40 + i * 16 + S(t * 1.6 + i + k) * 12)} ${-108 - (i % 3) * 22}" stroke="${i % 2 ? "#6f9a58" : "#86ad66"}" stroke-width="8" fill="none" stroke-linecap="round"/>`));
+// o vale fundo do Jaboc: dois paredões de pedra, o rio no meio, a margem de cá em baixo
+const jaboc32 = (t, d, meio, o = {}) => { const c = cz32(t, d, o), h = o.h ?? 0.45, q = o.v ?? 0; return cam(c, ceuG(h, 1000), 0.05) + (o.estr ? cam(c, estrelasG(t, o.estr, 130), 0.07) : "") + (o.lua ? cam(c, luaG(...o.lua, 62, t), 0.09) : "") + (o.sol ? cam(c, solG(...o.sol, 74, t), 0.1) : "") + (o.nuv === 0 ? "" : cam(c, nuvensG(t, h, [[-340, 320, 0.8, 12], [260, 250, 0.6, 9], [860, 320, 0.9, 13]]), 0.15))
+  + cam(c, `<path d="M-1600 1200 V640 L-900 600 L-620 690 L-420 ${680 + q * 20} L-200 830 L10 880 L230 1010 L330 1200Z" fill="#a98a72"/><path d="M-1600 1200 V760 L-700 780 L-440 860 L-180 960 L60 1040 L180 1200Z" fill="#94765f"/><path d="M2700 1200 V600 L1800 620 L1500 700 L1240 760 L1010 860 L820 ${920 + q * 16} L640 1200Z" fill="#b3937a"/><path d="M2700 1200 V740 L1720 780 L1380 880 L1060 980 L880 1060 L760 1200Z" fill="#9a7c65"/>${vezes(9, (i) => `<path d="M${-560 + i * 260} ${n1(900 + sem(i) * 120)} l${n1(50 + sem(i + 2) * 40)} 16" stroke="#7f6552" stroke-width="7" stroke-linecap="round" opacity="${i > 1 && i < 5 ? 0 : 0.6}"/>`)}`, 0.45)
+  + cam(c, `<path d="M-1600 1130 Q-300 1096 540 1110 T2700 1120 V1240 H-1600Z" fill="#7f9a62"/><path d="M-1600 1156 Q-300 1130 540 1140 T2700 1146 V1262 H-1600Z" fill="#4c93b8"/>${ondas32(t, 1176)}`, 0.8) + (o.fundo ? cam(c, o.fundo, 0.8) : "")
+  + cam(c, `<path d="M-1600 2700 V1246 Q-300 1206 540 1236 T2700 1226 V2700Z" fill="#b39c78"/><path d="M-1600 2700 V1330 Q-200 1290 540 1326 T2700 1310 V2700Z" fill="#a08a69"/>${xG([[60, 1262, 0.6], [1010, 1250, 0.7], [930, 1420, 0.9], [110, 1440, 1]], [[-420, 1262, 0.9], [-110, 1250, 0.5], [1180, 1250, 0.6], [1480, 1262, 0.9]]).map(([x, y, s]) => g(x, y, s, pedraJ(1))).join("")}${xG([[-20, 1250, 0.9], [1090, 1250, 1]], [[-300, 1246, 1], [1330, 1240, 1.1], [1540, 1250, 0.9]]).map(([x, y, s], i) => junco32(t, x, y, s, i)).join("")}`) + cam(c, meio) + luzAbG(h, o.escuro ?? 0.5) + (o.luzes ? cam(c, o.luzes) : ""); };
+// dentro do vau: a água na frente, até o joelho
+const vau32 = (t, d, meio, o = {}) => jaboc32(t, d, `<path d="M-1600 1190 Q540 1160 2700 1190 V2800 H-1600Z" fill="#4c93b8"/>` + meio + `<path d="M-1600 ${1282 + S(t * 2) * 4} Q-800 ${1266 + S(t * 2 + 1) * 6} -200 1284 T1000 1280 T2700 1282 V2800 H-1600Z" fill="#5fa9ca" opacity=".88"/>${ondas32(t, 1310)}`, o);
+// o acampamento de noite, com as tendas acesas e as fogueiras
+const acampa32 = (t, d, meio, o = {}) => galaad31(t, d, meio, { h: 0.03, estr: 1, escuro: 0.55, ...o, fundo: tendasJ31(t, { luz: 1 }) + tendaAbG(xG(960, 1230), 1130, 0.7, t, { luz: 1 }) + (LARGO_G ? tendaAbG(860, 1120, 0.5, t, { luz: 1 }) : "") + (o.fundo ?? "") });
+// a estrada seca do sul, por onde vem Esaú
+const estrada32 = (t, d, meio, o = {}) => sulG(cz32(t, d, o), t, { h: 0.6, ...o, meio });
+const verde32 = (t, d, meio, o = {}) => canaaG(cz32(t, d, o), t, { h: 0.5, seco: 0.3, arv: 0, ...o, meio });
+const perto32 = (t, d, n, p = {}, o = {}) => (o.em ?? jaboc32)(t, d, (o.antes ?? "") + quemG(n, o.px ?? 540, o.py ?? 1560, o.ps ?? 3.1, t, p) + (o.depois ?? ""), { z0: 1, z1: 1.08, y: xG(840, 880), ...o });
+// a gente de Esaú: uma linha comprida de homens a pé e em camelos
+const tropa32 = (t, x, y, s, n = 11, o = {}) => vezes(n, (i) => { const X = x + (i - (n - 1) / 2) * 92 * s, Y = y + (i % 3) * 16 * s; return i % 4 === 2 ? g(X, Y, [0.55 * s * (o.dir ?? 1), 0.55 * s], cameloAbG(t, { anda: 1, k: i, carga: 0 })) : quemG(`homemEsau${1 + i % 3}`, X, Y, s * 0.7, t, { anda: "anda", dir: o.dir ?? 1, k: i * 1.7 }); });
+// os anjos: vultos de luz, sem rosto, e as tendas de luz do acampamento de Deus
+const anjoL32 = (t, x, y, s) => { const Y = y + S(t * 1.3 + x) * 8; return clarao(x, Y - 160 * s, 300 * s, 0.5) + vulto21G(P("homem", x, Y, s, t, { k: 2.6, voa: 1, pose: "maosJuntas21G", roupa: { tunica: "#fff", manto: "#fff", faixa: "#fff", pele: 1, cabelo: "#fff", barba: 0 } }), "#fffbe9").replace(/<ellipse cx="0" cy="0" rx="78" ry="13"[^>]*>/, "") + clarao(x, Y - 170 * s, 170 * s, 0.35); };
+const tendaL32 = (t, x, y, s, op1 = 0.75) => clarao(x, y - 90 * s, 330 * s, 0.6) + op(op1, vulto21G(tendaAbG(x, y, s, t), "#fff3c8"));
+const homem32 = (t, x, y, s, o = {}) => vultoLuzJ2(x, y, s, t, { raios: 0, ...o });
+// os dois na luta: um agarrado ao outro, sem golpe
+const luta32 = (t, x, y, s, o = {}) => { const b = S(t * (o.v ?? 1.7)) * (o.b ?? 7), dx = S(t * (o.v ?? 1.7) + 0.6) * 16 * s; return homem32(t, x + 74 * s + dx, y - 6, s * 1.12, { dir: -1, pose: "abracoJ", tomba: b - 5 }) + quemG("jaco", x - 62 * s + dx, y, s, t, { pose: "empurraJ", tomba: b + 7, olhar: 0.7, cima: 0.2, cara: "triste", ...o.jaco }) + clarao(x + 74 * s + dx, y - 180 * s, 210 * s, 0.35); };
+const manca32 = (t, x, y, s, o = {}) => quemG("jaco", x, y - Math.abs(S(t * 2.6)) * 9, s, t, { anda: "anda", pose: "bastaoAndaG", mao: cajadoAbG, cara: "sereno", olhar: 0.4, tomba: 5 + S(t * 2.6) * 7, ...o });
+const bode32 = (t, k) => cabraG(t, k, { cor: "#5a4636" });
+const servoRb32 = (t, n, x, y, s, o = {}) => q30(n, x, y, s, t, { anda: "anda", pose: "bastaoAndaG", mao: cajadoAbG, cara: "sereno", olhar: 0.4, ...o });
+const areia32 = (t, d, o = {}) => vezes(xG(60, 90), (i) => `<circle cx="${n1(xG(-40, -500) + sem(i) * xG(1160, 2080))}" cy="${n1(1160 + sem(i + 9) * 240)}" r="${n1(3 + sem(i + 4) * 5)}" fill="${i % 3 ? "#fff1c4" : "#ffe08a"}" opacity="${(0.45 + 0.5 * S(t * 2 + i)).toFixed(2)}"/>`);
