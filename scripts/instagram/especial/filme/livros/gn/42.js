@@ -1,0 +1,25 @@
+// partes: 42-respiros 42-ida 42-encontro 42-prova 42-culpa 42-volta 42-relato 42-dor
+const R42 = PARTES["42-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Gênesis. Capítulo 42.", limpo: 1, musica: "caminho", pausa: 1, som: [[0.3, "coro"], [1.4, "vento"]], d: cartaz("LIVRO DO", "GÊNESIS", "Capítulo 42", (t, d, x) => R42[0].d(t, d, x)) },
+  ...trecho("42-ida", 1, 4, { tr: "luz" }),
+  respiro(2.8, R42[1].d, { k: 1, tr: "luz", som: [[0.2, "passos"], [1, "vento"]] }),
+  ...trecho("42-ida", 5, 5, { tr: "luz" }),
+  ...trecho("42-encontro", 6, 8, { tr: "luz" }),
+  respiro(2.6, R42[2].d, { k: 2, som: [[0.4, "vento"]] }),
+  ...trecho("42-encontro", 9, 9, { tr: "luz" }),
+  ...trecho("42-prova", 10, 17, { tr: "funde" }),
+  respiro(2.8, R42[3].d, { k: 3, som: [[0.4, "vento"]] }),
+  ...trecho("42-culpa", 18, 23, { tr: "luz" }),
+  ...trecho("42-culpa", 24, 24, { tr: "luz" }).slice(0, 1),
+  respiro(3, R42[4].d, { k: 4, som: [[0.5, "vento"]] }),
+  ...trecho("42-culpa", 24, 24, { tr: "luz" }).slice(1),
+  ...trecho("42-volta", 25, 25, { tr: "funde" }),
+  respiro(2.6, R42[5].d, { k: 5, tr: "funde", som: [[0.4, "porta"]] }),
+  ...trecho("42-volta", 26, 28, { tr: "luz" }),
+  respiro(2.6, R42[6].d, { k: 6, som: [[0.3, "vento"]] }),
+  ...trecho("42-relato", 29, 35, { tr: "luz" }),
+  ...trecho("42-dor", 36, 38, { tr: "luz" }),
+  respiro(3, R42[7].d, { k: 7, tr: "luz", som: [[0.4, "vento"]] }),
+  fimDoCapitulo((t, d) => R42[7].d(t + 3, d + 3), "Continua no capítulo 43"),
+];

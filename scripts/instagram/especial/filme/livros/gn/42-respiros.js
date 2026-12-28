@@ -1,0 +1,19 @@
+// inclui: 42-pecas.js
+const planos = [
+  // capa: José à frente, os irmãos curvados
+  { d: (t, d, x0 = 540) => { const x = x0 + vG(0, 40), c = [540, vG(640, 790), 1 + 0.05 * (t / d)]; return celeirosG(c, t, { h: 0.44, sol: 0 }) + cam(c, clarao(x, 860, 560, 0.7) + kG("joseGovernador", x, vG(1205, 1170), vG(1.55, 1.95), t, { pose: [[0, "seguraG"], [1.8, "peito"]], cara: [[0, "surpresa"], [1.8, "sereno"]], olhar: [[0, -0.4], [1.4, 0.4]], cima: -0.3 }) + [["ruben", -350], ["simeao", -195], ["juda", 195], ["zabulon", 350]].map(([n, k], i) => kG(n, x + k * vG(1, 0.92), vG(1268, 1250), vG(1.2, 1.25), t, { dir: k < 0 ? 1 : -1, ajoelha: 1, inclina: [[0, 6], [1.4, 24]], pose: "peito", cara: "sereno", cima: -0.4 })).join("")) + poG(t, 20); } },
+  // a caminho do Egito, sob as estrelas
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 860, 1.05]; return dunasG(c, t, { h: 0.86, estr: 0.9, lua: [vG(300, 220), 400], longe: piramideG(vG(860, 1120), 1000, 200) }) + cam(c, vezes(LARGO_G ? 5 : 3, (i) => g(vG(180, -200) + i * vG(300, 320) + t * 26, 1200, 0.9, jumentoTrigoG(t, { anda: 1, k: i, vazio: 1, manta: ["#b5704a", "#5f7f9a", "#8a6a9a"][i % 3] })) + kG(["ruben", "juda", "aser", "gad", "da"][i], vG(320, -50) + i * vG(300, 320) + t * 26, 1256, 0.95, t, { anda: "anda", pose: "puxaG", cara: "sereno", olhar: 0.5 }))); } },
+  // José, sozinho, com o rosto nas mãos por um instante
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.14, 540, 820); return govG(c, t, { h: 0.62, tapete: 0, janelas: [vG(250, 200)] }) + cam(c, clarao(540, 860, 420, 0.4) + kG("joseGovernador", 540, 1290, 2.35, t, { pose: [[0, "seguraG"], [0.8, "noRostoG"]], cara: "triste", olhar: -0.4, cima: 0.1 })); } },
+  // a noite na prisão: os irmãos juntos, a mesma janela de José
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.1, 540, 830); return prisaoG(c, t, { h: 0.95, u: 1 }) + cam(c, clarao(540, 1060, 480, 0.4) + kG("ruben", vG(290, 240), 1246, 1.75, t, { pose: "cabisbaixoG", cara: "triste" }) + kG("juda", vG(540, 540), 1250, 1.75, t, { pose: "orandoG", cara: "reza", cima: 0.3 }) + kG("levi", vG(790, 840), 1246, 1.7, t, { dir: -1, pose: "peito", cara: "triste", cima: 0.6, olhar: 0.3 })); } },
+  // José chora escondido
+  { d: (t, d) => { const c = zumG(t, d, 1.04, 1.18, 560, 830); return govG(c, t, { h: 0.6, tapete: 0 }) + cam(c, clarao(vG(620, 640), 900, 420, 0.45) + kG("joseGovernador", vG(620, 640), 1330, 2.5, t, { pose: [[0, "peito"], [1.2, "noRostoG"]], cara: "triste", lagrima: 1, olhar: 0.2, cima: -0.5 }) + pilastraG(vG(300, 250), vG(150, 210))); } },
+  // Simeão fica, e alguém lhe leva pão
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.1, 540, 850); return prisaoG(c, t, { h: 0.5, u: 1, jx: vG(560, 560) }) + cam(c, clarao(540, 1000, 460, 0.45) + kG("simeao", vG(340, 340), 1246, 1.95, t, { pose: "recebeG", cara: [[0, "triste"], [1.2, "surpresa"]], olhar: 0.6 }) + kG("mordomo", vG(750, 770), 1246, 1.85, t, { dir: -1, pose: "oferece", mao: g(0, -4, 0.8, massaG(0)), cara: "feliz", olhar: 0.6 })); } },
+  // o jumento cheira o saco
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.12, 540, 920); return hospedariaG(c, t, { h: 0.9, estr: 0.9 }) + cam(c, clarao(540, 1050, 460, 0.45) + g(vG(400, 400), 1240, 1.9, jumentoTrigoG(t, { vazio: 1 })) + g(vG(760, 800), 1262, 1.2, sacoTrigoG({ aberto: 1 })) + g(vG(890, 1000), 1262, 1, gatoG(t, 1, { cor: "#c9a06a" }))); } },
+  // o fim: Jacó e Benjamim, a tenda acesa, uma estrela
+  { d: (t, d) => { const c = [540, lerp(860, 780, ease(cl(t / d))), 1.05]; return canaaF(c, t, { h: 0.93, estr: 1, tendas: [[vG(820, 1020), 1096, 1.05, { luz: 1 }]] }) + cam(c, clarao(vG(400, 420), 1040, 420, 0.45) + estrela5G(vG(560, 560), 430, 26 + 7 * S(t * 2), t) + kG("jaco", vG(330, 330), 1246, 1.85, t, { pose: "consolaG", cara: "triste", olhar: 0.4, cima: 0.7 }) + kG("benjamim", vG(530, 560), 1254, 1.55, t, { pose: "seguraG", cara: "sereno", olhar: 0.2, cima: 0.9 })); } },
+];

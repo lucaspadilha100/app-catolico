@@ -1,0 +1,17 @@
+// inclui: 41-pecas.js
+const planos = [
+  // capa: José entre o trigo e os celeiros
+  { d: (t, d, x0 = 540) => { const x = x0 + vG(0, 60), c = [540, vG(640, 790), 1 + 0.05 * (t / d)]; return celeirosG(c, t, { h: 0.42, sol: 0 }) + cam(c, clarao(x, 860, 560, 0.7) + g(x - vG(330, 330), 1230, vG(0.95, 1), taloG(t)) + g(x + vG(330, 330), 1230, vG(0.95, 1), taloG(t + 1)) + g(x - vG(210, 220), 1262, 1, sacoTrigoG({ aberto: 1 })) + g(x + vG(210, 220), 1262, 1, sacoTrigoG({ aberto: 1, cor: "#c9a874" })) + kG("joseGovernador", x, 1246, vG(1.85, 2.2), t, { pose: [[0, "peito"], [1.8, "acolheG"]], cara: "feliz", olhar: [[0, -0.2], [1.6, 0.2]] })) + poG(t, 22); } },
+  // a noite no Nilo, entre um sonho e outro
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 850, 1.05]; return egitoG(c, t, { h: 0.97, estr: 1, luz: 1, lua: [vG(620, 640), 420] }) + cam(c, `<ellipse cx="${vG(620, 640)}" cy="1060" rx="90" ry="8" fill="#fff6d8" opacity=".6"/>` + g(vG(330, 260) + t * 12, 1236, 1.1, patoG(t)) + g(vG(470, 420) + t * 12, 1250, 0.8, patoG(t + 1)) + g(vG(800, 960), 1240, 1.2, gatoG(t, 1, { cor: "#c9a06a" }))); } },
+  // José respira o ar livre
+  { d: (t, d) => { const c = [540, lerp(900, 780, ease(t / d)), 1.05]; return egitoG(c, t, { h: 0.38, sol: [vG(760, 900), 420] }) + cam(c, kG("joseEgito", vG(430, 440), 1245, 2.1, t, { pose: [[0, "peito"], [0.8, "abre"]], cara: [[0, "reza"], [1.4, "feliz"]], olhar: 0.3, cima: 0.8 }) + bando(300 + t * 130, 560, t, 8, "#fff") + g(vG(760, 860), 780, 1.2, borboleta(t, "#ffb347"))); } },
+  // a sala em silêncio: o faraó pensa, o gato dorme
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.1, 540, 850); return salaFaraoG(c, t, { h: 0.5 }) + cam(c, kG("farao", 540, 1110, 1.7, t, { pose: "ouve40G", cara: "sereno", olhar: [[0, -0.5], [1.4, 0.4]], cima: 0.3 }) + kG("joseEgito", vG(230, 130), 1245, 1.7, t, { pose: "orandoG", cara: "reza" }) + kG("sabio1", vG(870, 960), 1240, 1.6, t, { dir: -1, pose: "ouve40G", cara: "sereno", olhar: S(t) }) + g(vG(660, 680), 1262, 1.1, gatoG(t, 3, { cor: "#c9a06a" }))); } },
+  // o carro de José ao longo do rio, ao pôr do sol
+  { d: (t, d) => { const c = [lerp(480, 600, t / d), 860, 1.05]; return egitoG(c, t, { h: 0.74, sol: [vG(780, 1040), 640] }) + cam(c, g(lerp(vG(180, 60), vG(520, 640), t / d), 1236, 0.95, carroG(t, { anda: 1, gente: kG("joseGovernador", 0, 0, 1.12, t, { pose: "redeaG", cara: "feliz", olhar: 0.5 }) }))) + tomG(0.74, 0.3); } },
+  // os meninos e o gatinho
+  { d: (t, d) => { const c = zumG(t, d, 1.02, 1.12, 540, 900); return patioEgG(c, t, { h: 0.45 }) + cam(c, kG("manasses", vG(270, 200), 1246, 1.9, t, { pose: "apontaAlto", cara: "riso", olhar: 0.6, cima: 0.7 }) + kG("efraim", vG(800, 840), 1250, 1.6, t, { pose: "alegria", dir: -1, cara: "riso", olhar: 0.5, cima: 0.6 }) + g(540, 1262, 1.3, gatoG(t, 1, { cor: "#e6cfa0" })) + g(540 + S(t * 2) * 160, 800 + C(t * 3) * 50, 1.5, borboleta(t, "#ffb347"))); } },
+  // José olha o caminho por onde vem gente de longe: de lá virão os irmãos
+  { d: (t, d) => { const c = [540, lerp(800, 850, ease(t / d)), 1.05]; return dunasG(c, t, { h: 0.78, estr: 0.5 }) + cam(c, g(lerp(vG(900, 1150), vG(780, 980), t / d), 1130, 0.36, caravanaG(t, 0, 0, 1, { n: 3, anda: 1, dir: -1 })) + kG("joseGovernador", vG(360, 360), 1245, 2.15, t, { pose: [[0, "seguraG"], [1.2, "peito"]], cara: "sereno", olhar: 0.7, cima: 0.2 }) + estrela5G(vG(700, 800), 460, 24 + 7 * S(t * 2), t)) + tomG(0.78, 0.3); } },
+];
