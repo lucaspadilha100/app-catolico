@@ -32,8 +32,12 @@ function hospedar() {
   const leve = join(SAIDA, "instagram.mp4");
   const dur = Number(execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video]).toString());
   duracao = Math.round(dur);
-  const taxa = Math.min(8000, Math.floor((85e6 * 8) / dur / 1000) - 136);
-  execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "20", "-maxrate", `${taxa}k`, "-bufsize", `${taxa}k`, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", leve]);
+  const taxa = Math.min(8000, Math.floor((93e6 * 8) / dur / 1000) - 160);
+  const ritmo = dur > 480 ? "veryfast" : "medium";
+  const passada = (n, saida) =>
+    execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-preset", ritmo, "-b:v", `${taxa}k`, "-maxrate", `${Math.max(8000, taxa * 2)}k`, "-bufsize", "16000k", "-pix_fmt", "yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-g", "60", "-pass", String(n), "-passlogfile", join(SAIDA, "passada"), ...saida]);
+  passada(1, ["-an", "-f", "null", "/dev/null"]);
+  passada(2, ["-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-movflags", "+faststart", leve]);
   const tamanho = statSync(leve).size;
   if (tamanho > 99e6) throw new Error(`a cópia ficou com ${(tamanho / 1e6).toFixed(0)} MB`);
   const git = (args, input) => execFileSync("git", args, { input }).toString().trim();
@@ -57,7 +61,7 @@ if (acao === "falta") {
 if (acao === "gravar") {
   const [livro, cap] = item.capitulo.split("/");
   if (!existsSync(`${FILME}/livros/${livro}/voz/${cap}.zip`)) throw new Error("falta a voz guardada do capítulo");
-  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...process.env, IG_TOKEN: "", IG_USER_ID: "", FORMATO: "", PEDIDO: pedidoDoCapitulo(item.capitulo) } });
+  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...process.env, IG_TOKEN: "", IG_USER_ID: "", FORMATO: "", MESTRE: "1", PEDIDO: pedidoDoCapitulo(item.capitulo) } });
   const { planos } = JSON.parse(readFileSync(join(SAIDA, "tempos.json"), "utf8"));
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (planos[0].dur * 0.62).toFixed(2), "-i", video, "-frames:v", "1", "-q:v", "2", capa]);
 }

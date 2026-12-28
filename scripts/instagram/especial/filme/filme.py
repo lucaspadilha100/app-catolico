@@ -53,6 +53,9 @@ if com_musica:
         compor([tuple(c) for c in cortes[:-1]], total, trilha)
         json.dump(cortes, open(guardada, "w"))
 ALTA = ["-c:v", "libx264", "-profile:v", "high", "-preset", "medium", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18000k", "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart"]
+if os.environ.get("MESTRE"):
+    ALTA = ["-vf", "scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709:flags=lanczos+accurate_rnd,format=yuv420p", "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", *ALTA]
+    ALTA[ALTA.index("-crf") + 1], ALTA[ALTA.index("-preset") + 1], ALTA[ALTA.index("-maxrate") + 1], ALTA[ALTA.index("-bufsize") + 1] = "12", "veryfast", "40000k", "80000k"
 so_som = "--so-som" in sys.argv
 anterior = os.path.join(pasta, "anterior.mp4")
 if so_som:
