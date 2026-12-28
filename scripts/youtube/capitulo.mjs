@@ -8,7 +8,7 @@ const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
 const CONFIG = "docs/marca/filmes/youtube.json";
 const SAIDA = "/tmp/capitulo-youtube";
-const DIAS_ANTES = 4;
+const DIAS_ANTES = 2;
 const LIVROS = { mt: "Evangelho de Mateus", mc: "Evangelho de Marcos", lc: "Evangelho de Lucas", jo: "Evangelho de João", at: "Atos dos Apóstolos", gn: "Livro do Gênesis" };
 const SEMANA_SANTA = {
   ramos: "Domingo de Ramos: a entrada em Jerusalém",
@@ -43,7 +43,7 @@ export function dadosDoVideo(capitulo, legenda, { data, hora = HORA_DO_CAPITULO,
       title: privado ? `Teste: ${title}` : title,
       description: [
         ...partes.slice(0, 2),
-        santa ? "A Semana Santa em desenho, um vídeo por dia, do Domingo de Ramos ao Domingo de Páscoa. Inscreva-se para acompanhar." : "Os Evangelhos completos em desenho, um capítulo dia sim, dia não. Inscreva-se para acompanhar.",
+        santa ? "A Semana Santa em desenho, um vídeo por dia, do Domingo de Ramos ao Domingo de Páscoa. Inscreva-se para acompanhar." : "Os Evangelhos completos em desenho, um capítulo por dia. Inscreva-se para acompanhar.",
         "A Bíblia inteira, grátis e sem anúncio, no app Minha Igrejinha:\nhttps://minhaigrejinha.vercel.app",
         "Instagram: @minhaigrejinhaapp",
         hashtags.slice(0, 5).join(" "),
