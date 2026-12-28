@@ -5,9 +5,9 @@ import { useFocoPreso } from "@/lib/useFocoPreso";
 import { useFecharComVoltar } from "@/lib/useFecharComVoltar";
 import { useSaida } from "@/lib/transicao";
 import { BotaoOuvir, emPartes } from "@/components/Ouvir";
-import { useEffect, useLayoutEffect, useRef, useState, type FormEvent } from "react";
-import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from "react-router-dom";
-import { Bookmark, CalendarCheck, Check, ChevronDown, ChevronRight, NotebookPen, Search, X } from "lucide-react";
+import { memo, useCallback, useEffect, useLayoutEffect, useRef, useState, type FormEvent } from "react";
+import { Link, Navigate, useLocation, useNavigate, useNavigationType, useParams, useSearchParams } from "react-router-dom";
+import { Bookmark, CalendarCheck, Check, ChevronDown, ChevronLeft, ChevronRight, NotebookPen, Search, X } from "lucide-react";
 import { buscarNaBiblia, palavrasDaBusca, trechosEncontrados, type Achado } from "@/biblia/buscaNoTexto";
 import { PLANOS, descreverDia, diaDoPlano, diasDoPlano, escolherPlano, usePlano, type Capitulo } from "@/biblia/planos";
 import { CORES, chaveDoVersiculo, lerChave, marcaViva, useMarcas, type Cor } from "@/biblia/marcas";
@@ -265,19 +265,91 @@ interface Posicao {
 }
 
 const chaveDe = (p: Posicao) => `${p.livro.codigo}-${p.cap}`;
-const MAXIMO_NA_TELA = 8;
 const LINHA_DO_TOPO = 140;
+let ondeParou: { id: string; topo: number } | null = null;
 const MEDIDA_DO_TITULO = "pointer-events-none invisible absolute left-0 top-0 flex items-center whitespace-pre px-1 text-2xl";
+
+const CapituloNaTela = memo(function CapituloNaTela({
+  pos,
+  primeiro,
+  versiculos,
+  lido,
+  marcas,
+  destacado,
+  selecionado,
+  aoTocar,
+}: {
+  pos: Posicao;
+  primeiro: boolean;
+  versiculos: string[] | undefined;
+  lido: boolean;
+  marcas: ReturnType<typeof useMarcas>;
+  destacado: number;
+  selecionado: number;
+  aoTocar: (pos: Posicao, v: number) => void;
+}) {
+  const chave = chaveDe(pos);
+  const emRevisao = ESTADO_DOS_LIVROS[pos.livro.codigo]?.revisao === "em-revisao";
+  return (
+    <section data-capitulo={chave} className={primeiro ? "" : "pt-12"}>
+      {!primeiro && <h2 className="mb-5 px-1 font-leitura text-2xl font-semibold text-marca">{nomeDoCapitulo(pos.livro, pos.cap)}</h2>}
+      {emRevisao && pos.cap === 1 && <p className="mb-3 px-1 text-sm text-tinta-suave">Texto em revisão</p>}
+      {pos.cap === 1 && <SobreOLivro codigo={pos.livro.codigo} />}
+      {!versiculos ? (
+        <div className="flex flex-col gap-3 px-1">
+          {Array.from({ length: 8 }, (_, k) => (
+            <div key={k} className="h-5 animate-pulse rounded bg-marca-fundo" />
+          ))}
+        </div>
+      ) : (
+        <div className="flex flex-col gap-3.5 px-1 font-leitura text-[1.2rem] leading-[1.7] text-tinta sm:px-2">
+          {versiculos.map((texto, k) => {
+            const marca = marcas[chaveDoVersiculo(pos.livro.codigo, pos.cap, k + 1)];
+            return texto ? (
+              <p
+                key={k}
+                id={`${chave}-v${k + 1}`}
+                data-v
+                onClick={() => aoTocar(pos, k + 1)}
+                style={marca?.cor ? { background: CORES[marca.cor].fundo } : undefined}
+                className={`cursor-pointer rounded-md transition-colors ${marca?.cor ? "-mx-1 px-1" : ""} ${
+                  selecionado === k + 1 ? "bg-marca-fundo underline decoration-destaque decoration-2 underline-offset-4" : destacado === k + 1 ? "bg-marca-fundo" : ""
+                }`}
+              >
+                <sup className="mr-1.5 align-[0.4em] font-sans text-[0.6em] font-medium text-tinta-suave">{k + 1}</sup>
+                {texto}
+                {marca?.nota && <NotebookPen className="ml-1.5 inline size-4 align-[-0.1em] text-destaque-texto" aria-label="Com nota" />}
+              </p>
+            ) : null;
+          })}
+          <button
+            type="button"
+            onClick={() => marcarLido(pos.livro.codigo, pos.cap, !lido)}
+            className={`mt-3 flex min-h-11 w-fit items-center gap-1.5 self-center rounded-full px-4 font-sans text-sm font-medium ${
+              lido ? "bg-marca-fundo text-destaque-texto" : "border border-borda text-tinta-suave"
+            }`}
+          >
+            {lido && <Check className="size-4" aria-hidden />}
+            {lido ? "Capítulo lido" : "Marcar como lido"}
+          </button>
+          <NotaDaTraducao className="mt-1 text-center" />
+        </div>
+      )}
+    </section>
+  );
+});
 
 function Leitor({
   inicial,
   versiculo,
   aoMudar,
+  aoAbrir,
   aoEscolher,
 }: {
   inicial: Posicao;
   versiculo: number;
   aoMudar: (p: Posicao) => void;
+  aoAbrir: (p: Posicao) => void;
   aoEscolher: (p: Posicao, buscar: boolean) => void;
 }) {
   const leitura = useLeituraDaBiblia();
@@ -296,8 +368,8 @@ function Leitor({
   const rolou = useRef(false);
   const lidos = useRef(new Set<string>());
   const ultimoY = useRef(0);
-  const ancora = useRef<{ id: string; topo: number } | null>(null);
   const verificar = useRef<() => void>(() => {});
+  const voltando = useNavigationType() === "POP";
 
   useEffect(() => {
     let ativo = true;
@@ -313,51 +385,39 @@ function Leitor({
     };
   }, []);
 
+  useLayoutEffect(
+    () => () => {
+      const versos = [...document.querySelectorAll<HTMLElement>(`[data-capitulo="${chaveDe(atualRef.current)}"] [data-v]`)];
+      const verso = versos.find((v) => v.getBoundingClientRect().bottom > LINHA_DO_TOPO) ?? versos[versos.length - 1];
+      if (verso) ondeParou = { id: verso.id, topo: verso.getBoundingClientRect().top };
+    },
+    [],
+  );
+
   const primeiroCarregado = Boolean(livros[inicial.livro.codigo]);
   useEffect(() => {
     if (!primeiroCarregado) return;
     const alvo = versiculo ? document.getElementById(`${chaveDe(inicial)}-v${versiculo}`) : null;
+    const volta = !versiculo && voltando && ondeParou?.id.startsWith(`${chaveDe(inicial)}-v`) ? ondeParou : null;
+    const verso = volta && document.getElementById(volta.id);
     if (alvo) alvo.scrollIntoView({ block: "center" });
+    else if (volta && verso) window.scrollTo(0, window.scrollY + verso.getBoundingClientRect().top - volta.topo);
     else window.scrollTo(0, 0);
     const t = setTimeout(() => verificar.current(), 300);
     return () => clearTimeout(t);
   }, [primeiroCarregado]);
 
-  const guardarAncora = () => {
-    const versos = document.querySelectorAll<HTMLElement>("[data-v]");
-    for (const v of versos) {
-      const r = v.getBoundingClientRect();
-      if (r.bottom > LINHA_DO_TOPO) {
-        ancora.current = { id: v.id, topo: r.top };
-        return;
-      }
-    }
-  };
-
-  useLayoutEffect(() => {
-    const a = ancora.current;
-    ancora.current = null;
-    if (!a) return;
-    const el = document.getElementById(a.id);
-    if (el) window.scrollBy(0, el.getBoundingClientRect().top - a.topo);
-  }, [janela]);
-
-  const mais = async (passo: 1 | -1) => {
+  const mais = async () => {
     if (ocupado.current) return;
-    const j = janelaRef.current;
-    const ponta = passo === 1 ? j[j.length - 1]! : j[0]!;
-    const v = vizinho(ponta.livro, ponta.cap, passo);
+    const ponta = janelaRef.current[janelaRef.current.length - 1]!;
+    const v = vizinho(ponta.livro, ponta.cap, 1);
     if (!v) return;
     ocupado.current = true;
     try {
       const d = await carregarLivro(v.livro.codigo);
-      guardarAncora();
+      setErro(false);
       setLivros((l) => (l[d.codigo] ? l : { ...l, [d.codigo]: d }));
-      setJanela((atualJ) => {
-        const n = passo === 1 ? [...atualJ, v] : [v, ...atualJ];
-        if (n.length <= MAXIMO_NA_TELA) return n;
-        return passo === 1 ? n.slice(n.length - MAXIMO_NA_TELA) : n.slice(0, MAXIMO_NA_TELA);
-      });
+      setJanela((j) => (chaveDe(j[j.length - 1]!) === chaveDe(ponta) ? [...j, v] : j));
     } catch {
       setErro(true);
     } finally {
@@ -368,8 +428,7 @@ function Leitor({
   verificar.current = () => {
     const altura = window.innerHeight;
     const doc = document.documentElement;
-    if (doc.scrollHeight - (window.scrollY + altura) < 1600) void mais(1);
-    if (rolou.current && window.scrollY < 900) void mais(-1);
+    if (doc.scrollHeight - (window.scrollY + altura) < 1600) void mais();
     const descendo = window.scrollY > ultimoY.current;
     ultimoY.current = window.scrollY;
     const secoes = document.querySelectorAll<HTMLElement>("[data-capitulo]");
@@ -412,6 +471,12 @@ function Leitor({
     const t = setTimeout(() => verificar.current(), 50);
     return () => clearTimeout(t);
   }, [janela, livros]);
+
+  const aoTocar = useCallback(
+    (pos: Posicao, v: number) => setSelecionado((s) => (s && chaveDe(s.pos) === chaveDe(pos) && s.v === v ? null : { pos, v })),
+    [],
+  );
+  const anterior = vizinho(inicial.livro, inicial.cap, -1);
 
   const titulo = nomeDoCapitulo(atual.livro, atual.cap);
   const nomeLongo = atual.livro.codigo === "PSA" ? "Salmo" : atual.livro.nome;
@@ -487,64 +552,30 @@ function Leitor({
       </div>
       <h1 className="sr-only">{nomeDoCapitulo(inicial.livro, inicial.cap)}</h1>
 
-      {janela.map((pos, i) => {
-        const dados = livros[pos.livro.codigo];
-        const versiculos = dados?.capitulos[pos.cap - 1];
-        const chave = chaveDe(pos);
-        const lido = (leitura.lidos[pos.livro.codigo] ?? []).includes(pos.cap);
-        const emRevisao = ESTADO_DOS_LIVROS[pos.livro.codigo]?.revisao === "em-revisao";
-        return (
-          <section key={chave} data-capitulo={chave} className={i > 0 ? "pt-12" : ""}>
-            {i > 0 && <h2 className="mb-5 px-1 font-leitura text-2xl font-semibold text-marca">{nomeDoCapitulo(pos.livro, pos.cap)}</h2>}
-            {emRevisao && pos.cap === 1 && <p className="mb-3 px-1 text-sm text-tinta-suave">Texto em revisão</p>}
-            {pos.cap === 1 && <SobreOLivro codigo={pos.livro.codigo} />}
-            {!versiculos ? (
-              <div className="flex flex-col gap-3 px-1">
-                {Array.from({ length: 8 }, (_, k) => (
-                  <div key={k} className="h-5 animate-pulse rounded bg-marca-fundo" />
-                ))}
-              </div>
-            ) : (
-              <div className="flex flex-col gap-3.5 px-1 font-leitura text-[1.2rem] leading-[1.7] text-tinta sm:px-2">
-                {versiculos.map((texto, k) => {
-                  const marca = marcas[chaveDoVersiculo(pos.livro.codigo, pos.cap, k + 1)];
-                  return texto ? (
-                    <p
-                      key={k}
-                      id={`${chave}-v${k + 1}`}
-                      data-v
-                      onClick={() => setSelecionado(selecionado && chaveDe(selecionado.pos) === chave && selecionado.v === k + 1 ? null : { pos, v: k + 1 })}
-                      style={marca?.cor ? { background: CORES[marca.cor].fundo } : undefined}
-                      className={`cursor-pointer rounded-md transition-colors ${marca?.cor ? "-mx-1 px-1" : ""} ${
-                        selecionado && chaveDe(selecionado.pos) === chave && selecionado.v === k + 1
-                          ? "bg-marca-fundo underline decoration-destaque decoration-2 underline-offset-4"
-                          : chave === chaveDe(inicial) && versiculo === k + 1
-                            ? "bg-marca-fundo"
-                            : ""
-                      }`}
-                    >
-                      <sup className="mr-1.5 align-[0.4em] font-sans text-[0.6em] font-medium text-tinta-suave">{k + 1}</sup>
-                      {texto}
-                      {marca?.nota && <NotebookPen className="ml-1.5 inline size-4 align-[-0.1em] text-destaque-texto" aria-label="Com nota" />}
-                    </p>
-                  ) : null;
-                })}
-                <button
-                  type="button"
-                  onClick={() => marcarLido(pos.livro.codigo, pos.cap, !lido)}
-                  className={`mt-3 flex min-h-11 w-fit items-center gap-1.5 self-center rounded-full px-4 font-sans text-sm font-medium ${
-                    lido ? "bg-marca-fundo text-destaque-texto" : "border border-borda text-tinta-suave"
-                  }`}
-                >
-                  {lido && <Check className="size-4" aria-hidden />}
-                  {lido ? "Capítulo lido" : "Marcar como lido"}
-                </button>
-                <NotaDaTraducao className="mt-1 text-center" />
-              </div>
-            )}
-          </section>
-        );
-      })}
+      {anterior && (
+        <button
+          type="button"
+          onClick={() => aoAbrir(anterior)}
+          className="mb-4 flex min-h-11 items-center gap-1 rounded-full border border-borda py-1 pl-2.5 pr-4 text-sm font-medium text-tinta-suave hover:bg-marca-fundo"
+        >
+          <ChevronLeft className="size-4" aria-hidden />
+          {nomeDoCapitulo(anterior.livro, anterior.cap)}
+        </button>
+      )}
+
+      {janela.map((pos, i) => (
+        <CapituloNaTela
+          key={chaveDe(pos)}
+          pos={pos}
+          primeiro={i === 0}
+          versiculos={livros[pos.livro.codigo]?.capitulos[pos.cap - 1]}
+          lido={(leitura.lidos[pos.livro.codigo] ?? []).includes(pos.cap)}
+          marcas={marcas}
+          destacado={i === 0 ? versiculo : 0}
+          selecionado={selecionado && chaveDe(selecionado.pos) === chaveDe(pos) ? selecionado.v : 0}
+          aoTocar={aoTocar}
+        />
+      ))}
 
       {erro && <p className="py-8 text-center text-tinta-suave">Sem conexão para abrir este livro.</p>}
       {!vizinho(janela[janela.length - 1]!.livro, janela[janela.length - 1]!.cap, 1) && <div className="h-16" />}
@@ -601,6 +632,8 @@ export function BibliaCapitulo() {
     navegar(`${destino}${q ? `?${q}` : ""}`, { replace: true });
   };
 
+  const aoAbrir = (p: Posicao) => navegar(caminho(p.livro, p.cap), { replace: true });
+
   const aoEscolher = (p: Posicao, buscar: boolean) => {
     setEscolhido(p);
     const n = new URLSearchParams(params);
@@ -621,7 +654,7 @@ export function BibliaCapitulo() {
 
   return (
     <>
-      <Leitor key={semente} inicial={{ livro, cap }} versiculo={versiculo} aoMudar={aoMudar} aoEscolher={aoEscolher} />
+      <Leitor key={semente} inicial={{ livro, cap }} versiculo={versiculo} aoMudar={aoMudar} aoAbrir={aoAbrir} aoEscolher={aoEscolher} />
       {escolhendo && <Seletor livro={noSeletor.livro} cap={noSeletor.cap} buscar={escolhendo === "busca"} aoFechar={fecharSeletor} />}
     </>
   );

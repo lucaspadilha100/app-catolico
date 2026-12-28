@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useLocation, useNavigationType } from "react-router-dom";
+import { ehLeitorDaBiblia } from "@/biblia/leitor";
 
 export function Rolagem() {
   const { key, pathname } = useLocation();
@@ -24,6 +25,7 @@ export function Rolagem() {
     atual.current = key;
     const mudouDeTela = caminho.current !== pathname;
     caminho.current = pathname;
+    if (tipo === "POP" && mudouDeTela && ehLeitorDaBiblia(pathname)) return;
     if (tipo === "POP") {
       const alvo = posicoes.current.get(key) ?? 0;
       const ate = Date.now() + 4000;

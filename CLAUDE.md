@@ -377,6 +377,7 @@ Nada de licença paga por ora. Então:
   roteiro (bloco sem `numeracao`). A marca mora DENTRO do valor, e a
   sincronização converte o valor antigo que chega de outro aparelho. Mudou a
   numeração de novo: tabela nova e `NUMERACAO_DOS_DADOS` + 1.
+- ⚠️ **Leitor da Bíblia** (28/12/2026, o dono: "horrível"): todos os capítulos são a MESMA tela (`ehLeitorDaBiblia` em `biblia/leitor.ts`; o `Falha` do Layout não pode recriar a página quando a rolagem muda o capítulo do endereço). Nada é posto nem tirado ACIMA de quem lê (o celular ignora o ajuste enquanto o dedo rola): só se acrescenta embaixo, e o capítulo anterior abre pelo botão. Mexeu aqui, teste com toque de verdade (gesto, ida e volta, sair e voltar).
 - **Avisar erro** (pedido do dono, 10/11/2026): tocar no versículo abre a barra
   com "Avisar erro" (`components/AvisarErro.tsx`). Vai para a tabela
   `avisos_biblia` do Supabase (só INSERT, ninguém lê pela API; o dono lê no

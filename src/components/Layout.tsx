@@ -1,3 +1,4 @@
+import { ehLeitorDaBiblia } from "@/biblia/leitor";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { Falha } from "@/components/Falha";
 import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
@@ -157,7 +158,7 @@ export default function Layout() {
         )}
 
         <main className={`mx-auto w-full max-w-2xl px-4 pb-28 md:px-8 md:pb-12 md:pt-10 ${naBiblia ? "pt-5" : "pt-4"}`}>
-          <Falha key={pathname}>
+          <Falha key={ehLeitorDaBiblia(pathname) ? "leitor-da-biblia" : pathname}>
             <Suspense fallback={<Carregando />}>
               <div className={animarTela ? "relative top-0 animate-tela" : undefined}>
                 <Outlet />
