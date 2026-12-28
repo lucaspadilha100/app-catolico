@@ -1,0 +1,17 @@
+// inclui: elenco-noe.js
+// Gênesis 4: Caim e Abel, a pergunta de Deus, a cidade, Set
+const V4 = planosG(4);
+const CA = genteG.caim, AB = genteG.abel;
+// o rebanho: ovelhas em lugares fixos, uma pasta, outra olha
+const rebanhoG = (t, l) => l.map(([x, y, s, d = 1], i) => g(x, y, s, d < 0 ? viraG(ovelha(t * (0.7 + (i % 3) * 0.15), i)) : ovelha(t * (0.7 + (i % 3) * 0.15), i))).join("");
+// o campo onde os dois estavam: horizonte largo, capim alto, o céu que muda com h
+const campoG4 = (c, t, o = {}) => { const h = o.h ?? 0.62, inc = o.inc ?? 0, v = o.v ?? 1.8; return cam(c, ceuG(h, 1000), 0.05) + (o.estr ? cam(c, estrelasG(t, o.estr, 80), 0.1) : "") + (o.lua ? cam(c, luaG(...o.lua, 60, t), 0.1) : "") + (o.ceu ? cam(c, o.ceu, 0.2) : "") + (o.nuv === 0 ? "" : cam(c, nuvensG(t * (o.vn ?? 1), h, [[-420, 320, 1.3, 26], [40, 250, 1, 20], [560, 330, 1.4, 28], [1050, 260, 1.2, 22]]), 0.18)) + cam(c, montanhasG(920, [[-380, 420, 220], [420, 380, 150], [1240, 440, 260]], ["#9aa6b8", "#7f8ca6", ""]), 0.3) + cam(c, `<path d="M-1200 1400 V960 Q-300 900 540 950 T2280 930 V1400Z" fill="#b9bb6a"/>` + espigasG(t, 990, 60, { n: 60, k: 5, v, inc, cor: "#d6cb80", haste: "#a9a457" }), 0.55) + (o.longe ? cam(c, o.longe, 0.7) : "") + cam(c, `<path d="M-1200 2500 V1060 Q-200 1020 540 1050 T2280 1040 V2500Z" fill="#9fa554"/>` + espigasG(t, 1100, 90, { n: 56, k: 21, v, inc, cor: "#cfc270", haste: "#8f9448" }), 0.8) + (o.meio ? cam(c, o.meio) : "") + cam(c, espigasG(t, 1340, o.alto ?? 150, { n: 40, k: 31, v, inc, cor: "#dccb78", haste: "#7f8640" }) + `<path d="M-1200 2500 V1300 Q-200 1270 540 1300 T2280 1290 V2500Z" fill="#7a8240"/>` + (o.frente ?? "")) + luzG(h) + (o.luz ? cam(c, o.luz) : ""); };
+// o cajado de Abel caído no capim, com uma ovelhinha perto
+const cajadoCaidoG = (x, y, s, r = 80) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${cajadoG}</g>`;
+const papoulasG = (t, l, u = 1) => l.map(([x, y, s], i) => g(x, y, s, papoulaG(t, i), 0)).join("");
+// a escuridão agachada à porta: vulto sem rosto
+const sombraPortaG = (t, x, y, s = 1, o = 0.85) => g(x, y, [s, s * (1 + 0.05 * S(t * 2))], `<path d="M-250 12 Q-250 -20 -190 -30 Q-190 -150 -90 -210 Q-20 -260 60 -226 Q170 -190 176 -60 Q240 -30 240 12Z" fill="#0b0a1c" opacity="${o}"/>${vezes(5, (i) => { const u = (t * 0.4 + i / 5) % 1; return `<circle cx="${-130 + i * 66}" cy="${n1(-170 - 170 * u)}" r="${n1(38 * (1 - u) + 6)}" fill="#0b0a1c" opacity="${n1(o * 0.6 * (1 - u) * 10) / 10}"/>`; })}${vezes(5, (i) => `<path d="M-200 ${-6 + i * 4} Q${-280 - i * 16} ${n1(-30 + i * 12 + S(t * 1.8 + i) * 8)} ${-330 - i * 12} ${8 + i * 5}" stroke="#0b0a1c" stroke-width="15" stroke-linecap="round" fill="none" opacity="${o * 0.8}"/>`)}`);
+// silhueta de gente, só sombra
+const vultoG = (x, y, s, o = 0.7, cor = "#151024") => g(x, y, s, `<path d="M-64 0 L-52 -84 Q-84 -74 -78 -96 Q-70 -150 -40 -160 Q-70 -184 -64 -236 Q-54 -288 0 -288 Q54 -288 64 -236 Q70 -184 40 -160 Q70 -150 78 -96 Q84 -74 52 -84 L64 0Z" fill="${cor}" opacity="${o}"/>`);
+// a porta de uma casa de barro, de fora
+const fachadaG = (t, x = 540, y = 1150, o = {}) => g(x, y, o.s ?? 1, `<rect x="-2000" y="-1500" width="4000" height="1520" fill="${o.cor ?? "#b98d63"}"/>${vezes(30, (i) => `<rect x="${n1(-1440 + (i % 10) * 300 + (Math.floor(i / 10) % 2) * 120)}" y="${-1000 + Math.floor(i / 10) * 330}" width="180" height="60" rx="16" fill="#000" opacity=".06"/>`)}<path d="M-190 10 V-470 Q0 -650 190 -470 V10Z" fill="#5a3b28"/><path d="M-150 10 V-450 Q0 -600 150 -450 V10Z" fill="${o.dentro ?? "#ffcf82"}"/>${o.meio ?? ""}`);
