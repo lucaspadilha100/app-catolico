@@ -1,7 +1,7 @@
 # Fontes: Vídeo dos avós de Jesus (26/07/2027)
 
 - Calendário (`src/liturgia`): segunda-feira, 26/07/2027, memória de São Joaquim e Sant'Ana, branco. O Dia Mundial dos Avós e dos Idosos, criado pelo Papa Francisco, é no quarto domingo de julho: em 2027, na véspera, 25/7. O vídeo fala só do dia dos avós no Brasil, 26/7.
-- Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): Lc 1,38 “faça-se em mim segundo a tua palavra.”; 2Tm 1,5 “habitou primeiro” (“em tua avó Loide e também em tua mãe Eunice”).
+- Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): Lc 1,38 “faça-se em mim segundo a tua palavra.”; 2Tm 1,5 “morou primeiro” (“em tua avó Loide e em tua mãe Eunice”).
 - Os nomes Joaquim e Ana, a falta de filhos, a oração e o anjo são tradição antiga, fora da Bíblia: a narração diz "a tradição da Igreja os chama" e "ela conta". Os nomes, na memória litúrgica e nos textos dos Papas abaixo.
 - Papa Francisco, mensagem para o Dia Mundial dos Avós e dos Idosos (31/05/2021): conta, como tradição, a história de Joaquim e do anjo. https://www.vatican.va/content/francesco/pt/messages/nonni/documents/20210531-messaggio-nonni-anziani.html. Conferido em 27/12/2026.
 - Papa Francisco, Ângelus de 26/07/2013, no Rio de Janeiro (na casa deles, Maria aprendeu a escutar o Senhor; a corrente que transmite a fé; no Brasil, nesse dia, a festa dos avós). https://www.vatican.va/content/francesco/pt/angelus/2013/documents/papa-francesco_angelus_20130726_gmg-rio.html. Conferido em 27/12/2026.

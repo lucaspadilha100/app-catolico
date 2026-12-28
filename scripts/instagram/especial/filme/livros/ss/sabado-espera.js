@@ -18,11 +18,11 @@ const planos = [
     const c = zum(t, d, 1, 1.12, 540, 900), u = ease((t - d * 0.3) / (d * 0.45));
     return horto(c, t, "madrugada", { tumulo: [560, 1165, 1.55, 0, 0], semCruz: 0, flor: 0.7 }) + noiteFunda(0.55 - 0.15 * u) + cam(c, fresta(560, 1165, 1.55, u, t) + vaga(t, 560, 1000, u));
   }, { tr: "funde", som: [[0.3, "vento"], [2, "coro"]] }),
-  Q(38, "1Pd 3,19", "Nele também foi pregar", (t, d) => {
+  Q(38, "1Pd 3,19", "Nesse espírito, ele também foi pregar", (t, d) => {
     const u = ease(t / (d * 0.95)), c = [540, lerp(700, 800, u), 1.03];
     return fundura(c, t, u) + clarao(540, lerp(200, 760, u), 420, 0.95) + estrelinha(540, lerp(200, 760, u), 2.6, t * 20) + poeira(t, 20, "#ffe9ae");
   }, { tr: "sobe", som: [[0.3, "vento"]] }),
-  Q(38, "1Pd 3,19", "aos espíritos que estavam na prisão,", (t, d) => {
+  Q(38, "1Pd 3,19", "aos espíritos que estavam na prisão.", (t, d) => {
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1.06, 1);
     return fundura(c, t, 0.5 + 0.5 * u) + cam(c, esperam(t, u, (i) => ({ cima: [[0, -0.6], [0.6 + (i % 4) * 0.2, 0.6]], cara: [[0, "triste"], [0.8 + (i % 4) * 0.2, "feliz"]], pose: [[0, "ora"], [1 + (i % 3) * 0.2, i % 2 ? "ora" : "ergue"]] })) + figura(540, lerp(960, 1060, u), 1.45, t)) + poeira(t, 20, "#ffe9ae");
   }, { som: [[0.5, "coro"]] }),

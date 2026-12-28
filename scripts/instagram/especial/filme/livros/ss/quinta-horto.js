@@ -159,7 +159,7 @@ const planos = [
   }, { silencio: 1.1 }),
   L(24, "Hb 5,8", "E, embora fosse Filho de Deus,", (t, d) => escritura(t, d, "rolo137", `<rect x="-300" y="-250" width="600" height="500" fill="url(#ceu-ouro)"/>` + clarao(0, -120, 420, 1) + raios(0, -160, 460, t, 26, 0.6) + J(0, 200, 1.35, t, { pose: "acolhe", cara: "feliz", olhar: 0, cima: 0.5, roupa: VESTE }) + nuvens(t, 210, 7)), { tr: "luz", som: [[0.2, "coro"]] }),
   L(24, "Hb 5,8", "aprendeu a obediência", (t, d) => escritura(t + 1, d, "rolo138", `<rect x="-300" y="-250" width="600" height="500" fill="url(#ceu-noite)"/><path d="M-300 130 Q0 90 300 130 V260 H-300Z" fill="#374a6a"/>` + feixe(20, -260, 20, 200, 40, 150, 0.8) + clarao(20, -180, 300, 0.8) + rezando(0, 185, 1.45, t, { cara: "reza", cima: 0.4 }))),
-  L(24, "Hb 5,8", "por meio das coisas que padeceu.", (t, d) => {
+  L(24, "Hb 5,8", "pelas coisas que sofreu.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1, 1.07, u)];
     return cam(c, ceu("madrugada"), 0.08) + clarao(700, 560, 800, 0.95) + cam(c, monte(1000, 40, 1, "#6a5a8a"), 0.35) + cam(c, `<path d="M-900 1080 Q300 1040 680 830 Q960 1040 2100 1080 V2400 H-900Z" fill="#5a4a72"/><path d="M664 838 Q760 940 560 1030 Q320 1130 430 1290 Q500 1500 440 2400 H1000 Q900 1500 710 1300 Q580 1140 720 1050 Q830 950 698 838Z" fill="#f0d59a" opacity=".85"/>` + g(680, 850, 1, cruz(1, "#4a3450", "#3a2842")) + clarao(400, 1040, 340, 0.8) + J(lerp(330, 430, u), lerp(1260, 1190, u), lerp(2, 1.75, u), t, { anda: "anda", cara: "serio", olhar: 0.4, cima: 0.3 }));
   }, { tr: "luz", silencio: 0.8 }),

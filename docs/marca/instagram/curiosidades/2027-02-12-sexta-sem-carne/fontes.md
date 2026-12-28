@@ -4,7 +4,7 @@
 - Norma do Brasil: Decreto 4/86 da CNBB, norma n. 30, ligada aos cân. 1251 e 1253: a abstinência pode ser trocada por outra forma de penitência, caridade ou piedade, em especial pela participação na liturgia. ⚠️ O texto OFICIAL não foi encontrado na internet (o site da CNBB não abriu a página). A norma foi lida num estudo de direito canônico: L. Madero, na revista Ius Ecclesiae, 1989, p. 656, https://iusecclesiae.it/article/download/295/1482/1426. Por isso o vídeo diz só o que o cân. 1253 e esse estudo confirmam. Conferido em 26/12/2026.
 - A troca não é dita para as Cinzas nem para a Sexta-feira Santa: o vídeo apresenta as duas como dias de jejum e sem carne, como está no cân. 1251.
 - Catecismo, n. 1438 (cada sexta-feira, em memória da morte do Senhor) e n. 2043 (o preceito do jejum e da abstinência). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html e https://www.vatican.va/archive/cathechism_po/index_new/p3s1cap3_1949-2051_po.html. Conferido em 26/12/2026.
-- 1Tm 4,4 (“toda criatura de Deus é boa”): `public/biblia/f1/1TI.ea8348b5a3.json`. Is 58,7 (“Reparte o teu pão com quem tem fome”): `public/biblia/f1/ISA.4883f7396e.json`. Conferido em 26/12/2026.
+- 1Tm 4,4 (“tudo o que Deus criou é bom”): `public/biblia/f1/1TI.ea8348b5a3.json`. Is 58,7 (“Reparte o teu pão com quem tem fome”): `public/biblia/f1/ISA.4883f7396e.json`. Conferido em 26/12/2026.
 - Data: 19/03/2027 cai numa sexta-feira; São José é solenidade.
 - Imagem: cruz sem sangue e sem algozes, com Maria e João ao pé dela (Jo 19,25-26). Os bispos aparecem dentro da igreja, com a casula roxa.
 - Roteiro: `scripts/instagram/especial/filme/curtas/sexta-sem-carne.js`.

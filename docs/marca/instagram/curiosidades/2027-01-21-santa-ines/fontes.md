@@ -7,5 +7,5 @@
 - Ficou fora: quem tece os pálios (o Vatican News português fala das Irmãs da Sagrada Família de Nazaré; o inglês, das beneditinas de Santa Cecília) e a lenda da aparição com o cordeiro.
 - 21/1/2027: memória de Santa Inês, cor vermelha (motor do app; /liturgia/2027-01-21). Conferido.
 - Catecismo, n. 957: conferido.
-- Ap 14,4 no texto da Bíblia do app (REV): "Estes seguem o Cordeiro aonde quer que ele vá." Conferido.
+- Ap 14,4 no texto da Bíblia do app (REV): "Eles seguem o Cordeiro aonde quer que ele vá." Conferido.
 - Capa: vitral austríaco, Saint Agnes (1340-50), domínio público (The Met, The Cloisters Collection, 1965, objeto 471941, imagem do museu em 1323x2400).
