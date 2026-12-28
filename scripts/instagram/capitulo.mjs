@@ -2,6 +2,7 @@ import { execFileSync, execSync } from "node:child_process";
 import { existsSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { basename, join, resolve } from "node:path";
 import { publicarReelDoEndereco } from "./api.mjs";
+import { pedidoDoCapitulo } from "../redes/pedido.mjs";
 import { HORA_DO_CAPITULO, inicioDoCapitulo } from "./horarios.mjs";
 
 const FILME = "scripts/instagram/especial/filme";
@@ -56,7 +57,7 @@ if (acao === "falta") {
 if (acao === "gravar") {
   const [livro, cap] = item.capitulo.split("/");
   if (!existsSync(`${FILME}/livros/${livro}/voz/${cap}.zip`)) throw new Error("falta a voz guardada do capítulo");
-  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...process.env, IG_TOKEN: "", IG_USER_ID: "", FORMATO: "" } });
+  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...process.env, IG_TOKEN: "", IG_USER_ID: "", FORMATO: "", PEDIDO: pedidoDoCapitulo(item.capitulo) } });
   const { planos } = JSON.parse(readFileSync(join(SAIDA, "tempos.json"), "utf8"));
   execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-ss", (planos[0].dur * 0.62).toFixed(2), "-i", video, "-frames:v", "1", "-q:v", "2", capa]);
 }

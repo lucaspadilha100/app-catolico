@@ -38,7 +38,7 @@ O dono não publica nada à mão. Horário de Brasília (o GitHub costuma atrasa
 | 10:10 | Novena que começa hoje, só no dia | a mesma |
 | 10:55 | Reflexão do Evangelho, só aos domingos com reflexão | a mesma |
 | 11:10 | | Ângelus |
-| 12:10 | **Capítulo da Bíblia em desenho**, dia sim, dia não, pela `docs/marca/filmes/fila.json` (`scripts/instagram/capitulo.mjs`; plano em `docs/marca/filmes/PLANO.md`) | |
+| 12:10 | **Capítulo da Bíblia em desenho**, um por dia, pela `docs/marca/filmes/fila.json` (`scripts/instagram/capitulo.mjs`; plano em `docs/marca/filmes/PLANO.md`) | |
 | 18:40 | **Conheça o app** em Reels narrado (o vídeo do dia desta pasta `conheca/`, pela data no nome); dia sem vídeo na pasta (desde 14/12): **Reels do santo do dia** | |
 | 14:50 | | Hora da Misericórdia |
 | 17:40 | O post do dia desta pasta `curiosidades/` (pela data no nome); de julho de 2027 em diante a pasta só tem o texto e o robô grava o Reels no dia | |

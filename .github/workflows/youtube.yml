@@ -43,6 +43,7 @@ jobs:
             git fetch -q --depth 1 origin +refs/youtube/registro:refs/youtube/lido
             git show refs/youtube/lido:youtube.json > /tmp/youtube.json
           fi
+          node scripts/youtube/capitulo.mjs acertar /tmp/youtube.json || echo "::warning::A agenda do YouTube não foi acertada."
           node scripts/youtube/capitulo.mjs falta /tmp/youtube.json && echo "vai=sim" >> "$GITHUB_OUTPUT" || true
       - name: Vídeos do dia (Shorts)
         if: env.TESTE != 'true'

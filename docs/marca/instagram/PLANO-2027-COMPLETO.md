@@ -11,7 +11,7 @@ Pedido do dono (27/12/2026): "deixar o ano todo completo e depois só ver se sur
 | 18:40 | Santo do dia em Reels | o robô, na hora |
 | 13:40 | Frase em cena de filme, três por semana | arte pronta |
 | 17:40 | Reels curto em desenho, um assunto por dia | vídeo pronto |
-| 12:10 | A Bíblia em desenho, dia sim, dia não | desenho aprovado, montado na hora |
+| 12:10 | A Bíblia em desenho, um capítulo por dia | desenho aprovado, montado na hora |
 | 19:20 | Vídeo especial, só nas datas grandes | vídeo pronto |
 | 20:10 | Terço do dia | o robô, na hora |
 

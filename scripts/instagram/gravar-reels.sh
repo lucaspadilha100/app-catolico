@@ -1,9 +1,9 @@
 #!/bin/bash
-# gravar-reels.sh <AAAA-MM-DD>: no robô do GitHub, grava o Reels das 17h40 do dia se ele ainda não existe
+# gravar-reels.sh <AAAA-MM-DD>: no robô do GitHub, grava o Reels das 17h40 do dia, com o pedido para seguir no fim
 D=$1
 [ -f ".ig/$D/dia.json" ] || exit 0
 p=$(ls -d docs/marca/instagram/curiosidades/"$D"-* 2>/dev/null | head -1)
-[ -n "$p" ] && [ ! -f "$p/reel.mp4" ] && ! ls "$p"/[0-9]*.jpg >/dev/null 2>&1 && [ ! -f ".ig/$D/reel-curiosidade.mp4" ] || exit 0
+[ -n "$p" ] && ! ls "$p"/[0-9]*.jpg >/dev/null 2>&1 && [ ! -f ".ig/$D/reel-curiosidade.mp4" ] || exit 0
 (
   set -e
   [ -d node_modules/playwright ] || { npm ci; npm i --no-save playwright@1; }

@@ -185,10 +185,15 @@ def filme(pasta, trabalho):
     if dito != letras(texto):
         print(f"::warning::O texto do roteiro {nome} não bate com o Evangelho do dia; sai o desenho simples.")
         return None
-    subprocess.run([sys.executable, os.path.join(AQUI, "../filme/filme.py"), roteiro, trabalho], check=True)
+    subprocess.run([sys.executable, os.path.join(AQUI, "../filme/filme.py"), roteiro, trabalho], check=True, env={**os.environ, "PEDIDO": pedido(os.path.basename(pasta))})
     os.replace(os.path.join(trabalho, "filme.mp4"), os.path.join(trabalho, "desenho.mp4"))
     titulo = re.search(r'const TITULO = "([^"]+)"', open(roteiro, encoding="utf-8").read())
     return trecho or ref, titulo.group(1) if titulo else "", bool(trecho)
+
+
+
+def pedido(data):
+    return "" if data in json.load(open(os.path.join(AQUI, "../filme/sem-pedido.json"))) else "dia"
 
 
 def main():

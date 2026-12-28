@@ -67,6 +67,16 @@ async function mandarPedacos(destino, arquivo, tamanho) {
   }
 }
 
+export async function mudarVideo(id, partes) {
+  const token = await entrar();
+  const r = await fetch(`https://www.googleapis.com/youtube/v3/videos?part=${Object.keys(partes).join(",")}`, {
+    method: "PUT",
+    headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json; charset=UTF-8" },
+    body: JSON.stringify({ id, ...partes }),
+  });
+  if (!r.ok) throw new Error(`YouTube não mudou o vídeo ${id}: ${await lerErro(r)}`);
+}
+
 export async function enviarVideo(arquivo, dados, capa) {
   const token = await entrar();
   const tamanho = statSync(arquivo).size;

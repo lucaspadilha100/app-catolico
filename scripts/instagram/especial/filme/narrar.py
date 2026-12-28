@@ -30,11 +30,13 @@ async def ouvir(texto, mp3, ritmo=None):
 
 
 def da_guarda(texto, wav):
-    if len(sys.argv) < 4 or not os.path.exists(sys.argv[3]):
-        return None
-    with zipfile.ZipFile(sys.argv[3]) as z:
-        f = json.loads(z.read("falas.json")).get(texto)
-        if f:
+    for guardadas in [*sys.argv[3:4], os.path.join(AQUI, "pedido.zip")]:
+        if not os.path.exists(guardadas):
+            continue
+        with zipfile.ZipFile(guardadas) as z:
+            f = json.loads(z.read("falas.json")).get(texto)
+            if not f:
+                continue
             subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "pipe:0", "-ac", "1", "-ar", "24000", wav], input=z.read(f["arquivo"]), check=True)
             return f["marcas"]
 

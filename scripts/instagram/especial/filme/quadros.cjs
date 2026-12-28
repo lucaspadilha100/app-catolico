@@ -1,3 +1,4 @@
+// PEDIDO=serie|canal|dia acrescenta no fim o pedido para seguir (pedido.js)
 // node quadros.cjs planos <roteiro.js> <planos.json> | codigo <roteiro.js> <codigo.js> | quadros <roteiro.js> <tempos.json> <pasta> <parte> <partes> [segundos...]
 const fs = require("fs");
 const path = require("path");
@@ -15,7 +16,8 @@ const capitulo = (arq) => {
   const partes = m[1].trim().split(/\s+/).map((n) => `PARTES[${JSON.stringify(path.basename(n))}] = (() => {\n${ler(path.join(path.dirname(arq), n + ".js"))}\nreturn doTrecho(planos);\n})();`);
   return ["const PARTES = {}, POSES_BASE = { ...POSES };\nconst doTrecho = (planos) => { const minhas = { ...POSES }; for (const k of Object.keys(POSES)) delete POSES[k]; Object.assign(POSES, POSES_BASE); return planos.map((p) => ({ ...p, d: (...a) => { const antes = { ...POSES }; Object.assign(POSES, minhas); try { return p.d(...a); } finally { for (const k of Object.keys(POSES)) delete POSES[k]; Object.assign(POSES, antes); } } })); };", ...partes, fs.readFileSync(path.join(__dirname, "livros/capitulo.js"), "utf8"), c].join("\n");
 };
-const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" + capitulo(path.resolve(roteiro));
+const pedido = process.env.PEDIDO ? `\nconst PEDIDO = ${JSON.stringify(process.env.PEDIDO)};\n${fs.readFileSync(path.join(__dirname, "pedido.js"), "utf8")}` : "";
+const codigo = fs.readFileSync(path.join(__dirname, "filme.js"), "utf8") + "\n" + capitulo(path.resolve(roteiro)) + pedido;
 if (modo === "planos") {
   const planos = new Function("window", codigo + "\nreturn planos;")({ FORMATO: process.env.FORMATO });
   fs.writeFileSync(resto[0], JSON.stringify(planos.map(({ d, ...p }) => p), null, 1));

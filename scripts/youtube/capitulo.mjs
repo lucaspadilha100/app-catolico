@@ -1,14 +1,15 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { enviarVideo, temChaves } from "./api.mjs";
+import { pedidoDoCapitulo } from "../redes/pedido.mjs";
+import { enviarVideo, mudarVideo, temChaves } from "./api.mjs";
 import { HORA_DO_CAPITULO } from "../instagram/horarios.mjs";
 
 const FILME = "scripts/instagram/especial/filme";
 const FILA = "docs/marca/filmes/fila.json";
 const CONFIG = "docs/marca/filmes/youtube.json";
 const SAIDA = "/tmp/capitulo-youtube";
-const DIAS_ANTES = 2;
+const DIAS_ANTES = 3;
 const LIVROS = { mt: "Evangelho de Mateus", mc: "Evangelho de Marcos", lc: "Evangelho de Lucas", jo: "Evangelho de João", at: "Atos dos Apóstolos", gn: "Livro do Gênesis" };
 const SEMANA_SANTA = {
   ramos: "Domingo de Ramos: a entrada em Jerusalém",
@@ -28,6 +29,17 @@ const registro = () => (existsSync(registroEm) ? JSON.parse(readFileSync(registr
 
 export function proximo(fila, enviados, agora = Date.now()) {
   return fila.find((x) => x.aprovado && !enviados[x.capitulo] && Date.parse(`${x.data}T00:00:00-03:00`) - agora < DIAS_ANTES * 86400000) ?? null;
+}
+
+export function aAcertar(fila, enviados, agora = Date.now()) {
+  return Object.entries(enviados).flatMap(([capitulo, e]) => {
+    if (!e?.id || !e.data || Date.parse(`${e.data}T${e.hora ?? HORA_DO_CAPITULO}:00-03:00`) < agora + 5 * 60000) return [];
+    const marcado = fila.find((x) => x.capitulo === capitulo && x.aprovado);
+    if (!marcado) return [];
+    if (!e.pedido) return [{ capitulo, ...e, refazer: true }];
+    const hora = marcado.hora ?? HORA_DO_CAPITULO;
+    return marcado.data === e.data && hora === (e.hora ?? HORA_DO_CAPITULO) ? [] : [{ capitulo, ...e, para: { data: marcado.data, hora } }];
+  });
 }
 
 export function dadosDoVideo(capitulo, legenda, { data, hora = HORA_DO_CAPITULO, paraCriancas, privado = false, agora = Date.now() }) {
@@ -65,6 +77,28 @@ export function dadosDoVideo(capitulo, legenda, { data, hora = HORA_DO_CAPITULO,
 
 const item = () => (teste ? { capitulo: process.env.CAPITULO || "mc/1", data: "2100-01-01" } : proximo(JSON.parse(readFileSync(FILA, "utf8")), registro()));
 
+if (acao === "acertar" && !teste && ligado() && temChaves()) {
+  const { paraCriancas } = JSON.parse(readFileSync(CONFIG, "utf8"));
+  for (const { capitulo, id, refazer, para } of aAcertar(JSON.parse(readFileSync(FILA, "utf8")), registro())) {
+    const guardado = registro();
+    const publishAt = para && new Date(Math.max(Date.parse(`${para.data}T${para.hora}:00-03:00`), Date.now() + 10 * 60000)).toISOString();
+    await mudarVideo(id, { status: { privacyStatus: "private", ...(publishAt ? { publishAt } : {}), selfDeclaredMadeForKids: paraCriancas, embeddable: true, license: "youtube" } });
+    if (refazer) {
+      delete guardado[capitulo];
+      guardado.trocados = { ...guardado.trocados, [id]: capitulo };
+    } else guardado[capitulo] = { ...guardado[capitulo], ...para };
+    writeFileSync(registroEm, JSON.stringify(guardado, null, 1));
+    console.log(`YouTube: ${capitulo} (${id}) ${refazer ? "saiu da agenda e será enviado de novo com o final novo" : `mudou para ${para.data} ${para.hora}`}.`);
+  }
+  for (const [capitulo, e] of Object.entries(registro())) {
+    if (!e?.id || !e.data || e.legenda) continue;
+    const { snippet } = dadosDoVideo(capitulo, readFileSync(`${FILME}/livros/${capitulo}.txt`, "utf8"), { data: e.data, paraCriancas });
+    await mudarVideo(e.id, { snippet });
+    writeFileSync(registroEm, JSON.stringify({ ...registro(), [capitulo]: { ...e, legenda: true } }, null, 1));
+    console.log(`YouTube: texto de ${capitulo} atualizado.`);
+  }
+}
+
 if (acao === "falta") {
   const motivo = !temChaves() ? "faltam as chaves do YouTube" : !ligado() ? "o envio automático espera o sim do dono (docs/marca/filmes/youtube.json)" : !item() ? "nenhum capítulo aprovado para os próximos dias" : null;
   console.log(motivo ? `YouTube: ${motivo}.` : `YouTube: vai ${item().capitulo}.`);
@@ -80,7 +114,7 @@ if (acao === "enviar") {
   if (!existsSync(`${FILME}/livros/${livro}/voz/${cap}.zip`)) throw new Error("falta a voz guardada do capítulo");
   mkdirSync(SAIDA, { recursive: true });
   const { YT_CLIENT_ID: _a, YT_CLIENT_SECRET: _b, YT_REFRESH_TOKEN: _c, ...limpo } = process.env;
-  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...limpo, FORMATO: "deitado" } });
+  execFileSync(process.env.PYTHON ?? "python3", [`${FILME}/filme.py`, `${base}.js`, SAIDA], { stdio: "inherit", env: { ...limpo, FORMATO: "deitado", PEDIDO: pedidoDoCapitulo(capitulo, true) } });
   const video = join(SAIDA, "filme-deitado.mp4");
   const capa = join(SAIDA, "capa.jpg");
   const { planos } = JSON.parse(readFileSync(join(SAIDA, "tempos.json"), "utf8"));
@@ -90,6 +124,6 @@ if (acao === "enviar") {
   console.log(`YouTube: ${dados.snippet.title}, ${dados.status.publishAt ? `marcado para ${data} ${hora ?? HORA_DO_CAPITULO}` : dados.status.privacyStatus}. https://youtu.be/${id}`);
   if (!teste) {
     mkdirSync(dirname(registroEm), { recursive: true });
-    writeFileSync(registroEm, JSON.stringify({ ...registro(), [capitulo]: { id, data, em: new Date().toISOString() } }, null, 1));
+    writeFileSync(registroEm, JSON.stringify({ ...registro(), [capitulo]: { id, data, hora: hora ?? HORA_DO_CAPITULO, pedido: true, legenda: true, em: new Date().toISOString() } }, null, 1));
   }
 }

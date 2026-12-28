@@ -20,24 +20,27 @@ Tudo em `scripts/instagram/especial/filme/livros/`.
 Ajustes por cena em `trecho(..., { ajustes: { 24: { larga: [x, y, zoom] } } })`: `larga` muda o enquadramento só na versão deitada (balão ou nome cortado no topo). `musica` troca o clima: `sereno`, `caminho`, `gloria`, `tenso`, `noite`.
 
 ## Marcos: o primeiro livro
-Os 16 capítulos estão desenhados, com 1h37 no total, e o dono aprovou todos (25/12/2026). Saem de 28/12/2026 a 27/01/2027. A série da Semana Santa também está desenhada e aprovada (26/12/2026); a Paixão sai às 15h da Sexta-feira. O plano geral até junho está em `../instagram/PLANO-ATE-JUNHO-2027.md`.
+Os 16 capítulos estão desenhados, com 1h37 no total, e o dono aprovou todos (25/12/2026). Saem de 28/12/2026 a 12/01/2027. A série da Semana Santa também está desenhada e aprovada (26/12/2026); a Paixão sai às 15h da Sexta-feira. O plano geral até junho está em `../instagram/PLANO-ATE-JUNHO-2027.md`.
 
-## Calendário (dono, 25/12/2026: um capítulo dia sim, dia não, começando já)
-A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir. Horário: 12:10 (o robô começa a montar às 11:20 e espera a hora); `"hora"` troca a de um dia, `"tiktok": false` marca o capítulo de mais de 10 minutos, que não vai ao TikTok.
+## Calendário (dono, 28/12/2026: um capítulo por dia, todo dia)
+A lista de datas está em `fila.json`. O capítulo só sai com `"aprovado": true`, que se marca depois de o dono assistir; `"data": "sem data"` espera a aprovação. Horário: 12:10 (o robô começa a montar às 11:20 e espera a hora); `"hora"` troca a de um dia, `"tiktok": false` marca o capítulo de mais de 10 minutos, que não vai ao TikTok.
 
 | O quê | Vídeos | De | Até |
 |---|---|---|---|
-| Marcos | 16 | 28/12 | 27/1 |
-| João | 21 | 29/1 | 10/3 |
-| Pausa (aprovada pelo dono) | | 12/3 | 20/3 |
-| **Série da Semana Santa** | 8, um por dia | 21/3 | 28/3 |
-| Lucas | 24 | 30/3 | 15/5 |
-| Mateus | 28 | 17/5 | 10/7 |
-| Atos dos Apóstolos | 28 | 12/7 | 4/9 |
-| Gênesis 1 a 3 | 3 | 6/9 | 10/9 |
-| Gênesis 4 a 50 | 47 | 12/9 | 13/12 (quando o dono aprovar) |
+| Marcos | 16 | 28/12 | 12/1 |
+| João | 21 | 13/1 | 2/2 |
+| Lucas | 24 | 3/2 | 26/2 |
+| Mateus 1 a 22 | 22 | 27/2 | 20/3 |
+| **Série da Semana Santa** | 8 | 21/3 | 28/3 |
+| Mateus 23 a 28 | 6 | 29/3 | 3/4 |
+| Atos dos Apóstolos | 28 | 4/4 | 1/5 |
+| Gênesis (sem o 34 e o 38, que esperam o dono) | 48 | 2/5 | 18/6 |
+| Êxodo 1 a 7 | 7 | 19/6 | 25/6 |
 
-Se um capítulo não ficar pronto na data, a fila inteira anda para a frente: nunca se pula capítulo. Na Semana Santa não sai capítulo. No fim de cada livro, o filme completo no YouTube. Os Evangelhos, Atos e Gênesis 1 a 3 estão aprovados (27/12/2026).
+Depois de 25/6 não há capítulo aprovado: Êxodo 8 em diante está pausado pelo dono. Nunca se pula capítulo. Na Semana Santa não sai capítulo.
+
+## O pedido para seguir, no fim (dono, 28/12/2026)
+`scripts/instagram/especial/filme/pedido.js`: a mãozinha toca em "Seguir" (no YouTube, "Inscrever-se"), com a voz do Antonio guardada em `pedido.zip`. Entra no fim dos capítulos, do Evangelho em desenho e do Reels das 17:40 pela variável `PEDIDO` (`serie`, `canal`, `canal-dia`, `dia`), que os robôs passam ao `filme.py`. De Quinta-feira Santa a Sábado Santo não entra (`sem-pedido.json` e `scripts/redes/pedido.mjs`).
 
 ## A série da Semana Santa (21 a 28 de março de 2027)
 Pedido do dono: a semana inteira dedicada, um Reels por dia, como uma série. Cada dia segue o que a Igreja lê naquele dia. Capa própria: "Semana Santa" e o nome do dia.

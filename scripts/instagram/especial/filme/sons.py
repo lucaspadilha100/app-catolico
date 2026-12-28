@@ -106,7 +106,12 @@ def papel():
     return 0.22 * soma([(0, folha(0.2)), (0.17, folha(0.3))], 0.55)
 
 
-SONS = {f.__name__: f for f in (vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada, papel)}
+def toque():
+    t = eixo(0.14)
+    return 0.8 * (np.sin(2 * np.pi * (210 - 500 * t) * t) + 0.35 * ruido(0.14, 1200)) * np.exp(-38 * t)
+
+
+SONS = {f.__name__: f for f in (vento, estouro, explosao, batida, porta, agua, trovao, passaros, coro, passos, sombra, risada, papel, toque)}
 
 
 def desconhecidos(planos):
