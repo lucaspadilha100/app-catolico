@@ -1,0 +1,26 @@
+// partes: 24-respiros 24-povo 24-alianca 24-safira 24-nuvem
+const RE24 = PARTES["24-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 24.", limpo: 1, musica: "gloria", pausa: 1, som: [[0.3, "coro"], [1.0, "vento"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 24", (t, d, x) => RE24[0].d(t, d, x)) },
+  ...trecho("24-povo", 1, 2, { tr: "luz", musica: "sereno" }),
+  ...trecho("24-povo", 3, 4, { tr: "luz", musica: "caminho" }),
+  respiro(3.4, RE24[1].d, { k: 1, tr: "funde", som: [[0.3, "risada"]] }),
+  ...trecho("24-alianca", 5, 5, { tr: "luz" }),
+  respiro(3, RE24[2].d, { k: 2, tr: "funde", som: [[0.3, "vento"]] }),
+  ...trecho("24-alianca", 6, 7, { tr: "luz", musica: "sereno" }),
+  respiro(3.2, RE24[3].d, { k: 3, tr: "funde", som: [[0.3, "passaros"]] }),
+  ...trecho("24-alianca", 8, 8, { tr: "luz", musica: "gloria" }),
+  respiro(3.6, RE24[4].d, { k: 4, tr: "funde", musica: "noite", som: [[0.4, "vento"]] }),
+  ...trecho("24-safira", 9, 9, { tr: "luz", musica: "caminho" }),
+  ...trecho("24-safira", 10, 10, { tr: "luz", musica: "gloria" }),
+  respiro(3.6, RE24[5].d, { k: 5, tr: "funde" }),
+  ...trecho("24-safira", 11, 11, { tr: "luz", musica: "sereno" }),
+  respiro(3.4, RE24[6].d, { k: 6, tr: "funde" }),
+  ...trecho("24-nuvem", 12, 12, { tr: "luz" }),
+  ...trecho("24-nuvem", 13, 14, { tr: "luz", musica: "caminho" }),
+  respiro(3.4, RE24[7].d, { k: 7, tr: "funde", som: [[0.4, "passos"]] }),
+  ...trecho("24-nuvem", 15, 17, { tr: "luz", musica: "gloria" }),
+  respiro(3.4, RE24[8].d, { k: 8, tr: "funde", som: [[0.3, "vento"]] }),
+  ...trecho("24-nuvem", 18, 18, { tr: "luz", musica: "noite" }),
+  fimDoCapitulo((t, d) => RE24[9].d(t, d), "Continua no capítulo 25"),
+];

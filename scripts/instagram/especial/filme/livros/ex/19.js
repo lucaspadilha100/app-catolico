@@ -1,0 +1,25 @@
+// partes: 19-respiros 19-chegada 19-resposta 19-limites 19-dia 19-cume
+const RE19 = PARTES["19-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 19.", limpo: 1, musica: "gloria", pausa: 1, som: [[0.3, "trovao"], [1.2, "coro"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 19", (t, d, x) => RE19[0].d(t, d, x)) },
+  ...trecho("19-chegada", 1, 2, { tr: "luz", musica: "caminho" }),
+  respiro(3.2, RE19[1].d, { k: 1, tr: "funde", som: [[0.4, "vento"]] }),
+  ...trecho("19-chegada", 3, 4, { tr: "luz", musica: "gloria" }),
+  respiro(4.4, RE19[2].d, { k: 2, tr: "funde", som: [[0.3, "vento"]] }),
+  ...trecho("19-chegada", 5, 6, { tr: "luz", musica: "sereno" }),
+  ...trecho("19-resposta", 7, 9, { tr: "luz", musica: "caminho" }),
+  ...trecho("19-limites", 10, 11, { musica: "sereno" }),
+  respiro(3.4, RE19[3].d, { k: 3, tr: "funde", som: [[0.3, "risada"]] }),
+  ...trecho("19-limites", 12, 13, { tr: "luz", musica: "tenso" }),
+  ...trecho("19-limites", 14, 15, { tr: "luz", musica: "sereno" }),
+  respiro(3.8, RE19[4].d, { k: 4, tr: "funde", musica: "noite", som: [[0.4, "vento"]] }),
+  ...trecho("19-dia", 16, 16, { tr: "luz", musica: "tenso" }),
+  ...trecho("19-dia", 17, 17, { tr: "luz", musica: "gloria" }),
+  respiro(3.4, RE19[5].d, { k: 5, tr: "funde", som: [[0.4, "vento"]] }),
+  ...trecho("19-dia", 18, 19, { tr: "luz" }),
+  respiro(3, RE19[6].d, { k: 6, tr: "funde", som: [[0.3, "coro"]] }),
+  ...trecho("19-cume", 20, 22, { tr: "luz", musica: "noite" }),
+  ...trecho("19-cume", 23, 24, { tr: "luz", musica: "sereno" }),
+  ...trecho("19-cume", 25, 25, { tr: "luz", musica: "gloria" }),
+  fimDoCapitulo((t, d) => RE19[7].d(t, d), "Continua no capítulo 20"),
+];
