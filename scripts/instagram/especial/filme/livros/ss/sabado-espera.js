@@ -26,28 +26,28 @@ const planos = [
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1.06, 1);
     return fundura(c, t, 0.5 + 0.5 * u) + cam(c, esperam(t, u, (i) => ({ cima: [[0, -0.6], [0.6 + (i % 4) * 0.2, 0.6]], cara: [[0, "triste"], [0.8 + (i % 4) * 0.2, "feliz"]], pose: [[0, "ora"], [1 + (i % 3) * 0.2, i % 2 ? "ora" : "ergue"]] })) + figura(540, lerp(960, 1060, u), 1.45, t)) + poeira(t, 20, "#ffe9ae");
   }, { som: [[0.5, "coro"]] }),
-  Q(40, "Sl 15(16),9", "Por isso o meu coração se alegrou", (t, d) => {
+  Q(40, "Sl 15(16),9", "Por isso o meu coração se alegrou,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return noiteAntiga(c, t, { estrela: [830, 380] }) + cam(c, clarao(500, 900, 600, 0.65) + g(-190, 1290, 1.7, ovelha(t)) + g(1210, 1300, 1.8, ovelha(t, 2)) + autor("davi", 500, 1390, 2.8, t, { pose: "carrega", cara: "feliz", olhar: 0.3, cima: 0.4 }) + g(595, 1132, 2.4, harpa(1)) + `<circle cx="${n1(660 + 26 * S(t * 3))}" cy="${n1(1120 + 34 * C(t * 3))}" r="42" fill="${PELE[0]}"/>`);
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  Q(40, "Sl 15(16),9", "e a minha língua exultou;", (t, d) => {
+  Q(40, "Sl 15(16),9", "e a minha língua cantou de alegria;", (t, d) => {
     const c = zum(t, d, 1, 1.05), u = ease(t / d);
     return noiteAntiga([540, 760, 1.2], t, { semArvore: 1 }) + clarao(540, 1050, 900, 0.6 * u) + cam(c, clarao(540, 800, 680, 0.6) + autor("davi", 540, 1500, 3.25, t, { pose: "noPeito", cara: "riso", fala: 1, olhar: S(t) * 0.4, cima: 0.7 }));
   }),
-  Q(40, "Sl 15(16),9", "além disso, também a minha carne", (t, d) => dentroS(zum(t, d, 1, 1.06, 760, 880), t, 0.15), { tr: "funde", som: [[0.4, "vento"]] }),
-  Q(40, "Sl 15(16),9", "repousará na esperança.", (t, d) => {
+  Q(40, "Sl 15(16),9", "e até a minha carne", (t, d) => dentroS(zum(t, d, 1, 1.06, 760, 880), t, 0.15), { tr: "funde", som: [[0.4, "vento"]] }),
+  Q(40, "Sl 15(16),9", "repousará na esperança,", (t, d) => {
     const u = ease(t / d);
     return dentroS([lerp(790, 860, u), 880, lerp(1.1, 1.22, u)], t, 0.2 + 0.35 * u, vezes(5, (i) => estrelinha(700 + i * 110, 850 - ((t * 40 + i * 50) % 190), 0.8, t * 30, 0.5 + 0.4 * S(t * 2 + i))));
   }),
-  Q(44, "Sl 15(16),10", "Porque não deixarás a minha alma no inferno,", (t, d) => {
+  Q(44, "Sl 15(16),10", "porque não deixarás a minha alma no inferno,", (t, d) => {
     const u = ease(t / d), c = zum(t, d, 1, 1.1, 540, 830);
     return fundura(c, t, 1) + cam(c, figura(540, 1120, 1.95, t, { pose: [[0, "acolhe"], [0.8, "abre"]] }) + JUSTOS.map(([n, x, y, s, r], i) => { const e = x < 540 ? 1 : -1; return P(n, x + e * 60 * u, y + 20, s * 1.08, t, { k: i, dir: e, pose: i % 2 ? "ora" : "oferece", cara: "feliz", olhar: 0.8, cima: 0.5, roupa: r }); }).join("")) + poeira(t, 28, "#ffe9ae");
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  Q(44, "Sl 15(16),10", "nem permitirás que o teu Santo veja a corrupção.", (t, d) => {
+  Q(44, "Sl 15(16),10", "nem permitirás que o teu Santo experimente a corrupção.", (t, d) => {
     const u = ease(t / d);
     return dentroS(zum(t, d, 1.08, 1, 800, 880), t, 0.45 + 0.4 * u, raios(920, 930, 700 * u, t, 22, 0.35 * u) + vezes(4, (i) => { const x = 560 + i * 240, q = pop(t, 0.4 + i * 0.25, 0.7); return q <= 0 ? "" : g(x, 1190, 1.1 * q, `<path d="M0 0 Q6 -60 0 -118" stroke="#7fa86a" stroke-width="9" fill="none"/><path d="M0 -34 q34 -30 50 -8 q-22 22 -50 8Z" fill="#8fb878"/><path d="M0 -112 Q-46 -128 -36 -176 Q-12 -166 0 -142 Q12 -166 36 -176 Q46 -128 0 -112Z" fill="#fffdf4"/><path d="M0 -114 Q-18 -146 0 -186 Q18 -146 0 -114Z" fill="#f1ead2"/>`); }));
   }, { tr: "funde" }),
-  Q(44, "Sl 15(16),10", "Tu me fizeste conhecer os caminhos da vida;", (t, d) => {
+  Q(44, "Sl 15(16),10", "Tu me mostraste os caminhos da vida e me encherás de alegria com a tua presença.", (t, d) => {
     const u = ease(t / d), c = [lerp(480, 560, u), 790, lerp(1.08, 1, u)];
     return horto(c, t, "madrugada", { tumulo: [170, 1150, 1.2, 0, 0], semCruz: 1, flor: 0.001, sol: [790, lerp(1080, 900, u)] }) + cam(c, `<path d="M770 1088 Q850 1130 680 1180 Q470 1240 500 1400 Q520 1700 400 2400 H980 Q780 1700 740 1400 Q720 1250 850 1190 Q930 1130 806 1088Z" fill="#fbe3a6"/>` + [[430, 1215], [900, 1225], [330, 1290], [1010, 1300], [260, 1190], [1180, 1240], [-60, 1260], [1330, 1290], [-260, 1230], [1480, 1230]].map(([x, y], i) => g(x, y, 1.15 * pop(t, 0.3 + i * 0.14, 0.6), flor(t, i, ["#fff", "#ffe9b0", "#cfc0ff"][i % 3]))).join("")) + multiplica("#6a6ab0", 0.4 * (1 - u));
   }, { tr: "luz", som: [[0.4, "passaros"]] }),

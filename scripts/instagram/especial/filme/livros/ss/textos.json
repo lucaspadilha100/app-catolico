@@ -85,7 +85,7 @@
   {"ref": "Mt 26,16", "livro": "MAT", "cap": 26, "ver": 16, "partes": ["Desde então,", "Judas procurava uma oportunidade para entregar Jesus."]},
   {"ref": "Zc 11,12", "livro": "ZEC", "cap": 11, "ver": 12, "clima": "sereno", "partes": ["“Se vos parece bem,", "dai-me o salário que me é devido;", "se não, deixai isso.”", "Então me pagaram como salário trinta moedas de prata."]},
   {"ref": "Sl 54(55),13", "livro": "PSA", "cap": 54, "ver": 13, "partes": ["Se o meu inimigo tivesse falado mal de mim,", "eu certamente o teria suportado."]},
-  {"ref": "Sl 54(55),14", "livro": "PSA", "cap": 54, "ver": 14, "partes": ["Mas eras tu, homem de um só coração comigo,", "meu guia e meu conhecido,"]},
+  {"ref": "Sl 54(55),14", "livro": "PSA", "cap": 54, "ver": 14, "partes": ["Mas eras tu, que tinhas comigo um só coração,", "meu guia e meu conhecido,"]},
   {"ref": "Sl 54(55),15", "livro": "PSA", "cap": 54, "ver": 15, "partes": ["que comias comigo doces alimentos;", "na casa do Senhor andávamos em harmonia."]},
   {"ref": "Mt 26,17", "livro": "MAT", "cap": 26, "ver": 17, "clima": "caminho", "partes": ["No primeiro dia dos pães ázimos,", "os discípulos foram até Jesus e perguntaram:", "“Onde queres que preparemos", "a ceia da Páscoa para ti?”"]},
   {"ref": "Mt 26,18", "livro": "MAT", "cap": 26, "ver": 18, "partes": ["Jesus respondeu: “Ide à cidade, à casa de um certo homem,", "e dizei: ‘O Mestre manda dizer: O meu tempo está próximo.", "Em tua casa quero celebrar a Páscoa", "com os meus discípulos.’”"]},
@@ -241,7 +241,7 @@
   {"ref": "Jo 19,19", "livro": "JHN", "cap": 19, "ver": 19, "partes": ["Pilatos escreveu também uma inscrição", "e a pôs sobre a cruz.", "Nela estava escrito:", "JESUS NAZARENO, REI DOS JUDEUS."]},
   {"ref": "Jo 19,23", "livro": "JHN", "cap": 19, "ver": 23, "partes": ["Depois de crucificarem Jesus,", "os soldados pegaram as roupas dele", "e as dividiram em quatro partes,", "uma para cada soldado.", "Pegaram também a túnica.", "Mas a túnica não tinha costura:", "era feita de um tecido só, de cima até embaixo."]},
   {"ref": "Jo 19,24", "livro": "JHN", "cap": 19, "ver": 24, "partes": ["Então disseram uns aos outros:", "“Não vamos rasgar a túnica.", "Vamos tirar a sorte para ver com quem ela fica.”"]},
-  {"ref": "Sl 21(22),19", "livro": "PSA", "cap": 21, "ver": 19, "partes": ["Repartiram entre si as minhas vestes", "e lançaram sorte sobre a minha túnica."]},
+  {"ref": "Sl 21(22),19", "livro": "PSA", "cap": 21, "ver": 19, "partes": ["Repartiram entre si as minhas vestes", "e tiraram a sorte sobre a minha túnica."]},
   {"ref": "Mt 27,39", "livro": "MAT", "cap": 27, "ver": 39, "clima": "tenso", "partes": ["Os que passavam blasfemavam contra ele,", "balançando a cabeça"]},
   {"ref": "Mt 27,40", "livro": "MAT", "cap": 27, "ver": 40, "partes": ["e dizendo: “Ah! Tu que destróis o templo de Deus", "e o reconstróis em três dias,", "salva-te a ti mesmo!", "Se és Filho de Deus, desce da cruz!”"]},
   {"ref": "Sb 2,18", "livro": "WIS", "cap": 2, "ver": 18, "partes": ["Porque, se é verdadeiro Filho de Deus,", "ele o amparará", "e o livrará das mãos dos seus adversários."]},
@@ -288,8 +288,8 @@
   {"ref": "Mt 27,66", "livro": "MAT", "cap": 27, "ver": 66, "partes": ["Eles foram e trataram de deixar o sepulcro seguro,", "selando a pedra e colocando guardas."]},
   {"ref": "1Pd 3,18", "livro": "1PE", "cap": 3, "ver": 18, "clima": "noite", "partes": ["Porque também Cristo morreu uma vez pelos nossos pecados,", "o justo pelos injustos, para nos oferecer a Deus.", "Foi morto na carne, mas ressuscitado pelo espírito."]},
   {"ref": "1Pd 3,19", "livro": "1PE", "cap": 3, "ver": 19, "partes": ["Nesse espírito, ele também foi pregar", "aos espíritos que estavam na prisão."]},
-  {"ref": "Sl 15(16),9", "livro": "PSA", "cap": 15, "ver": 9, "clima": "gloria", "partes": ["Por isso o meu coração se alegrou", "e a minha língua exultou;", "além disso, também a minha carne", "repousará na esperança."]},
-  {"ref": "Sl 15(16),10", "livro": "PSA", "cap": 15, "ver": 10, "partes": ["Porque não deixarás a minha alma no inferno,", "nem permitirás que o teu Santo veja a corrupção.", "Tu me fizeste conhecer os caminhos da vida;"]}
+  {"ref": "Sl 15(16),9", "livro": "PSA", "cap": 15, "ver": 9, "clima": "gloria", "partes": ["Por isso o meu coração se alegrou,", "e a minha língua cantou de alegria;", "e até a minha carne", "repousará na esperança,"]},
+  {"ref": "Sl 15(16),10", "livro": "PSA", "cap": 15, "ver": 10, "partes": ["porque não deixarás a minha alma no inferno,", "nem permitirás que o teu Santo experimente a corrupção.", "Tu me mostraste os caminhos da vida e me encherás de alegria com a tua presença."]}
  ] },
  { "id": "pascoa", "data": "2027-03-28", "titulo": "Domingo de Páscoa: a Ressurreição", "trechos": [
   {"ref": "Mt 28,2", "livro": "MAT", "cap": 28, "ver": 2, "clima": "noite", "partes": ["De repente, houve um grande terremoto:", "um anjo do Senhor desceu do céu,", "aproximou-se, removeu a pedra e sentou-se sobre ela."]},

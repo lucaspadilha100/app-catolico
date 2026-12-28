@@ -1,7 +1,7 @@
 # Fontes: X estação, Jesus é despojado das suas vestes (Reels de 16/03/2027)
 
 - Jo 19,23-24: as quatro partes, a túnica sem costura e a sorte. Letra da nossa Bíblia (`public/biblia/f1`).
-- Sl 21(22),19: “lançaram sorte sobre a minha túnica”. Letra da nossa Bíblia (`public/biblia/f1`).
+- Sl 21(22),19: “tiraram a sorte sobre a minha túnica”. Letra da nossa Bíblia (`public/biblia/f1`).
 - Catecismo da Igreja Católica, 2545: o apego às riquezas impede de avançar na perfeição da caridade. https://www.vatican.va/archive/cathechism_po/index_new/p3s2cap2_2196-2557_po.html. Conferido em 26/12/2026.
 - Imagem: por respeito, Jesus fica sempre coberto pela túnica branca; os soldados levam só o manto, e a túnica aparece depois, sozinha.
 - Texto da estação e oração: a nossa Via-Sacra, `src/devocao/via-sacra.ts`, 10ª estação.

@@ -413,7 +413,7 @@ const sexta = (t: Tempo) =>
     2,
     [
       salmo("PSA 123:1-4", "Salmo 122", "Levantei os meus olhos para ti"),
-      salmo("PSA 124:1-8", "Salmo 123", "Se o Senhor não tivesse"),
+      salmo("PSA 124:1-8", "Salmo 123", "Que Israel o diga agora"),
       salmo("PSA 125:1-5", "Salmo 124", "Os que confiam no Senhor"),
     ],
     { comum: capitulo("SIR 24:16"), advento: capitulo("LUK 1:32-33", "O Senhor Deus lhe dará", "não terá fim") },
@@ -426,7 +426,7 @@ const noa = (t: Tempo) =>
     t,
     4,
     [
-      salmo("PSA 126:1-6", "Salmo 125", "Quando o Senhor fizer voltar"),
+      salmo("PSA 126:1-6", "Salmo 125", "Quando o Senhor trouxer de volta"),
       salmo("PSA 127:1-5", "Salmo 126", "Se o Senhor não edificar"),
       salmo("PSA 128:1-6", "Salmo 127", "Bem-aventurados todos"),
     ],
@@ -479,7 +479,7 @@ const completas = (t: Tempo): Bloco[] => [
   { rezar: "ave-maria" },
   { linhas: [{ v: "Convertei-nos, ó Deus, nosso Salvador.", r: "E afastai de nós a vossa ira." }] },
   ...deusVinde(t),
-  ...salmo("PSA 129:1-8", "Salmo 128", "Muitas vezes me atacaram"),
+  ...salmo("PSA 129:1-8", "Salmo 128", "Que Israel o diga agora"),
   ...salmo("PSA 130:1-8", "Salmo 129", "Do mais profundo"),
   ...salmo("PSA 131:1-3", "Salmo 130", "Senhor, o meu coração"),
   ...HINO_MEMENTO,
@@ -543,7 +543,7 @@ const noturnos = (t: Tempo): Noturnos => {
       ),
       ...comAntifona(
         "Como a de quem vive na alegria, assim é em vós a morada de todos nós, santa Mãe de Deus.",
-        salmo("PSA 87:1-7", "Salmo 86", "Os seus alicerces"),
+        salmo("PSA 87:1-7", "Salmo 86", "Os alicerces da cidade"),
       ),
       ...licoes,
     ],

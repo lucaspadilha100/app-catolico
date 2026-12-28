@@ -37,7 +37,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return noiteAntiga(c, t, { estrela: [800, 400] }) + cam(c, clarao(500, 900, 600, 0.6) + g(-190, 1290, 1.7, ovelha(t)) + g(1210, 1300, 1.8, ovelha(t, 2)) + harpista(500, 1400, 2.85, t, { cara: "triste", olhar: 0.2, cima: -0.3, fala: [[0, 1], [d - 0.4, 0]] })) + notas(720, 900, t);
   }),
-  Q(22, "Sl 54(55),14", "Mas eras tu, homem de um só coração comigo,", (t, d) => {
+  Q(22, "Sl 54(55),14", "Mas eras tu, que tinhas comigo um só coração,", (t, d) => {
     const c = zum(t, d, 1, 1.1);
     return lembranca(colinas([540, 740, 1.15], t, "ouro") + cam(c, clarao(540, 840, 640, 0.85) + J(340, 1370, 2.65, t, { pose: [[0, "maos"], [0.6, "peito"]], cara: "feliz", olhar: 0.7 }) + judas(760, 1370, 2.6, t, { dir: -1, pose: [[0, "maos"], [1, "peito"]], cara: "feliz", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.3, "passaros"]] }),

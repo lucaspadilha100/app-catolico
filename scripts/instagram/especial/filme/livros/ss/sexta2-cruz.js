@@ -73,7 +73,7 @@ const planos = comPausas([
     const u = ease((t - 0.8) / 0.9);
     return [CHAO_CLARO + [[190, 1], [360, 1], [740, -1], [900, -1]].map(([x, l], i) => sold(i, x, 1000 + (i % 2) * 14, 1.45, t, { dir: l, pose: "oferece", cara: "sereno", olhar: 0.6, cima: -0.3, mao: op(u, g(-16, -4, 0.44, pano2("#b5332f", "#6b1c1a"))) })).join(""), clarao(550, 620, 420, 0.8) + g(550, 480, 0.62, tunica2(t))];
   }, { abre: 1 }), { tr: "funde", som: [[0.2, "vento"]] }),
-  V2("Sl 21(22),19", "e lançaram sorte sobre a minha túnica.", profecia("davi", (t, d) => [
+  V2("Sl 21(22),19", "e tiraram a sorte sobre a minha túnica.", profecia("davi", (t, d) => [
     CHAO_CLARO + [0, 1, 2].map((i) => { const v = cl((t - 0.2 - i * 0.18) / 1); return dado2(lerp(250 + i * 280, 330 + i * 220, v), lerp(560, 1010, v * v) - 90 * Math.abs(S(v * 8)) * (1 - v), 1.55, (1 - v) * 420 + [8, -12, 16][i]); }).join(""),
     clarao(550, 700, 560, 0.95) + g(550, 420, 0.88, tunica2(t)),
   ]), { pausa: 1, som: [[0.8, "batida"]] }),

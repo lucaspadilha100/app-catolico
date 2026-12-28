@@ -73,7 +73,7 @@ const planos = [
     const c = [lerp(470, 610, ease(t / d)), 790, 1.05];
     return vila(c, t, "ouro") + cam(c, autor("davi", 540, 1260 - Math.abs(S(t * 5)) * 26, 2.4, t, { pose: "alegria", cara: "riso", fala: 1 }) + turmaA(t, [["menina", 220, 1260, 2.15, { pose: "alegria" }], ["menino", 850, 1260, 2.15, { pose: "alegria" }], ["moca2", -60, 1245, 2.1, { pose: "maos" }], ["avoh", 1130, 1245, 2.1, { pose: "maos" }]], { cara: "riso" }));
   }, { som: [[0.2, "risada"], [0.9, "passos"]] }),
-  A2("26a", "e até o meu corpo repousará na esperança,", (t, d) => {
+  A2("26a", "e até a minha carne repousará na esperança,", (t, d) => {
     const c = zum(t, d, 1.03, 1.1, 540, 850);
     return noiteAntiga(c, t, { estrela: [800, 420] }) + cam(c, clarao(540, 1000, 480, 0.7) + g(540, 1200, 1.5, `<ellipse cy="10" rx="270" ry="26" fill="#000" opacity=".2"/><rect x="-250" y="-26" width="500" height="36" rx="16" fill="#8a6a4a"/>` + deitado("rei", t, { cara: "dorme", roupa: QUEM.davi.roupa, manta: "#8f2f3f" })) + g(160, 1240, 1.2, ovelha(t)) + g(1000, 1240, 1.15, ovelha(t, 1)) + g(560, 1290, 1, flor(t, 1, "#fff1a0")));
   }, { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),

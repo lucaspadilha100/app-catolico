@@ -87,7 +87,7 @@ const planos = [
     return noiteAntiga(c, t, { estrela: [800, 430] }) + cam(c, clarao(520, 900, 560, 0.7) + autor("davi", 380, 1290, 2.5, t, { pose: "leva", olhar: [[0, 0.7], [1.6, 0.4]], cima: [[0, 0.7], [1.6, -0.2]] }) + g(770, 960, 0.8, rolo(t, 1, ease((t - 0.3) / 1), 5)));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
   JA19(12, 24, "“Repartiram entre si as minhas roupas", ["sexta2-cruz", "Repartiram entre si as minhas vestes"], { tr: "funde", som: [[0.2, "vento"]] }),
-  JA19(12, 24, "e tiraram a sorte sobre a minha veste.”", ["sexta2-cruz", "e lançaram sorte sobre a minha túnica."], { som: [[0.8, "batida"]] }),
+  JA19(12, 24, "e tiraram a sorte sobre a minha veste.”", ["sexta2-cruz", "e tiraram a sorte sobre a minha túnica."], { som: [[0.8, "batida"]] }),
   J19(13, 24, "E foi isso que os soldados fizeram.", (t, d) => {
     const c = [lerp(500, 580, t / d), 790, 1.04], x = t * 40;
     return calvario(c, t, "tarde", { luz: [540, 460, 850] }) + cam(c, cruz2(540, 940, 0.8, t, {}) + [[0, -60], [1, 205], [3, 830]].map(([i, X], k) => sold(i, X + x, 1230 + (k % 2) * 14, 1.9, t, { anda: "anda", pose: "oferece", cara: "serio", olhar: 0.4, cima: -0.4, mao: g(-22, -6, 0.42, k === 1 ? tunica19 : pano2(["#b5332f", "", "#d9b98a"][k], ["#8f2624", "", "#b3925f"][k])) })).join(""));

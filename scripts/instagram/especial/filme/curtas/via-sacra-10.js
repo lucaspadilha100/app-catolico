@@ -32,7 +32,7 @@ const planos = [
     const c = zoom(t, d, 1.02, 1.14, 540, 800);
     return noiteAntiga(c, t, { estrela: [760, 430] }) + cam(c, clarao(460, 880, 520, 0.6) + autor("davi", 440, 1240, 2.4, t, { pose: "maos", cara: "triste", fala: 1, olhar: 0.5, cima: 0.4 }) + g(560, 1030, 1.9, harpa(1), 6));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  Q(3, "“lançaram sorte sobre a minha túnica.”", (t, d) => {
+  Q(3, "“tiraram a sorte sobre a minha túnica.”", (t, d) => {
     const c = chaves(t, [[0, 440, 560, 1.9], [d, 540, 800, 0.95]]);
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 700, 1000, 1) + raios(540, 700, 1200, t, 26, 0.35), 0.3) + cam(c, g(540, 360, 1.35, tunica2(t)) + clarao(540, 700, 500, 0.35));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

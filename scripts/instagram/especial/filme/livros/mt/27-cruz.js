@@ -43,7 +43,7 @@ const planos = [
     return noiteAntiga(c, t, { estrela: [300, 330] }) + cam(c, clarao(540, 880, 560, 0.5) + autor("davi", 540, 1225, 2.4, t, { pose: "maos", olhar: 0.3, cima: [[0, 0], [1, 0.7]] }) + g(560, 960, 0.95, harpa15()));
   }, { tr: "luz" }),
   M27("35b", 35, "“Repartiram entre si as minhas vestes,", 0, { usa: ["sexta2-cruz", "Repartiram entre si as minhas vestes", { z: 1 }] }),
-  M27("35b", 35, "e tiraram a sorte sobre a minha túnica.”", 0, { usa: ["sexta2-cruz", "e lançaram sorte sobre a minha túnica.", { z: 1 }], pausa: 0.8, som: [[0.8, "batida"]] }),
+  M27("35b", 35, "e tiraram a sorte sobre a minha túnica.”", 0, { usa: ["sexta2-cruz", "e tiraram a sorte sobre a minha túnica.", { z: 1 }], pausa: 0.8, som: [[0.8, "batida"]] }),
   M27(36, 36, "E ficaram ali sentados, vigiando Jesus.", (t, d) => {
     const c = z27(t, d, 1, 1.07);
     return calvario(c, t, "tempestade", { luz: [540, 500, 860], semCidade: 1 }) + cam(c, cruz2(540, 930, 0.95, t, {}) + [[130, 1, 1], [395, 3, 1], [900, 0, -1]].map(([x, i, l]) => g(x, 1236, 1, `<path d="M-90 0 Q-96 -56 -30 -64 H60 Q100 -50 92 0Z" fill="#5a5872"/>`) + sentado(sold(i, x, 1140, 1.8, t, { dir: l, ajoelha: 1, pose: i === 3 ? "queixo" : "guarda27", mao: i === 3 ? "" : g(0, 6, 1, lanca27), olhar: 0.4, cima: i === 0 ? 0.6 : -0.2, cara: i === 0 ? "triste" : "sereno" }), x, 1140, 1.8, "#a8352c", "#d9b060")).join(""));
