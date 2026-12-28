@@ -11,7 +11,7 @@ const planos = [
     const c = [540, lerp(850, 760, ease(t / d)), 1.04];
     return deserto3("noite")(c, t) + cam(c, clarao(700, 260, 620, 1) + `<path d="M470 1130 L640 200 M760 1130 L760 200" stroke="#ffe9a8" stroke-width="16" stroke-linecap="round" opacity=".9"/>${vezes(12, (i) => { const u = i / 12; return `<path d="M${n1(lerp(486, 636, u))} ${n1(1050 - u * 850)} H760" stroke="#fff3c8" stroke-width="12" opacity=".9"/>`; })}` + [[600, 880, 0.62, 0], [690, 560, 0.5, 1]].map(([x, y, s, k]) => P("anjo", x, y - (t * 16) * (k ? -1 : 1), s, t, { voa: 1, pose: "ora", cara: "feliz", k })).join("") + g(330, 1280, 1.5, `<ellipse cx="60" cy="8" rx="230" ry="20" fill="#000" opacity=".2"/><ellipse cx="-70" cy="-14" rx="74" ry="34" fill="#8f86a8"/>` + g(0, -14, 1, deitado("homem", t, { cara: "dorme", roupa: GENTE_A.jaco[1], manta: "#47698a" }))));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  A3("13a", "glorificou o seu filho Jesus,", (t, d) => {
+  A3("13a", "glorificou o seu Filho Jesus,", (t, d) => {
     const c = [540, lerp(860, 750, ease(t / d)), 1.05];
     return ceuA("ouro", 540, 560, 1300)(c, t) + cam(c, [[90, 960, 0], [990, 960, 1], [-190, 1080, 2], [1270, 1080, 3]].map(([x, y, i]) => P("anjo", x, y + S(t * 2 + i) * 12, 1.5, t, { voa: 1, dir: x > 540 ? -1 : 1, pose: "ora", cara: "reza", k: i })).join("") + nuvem(-80, 1210, 2.2, 1, "#fff8e6") + nuvem(1160, 1210, 2.2, 1, "#fff8e6") + turmaA(t, [["jesus", 540, 1250, 2.65, { voa: 1, pose: "bencao", cara: "feliz" }]]) + nuvem(540, 1300, 2.4, 1, "#fff8e6"));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),

@@ -98,7 +98,7 @@ const planos = [
     return galeriaFesta(c, t, "ouro", { semLuz: 1 }) + cam(c, clarao(540, 820, 620, 0.8) + raios(540, 800, 700, t, 22, 0.25) + g(540, 860 + S(t * 1.6) * 6, 3, tabuas(1)) + `<rect x="330" y="1030" width="420" height="36" rx="8" fill="#e8d3ac"/><path d="M380 1064 H700 L670 1260 H410Z" fill="#d3b98c"/>` + quem("ch0", 130, 1250, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.3 }) + quem("ch2", 950, 1250, 2.2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.3 }) + alas(t, ["mestre", "eli", "ch1", "ch3"], 1245, 2, { pose: "ora" }));
   }, { tr: "luz" }),
   V7("b", 23, "por que vos indignais contra mim,", (t, d) => rostoNoTemplo(t, d, "tarde", { j: { pose: "oferece", cara: "triste", olhar: [[0, -0.5], [0.8, 0.5]] } }), { tr: "funde" }),
-  V7("b", 23, "porque curei um homem inteiro no sábado?", (t, d) => {
+  V7("b", 23, "porque curei um homem por inteiro no sábado?", (t, d) => {
     const c = vai(t, d, 470, 610, 1.06), u = t / d;
     return ruaDaFesta(c, t, "ouro") + cam(c, clarao(lerp(420, 640, u), 900, 460, 0.7) + quem("curado", lerp(400, 640, u), 1240 - Math.abs(S(t * 5)) * 30, 2.45, t, { anda: "corre", pose: "leva7", cara: "riso", olhar: 0.4, cima: 0.4, mao: g(6, -10, 1, esteira7, -10) }) + P("menino", lerp(110, 330, u), 1262, 2.2, t, { anda: "corre", pose: "alegria", cara: "riso", olhar: 0.7 }) + P("mulher2", 1000, 1245, 2.1, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + P("idoso", 1220, 1240, 2.05, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + P("mulher", -160, 1240, 2, t, { pose: "acena", cara: "riso", olhar: 0.7 }));
   }, { tr: "luz", som: [[0.2, "passos"], [0.8, "risada"]] }),

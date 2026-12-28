@@ -53,7 +53,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08), a = pop(t, 0.1, 0.4);
     return vila(c, t, "dia") + cam(c, quem("par1", 200, 1240, 2.3, t, { pose: "acena", cara: "riso", fala: 1, olhar: 0.5, cima: 0.4 }) + J(880, 1235, 2.35, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }) + ap("joao", 1160, 1230, 2, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.6 }) + quem("par0", -80, 1235, 2.05, t, { pose: "maos", cara: "riso", olhar: 0.6 }) + quem("par2", -310, 1235, 2, t, { pose: "peito", cara: "riso", olhar: 0.6 }) + ap("andre", 1390, 1230, 2, t, { dir: -1, pose: "maos", olhar: 0.6 })) + quadro(560, 410, 0.94 * a, "q7m", `<rect x="-300" y="-220" width="600" height="440" fill="#ffe3a0"/>${clarao(0, -60, 300, 0.9)}` + J(0, 190, 1.05, t, { pose: "acolhe", cara: "riso" }) + vezes(9, (i) => gentinha(-270 + i * 68, 216, 0.72, i * 3, t, { bracos: 1 })), -1);
   }),
-  V7("a", 5, "Pois nem mesmo os seus irmãos criam nele.", (t, d) => {
+  V7("a", 5, "Pois nem mesmo os seus irmãos acreditavam nele.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return vila(c, t, "tarde") + multiplica("#8a7a9a", 0.18) + cam(c, clarao(230, 860, 420, 0.6) + J(270, 1235, 2.3, t, { pose: "peito", cara: "triste", olhar: 0.7 }) + PAR.map((n, i) => quem(n, [590, 825, 1055][i], 1235 + (i % 2) * 18, 2.1, t, { dir: i === 1 ? -1 : 1, pose: ["maos", "queixo", "peito"][i], cara: ["triste", "surpresa", "triste"][i], olhar: i === 1 ? 0.2 : 0.4, cima: -0.2 })).join("") + ap("joao", -40, 1230, 2, t, { pose: "maos", cara: "triste", olhar: 0.7 }) + ap("pedro", -270, 1230, 2, t, { pose: "queixo", cara: "triste", olhar: 0.7 }) + quem("mara", 1310, 1235, 2, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),

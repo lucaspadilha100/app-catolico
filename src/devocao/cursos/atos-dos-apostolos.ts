@@ -52,7 +52,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "Um só coração e uma só alma" },
         {
           texto:
-            "No capítulo 4, Lucas volta ao assunto: a multidão dos que criam tinha um só coração e uma só alma, e ninguém considerava seu o que possuía (At 4,32-35). Os que tinham campos ou casas vendiam e levavam o dinheiro aos apóstolos, que repartiam conforme a necessidade de cada um, e não havia necessitados entre eles. Essa partilha era livre: o próprio Pedro lembra a Ananias que o campo era dele e que podia ficar com o dinheiro (At 5,4). A Igreja ensina que a propriedade particular é legítima, mas que os bens da terra são destinados a todos (CIC 2403). O cristão é um administrador dos bens que recebeu de Deus e deve estar pronto para socorrer o pobre (CIC 952; CIC 2404).",
+            "No capítulo 4, Lucas volta ao assunto: a multidão dos que acreditavam tinha um só coração e uma só alma, e ninguém considerava seu o que possuía (At 4,32-35). Os que tinham campos ou casas vendiam e levavam o dinheiro aos apóstolos, que repartiam conforme a necessidade de cada um, e não havia necessitados entre eles. Essa partilha era livre: o próprio Pedro lembra a Ananias que o campo era dele e que podia ficar com o dinheiro (At 5,4). A Igreja ensina que a propriedade particular é legítima, mas que os bens da terra são destinados a todos (CIC 2403). O cristão é um administrador dos bens que recebeu de Deus e deve estar pronto para socorrer o pobre (CIC 952; CIC 2404).",
         },
         { titulo: "A primeira comunidade na sua paróquia" },
         {

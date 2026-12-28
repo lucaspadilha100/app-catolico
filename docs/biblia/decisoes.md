@@ -180,3 +180,7 @@ Cada livro foi conferido versículo a versículo com a Vulgata, a Douay-Rheims e
 ## Trocas de palavras de 28/12/2026
 
 O dono aprovou a lista de `docs/biblia/trocas-propostas.md`. Foram aplicadas nos 73 livros, versículo por versículo, e também nas citações do app, nas legendas dos posts e nos desenhos animados. O texto de antes está em `docs/biblia/copia-de-seguranca.md`.
+
+## Releitura do Novo Testamento de 28/12/2026
+
+O dono aprovou 297 versículos reescritos porque quem ouve uma vez não entendia (lista completa, com o antes, o depois e o motivo, em `docs/biblia/releitura-nt/aplicar.json`). Aplicados no app, nos desenhos ainda não publicados, nas vozes e nas legendas. Os 35 que encostam em ponto de fé (`esperam.json`) não mudam sem o sim do dono.

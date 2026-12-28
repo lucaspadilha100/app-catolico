@@ -13,11 +13,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1.12], [d, 540, 780, 1]]);
     return temploNaSombra(c, t, ease(t / (d * 0.85)));
   }, { tr: "funde", musica: "tenso", som: [[0.3, "sombra"], [1.4, "vento"]] }),
-  V13(14, 14, "estar onde não deve,", (t, d) => {
+  V13(14, 14, "estar onde não deve", (t, d) => {
     const u = ease(t / d), c = [540, 790, lerp(1.02, 1.1, u)];
     return galeria(c, t, "madrugada", { semLuz: 1 }) + multiplica("#5a5488", 0.75) + cam(c, clarao(230, 960, 460, 0.9) + g(230, 1150, 1.7, `<path d="M-60 0 L-34 -130 H34 L60 0Z" fill="#c9a35c"/>` + g(-14, -150, 1.5, lamparina(t * 1.6))) + `<path d="M2300 2400 V500 Q${n1(1500 - 500 * u)} 620 ${n1(1240 - 560 * u)} 1060 Q${n1(1100 - 640 * u)} 1180 ${n1(1000 - 560 * u)} 1420 V2400Z" fill="#14112a" opacity=".78"/>`);
   }, { som: [[0.3, "sombra"]] }),
-  V13(14, 14, "quem lê entenda:", (t, d) => {
+  V13(14, 14, "(quem lê, entenda),", (t, d) => {
     const c = [540, 800, lerp(1.06, 1.16, t / d)], h = d * 0.5;
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(540, 940, 620, 0.8) + P("idoso", 420, 1240, 2.35, t, { pose: [[0, "maos"], [h, "apontaAlto"]], cara: [[0, "serio"], [h, "surpresa"]], olhar: [[0, S(t * 5) * 0.5 + 0.2], [h, 0.2]], cima: [[0, -0.7], [h, 0.1]] }) + g(490, 1130, 0.85, rolo(6, 1, 1, 6)) + P("menino", 850, 1270, 2.2, t, { dir: -1, pose: "queixo", cara: "serio", olhar: 0.7, cima: 0.1 }) + g(860, 1290, 0.1, pedra()));
   }, { som: [[0.9, "batida"]] }),

@@ -34,7 +34,7 @@ const planos = [
     const [x, y] = treme(t, 8);
     return salao([540 + x, 760 + y, 1.12], t, 0.25, [0, 0, 1, 1]) + fumaca(330, 1000, 2, t * 1.6, 1) + clarao(1000, 860, 420, 0.8) + P("homem", 420, 1290, 2.8, t, { roupa: AFLITO, pose: "nega", fala: 2, cara: "bravo", olhar: 0.8, tomba: -10 + S(t * 15) * 4 }) + rajada(t, 9);
   }, { tr: "desliza", som: [[0, "trovao"]] }),
-  JA(4, 34, "Que tens tu conosco, Jesus Nazareno?", [S1, "“Que queres conosco, Jesus Nazareno?"], { som: [[0.1, "sombra"]] }),
+  JA(4, 34, "Que queres conosco, Jesus Nazareno?", [S1, "“Que queres conosco, Jesus Nazareno?"], { som: [[0.1, "sombra"]] }),
   JA(4, 34, "Vieste para nos destruir?", [S1], { som: [[0, "vento"], [1, "coro"]] }),
   JA(4, 34, "Bem sei quem és: és o Santo Deus.”", [S1, "Eu sei quem tu és: és o Santo Deus.”"], { tr: "luz", som: [[0.7, "coro"]] }),
   JA(5, 35, "Mas Jesus o repreendeu:", [S1, "Jesus o repreendeu:"], { tr: "desliza", som: [[0, "vento"], [0.4, "passos"]] }),

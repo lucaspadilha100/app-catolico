@@ -50,7 +50,7 @@ const planos = [
     const c = chaves(t, [[0, 640, 800, 1.02], [d, 500, 800, 1.12]]);
     return campo(c, t, "tarde", { semArvore: 1 }) + cam(c, g(820, 1190, 1.75, figueira(t)) + clarao(320, 860, 480, 0.6) + P("jesus", 320, 1225, 2.45, t, { pose: [[0, "maos"], [d * 0.45, "estende"]], fala: [[0, 0], [d * 0.45, 1]], cara: "serio", olhar: 0.7, cima: 0.3, balanca: 0.5 }) + caindo(t, 4, 500, 1200, 560, 1200)) + rajada(t, 4);
   }, { tr: "funde", musica: "tenso", som: [[0.2, "vento"]] }),
-  V11(14, 14, "“Nunca mais, para sempre, alguém coma fruto de ti.”", (t, d) => {
+  V11(14, 14, "“Que nunca mais ninguém coma fruto de ti.”", (t, d) => {
     const u = ease(t / d), c = [540, 790, lerp(1.16, 1.02, u)];
     return campo(c, t, "tarde", { semArvore: 1 }) + cam(c, g(700, 1190, 2.05, figueira(t, 0.12 * u)) + `<ellipse cx="${n1(lerp(1600, 720, u))}" cy="1000" rx="620" ry="520" fill="url(#treva)" opacity="${(0.62 * u).toFixed(2)}"/>` + nuvemLarga(lerp(1500, 560, u), 400, t) + caindo(t, 9, 420, 1100, 560, 1230, "#a8a04a") + clarao(250, 900, 460, 0.6) + P("jesus", 250, 1235, 2.35, t, { pose: "estende", fala: [[0, 1], [d - 0.5, 0]], cara: "serio", olhar: 0.7, balanca: 0.7 }));
   }, { som: [[0.3, "vento"], [1.6, "sombra"]] }),

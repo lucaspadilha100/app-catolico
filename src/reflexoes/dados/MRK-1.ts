@@ -181,7 +181,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 6:1-6": {
       paragrafos: [
-        "Jesus volta à sua terra e ensina na sinagoga. Os conterrâneos ficam admirados, mas logo se fecham: “Não é este o artesão, o filho de Maria?” Conheciam a família, o ofício, a casa. Justamente por isso não aceitavam que Deus falasse por meio dele. Os que o texto chama de irmãos de Jesus são parentes próximos, como a Igreja sempre ensinou (CIC 500).",
+        "Jesus volta à sua terra e ensina na sinagoga. Os conterrâneos ficam admirados, mas logo se fecham: “Não é este o carpinteiro, o filho de Maria?” Conheciam a família, o ofício, a casa. Justamente por isso não aceitavam que Deus falasse por meio dele. Os que o texto chama de irmãos de Jesus são parentes próximos, como a Igreja sempre ensinou (CIC 500).",
         "Jesus diz que um profeta só não é honrado na sua terra e entre os seus. E o texto acrescenta algo duro: ele não pôde fazer ali milagre algum, a não ser curar alguns poucos doentes. Não por falta de poder, mas porque Deus não força a porta de quem não crê. Jesus “se admirava da falta de fé deles”, e seguiu pregando nas aldeias vizinhas.",
         "O risco de Nazaré é o de quem acha que já conhece Jesus. Crescemos ouvindo o Evangelho, e ele pode ficar familiar demais. Deus também nos fala por meio de pessoas simples e conhecidas: alguém da família, o padre da paróquia, um vizinho. Peçamos um coração que não se feche ao que vem de perto.",
       ],
@@ -446,7 +446,7 @@ const parte: ParteDasReflexoes = {
     "MRK 12:1-12": {
       paragrafos: [
         "Jesus conta a parábola de um homem que planta uma vinha com todo cuidado e a arrenda a lavradores. No tempo certo, manda servos para receber a sua parte do fruto. Os lavradores espancam uns, insultam outros, matam outros. Por fim, ele envia o filho amado, pensando: “Vão respeitar o meu filho.” Mas eles o matam e o lançam para fora da vinha.",
-        "A vinha é o povo de Deus; os servos, os profetas; o filho amado, o próprio Jesus, que conta a parábola sabendo o que vai lhe acontecer. Os chefes entendem que a parábola é contra eles. Jesus cita o salmo: “A pedra que os construtores rejeitaram tornou-se a pedra principal da esquina.” O rejeitado será o fundamento.",
+        "A vinha é o povo de Deus; os servos, os profetas; o filho amado, o próprio Jesus, que conta a parábola sabendo o que vai lhe acontecer. Os chefes entendem que a parábola é contra eles. Jesus cita o salmo: “A pedra que os construtores rejeitaram tornou-se a pedra angular.” O rejeitado será o fundamento.",
         "A parábola mostra a paciência de Deus, que manda um mensageiro e outro, e por fim o próprio Filho. Também a nós foi confiada uma vinha: a vida, a fé, a família, os dons recebidos. Deus espera frutos. E quando rejeitamos a sua palavra, ele não desiste de nós; continua oferecendo o Filho, a pedra sobre a qual podemos reconstruir.",
       ],
       pergunta: "Que frutos o Senhor espera da vinha que ele me confiou?",

@@ -20,7 +20,7 @@ const planos = [
     return casaHeb(c, t, "noite") + cam(c, clarao(540, 960, 460, 0.7) + quem("amram", 540, 1250, 2.35, t, { pose: "pare", cara: "serio", olhar: S(t * 2.4) * 0.8 }) + quem("miriam", 850, 1262, 2.2, t, { dir: -1, pose: "um", cara: "serio", olhar: 0.5 }) + g(230, 1235, 1.05, cestinho(t, { acordado: 0 })) + g(1220, 1245, 1.1, gatinho7(t)));
   }, { tr: "funde" }),
 
-  A7("21a1", "Depois, quando foi exposto,", (t, d) => {
+  A7("21a1", "Depois, quando foi abandonado,", (t, d) => {
     const c = zum(t, d, 1, 1.1, 500, 960);
     return nilo(c, t, "madrugada", g(500 + S(t) * 16, 1180 + S(t * 1.7) * 6, 1.25, cestinho(t, { acordado: 0 }), S(t * 1.5) * 4), quem("miriam", 960, 1330, 2, t, { dir: -1, pose: "cobre", cara: "triste", olhar: 0.7 }) + vezes(4, (i) => junco(860 + i * 60, 1400, 200 + (i % 2) * 60, i, t)));
   }, { tr: "funde", musica: "noite", som: [[0.2, "agua"], [0.9, "passaros"]] }),
@@ -220,7 +220,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1, 540, 820);
     return olaria(c, t, "tarde") + multiplica("#8a6a8a", 0.25) + quem("hebA", 380, 1460, 3.2, t, { pose: "um", cara: "bravo", fala: 1, olhar: -0.5 }) + quem("hebB", 830, 1440, 3, t, { dir: -1, pose: "ombrinhos", cara: "serio", olhar: 0.5 });
   }),
-  A7("35b1", "a este Deus enviou como chefe e redentor,", (t, d) => {
+  A7("35b1", "que Deus enviou como chefe e redentor,", (t, d) => {
     const c = zum(t, d, 1, 1.1, 540, 860);
     return egitoM(c, t, "ouro") + luz7(t, 540, 1.1, 1) + cam(c, clarao(540, 900, 520, 0.8) + quem("moises", 540, 1250, 2.55, t, { pose: "ergueCajado7", mao: g(0, 40, 0.8, cajado2), cara: "riso", cima: 0.4, olhar: S(t) * 0.4 }) + E(t, [["aarao", 180, 1245, 2.1, { pose: "ora", cara: "riso", cima: 0.4 }], ["hebD", 900, 1245, 2.05, { dir: -1, pose: "ora", cara: "riso", cima: 0.4 }], ["menino", -160, 1250, 2, { pose: "alegria", cara: "riso" }], ["hebE", 1230, 1240, 2, { dir: -1, pose: "alegria", cara: "riso" }]]));
   }, { tr: "luz", musica: "gloria", som: [[0.3, "coro"]] }),

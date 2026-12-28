@@ -58,7 +58,7 @@ const planos = [
     const c = [540, lerp(830, 780, ease(t / d)), 1.04];
     return colinas(c, t, "dia") + cam(c, clarao(540, 860, 440, 0.6) + J(540, 1130, 2.1, t, { fala: 1, cara: "feliz", pose: "abre" }) + turmaA(t, [["moca1", 110, 1290, 1.9, { dir: 1, ajoelha: 1, pose: "maos" }], ["menino2", 330, 1310, 1.85, { dir: 1, ajoelha: 1, pose: "queixo", cara: "riso" }], ["homemA", 760, 1300, 1.9, { dir: -1, ajoelha: 1, pose: "peito" }], ["avo1", 980, 1290, 1.9, { dir: -1, ajoelha: 1, pose: "ora" }], ["homemB", -130, 1280, 1.9, { dir: 1 }], ["menina", 1220, 1290, 1.9, { dir: -1 }]], { cima: 0.6, olhar: 0.7, cara: "feliz" }));
   }), { tr: "funde", som: [[0.3, "passaros"]] }),
-  A3("23a", "E acontecerá que toda alma", (t, d) => {
+  A3("23a", "E acontecerá que toda pessoa", (t, d) => {
     const c = [lerp(460, 620, ease(t / d)), 790, 1.05];
     return acampa3("tarde")(c, t) + cam(c, quemA("moises", 250, 1280, 2.3, t, { dir: 1, fala: 1, cara: "serio", pose: "contaA", dir: -1, olhar: -0.5 }) + turmaA(t, [["homemC", 560, 1270, 2.1, { pose: "maos", cara: "feliz" }], ["moca2", 780, 1275, 2.1, { pose: "peito", cara: "surpresa" }], ["parente3", 1000, 1270, 2.1, { pose: "cruzados", olhar: -0.7 }], ["menina", 1210, 1280, 2, { cara: "feliz" }], ["avoh", -50, 1265, 2.05, { dir: 1, cara: "feliz" }]], { dir: -1, olhar: 0.7, cara: "serio" }));
   }, { tr: "luz", musica: "tenso", som: [[0.3, "vento"]] }),

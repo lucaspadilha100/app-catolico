@@ -20,7 +20,7 @@ const planos = [
     const u = ease((t - 0.7) / 1.4), c = zum(t, d, 1, 1.08, 540, 760);
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(790, 720, 900, 0.95) + `<circle cx="790" cy="800" r="96" fill="#ffe9ae"/>`, 0.2) + cam(c, monte(1000, 40, 1.2, "#b5705a"), 0.4) + cam(c, `<path d="M-900 1150 Q420 1130 790 935 Q1140 1130 2100 1140 V2400 H-900Z" fill="#7d4c50"/>` + op(u, g(790, 950, 1.05, cruz(1, "#4a2c40", "#3a2234"))) + `<path d="M-900 1220 Q540 1170 2100 1230 V2400 H-900Z" fill="#5f3a48"/>` + clarao(320, 900, 480, 0.6) + J(320, 1390, 2.75, t, { pose: [[0, "maos"], [0.9, "peito"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.7, cima: [[0, 0], [1.3, 0.2]] }));
   }, { tr: "funde", som: [[0.6, "vento"]] }),
-  Q(3, "Mt 26,3", "Então os chefes dos sacerdotes e os magistrados do povo", (t, d) => {
+  Q(3, "Mt 26,3", "Então os chefes dos sacerdotes e os anciãos do povo", (t, d) => {
     const c = [lerp(480, 600, t / d), 780, 1.02], x = -20 + t * 95;
     return rua(c, t, "noite", 0.5) + g(850, 350, 1, lua(0, 0, 62, 0.4)) + cam(c, [[5, -230, 1190, 1.8], [2, 330, 1190, 1.85], [6, 610, 1200, 1.85], [1, -20, 1240, 2.05], [4, 460, 1245, 2.05], [0, 220, 1255, 2.15]].map(([i, q, y, s]) => chefe(i, x + q, y, s, t, { anda: "anda", pose: i === 0 || i === 4 ? "alto" : "maos", olhar: 0.6, mao: i === 0 || i === 4 ? g(0, 6, 0.8, lamparina(t + i)) : "" }) + (i === 0 || i === 4 ? clarao(x + q + 215, 690, 190, 0.6) : "")).join(""));
   }, { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"], [2.2, "passos"]] }),

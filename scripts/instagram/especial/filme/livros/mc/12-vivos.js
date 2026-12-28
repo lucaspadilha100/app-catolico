@@ -133,7 +133,7 @@ const planos = [
     const u = ease((t - 0.2) / 0.5), v = ease((t - d * 0.55) / (d * 0.42)), c = [540, lerp(790, 840, v), lerp(1.1, 1.26, v)];
     return patio(c, t, "ouro") + cam(c, clarao(540, 820, 620, 0.7) + jesus(540, 1220, 2.5, t, { pose: "maos", fala: 1, cara: "feliz", olhar: 0.2, cima: -0.3 }) + g(540, 1015, 0.78, pergaminho(1, lerp(0.15, 1, u), `<rect x="-250" y="-150" width="500" height="300" rx="14" fill="#f2c27a"/><path d="M-250 80 Q0 40 250 80 V150 H-250Z" fill="#c9854e"/><path d="M-250 80 L-120 -60 L10 70 L120 -20 L250 80Z" fill="#a8644a"/>${g(120, 110, 0.4, sarca(t))}${P("moises", -100, 128, 0.62, t, { pose: "abre", cara: "surpresa", olhar: 0.7 })}`)));
   }, { som: [[0.3, "vento"]] }),
-  V(10, 26, "como Deus lhe falou da sarça, dizendo:", (t, d) => {
+  V(10, 26, "como Deus lhe falou do meio da sarça, dizendo:", (t, d) => {
     const h = 0.9, c = chaves(t, [[0, 560, 800, 1.02], [d, 580, 800, 1.16]]);
     return deserto12(c, t, "noite") + cam(c, g(790, 1180, 1.35, sarca(t)) + P("moises", 330, 1215, 2.3, t, { pose: [[0, "abre"], [h, "cobre"], [h + 0.8, "ora"]], ajoelha: [[h, 0], [h + 0.5, 1]], cara: [[0, "surpresa"], [h + 0.8, "reza"]], olhar: 0.7, cima: [[0, 0.3], [h + 0.6, -0.4]] }) + [0, 1].map((i) => g(120 + i * 74, 1280 + i * 10, 1, `<ellipse rx="42" ry="15" fill="#7d4f2a"/><path d="M-22 -4 Q6 -34 24 -2" stroke="#5c341c" stroke-width="9" fill="none"/>`, -14)).join("") + g(-140, 1220, 1.2, ovelha(t)) + g(60, 1180, 1, ovelha(t, 2))) + poeira(t, 26, "#ffcf7a");
   }, { tr: "luz", som: [[0.2, "vento"], [0.9, "coro"]] }),

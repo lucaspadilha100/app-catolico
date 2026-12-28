@@ -77,11 +77,11 @@ const planos = [
     const c = zum(t, d, 1.03, 1.12, 540, 800), u = ease((t - 0.7) / 1.1);
     return formosa3("ouro", { x: 900 })(c, t) + cam(c, clarao(500, 980, 480, 0.5 + 0.4 * u) + g(330, 1320, 2.3, esteira3()) + turmaA(t, [["joao", 1060, 1280, 2.25, { dir: -1, olhar: 0.7, cara: "surpresa", pose: "ora" }]]) + (u < 0.12 ? noChao3("coxo", 330, 1320, 2.3, t, { dir: 1, cara: "surpresa", pose: "estende", olhar: 0.8, cima: 0.7 }) : quemA("coxo", 330, lerp(1290, 1300, u), 2.3, t, { dir: 1, ajoelha: 1 - u, cara: u > 0.6 ? "riso" : "surpresa", pose: "estende", olhar: 0.8, cima: 0.6, inclina: (1 - u) * -6 })) + at("pedro", 850, 1295, 2.5, t, { dir: -1, cara: "riso", pose: "puxa3", olhar: 0.7, cima: -0.2, inclina: lerp(4, -4, u) }));
   }, { tr: "funde", som: [[0.7, "passos"], [1.2, "coro"]] }),
-  A3("7a", "Na mesma hora as bases dos seus pés", (t, d) => {
+  A3("7a", "Na mesma hora as bases e as plantas dos seus pés", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 980), u = ease((t - 0.6) / 1);
     return ret("#eec684") + cam(c, `<path d="M-1300 1130 H2400 V2400 H-1300Z" fill="#fbe2ac"/><path d="M-1300 1130 H2400" stroke="#d1a05e" stroke-width="8"/>` + g(540, 1236, 4.2, esteira3()) + clarao(540, 1130, 620 * u, 0.95) + raios(540, 1130, 700, t, 24, 0.4 * u) + pes3(t, u));
   }, { tr: "luz", som: [[0.5, "vento"], [0.8, "coro"]] }),
-  A3("7a", "e as suas plantas ganharam firmeza.", (t, d) => {
+  A3("7a", "ganharam firmeza.", (t, d) => {
     const c = [540, 980, 1.06], b = Math.max(0, S(t * 5)) * 70;
     return ret("#eec684") + cam(c, `<path d="M-1300 1130 H2400 V2400 H-1300Z" fill="#fbe2ac"/><path d="M-1300 1130 H2400" stroke="#d1a05e" stroke-width="8"/>` + g(540, 1236, 4.2, esteira3()) + clarao(540, 1130, 620, 0.9) + pes3(t, 1, { sobe: b }) + vezes(8, (i) => { const u = (t * 1.6 + i / 8) % 1, l = i % 2 ? 1 : -1; return `<circle cx="${n1(540 + l * (320 + u * 200))}" cy="${n1(1200 - u * 60)}" r="${n1(12 + u * 18)}" fill="#fff" opacity="${(0.5 * (1 - u)).toFixed(2)}"/>`; }));
   }, { som: [[0.2, "batida"], [0.8, "batida"], [1.4, "batida"]] }),

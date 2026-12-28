@@ -27,7 +27,7 @@ const planos = [
     const c = chaves(t, [[0, 440, 780, 1.1], [d, 640, 780, 1.04]]);
     return atrio4(c, t, "dia") + cam(c, muitos4(t, [[1040, 0.9], [1100, 1.02]], { bracos: 0.15 }) + todos4(t, [["h3", -240, 1240, 1.95], ["m2", 10, 1250, 1.95], ["h5", 270, 1240, 2], ["m5", 540, 1255, 2], ["h1", 810, 1240, 2], ["m3", 1070, 1250, 1.95], ["h2", 1320, 1240, 1.95]], (q, i, x) => ({ dir: i % 2 ? -1 : 1, pose: ["leva", "maos", "peito", "ora"][i % 4], cara: "riso", olhar: 0.7 })));
   }, { tr: "funde" }),
-  A5(25, 14, "que criam no Senhor aumentava cada vez mais,", (t, d) => {
+  A5(25, 14, "que acreditavam no Senhor aumentava cada vez mais,", (t, d) => {
     const c = chaves(t, [[0, 540, 1010, 1.75], [0.9, 540, 1010, 1.65], [d, 540, 740, 0.98]]);
     return cam(c, ceu("dia"), 0.06) + cam(c, g(540, 700, 0.95, cidade15("#f0d9ac", "#d9bb86")), 0.4) + cam(c, `<path d="M-1200 700 Q540 640 2300 700 V2400 H-1200Z" fill="#b9c07a"/>` + muitos4(t, [[760, 0.5], [820, 0.6], [890, 0.72], [975, 0.86], [1080, 1.02], [1210, 1.22], [1370, 1.5]], { bracos: 0.35, k: 9 }) + vezes(26, (i) => brasa(-420 + (i % 13) * 160, 1010 + Math.floor(i / 13) * 130 + (i % 3) * 20, 0.24, t + i, ease((t - 0.2 - (i % 7) * 0.12) / 0.4))));
   }, { tr: "funde", som: [[0.4, "passaros"]] }),

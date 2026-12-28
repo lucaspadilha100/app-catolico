@@ -97,7 +97,7 @@ const planos = [
     return casaDosIrmaos5([540, 740, 1.2], t, 0.4) + doAlto(t, 540, u, 1.3) + pombaDeLuz(540, lerp(320, 440, u) + S(t * 2) * 8, 1.2 * u, t) + cam(c, brasa(540, 1050, 0.9, t, u) + at("estevao", 540, 1330, 2.4, t, { ajoelha: 1, pose: "ora", cara: [[0, "reza"], [1.1, "feliz"]], olhar: 0, cima: [[0, 0], [1.1, 0.8]] }));
   }, { tr: "funde", som: [[0.6, "vento"]] }),
   A6(9, 5, "Filipe, Prócoro,", doisNomes6("filipe", "procoro", "Filipe", "Prócoro"), { tr: "funde", musica: "caminho" }),
-  A6(9, 5, "Nicanor, Timão,", doisNomes6("nicanor", "timao", "Nicanor", "Timão"), { tr: "desliza" }),
+  A6(9, 5, "Nicanor, Timon,", doisNomes6("nicanor", "timao", "Nicanor", "Timão"), { tr: "desliza" }),
   A6(9, 5, "Pármenas e Nicolau,", doisNomes6("parmenas", "nicolau", "Pármenas", "Nicolau"), { tr: "desliza" }),
   A6(9, 5, "prosélito de Antioquia.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), x = anda4(t, d, 300, 470);

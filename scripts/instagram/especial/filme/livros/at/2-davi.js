@@ -23,7 +23,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 740);
     return noiteAntiga(c, t, { estrela: [800, 400] }) + cam(c, pombaDeLuz(780, 480 + S(t * 2) * 8, 0.7, t) + clarao(540, 760, 560, 0.7) + autor("davi", 460, 1300, 2.7, t, { cima: 0.7, olhar: 0.6, pose: "noPeito", cara: "feliz" }) + g(1010, 1240, 1.3, ovelha(t)) + g(-150, 1240, 1.3, ovelha(t, 1)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  A2("30a", "e sabendo que Deus lhe tinha jurado com juramento", (t, d) => {
+  A2("30a", "e sabendo que Deus lhe tinha prometido com juramento", (t, d) => {
     const c = [540, lerp(840, 740, ease(t / d)), 1.05];
     return noiteAntiga(c, t, {}) + cam(c, doAlto(t, 540, 1) + raios(540, 260, 1100, t, 26, 0.35) + autor("davi", 540, 1310, 2.5, t, { ajoelha: 1, cima: 1, pose: "ora", cara: "feliz" }) + g(240, 1260, 1.2, `<path d="M0 0 Q-60 -40 -66 -96 M0 0 Q60 -40 66 -96" stroke="none"/>` + ovelha(t)) + g(840, 1260, 1.2, ovelha(t, 1)));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

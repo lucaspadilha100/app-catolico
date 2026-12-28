@@ -179,7 +179,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "O trabalho é para o homem" },
         {
           texto:
-            "Ao trabalhar, a pessoa continua a obra da criação, honra os dons que recebeu e pode unir o seu esforço ao de Jesus, o artesão de Nazaré (Mc 6,3; CIC 2427). O trabalho é um dever, mas o seu valor maior vem de quem o faz: o trabalho é para o homem, e não o homem para o trabalho (CIC 2428). Por isso o salário justo é fruto legítimo do trabalho, e negá-lo ou retê-lo pode ser injustiça grave. Ele deve permitir ao trabalhador e à sua família uma vida digna, e o simples acordo entre as partes não basta para torná-lo justo (CIC 2434).",
+            "Ao trabalhar, a pessoa continua a obra da criação, honra os dons que recebeu e pode unir o seu esforço ao de Jesus, o carpinteiro de Nazaré (Mc 6,3; CIC 2427). O trabalho é um dever, mas o seu valor maior vem de quem o faz: o trabalho é para o homem, e não o homem para o trabalho (CIC 2428). Por isso o salário justo é fruto legítimo do trabalho, e negá-lo ou retê-lo pode ser injustiça grave. Ele deve permitir ao trabalhador e à sua família uma vida digna, e o simples acordo entre as partes não basta para torná-lo justo (CIC 2434).",
         },
         {
           texto:

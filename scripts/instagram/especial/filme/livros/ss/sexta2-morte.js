@@ -23,7 +23,7 @@ const planos = comPausas([
     const c = chaves(t, [[0, 540, 740, 1.02], [d, 540, 640, 1.18]]);
     return calvario(c, t, "breu", TREVA2) + cam(c, clarao(540, 540, 700 * ease(t / d), 0.6) + onda2(540, 560, 640, t / d) + cruz2(540, 1000, 1.12, t, { ...MADE, cabeca: lerp(6, -2, ease(t / d)) }) + vulto(sold(0, 190, 1175, 0.95, t) + P("homem", 50, 1190, 0.95, t) + P("homem2", 890, 1185, 0.95, t, { dir: -1 }), "#0b0d20")) + bando(200 - t * 70, 520 - t * 40, t, 4, "#0b0d20");
   }, { tr: "funde", som: [[0.2, "trovao"]] }),
-  V2("Mt 27,46", "“Eli, Eli, lamma sabachthani?”, isto é:", (t, d) => {
+  V2("Mt 27,46", "“Eli, Eli, lamma sabacthani?”, isto é:", (t, d) => {
     const u = ease(t / d), c = [540, lerp(620, 580, u), lerp(1.5, 1.65, u)];
     return calvario(c, t, "breu", { ...TREVA2, semCidade: 1 }) + cam(c, feixe(540, -120, 540, 1050, 50, 200, 0.18 + 0.2 * u) + cruz2(540, 1000, 1.05, t, { ...MADE, cabeca: lerp(8, -2, u) }));
   }, { tr: "funde", som: [[0.3, "coro"]] }),

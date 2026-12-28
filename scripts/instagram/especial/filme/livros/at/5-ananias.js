@@ -103,11 +103,11 @@ const planos = [
     return casaDosIrmaos5(c, t, 0.35) + cam(c, todos4(t, [["andre", -180, 1190, 1.9], ["tiago", 40, 1200, 1.95], ["v1", 1000, 1195, 1.9], ["h3", 1220, 1190, 1.9]], (q, i, x) => ({ dir: x < 540 ? 1 : -1, pose: ["maos", "nosOlhos", "tapa", "maos"][i], cara: "triste", olhar: [[0, 0.6], [1 + i * 0.2, -0.5]], cima: -0.5 })) + at("safira", 700, 1265, 2.25, t, { dir: [[0, 1], [1.1, -1]].filter(([k]) => t >= k).at(-1)[1], pose: [[0, "maos"], [0.8, "acena"]], cara: "riso", olhar: 0.6 }) + pedroAt(320, 1245, 2.2, t, { pose: "maos", cara: "triste", olhar: 0.7 }));
   }),
   A5(15, 8, "Pedro lhe disse: “Dize-me, mulher,", (t, d) => casaDosIrmaos5([540, 740, 1.3], t, 0.3) + pedroAt(540, lerp(1450, 1475, ease(t / d)), 2.95, t, { pose: [[0, "maos"], [0.8, "estende"]], cara: "triste", fala: [[0, 0], [0.8, 1]], olhar: 0.5 }), { tr: "funde", musica: "tenso" }),
-  A5(15, 8, "vendestes a propriedade por tanto?”", (t, d) => {
+  A5(15, 8, "vendestes a propriedade por esse preço?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return casaDosIrmaos5([540, 740, 1.2], t, 0.3) + cam(c, pedroAt(290, 1310, 2.4, t, { pose: "oferece", mao: g(-20, -16, 0.72, bolsinha()), fala: 1, cara: "serio", olhar: 0.6 }) + at("safira", 790, 1315, 2.3, t, { dir: -1, pose: [[0, "maos"], [1.2, "queixo"]], cara: [[0, "feliz"], [1.1, "serio"]], olhar: [[0, 0.6], [1.2, -0.5]] }));
   }),
-  A5(16, 8, "Ela respondeu: “Sim, por tanto.”", (t, d) => casaDosIrmaos5([540, 740, 1.25], t, 0.4) + at("safira", 340, 1400, 2.7, t, { pose: [[0, "maos"], [0.9, "peito"]], fala: [[0, 0], [0.7, 1], [1.9, 0]], cara: [[0, "feliz"], [1.9, "serio"]], olhar: [[0, 0.5], [1.4, -0.7]] }) + op(ease((t - 0.8) / 0.4), balao(790, 600, 1.55, g(4, 24, 1.05, jarra5()))), { tr: "funde", pausa: 0.5 }),
+  A5(16, 8, "Ela respondeu: “Sim, por esse preço.”", (t, d) => casaDosIrmaos5([540, 740, 1.25], t, 0.4) + at("safira", 340, 1400, 2.7, t, { pose: [[0, "maos"], [0.9, "peito"]], fala: [[0, 0], [0.7, 1], [1.9, 0]], cara: [[0, "feliz"], [1.9, "serio"]], olhar: [[0, 0.5], [1.4, -0.7]] }) + op(ease((t - 0.8) / 0.4), balao(790, 600, 1.55, g(4, 24, 1.05, jarra5()))), { tr: "funde", pausa: 0.5 }),
   A5(17, 9, "Pedro lhe disse: “Por que vos combinastes", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), k = d * 0.42;
     return t < k ? casaDosIrmaos5([540, 740, 1.3], t, 0.45) + pedroAt(540, 1470, 2.95, t, { pose: "noPeito", cara: "triste", fala: 1, olhar: 0.4 }) : imaginado(deNoite5([540, 740, 1.2], t) + multiplica("#7a6a9a", 0.35) + clarao(540, 1080, 520, 0.7) + cam(c, casal5(t, 540, 1290, 2.3, { pose: "cochicha", fala: 1 }, { pose: "cochicha", olhar: 0.8 })));

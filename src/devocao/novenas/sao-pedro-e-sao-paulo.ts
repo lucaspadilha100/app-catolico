@@ -107,7 +107,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "2TI 4:6-8.17-18" },
         {
           texto:
-            "Pouco antes de morrer, Paulo escreve: combati o bom combate, terminei a minha carreira, guardei a fé. Segundo a tradição mais antiga, os dois apóstolos morreram em Roma na perseguição de Nero: Pedro foi crucificado no monte Vaticano e Paulo, cidadão romano, foi decapitado na estrada de Óstia. Sobre os seus túmulos se ergueram as basílicas de São Pedro e de São Paulo fora dos Muros. Amanhã a Igreja celebra os dois juntos e reza pelo Papa: peçamos a graça de guardar a fé até o fim.",
+            "Pouco antes de morrer, Paulo escreve: combati o bom combate, terminei a minha corrida, guardei a fé. Segundo a tradição mais antiga, os dois apóstolos morreram em Roma na perseguição de Nero: Pedro foi crucificado no monte Vaticano e Paulo, cidadão romano, foi decapitado na estrada de Óstia. Sobre os seus túmulos se ergueram as basílicas de São Pedro e de São Paulo fora dos Muros. Amanhã a Igreja celebra os dois juntos e reza pelo Papa: peçamos a graça de guardar a fé até o fim.",
         },
         { linhas: ["Santos Pedro e Paulo, colunas da Igreja, alcançai-nos a graça de combater o bom combate e de guardar a fé até o fim. Amém."] },
       ],

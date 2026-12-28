@@ -40,7 +40,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return cenaculo(c, t, { semLampada: 1, luz: 0.25 }) + multiplica("#3a3560", 0.42) + cam(c, clarao(200, 860, 620, 0.95) + J(220, 1250, 2.4, t, { pose: [[0, "maos"], [0.7, "estende"]], cara: "triste", olhar: 0.8 }) + ap("judas", 850, 1250, 2.2, t, { dir: 1, pose: "abraca", cara: "triste", olhar: [[0, -0.7], [0.8, 0.5]], cima: [[0, 0.2], [0.8, -0.6]], inclina: 5 }));
   }, { som: [[0.4, "sombra"]] }),
-  L(6, "Jo 13,3", "sabendo que o Pai", (t, d) => salaPerto(t, { luz: 0.4 }) + feixe(540, -200, 540, 1400, 130, 640, 0.85 * ease(t / 0.7)) + clarao(540, 120, 1000, 0.95 * ease(t / 0.7)) + J(540, 1460, 3.1, t, { pose: "maos", cara: "feliz", olhar: 0, cima: [[0, 0], [0.6, 1]] }), { tr: "luz", som: [[0.1, "coro"]] }),
+  L(6, "Jo 13,3", "sabendo Jesus que o Pai", (t, d) => salaPerto(t, { luz: 0.4 }) + feixe(540, -200, 540, 1400, 130, 640, 0.85 * ease(t / 0.7)) + clarao(540, 120, 1000, 0.95 * ease(t / 0.7)) + J(540, 1460, 3.1, t, { pose: "maos", cara: "feliz", olhar: 0, cima: [[0, 0], [0.6, 1]] }), { tr: "luz", som: [[0.1, "coro"]] }),
   L(6, "Jo 13,3", "tinha posto todas as coisas em suas mãos,", (t, d) => {
     const u = sai(t / 1.1), y = lerp(160, 800, u);
     return cam([540, 740, 1], ceu("noite"), 1) + estrelas(t, 130, 1500) + clarao(540, -20, 1200, 0.95) + feixe(540, -200, 540, 1300, 120, 520, 0.6) + clarao(540, 860, 760, 0.8) + J(370, 1440, 2.75, t, { pose: "oferece", cara: "feliz", olhar: [[0, 0.2], [1, 0.7]], cima: [[0, 0.9], [1, 0.1]] }) + clarao(700, y + 130, 330, 0.9) + g(700, y + 130, 1, mundo(0.72, t * 14)) + vezes(8, (i) => { const a = t * 0.9 + i * PI / 4; return estrelinha(700 + C(a) * 190, y + 130 + S(a) * 60, 0.8, t * 60 + i * 20, u); });

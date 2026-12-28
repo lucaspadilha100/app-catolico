@@ -7,7 +7,10 @@ Tom aprovado pelo dono em 10/11/2026 (amostra: Marcos 1 e Salmo 22).
   Cada versículo revisado nasce do versículo do Figueiredo, um a um.
 - **Nunca usar outra tradução como modelo**, nem de memória: Ave-Maria, CNBB,
   Jerusalém, Pastoral, Almeida, NVI. Vale o estilo de uma Bíblia moderna, nunca
-  as frases dela. Se uma frase "vier pronta" da memória, reescrever.
+  as frases dela.
+- **A palavra natural não se evita** (dono, 28/12/2026): "carpinteiro", "salva-me",
+  "pedra angular" ficam assim mesmo quando outra Bíblia também diz assim. Trocar por
+  uma palavra estranha só para ficar diferente deixa o texto esquisito.
 - **Fidelidade ao Figueiredo**: não acrescentar, não tirar, não interpretar.
   Onde o Figueiredo se afasta do latim, fica o Figueiredo (Mc 1,24 "és o Santo
   Deus"). Sem notas, sem títulos de seção, sem referências cruzadas.

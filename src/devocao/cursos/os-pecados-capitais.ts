@@ -208,7 +208,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "A diligência" },
         {
           texto:
-            "O remédio é a diligência. A palavra vem do latim e tem a ver com amar: diligente é quem faz as coisas com cuidado porque ama. O trabalho honra os dons do Criador e, unido a Cristo, o artesão de Nazaré (Mc 6,3), pode se tornar caminho de santidade (CIC 2427). Diligência não é ativismo: Deus também quer o descanso, e o domingo existe para isso (CIC 2184). A fortaleza dá constância para seguir no bem mesmo quando falta gosto (CIC 1808), e contra o desânimo na oração o Catecismo propõe humildade, confiança e perseverança (CIC 2728).",
+            "O remédio é a diligência. A palavra vem do latim e tem a ver com amar: diligente é quem faz as coisas com cuidado porque ama. O trabalho honra os dons do Criador e, unido a Cristo, o carpinteiro de Nazaré (Mc 6,3), pode se tornar caminho de santidade (CIC 2427). Diligência não é ativismo: Deus também quer o descanso, e o domingo existe para isso (CIC 2184). A fortaleza dá constância para seguir no bem mesmo quando falta gosto (CIC 1808), e contra o desânimo na oração o Catecismo propõe humildade, confiança e perseverança (CIC 2728).",
         },
         {
           texto:

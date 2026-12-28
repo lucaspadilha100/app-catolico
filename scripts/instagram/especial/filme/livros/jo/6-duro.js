@@ -50,7 +50,7 @@ const planos = [
     return vila(c, t, "tarde") + multiplica("#8a7a9a", 0.25) + cam(c, clarao(560, 840, 440, 0.6) + J(560, 1240, 2.5, t, { pose: "peito", cara: "triste", fala: 1, olhar: [[0, -0.6], [1.1, 0.6]] }) + quem("moco", 140, 1240, 2.2, t, { dir: -1, pose: "cruzados", cara: "triste", olhar: 0.3, cima: -0.5 }) + quem("noe", 980, 1240, 2.2, t, { pose: "cruzados", cara: "triste", olhar: 0.3, cima: -0.5 }) + alas(t, ["mestre", "dan", "mara", "homem2"], 1235, 2.05, (i) => ({ cara: i % 2 ? "triste" : "surpresa", pose: i % 2 ? "queixo" : "peito" })));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
   V6("a", 64, "Pois Jesus sabia desde o princípio", (t, d) => fala(t, d, (c) => vila(c, t, "noite"), { luz: 0.75, j: { fala: 0, pose: "peito", cara: "triste", olhar: [[0, 0], [1, 0.6]], cima: -0.2 } }), { tr: "funde" }),
-  V6("a", 64, "quem eram os que não criam", (t, d) => {
+  V6("a", 64, "quem eram os que não acreditavam", (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.1], [d, 640, 800, 1.1]]);
     return vila(c, t, "noite", { luz: 0.6 }) + cam(c, elenco(t, [["mestre", -200, 1235, 2.1, { dir: -1, pose: "maos", cara: "triste", olhar: 0.4, cima: -0.5 }], ["moco", 120, 1240, 2.25, { pose: "cruzados", cara: "triste", olhar: 0.4, cima: -0.5 }], ["homem2", 400, 1240, 2.2, { dir: -1, pose: "queixo", cara: "triste", olhar: 0.4 }], ["noe", 700, 1240, 2.25, { pose: "nega", cara: "triste", olhar: 0.4 }], ["dan", 980, 1240, 2.2, { dir: -1, pose: "cruzados", cara: "triste", olhar: 0.4, cima: -0.5 }], ["homem", 1280, 1235, 2.1, { pose: "maos", cara: "triste", olhar: 0.4 }]]) + multiplica("#3a4478", 0.25));
   }),

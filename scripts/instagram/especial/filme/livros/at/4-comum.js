@@ -4,7 +4,7 @@ const apostolos4 = (t, y = 1190, s = 1.8, f = () => ({})) => [["tiago", 120], ["
 const barna = (x, y, s, t, o = {}) => at("barnabe", x, y, s, t, { cara: "feliz", ...o });
 const UNIDOS4 = [["h3", -330, 1185], ["m5", -110, 1200], ["v1", 110, 1190], ["pedro", 330, 1205], ["m2", 545, 1195], ["joao", 755, 1205], ["h2", 975, 1190], ["m1", 1190, 1200], ["h5", 1410, 1185]];
 const planos = [
-  A4(42, 32, "A multidão dos que criam", (t, d) => {
+  A4(42, 32, "A multidão dos que acreditavam", (t, d) => {
     const c = chaves(t, [[0, 440, 780, 1.08], [d, 620, 780, 1.04]]);
     return PATIO4(c, t) + cam(c, UNIDOS4.map(([q, x, y], i) => at(q, x, y, 1.9, t, { dir: i % 2 ? -1 : 1, pose: ["maos", "leva", "peito"][i % 3], fala: i % 3 === 1 ? 1 : 0, cara: "riso", olhar: 0.8 })).join("") + at("c2", lerp(120, 480, t / d), 1310, 1.8, t, { anda: "corre", pose: "alegria", cara: "riso" }));
   }, { tr: "funde", musica: "sereno", som: [[0.3, "risada"]] }),
@@ -20,7 +20,7 @@ const planos = [
     const c = zum(t, d, 1, 1.07);
     return PATIO4(c, t, "tarde") + cam(c, todos4(t, [["h1", -260, 1150, 1.75], ["m3", -60, 1150, 1.75], ["h4", 140, 1150, 1.75], ["m2", 340, 1150, 1.75], ["bartolomeu", 540, 1150, 1.8], ["v1", 740, 1150, 1.75], ["h2", 940, 1150, 1.75], ["m5", 1140, 1150, 1.75], ["h6", 1340, 1150, 1.75]], (q, i, x) => ({ dir: i % 2 ? -1 : 1, pose: ["oferece", "maos", "leva", "peito"][i % 4], cara: "riso", olhar: 0.8, fala: i % 4 === 2 ? 1 : 0 })) + g(540, 1160, 1, mesaPosta4(920, t)) + g(lerp(-200, 1150, t / d), 1275, 0.9, gato4(t * 2))) + clarao(540, 900, 700, 0.35);
   }, { som: [[0.5, "risada"]] }),
-  A4(44, 33, "Com grande valor os apóstolos davam testemunho", (t, d) => {
+  A4(44, 33, "Com grande poder os apóstolos davam testemunho", (t, d) => {
     const c = zum(t, d, 1.05, 1);
     return galeria4(c, t, "dia") + cam(c, at("tiago", 130, 1225, 2, t, { pose: "abre", fala: 1, cara: "riso", olhar: -0.4 }) + at("andre", 930, 1225, 2, t, { pose: "prega", fala: 1, cara: "riso", olhar: 0.4 }) + pedroAt(530, 1240, 2.25, t, { pose: [[0, "peito"], [0.6, "acolhe"]], fala: 2, cara: "riso", olhar: S(t * 2) * 0.7 }) + plateia(t, [[1390, 1.9]], { bracos: 0.25, k: 4 }));
   }, { tr: "funde", musica: "caminho" }),

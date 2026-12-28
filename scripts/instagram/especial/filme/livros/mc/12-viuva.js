@@ -30,7 +30,7 @@ const planos = [
     const c = chaves(t, [[0, 460, 800, 1.14], [d, 580, 820, 1.3]]);
     return tesouro(c, t, "ouro", { cofres: [] }) + cam(c, clarao(700, 820, 420, 0.8) + viuva(360, 1220, 2.3, t, { pose: [[0, "peito"], [0.5, "lanca"]], cara: [[0, "feliz"], [1.1, "riso"]], olhar: 0.7, cima: [[0, -0.2], [1.2, 0.4]] }) + g(730, 1240, 1.35, cofre(1, { luz: 0.6 })) + [0, 1].map((i) => { const v = cl((t - 0.7 - i * 0.45) / 0.8); return t < 0.7 + i * 0.45 || v >= 1 ? "" : clarao(lerp(560, 728, v), lerp(790, 800, v) - 130 * S(v * PI), 90, 1) + cobre(lerp(560, 728, v), lerp(790, 800, v) - 130 * S(v * PI), 1.3, v * 400); }).join(""));
   }, { som: [[1.5, "batida"], [1.95, "batida"]] }),
-  V(2, 42, "que valiam um quadrante.", (t, d) => {
+  V(2, 42, "que juntas valiam um centavo.", (t, d) => {
     const c = [540, 800, lerp(1.1, 1.2, t / d)];
     return ret("#a8764a") + clarao(540, 760, 900, 0.9) + cam(c, g(540, 1130, 1.6, `<path d="M-300 130 Q-330 -10 -200 -40 Q-60 -70 40 -58 Q180 -70 250 -20 Q330 40 300 130Z" fill="#d9a878"/><path d="M-200 -40 Q-300 -96 -260 -128 Q-200 -140 -130 -52Z" fill="#cf9b6a"/><path d="M-120 -6 Q0 44 150 -4 M-60 50 Q40 80 160 40" stroke="#b98458" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M-330 130 Q0 60 330 130 V420 H-330Z" fill="#6d7690"/>`) + g(410, 940, pop(t, 0.1, 0.4), g(0, 0, [1, 0.94], cobre(0, 0, 3.4, 0))) + g(640, 950, pop(t, 0.4, 0.4), g(0, 0, [1, 0.94], cobre(0, 0, 3.4, 0)))) + faiscas(525, 900, t, 0.4, 14, 300);
   }, { tr: "funde" }),

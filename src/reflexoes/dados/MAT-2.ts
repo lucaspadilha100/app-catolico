@@ -30,10 +30,10 @@ const parte: ParteDasReflexoes = {
     "MAT 14:22-33": {
       paragrafos: [
         "Jesus manda os discípulos atravessarem o lago enquanto ele despede a multidão e sobe ao monte para orar sozinho. Durante a noite, o barco é castigado pelas ondas e pelo vento contrário. Já de madrugada, Jesus vem até eles andando sobre o mar. Eles pensam que é um fantasma e gritam de medo. Jesus logo lhes fala: “Tende confiança, sou eu. Não temais.”",
-        "Pedro pede para ir até ele, e Jesus diz apenas: “Vem.” Enquanto olha para o Senhor, Pedro caminha sobre as águas. Quando repara na força do vento, tem medo e começa a afundar. Então faz a oração mais curta e mais sincera: “Senhor, põe-me a salvo!” Jesus estende a mão no mesmo instante. Depois, no barco, todos o adoram e dizem que ele é verdadeiramente o Filho de Deus.",
+        "Pedro pede para ir até ele, e Jesus diz apenas: “Vem.” Enquanto olha para o Senhor, Pedro caminha sobre as águas. Quando repara na força do vento, tem medo e começa a afundar. Então faz a oração mais curta e mais sincera: “Senhor, salva-me!” Jesus estende a mão no mesmo instante. Depois, no barco, todos o adoram e dizem que ele é verdadeiramente o Filho de Deus.",
         "O barco lembra a Igreja (CIC 845) e também a nossa vida, que atravessam noites e ventos contrários. Jesus não está ausente: reza por nós e vem ao nosso encontro. A fé não é a falta de medo; é olhar para ele no meio do medo. E quando afundamos, ainda podemos chamar pelo seu nome. A mão dele está sempre estendida.",
       ],
-      pergunta: "Vou repetir hoje, nas horas de medo, a oração de Pedro: “Senhor, põe-me a salvo!”",
+      pergunta: "Vou repetir hoje, nas horas de medo, a oração de Pedro: “Senhor, salva-me!”",
     },
     "MAT 15:1-2.10-14": {
       paragrafos: [

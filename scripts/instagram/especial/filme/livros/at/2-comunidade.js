@@ -29,7 +29,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return viela(c, t, "ouro") + cam(c, turmaA(t, [["homemA", 200, 1330, 2.6, { pose: "noPeito" }], ["moca2", 550, 1345, 2.6, { pose: "ora" }], ["homemC", 890, 1330, 2.6, { pose: "tapa" }], ["parto", -220, 1300, 2.4, { pose: "peito" }], ["arabe", 1310, 1300, 2.4, { pose: "ora" }]], { cara: "surpresa", cima: 0.6, olhar: 0.3 }));
   }, { tr: "funde" }),
-  A2("44a", "Todos os que criam viviam unidos,", (t, d) => {
+  A2("44a", "Todos os que acreditavam viviam unidos,", (t, d) => {
     const c = [540, 790, lerp(1.1, 1, ease(t / d))];
     return sobradoA("ouro", { luz: 1 })(c, t) + cam(c, turmaA(t, [["libio", 80, 1050, 1.75], ["romana", 290, 1045, 1.75], ["mateus", 500, 1050, 1.75], ["meda", 710, 1045, 1.75], ["capadocio", 920, 1050, 1.75], ["elamita", -130, 1045, 1.7], ["panfilia", 1140, 1045, 1.7]], { cara: "riso" }) + turmaA(t, [["arabe", 60, 1290, 2.05, { pose: "abraca" }], ["joao", 290, 1295, 2.05, { pose: "maos" }], ["avo1", 540, 1300, 2.05, { pose: "peito" }], ["egipcio", 790, 1295, 2.05, { pose: "abraca", dir: -1 }], ["menina", 1010, 1300, 2.1, { pose: "alegria" }], ["cretense", -190, 1280, 2], ["menino", 1240, 1290, 2.05, { pose: "alegria" }]], { cara: "riso", olhar: 0.5 }));
   }, { tr: "luz", musica: "caminho", som: [[0.3, "risada"]] }),
@@ -81,7 +81,7 @@ const planos = [
     const c = [lerp(460, 620, ease(t / d)), 790, 1.05];
     return tanque2("dia")(c, t) + cam(c, batiza2(t, "filipeApostolo", 330, "romana", 1250, 2.2) + turmaA(t, [["menina", 790, 1210, 1.9, { pose: "ora", cara: "reza", dir: -1 }], ["mesopotamio", 980, 1205, 1.9, { pose: "maos", cara: "riso", dir: -1 }], ["avo1", 1180, 1205, 1.9, { pose: "ora", cara: "riso", dir: -1 }], ["pontico", 1390, 1205, 1.9, { cara: "riso", dir: -1 }], ["matias", -140, 1205, 1.95, { cara: "riso", pose: "maos", dir: 1 }]]) + rio(t, 1160));
   }, { tr: "funde", som: [[0.2, "agua"]] }),
-  A2("47a", "encaminhando-os à unidade do seu mesmo corpo.", (t, d) => {
+  A2("47a", "encaminhando-os à unidade do mesmo corpo.", (t, d) => {
     const c = [540, 790, lerp(1.12, 1, ease(t / d))];
     return ceuA("ouro", 540, 460, 1200)(c, t) + cam(c, pombaDeLuz(540, 330 + S(t * 2) * 10, 0.9, t) + chao2("#c9c06c", "#b3b05a", 1030) + turmaA(t, [["elamita", 0, 1005, 1.6], ["asiana", 180, 1000, 1.6], ["bartolomeu", 360, 1005, 1.6], ["romano", 720, 1005, 1.6], ["meda", 900, 1000, 1.6], ["cretense", 1080, 1005, 1.6], ["egipcio", -180, 1000, 1.6], ["frigio", 1260, 1000, 1.6]], { cara: "riso", pose: "maos" }) + turmaA(t, [["maria", 370, 1230, 1.95, { pose: "ora" }], ["pedro", 660, 1235, 2, { pose: "maos" }], ["libio", 130, 1240, 1.9], ["panfilia", 890, 1240, 1.9], ["arabe", -110, 1235, 1.9], ["capadocio", 1130, 1235, 1.9]], { cara: "riso" }) + turmaA(t, [["menino2", 260, 1320, 1.9, { pose: "alegria" }], ["menina2", 520, 1325, 1.9, { pose: "maos" }], ["menino", 780, 1320, 1.9, { pose: "alegria" }], ["menina", 1010, 1315, 1.9, { pose: "alegria" }], ["avo1", 0, 1315, 1.8, {}]], { cara: "riso" }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

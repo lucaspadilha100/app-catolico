@@ -84,7 +84,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return patio(c, t, "ouro") + clarao(540, 700, 1000, 0.9) + cam(c, plateia(t, 1040, 1070) + J(540, 1200, 2.6, t, { pose: "peito", fala: 1, olhar: 0 }) + G(t, [["avozinha", 140, 1200, 2, { cara: [[0, "surpresa"], [0.9, "riso"]], cima: 0.2, pose: "maos" }], ["levita", 940, 1200, 2, { cara: "surpresa", pose: "peito" }], [4, -100, 1210, 2, { cara: "surpresa" }], [1, 1190, 1210, 2, { pose: "queixo" }]]));
   }, { tr: "luz", pausa: 0.7 }),
-  V(8, 26, "Tenho muitas coisas para vos dizer e de que vos condenar.", (t, d) => {
+  V(8, 26, "Tenho muitas coisas para vos dizer e muito de que vos condenar.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), n = 11;
     return tesouro(c, t, "dia", { cofres: [] }) + cam(c, vezes(n, (i) => { const u = pop(t, 0.15 + i * 0.17, 0.45), l = i % 2 ? 1 : -1, k = Math.floor(i / 2); return g(540 + l * (300 + (k % 3) * 110), 1180 - Math.floor(k / 3) * 120 - (k % 3) * 60, 1.5 * u, rolinho(1, l * 6 + k * 4, k % 2 ? "#d9a858" : "#c98f48")); }) + J(540, 1200, 2.4, t, { pose: "ombrinhos", fala: 1, cara: "serio", olhar: S(t * 2) * 0.6 }) + G(t, [[2, -230, 1200, 2, { cima: 0.2, cara: "surpresa" }], [3, 1310, 1200, 2, { cima: 0.2, cara: "surpresa" }]]));
   }, { tr: "funde", musica: "sereno", som: [[0.4, "batida"], [1.4, "batida"]] }),

@@ -9,7 +9,7 @@ const planos = [
   M27(45, 45, "houve trevas sobre toda a terra.", 0, { usa: ["sexta2-morte", "houve trevas sobre toda a terra.", { v: 1, z: 1.06 }] }),
   M27("46a", 46, "Por volta da hora nona,", 0, { usa: ["15-morte", "À hora nona,", { v: 1, z: 1.05 }], tr: "funde", som: [[0.2, "vento"]] }),
   M27("46a", 46, "Jesus deu um grande grito, dizendo:", 0, { usa: ["sexta2-morte", "Jesus deu um grande grito, dizendo:", { v: 1, z: 1.05 }], som: [[0.2, "trovao"]] }),
-  M27("46b", 46, "“Eli, Eli, lamma sabachthani?”, isto é:", 0, { usa: ["sexta2-morte", "“Eli, Eli, lamma sabachthani?”, isto é:", { v: 1, z: 1.04 }], som: [[0.3, "coro"]] }),
+  M27("46b", 46, "“Eli, Eli, lamma sabacthani?”, isto é:", 0, { usa: ["sexta2-morte", "“Eli, Eli, lamma sabacthani?”, isto é:", { v: 1, z: 1.04 }], som: [[0.3, "coro"]] }),
   M27("46b", 46, "“Meu Deus, meu Deus,", (t, d) => {
     const u = ease(t / d), c = [540, lerp(560, 520, u), lerp(1.7, 1.85, u)];
     return calvario([540, 760, 1.2], t, "breu", { ...BREU27, treva: 0.85 - 0.2 * u, semCidade: 1 }) + cam(c, doAlto2(540, 1050, 0.15 + 0.4 * u, t) + cruz2(540, 1000, 1.05, t, { ...NAT, cabeca: lerp(6, -3, u) }));

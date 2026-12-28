@@ -3,8 +3,8 @@ const K = "13-prova", G = "13-gloria", L = "17-reino";
 const planos = [
   A24(15, "Quando, pois, virdes a abominação da desolação,", [K, "Quando virdes a abominação da desolação"], { tr: "funde", musica: "noite", som: [[0.4, "sombra"]] }),
   Q24(15, "predita pelo profeta Daniel,", (c, t) => noite24("#4a4468", 1140)(c, t), [540, 780, 1.04], [540, 780, 1.12], (t) => feixe(480, -300, 520, 1240, 130, 420, 0.65) + clarao(520, 860, 480, 0.8) + g(860, 1250, 1.15, leao24(t)) + g(140, 1262, 0.95, leao24(t + 2)) + daniel24(500, 1255, 2.35, t, { k: 2, dir: 1, pose: "leva24", cara: "sereno", olhar: 0.2, cima: 0.6, mao: g(10, 62, 0.46, rolo(t, 1, 0.6)) }), { tr: "luz", som: [[0.4, "papel"]] }),
-  A24(15, "reinando no lugar santo", [K, "estar onde não deve,"], { tr: "funde", som: [[0.4, "sombra"]] }),
-  A24(15, "(quem lê, entenda),", [K, "quem lê entenda:"], { tr: "luz", som: [[0.3, "papel"]] }),
+  A24(15, "reinando no lugar santo", [K, "estar onde não deve"], { tr: "funde", som: [[0.4, "sombra"]] }),
+  A24(15, "(quem lê, entenda),", [K, "(quem lê, entenda),"], { tr: "luz", som: [[0.3, "papel"]] }),
   Q24(16, "então os que estiverem na Judeia", campo24("tarde", { cidade: [560, 980, 1.7] }), [520, 780, 1.04], [580, 780, 1.1], (t) => clarao(560, 860, 520, 0.7) + gente24(t, ["idoso", 270, 1262, 2.05, "queixo", "surpresa", { dir: 1, cima: 0.3 }], ["mulher2", 540, 1268, 2.05, "maos", "surpresa", { dir: 1, cima: 0.3 }], ["homem2", 820, 1262, 2.1, "aponta", "surpresa", { dir: 1, cima: 0.3 }]), { tr: "desliza", som: [[0.4, "vento"]] }),
   A24(16, "fujam para os montes;", [K, "então os que estiverem na Judeia fujam para os montes."], { som: [[0.2, "passos"], [0.8, "passos"]] }),
   A24(17, "quem estiver no telhado não desça", [K, "Quem estiver sobre o telhado não desça"], { tr: "desliza", som: [[0.4, "vento"]] }),

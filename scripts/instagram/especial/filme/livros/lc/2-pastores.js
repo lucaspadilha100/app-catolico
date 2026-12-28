@@ -36,7 +36,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return campoL(c, t, "luz", { bx: 540 }) + clarao(540, 560, 800, 1) + raios(540, 560, 800, t, 24, 0.4) + cam(c, anjo2(540, 850, 1.85, t, { pose: "alegria", fala: 1 }) + grupo(t, 1245, 1.9, { pose: [[0, "cobre"], [0.8, "maos"]], cara: [[0, "surpresa"], [1, "riso"]] }, { pose: [[0, "cobre"], [1, "peito"]], cara: [[0, "surpresa"], [1.2, "riso"]] }, { pose: [[0, "bocaL"], [0.9, "alegria"]], cara: [[0, "surpresa"], [0.9, "riso"]] }) + g(-60, 1240, 1.3, ovelha(t)) + g(1150, 1240, 1.3, ovelha(t, 2)));
   }, { tr: "luz", som: [[0.4, "risada"]] }),
-  L2("a", 10, "que o será para todo o povo:", (t, d) => ret("#e8a24a") + clarao(540, 780, 1100, 1) + raios(540, 780, 1200, t, 30, 0.35) + mundo2(540, 850, 330, t, { giro: 12, pose: "alegria" }), { tr: "funde", som: [[0.3, "risada"], [0.7, "coro"]] }),
+  L2("a", 10, "que será para todo o povo:", (t, d) => ret("#e8a24a") + clarao(540, 780, 1100, 1) + raios(540, 780, 1200, t, 30, 0.35) + mundo2(540, 850, 330, t, { giro: 12, pose: "alegria" }), { tr: "funde", som: [[0.3, "risada"], [0.7, "coro"]] }),
   L2("a", 11, "hoje vos nasceu, na cidade de Davi,", (t, d) => {
     const c = [540, 780, lerp(1, 1.18, ease(t / d))];
     return cam(c, ceu("noite"), 0.08) + estrelas(t, 160, 1000) + cam(c, estrelaBelem(540, 470, 1.15, t) + cidadezinha(540, 1010, 1.5, "noite", 0.9, 3) + `<path d="M-1200 1000 Q500 960 2300 1010 V2400 H-1200Z" fill="#33405f"/>` + clarao(540, 1130, 330, 0.95) + `<path d="M430 1190 V1080 L540 1010 L650 1080 V1190Z" fill="#ffe9b0"/><path d="M400 1090 L540 986 L680 1090 L664 1104 L540 1014 L416 1104Z" fill="#a9793f"/>`) + bando(150 + 300 * t / d, 640, t, 3, "#dfe6ff");

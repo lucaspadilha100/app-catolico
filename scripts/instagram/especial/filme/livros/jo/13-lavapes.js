@@ -45,7 +45,7 @@ const planos = [
   Q13(2, 2, "filho de Simão Iscariotes,", ve(8, { z: [1.14, 1.04] }), {}),
   Q13(2, 2, "a decisão de entregá-lo,", ve(9, { z: [1.02, 1.1] }), { som: [[0.4, "sombra"]] }),
 
-  Q13(3, 3, "sabendo que o Pai", ve(10, { z: [0.94, 1] }), { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),
+  Q13(3, 3, "sabendo Jesus que o Pai", ve(10, { z: [0.94, 1] }), { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),
   Q13(3, 3, "tinha posto todas as coisas em suas mãos,", ve(11, { z: [1.08, 0.98] }), { tr: "luz" }),
   Q13(3, 3, "e que ele tinha saído de Deus", ve(12, { z: [1.16, 1.04], em: [540, 880] }), { tr: "luz", som: [[0.2, "coro"]] }),
   Q13(3, 3, "e voltava para Deus,", ve(13, { z: [1.04, 1.14], em: [540, 760] }), { tr: "luz" }),

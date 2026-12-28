@@ -24,6 +24,6 @@ const planos = [
   M8(26, "deu ordens ao mar e aos ventos,", ["8-tempestade", "e a fúria das águas;"], { som: [[0.2, "vento"], [0.6, "agua"]] }),
   M8(26, "e logo houve uma grande calmaria.", ["8-tempestade", "logo tudo parou,"], { tr: "luz", musica: "gloria", som: [[0.1, "coro"], [1, "agua"]] }),
   M8(27, "Os homens ficaram admirados e diziam:", ["8-tempestade", "Eles, cheios de temor e admirados,"], { tr: "desliza", som: [[0.3, "vento"]] }),
-  M8(27, "“Quem é este,", ["8-tempestade", "“Quem pensas que é este,"], { tr: "luz", som: [[0.3, "coro"]] }),
+  M8(27, "“Quem é este,", ["8-tempestade", "“Quem será este,"], { tr: "luz", som: [[0.3, "coro"]] }),
   M8(27, "a quem até os ventos e o mar obedecem?”", ["8-tempestade", "que manda assim nos ventos e no mar,"], { som: [[0.2, "vento"], [0.6, "agua"]] }),
 ];

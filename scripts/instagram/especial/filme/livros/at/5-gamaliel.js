@@ -99,7 +99,7 @@ const planos = [
     const c = chaves(t, [[0, 960, 740, 1.4], [d, 860, 740, 1.25]]), u = ease((t - 0.3) / 0.7);
     return plenario4(c, t, (i, q) => (q === "gamaliel" ? {} : { cara: "surpresa", pose: "maos", olhar: 0.7 }), { sem: ["gamaliel"] }) + cam(c, at("gamaliel", 974, lerp(902, 915, u), lerp(1.14, 1.42, u), t, { dir: -1, pose: [[0, "maos"], [0.8, "acolhe"], [1.9, "leva"]], cara: "sereno", fala: [[0, 0], [1.2, 1]], olhar: 0.4 }) + MESA5);
   }, { tr: "funde" }),
-  A5(50, 34, "saíssem um pouco para fora.", (t, d) => {
+  A5(50, 34, "saíssem por um momento.", (t, d) => {
     const u = t / d, c = zum(t, d, 1, 1.05);
     return porta4(c, t, 1, { tipo: "conselho", luz: 0.5, dentro: at("gamaliel", 540, 1125, 1.45, t, { pose: "leva", cara: "sereno", olhar: -0.4 }) }) + cam(c, [["tome", -330], ["andre", -110], ["tiago", 90], ["joao", 300], ["pedro", 790], ["mateus", 1010], ["matias", 1230]].map(([q, x], i) => at(q, x + (x < 540 ? -1 : 1) * u * 90, 1240 + (i % 2) * 16, q === "pedro" ? 2.05 : 1.9, t, { dir: x < 540 ? -1 : 1, anda: "anda", cara: "sereno", olhar: 0.4 })).join(""));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
@@ -128,7 +128,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return historia5(estrada([540, 740, 1.05], t, "tarde") + cam(c, DESFEITOS5.map(([q, x], i) => at(q, x, 1235 + (i % 2) * 24, 1.95, t, { dir: x < 540 ? 1 : -1, pose: ["queixo", "maos", "nosOlhos", "peito"][i % 4], cara: "triste", olhar: 0.5, cima: -0.5 })).join(""))) + rajada(t, 5);
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  A5(53, 36, "foram desfeitos e reduzidos a nada.", (t, d) => {
+  A5(53, 36, "foram dispersos e reduzidos a nada.", (t, d) => {
     const c = zum(t, d, 1.02, 1.06);
     return historia5(estrada([540, 740, 1.05], t, "tarde") + cam(c, DESFEITOS5.map(([q, x], i) => { const l = x < 540 ? -1 : 1, v = Math.max(0, t - 0.1 - i * 0.05); return at(q, x + l * (v * 130 + v * v * 60), 1235 + (i % 2) * 24, 1.95, t, { dir: l, anda: v ? "anda" : 0, pose: v ? undefined : "maos", cara: "triste", olhar: 0.4, cima: -0.4 }); }).join(""))) + rajada(t, 9) + vezes(20, (i) => { const v = (t * 0.5 + sem(i)) % 1; return `<circle cx="${n1(1300 - v * 1500)}" cy="${n1(760 + sem(i + 3) * 460)}" r="${n1(5 + sem(i + 5) * 9)}" fill="#c9a868" opacity="${n1(0.6 * S(v * PI))}"/>`; });
   }, { som: [[0.2, "passos"]] }),
@@ -157,7 +157,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return porta4(c, t, 1, { tipo: "conselho", luz: 0.5, dentro: at("gamaliel", 540, 1130, 1.6, t, { pose: "acolhe", fala: 1, cara: "sereno", olhar: 0 }) }) + cam(c, pedroAt(130, 1255, 2.15, t, { pose: "maos", cara: "sereno", olhar: 0.6 }) + at("joao", 940, 1250, 2.05, t, { dir: -1, pose: "ora", cara: "reza", olhar: 0.6 }) + at("andre", -160, 1245, 2, t, { pose: "maos", cara: "sereno", olhar: 0.6 }) + at("tiago", 1210, 1245, 2, t, { dir: -1, pose: "maos", cara: "sereno", olhar: 0.6 }));
   }, { tr: "funde" }),
-  A5(57, 38, "Porque, se este conselho ou esta obra vem dos homens,", (t, d) => {
+  A5(57, 38, "Porque, se este plano ou esta obra vem dos homens,", (t, d) => {
     const c = zum(t, d, 1.02, 1.07);
     return imaginado(campo4([540, 740, 1.05], t, "dia") + cam(c, `<path d="M-1200 1200 H2300 V2400 H-1200Z" fill="#d9bd8a"/>` + pilha5(t, 0) + at("h1", 190, 1255, 2.1, t, { pose: [[0, "carrega"], [1, "alegria"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + at("h6", 890, 1255, 2.1, t, { dir: -1, pose: [[0, "queixo"], [1.2, "maos"]], cara: "feliz", olhar: 0.7, cima: 0.3 })));
   }, { tr: "luz" }),

@@ -24,7 +24,7 @@ const planos = [
     const c = [540, 790, lerp(1.02, 1.1, ease(t / d))];
     return quartoA(1)(c, t) + cam(c, clarao(540, 620, 700, 0.8) + reunidos2(t, (i, n) => ({ olhar: 0.3, cima: 0.7, cara: n === "maria" ? "feliz" : varia(i, ["surpresa", "feliz", "surpresa"]), pose: n === "maria" ? "noPeito" : varia(i, ["maos", "peito", "pasmoA"]), ajoelha: 1 }))) + ventoA(t, 12) + folhasA(t, 10);
   }, { tr: "funde", som: [[0.1, "vento"], [0.9, "vento"]] }),
-  A2("3a", "Apareceram-lhes umas como línguas de fogo,", (t, d) => {
+  A2("3a", "Apareceram-lhes línguas como de fogo,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09, 540, 700), y = lerp(330, 470, ease(t / d));
     return quartoA(2)(c, t) + multiplica("#8a7a9a", 0.25) + cam(c, clarao(540, y, 700, 1) + raios(540, y, 820, t, 24, 0.4) + g(540, y + 60, 2.6, linguaA(t, 0)) + turmaA(t, [["pedro", 200, 1310, 2.6, { cima: 0.9, cara: "surpresa", pose: "maos", olhar: 0.5 }], ["joao", 880, 1310, 2.6, { cima: 0.9, cara: "feliz", pose: "peito", olhar: 0.5 }], ["dama0", -190, 1290, 2.4, { cima: 0.8, pose: "ora" }], ["tiago", 1270, 1290, 2.4, { cima: 0.8, cara: "surpresa" }]]));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),

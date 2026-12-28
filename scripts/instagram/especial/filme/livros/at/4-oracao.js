@@ -62,23 +62,23 @@ const planos = [
     const u = ease((t - 0.3) / 1.3), c = zum(t, d, 1, 1.05);
     return cam(c, ceu("tempestade"), 0.06) + clarao(540, 660, 1100 * (0.4 + 0.6 * u), 1) + raios(540, 660, 1500 * u, t, 30, 0.5) + J(540, 1180, 2.5, t, { pose: [[0, "maos"], [0.9, "acolhe"]], cara: "sereno", olhar: 0 }) + cam(c, [-1, 1].map((l) => [0, 1, 2].map((i) => nuvem(540 + l * (430 + i * 90 + 170 * u) - 90 + S(t * 1.3 + i) * 14, 420 + i * 260, 2, 0.96, ["#333d52", "#3f4a61", "#2b3446"][i])).join("")).join("") + `<path d="M-1200 1210 Q540 1150 2300 1210 V2400 H-1200Z" fill="#2f3848"/>`);
   }, { tr: "funde", som: [[0.2, "vento"], [1, "coro"]], pausa: 0.6 }),
-  A4(37, 27, "Porque verdadeiramente se uniram nesta cidade", (t, d) => {
-    const c = zum(t, d, 1, 1.1);
-    return cam(c, ceu("noite"), 0.06) + cam(c, estrelas(t, 80, 700), 0.1) + cam(c, `<circle cx="800" cy="400" r="62" fill="#fdf3cf"/>` + clarao(800, 400, 300, 0.6), 0.12) + cam(c, g(540, 1010, 1.15, cidade15("#5a5f92", "#474c7c", 1)), 0.5) + cam(c, `<path d="M-1200 1000 Q540 960 2300 1010 V2400 H-1200Z" fill="#33406a"/>` + g(160, 1130, 1.8, oliveira15(t, 1, ["#2f3a66", "#3a4676", "#4c598a"])) + vezes(7, (i) => g(lerp(-300, 700, i / 7) + t * 60, 1120 + (i % 2) * 30, 0.7, at(["g0", "g1", "ch1", "g2", "ch3", "g3", "ch4"][i], 0, 0, 1, t, { anda: "anda", cara: "serio" }) + g(70, -190, 0.5, chama(t + i)))));
-  }, { tr: "funde", musica: "noite" }),
-  A4(37, 27, "contra o teu santo Filho Jesus, a quem ungiste,", (t, d) => {
-    const c = zum(t, d, 1.03, 1);
-    return cam(c, ceu("ouro"), 0.06) + clarao(540, 420, 1000, 1) + raios(540, 420, 1500, t, 30, 0.45) + feixe(540, -200, 540, 1300, 90, 300, 0.45) + J(540, 1280, 2.35, t, { pose: "ora", cara: [[0, "reza"], [1.6, "sereno"]], olhar: 0, cima: [[0, 0], [1.6, 0.6]] }) + pombaDeLuz(540, lerp(280, 440, ease(t / 1.4)) + S(t * 2) * 8, 0.95, t) + cam(c, rio(t, 1185));
-  }, { tr: "luz", som: [[0.3, "agua"], [0.8, "coro"]] }),
-  A4(37, 27, "Herodes e Pôncio Pilatos,", (t, d) => {
+  A4(37, 27, "Porque verdadeiramente Herodes e Pôncio Pilatos,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return palacio([540, 740, 1.25], t) + multiplica("#7a7ab0", 0.35) + cam(c, clarao(540, 860, 560, 0.35) + herodes4(280, 1370, 2.6, t, { pose: "cruzados", olhar: 0.7 }) + pilatos(800, 1370, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.8, "queixo"]], cara: "serio", olhar: 0.7 })) + nome4("Herodes", 280, 440, t, 0.1, 84) + nome4("Pilatos", 800, 440, t, 0.6, 84);
-  }, { tr: "funde" }),
+  }, { tr: "funde", musica: "noite" }),
   A4(37, 27, "com os gentios e com os povos de Israel,", (t, d) => {
     const c = chaves(t, [[0, 420, 780, 1.08], [d, 660, 780, 1.08]]);
     return patio(c, t, "madrugada") + cam(c, sold(0, -230, 1220, 1.95, t, { olhar: 0.6 }) + sold(1, 20, 1230, 2, t, { olhar: 0.6, pose: "cruzados" }) + sold(3, 270, 1220, 1.95, t, { olhar: 0.6 }) + at("h5", 560, 1240, 2, t, { pose: "ergue", cara: "bravo", olhar: -0.5 }) + at("m1", 800, 1240, 2, t, { dir: -1, pose: "tapa", cara: "triste", lagrima: 1, olhar: 0.5 }) + at("h4", 1040, 1230, 1.95, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.5 }) + at("h1", 1290, 1240, 1.95, t, { dir: -1, pose: "apontaAlto", cara: "serio", olhar: 0.5 }));
   }),
-  A4(38, 28, "para fazerem o que o teu poder e o teu conselho", (t, d) => {
+  A4(37, 27, "se uniram nesta cidade", (t, d) => {
+    const c = zum(t, d, 1, 1.1);
+    return cam(c, ceu("noite"), 0.06) + cam(c, estrelas(t, 80, 700), 0.1) + cam(c, `<circle cx="800" cy="400" r="62" fill="#fdf3cf"/>` + clarao(800, 400, 300, 0.6), 0.12) + cam(c, g(540, 1010, 1.15, cidade15("#5a5f92", "#474c7c", 1)), 0.5) + cam(c, `<path d="M-1200 1000 Q540 960 2300 1010 V2400 H-1200Z" fill="#33406a"/>` + g(160, 1130, 1.8, oliveira15(t, 1, ["#2f3a66", "#3a4676", "#4c598a"])) + vezes(7, (i) => g(lerp(-300, 700, i / 7) + t * 60, 1120 + (i % 2) * 30, 0.7, at(["g0", "g1", "ch1", "g2", "ch3", "g3", "ch4"][i], 0, 0, 1, t, { anda: "anda", cara: "serio" }) + g(70, -190, 0.5, chama(t + i)))));
+  }, { tr: "funde" }),
+  A4(37, 27, "contra o teu santo Filho Jesus, a quem ungiste,", (t, d) => {
+    const c = zum(t, d, 1.03, 1);
+    return cam(c, ceu("ouro"), 0.06) + clarao(540, 420, 1000, 1) + raios(540, 420, 1500, t, 30, 0.45) + feixe(540, -200, 540, 1300, 90, 300, 0.45) + J(540, 1280, 2.35, t, { pose: "ora", cara: [[0, "reza"], [1.6, "sereno"]], olhar: 0, cima: [[0, 0], [1.6, 0.6]] }) + pombaDeLuz(540, lerp(280, 440, ease(t / 1.4)) + S(t * 2) * 8, 0.95, t) + cam(c, rio(t, 1185));
+  }, { tr: "luz", som: [[0.3, "agua"], [0.8, "coro"]] }),
+  A4(38, 28, "para fazerem o que o teu poder e o teu desígnio", (t, d) => {
     const c = zum(t, d, 1.15, 1.02, 540, 740);
     return calvario(c, t, "madrugada", { luz: [540, 560, 900] }) + cam(c, clarao(540, 640, 760 * ease(t / 1.4), 0.9) + raios(540, 560, 1300, t, 30, 0.35) + crucificado(540, 1010, 1.05, t, {}));
   }, { tr: "funde", musica: "sereno", som: [[0.4, "vento"]] }),

@@ -60,7 +60,7 @@ const planos = [
     const c = [540, lerp(860, 760, ease(t / d)), 1.06];
     return quartoA(0)(c, t) + multiplica("#6a5a90", 0.25) + cam(c, doAlto(t, 540, ease(t / 0.8), 1.3) + turmaA(t, [["joao", 540, 1260, 2.3], ["pedro", 200, 1250, 2.2], ["tiago", 880, 1250, 2.2], ["andre", -140, 1235, 2.1], ["judasTadeu", 1220, 1235, 2.1]], (i) => ({ cara: varia(i, ["riso", "surpresa", "feliz"]), cima: 1, olhar: 0.1, pose: varia(i, ["pasmoA", "maos", "peito"]) })));
   }, { tr: "luz", som: [[0.1, "coro"]] }),
-  A1("4b", "“a qual”, disse ele, “ouvistes da minha boca.", (t, d) => {
+  A1("4b", "“aquela que ouvistes”, disse ele, “da minha boca.", (t, d) => {
     const c = zum(t, d, 1, 1.08, 540, 720);
     return quartoA(2)(c, t) + cam(c, jesus(560, 1500, 3.8, t, { pose: "maos", fala: 1, olhar: [[0, -0.4], [1.4, 0.4]] }) + at("joao", -80, 1430, 2.9, t, { olhar: 0.8, cara: "feliz", pose: "escutaA" }) + at("pedro", 1240, 1430, 2.9, t, { dir: -1, olhar: 0.8, cara: "feliz", pose: "escutaA" }));
   }, { tr: "funde" }),

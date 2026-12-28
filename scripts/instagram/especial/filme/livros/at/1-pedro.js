@@ -32,7 +32,7 @@ const planos = [
     const c = [lerp(470, 610, ease(t / d)), 790, 1.05];
     return colinas(c, t, "tarde") + cam(c, trilha + andaA(t, [["pedro", 640, 1240, 2.05], ["joao", 430, 1250, 2], ["andre", 210, 1240, 2], ["tome", -260, 1240, 2]], 34) + J(880 + t * 34, 1235, 2.25, t, { anda: "anda", olhar: 0.4 }) + judas(-20 + t * 34, 1255, 2, t, { anda: "anda", cara: "serio", olhar: [[0, 0.3], [1, -0.4]] }));
   }, 0.85), { tr: "luz", som: [[0.2, "passos"]] }),
-  A1("17a", "e lhe coube a sorte deste ministério.", (t, d) => {
+  A1("17a", "e lhe coube uma parte neste ministério.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return quartoA(3)(c, t) + cam(c, turmaA(t, [["pedro", 540, 1380, 3.1, { fala: 1, pose: "noPeito", cara: "triste", olhar: [[0, 0.3], [1, -0.3]], cima: -0.3 }], ["joao", 60, 1340, 2.5, { cara: "triste", olhar: 0.7, cima: -0.2 }], ["tiago", 1030, 1340, 2.5, { cara: "triste", olhar: 0.6, cima: -0.3 }]]));
   }, { tr: "funde" }),

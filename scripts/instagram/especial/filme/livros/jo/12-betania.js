@@ -121,7 +121,7 @@ const planos = [
     const c = chaves(t, [[0, 400, 800, 1.12], [d, 640, 800, 1.04]]), x = t * 95;
     return rua(c, t, "tarde", 0.3) + cam(c, [[1, 40, 1.7], [4, -120, 1.65], [0, 200, 1.75]].map(([i, X, s]) => cchefe(i, X, 1190, s, t, { pose: i ? "peito" : "queixo", cara: "triste", olhar: 0.7 })).join("") + [["mulher", 0], ["homem", 250], ["menino", 460], ["idoso", 700], ["mulher2", 950]].map(([n, X], i) => P(n, 330 + X + x, 1235 + (i % 2) * 22, n === "menino" ? 2.1 : 2, t, { anda: "anda", cara: "feliz", olhar: 0.7, k: i * 2 })).join(""));
   }, { som: [[0.2, "passos"], [1, "passos"]] }),
-  Q12(11, 11, "e criam em Jesus.", (t, d) => {
+  Q12(11, 11, "e acreditavam em Jesus.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return porta12(c, t, "ouro", clarao(540, 900, 420, 0.8)) + clarao(540, 820, 900, 0.7) + cam(c, J(540, 1220, 2.35, t, { pose: "acolhe", cara: "riso", olhar: S(t * 2) * 0.5 }) + [["mulher", 170, 1, 1], ["homem", -40, 1, 0], ["idoso", 920, -1, 1], ["mulher2", 1130, -1, 0]].map(([n, x, e, j], i) => P(n, x, 1265, 2.1, t, { dir: e, ajoelha: j ? [[0.2, 0], [0.8, 1]] : 0, pose: i % 2 ? "peito" : "ora", cara: "riso", olhar: 0.7, cima: 0.5 })).join("") + P("menino", 335, 1300, 2.2, t, { pose: "ora", cara: "riso", olhar: 0.6, cima: 0.7 }));
   }, { tr: "funde", som: [[0.3, "coro"]] }),

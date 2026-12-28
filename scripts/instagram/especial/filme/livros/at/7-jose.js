@@ -159,7 +159,7 @@ const planos = [
     const u = t / d, c = [540, 780, 1.04], x = lerp(330, 500, u);
     return olaria(c, t, "tarde") + cam(c, g(x - 310, 1240, 1.35, `<rect x="-230" y="-40" width="420" height="30" rx="8" fill="#7d5230"/>${vezes(4, (i) => g(-160 + i * 104, -66, 0.9, tijolo7))}${vezes(3, (i) => g(-60 + i * 104 - 40, -112, 0.9, tijolo7))}`) + `<path d="M${n1(x - 40)} 1215 Q${n1(x + 60)} 1160 ${n1(x + 350)} 1110" stroke="#c9a26a" stroke-width="11" fill="none"/>` + E(t, [["hebE", x + 360, 1250, 2.05, { anda: "anda", pose: "puxa7", cara: "triste", tomba: 10, olhar: 0.5 }], ["hebA", x + 70, 1262, 2.05, { anda: "anda", pose: "puxa7", cara: "triste", tomba: 10, olhar: 0.5 }], ["hebC", -180, 1240, 1.95, { pose: "carga7", cara: "triste" }], ["egipcio", 1220, 1240, 2, { dir: -1, pose: "cruzados", cara: "bravo" }]]) + g(-180, 1240 - 284 * 1.95, 1.95, tijolo7));
   }, { tr: "funde", som: [[0.1, "passos"], [0.9, "batida"]] }),
-  A7("19b1", "obrigando-os a expor os seus filhos,", (t, d) => {
+  A7("19b1", "obrigando-os a abandonar os seus filhos,", (t, d) => {
     const c = zum(t, d, 1.03, 1.13, 480, 880);
     return casaHeb(c, t, "noite") + sombraDe(cam(c, quem("egipcio", 1030, 1200, 2.7, t, { dir: -1, pose: "maos" })), 0.4, "#1f1a34") + cam(c, clarao(420, 980, 420, 0.7) + comBebe("hebD", 330, 1250, 2.3, t, { acordado: 1, manta: "#ffe3a3", cabelo: "#3a2413" }, { cara: "triste", lagrima: 1, olhar: 0.2, cima: -0.3 }) + quem("hebB", 640, 1250, 2.25, t, { dir: -1, pose: "ombro", cara: "triste", lagrima: 1, olhar: 0.6 }));
   }, { tr: "funde", som: [[0.2, "sombra"]] }),

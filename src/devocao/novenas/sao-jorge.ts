@@ -96,7 +96,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "HEB 12:1-3" },
         {
           texto:
-            "A veneração de São Jorge se espalhou depressa pelo Oriente e pelo Ocidente. Ele é padroeiro da Inglaterra e de Portugal, e os portugueses trouxeram a sua devoção ao Brasil, onde ele é um dos santos mais queridos do povo. Os santos fazem parte da grande nuvem de testemunhas que nos rodeia e nos anima a correr com perseverança. Mas o centro é sempre Jesus, autor e consumador da fé, para quem os santos nos levam.",
+            "A veneração de São Jorge se espalhou depressa pelo Oriente e pelo Ocidente. Ele é padroeiro da Inglaterra e de Portugal, e os portugueses trouxeram a sua devoção ao Brasil, onde ele é um dos santos mais queridos do povo. Os santos fazem parte da grande nuvem de testemunhas que nos rodeia e nos anima a correr com perseverança. Mas o centro é sempre Jesus, que é o autor da fé e a leva à perfeição, para quem os santos nos levam.",
         },
         { linhas: ["São Jorge, levai-nos a Jesus e ajudai-nos a correr com perseverança, com os olhos fixos nele. Amém."] },
       ],

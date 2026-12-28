@@ -20,7 +20,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), u = ease((t - 0.5) / 0.6);
     return campo(c, t, "dia") + cam(c, clarao(540, 900, 560, 0.7) + (u > 0 ? clarao(740, 860, 420 * u, 0.9) + raios(740, 860, 480 * u, t, 18, 0.5) : "") + turma(t, [["idoso", 60, 1235, 1.95, { cara: "surpresa" }], ["mulher", 1040, 1235, 1.95, { cara: "surpresa" }]]) + J3(310, 1290, 2.4, t, { pose: "passa", cara: "riso", olhar: 0.7 }) + P("menino2", 740, 1300, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.7, "alegria"]], cara: [[0, "dorme"], [0.6, "surpresa"], [1, "riso"]], olhar: 0.5, cima: 0.3 })) ;
   }, { som: [[0.5, "coro"], [1, "risada"]] }),
-  Q12(37, 37, "não criam nele.", (t, d) => {
+  Q12(37, 37, "não acreditavam nele.", (t, d) => {
     const x = t * 34, c = zum(t, d, 1.02, 1.08);
     return patioT(c, t, "tarde") + cam(c, clarao(560, 860, 420, 0.6) + J3(560, 1190, 2.05, t, { pose: "acolhe", cara: "triste", olhar: S(t * 2) * 0.6 }) + P("homem2", 100 - x, 1270, 2.2, t, { dir: -1, anda: "anda", cara: "sereno", olhar: 0.4 }) + P("homem", 1010 + x, 1270, 2.2, t, { anda: "anda", cara: "sereno", olhar: 0.4 }) + fari(1, 1260 + x, 1260, 2.1, t, { anda: "anda" }) + P("idoso", -150 - x, 1260, 2.1, t, { dir: -1, anda: "anda", cara: "sereno" }));
   }, { tr: "funde", musica: "tenso", som: [[0.3, "passos"]] }),
