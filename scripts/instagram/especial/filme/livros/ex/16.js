@@ -1,0 +1,27 @@
+// partes: 16-respiros 16-fome 16-promessa 16-mana 16-guarda 16-sabado
+const RE16 = PARTES["16-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 16.", limpo: 1, musica: "sereno", pausa: 1, som: [[0.3, "vento"], [1.2, "risada"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 16", (t, d, x) => RE16[0].d(t, d, x)) },
+  ...trecho("16-fome", 1, 3, { tr: "luz", musica: "caminho" }),
+  respiro(3.8, RE16[1].d, { k: 1, tr: "funde", som: [[0.4, "vento"], [1.6, "papel"]] }),
+  ...trecho("16-promessa", 4, 12, { tr: "luz", musica: "sereno" }),
+  ...trecho("16-mana", 13, 13, { tr: "luz", musica: "caminho" }),
+  respiro(3.8, RE16[2].d, { k: 2, tr: "funde", som: [[0.3, "passos"], [1.0, "risada"], [2.2, "passaros"]] }),
+  ...trecho("16-mana", 14, 14, { tr: "luz", musica: "sereno" }),
+  respiro(4.4, RE16[3].d, { k: 3, tr: "funde", som: [[0.4, "coro"], [2.0, "passaros"]] }),
+  ...trecho("16-mana", 15, 15, { tr: "luz" }),
+  respiro(3.8, RE16[4].d, { k: 4, tr: "funde", som: [[1.4, "risada"], [2.6, "risada"]] }),
+  ...trecho("16-mana", 16, 18, { tr: "luz" }),
+  ...trecho("16-guarda", 19, 20, { tr: "luz" }),
+  ...trecho("16-guarda", 21, 23, { tr: "luz" }),
+  respiro(3.6, RE16[5].d, { k: 5, tr: "funde", som: [[0.4, "vento"], [1.8, "papel"]] }),
+  ...trecho("16-guarda", 24, 26, { tr: "luz" }),
+  respiro(4, RE16[6].d, { k: 6, tr: "funde", som: [[0.4, "vento"], [1.4, "coro"]] }),
+  ...trecho("16-sabado", 27, 30, { tr: "luz", musica: "caminho" }),
+  respiro(4.2, RE16[7].d, { k: 7, tr: "funde", som: [[0.5, "risada"], [2.2, "passaros"]] }),
+  ...trecho("16-sabado", 31, 34, { tr: "luz", musica: "sereno" }),
+  respiro(4.2, RE16[8].d, { k: 8, tr: "funde", som: [[0.4, "coro"]] }),
+  ...trecho("16-sabado", 35, 36, { tr: "luz", musica: "gloria" }),
+  respiro(4, RE16[9].d, { k: 9, tr: "funde", som: [[0.4, "vento"], [1.6, "coro"]] }),
+  fimDoCapitulo((t, d) => RE16[9].d(t + 4, d + 4), "Continua no capítulo 17"),
+];

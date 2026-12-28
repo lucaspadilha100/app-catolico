@@ -1,0 +1,25 @@
+// partes: 18-respiros 18-encontro 18-fila 18-conselho
+const RE18 = PARTES["18-respiros"];
+const planos = [
+  { f: 0, t: "Livro do Êxodo. Capítulo 18.", limpo: 1, musica: "gloria", pausa: 1, som: [[0.3, "vento"], [1.2, "risada"]], d: cartaz("LIVRO DO", "ÊXODO", "Capítulo 18", (t, d, x) => RE18[0].d(t, d, x)) },
+  ...trecho("18-encontro", 1, 4, { tr: "luz", musica: "caminho" }),
+  respiro(4, RE18[1].d, { k: 1, tr: "funde", som: [[0.4, "vento"], [2, "vento"]] }),
+  ...trecho("18-encontro", 5, 5, { tr: "luz" }),
+  respiro(3.8, RE18[2].d, { k: 2, tr: "funde", som: [[0.3, "passos"], [1.3, "passos"], [2.4, "passos"]] }),
+  ...trecho("18-encontro", 6, 7, { tr: "luz" }),
+  respiro(4.4, RE18[3].d, { k: 3, tr: "funde", som: [[0.2, "passos"], [1.2, "risada"], [2.6, "coro"]] }),
+  ...trecho("18-encontro", 8, 12, { tr: "luz" }),
+  respiro(4.4, RE18[4].d, { k: 4, tr: "funde", som: [[0.4, "risada"], [2.4, "risada"]] }),
+  ...trecho("18-fila", 13, 13, { tr: "luz" }),
+  respiro(4.6, RE18[5].d, { k: 5, tr: "funde", som: [[0.3, "passos"], [1.6, "vento"], [3, "passos"]] }),
+  ...trecho("18-fila", 14, 16, { tr: "luz" }),
+  respiro(4, RE18[6].d, { k: 6, tr: "funde", som: [[0.3, "passaros"], [1.7, "risada"]] }),
+  ...trecho("18-fila", 17, 18, { tr: "luz" }),
+  ...trecho("18-conselho", 19, 24, { tr: "luz" }),
+  respiro(4, RE18[7].d, { k: 7, tr: "funde", som: [[0.5, "risada"], [2.2, "vento"]] }),
+  ...trecho("18-conselho", 25, 26, { tr: "luz" }),
+  respiro(4, RE18[8].d, { k: 8, tr: "funde", som: [[0.4, "vento"], [1.6, "coro"]] }),
+  ...trecho("18-conselho", 27, 27, { tr: "luz" }),
+  respiro(4, RE18[9].d, { k: 9, tr: "funde", som: [[0.4, "vento"], [1.8, "coro"]] }),
+  fimDoCapitulo((t, d) => RE18[9].d(t + 4, d + 4), "Continua no capítulo 19"),
+];
