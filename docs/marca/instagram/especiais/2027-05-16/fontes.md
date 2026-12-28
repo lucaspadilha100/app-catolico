@@ -1,6 +1,6 @@
 # Fontes: Vídeo de Pentecostes (16/05/2027)
 
-- At 2,1-11, a primeira leitura do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 2,2 “de repente veio do céu um estrondo, como de um vento que soprava com força” e 2,4 “Todos ficaram cheios do Espírito Santo”. As línguas de fogo são o versículo 3; cada um na sua língua, 6 e 8; os povos, 9 a 11.
+- At 2,1-11, a primeira leitura do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 2,2 “de repente, veio do céu um estrondo, como de um vento muito forte” e 2,4 “Todos ficaram cheios do Espírito Santo”. As línguas de fogo são o versículo 3; cada um na sua língua, 6 e 8; os povos, 9 a 11.
 - At 1,12-14: a volta para Jerusalém e a oração com Maria, a Mãe de Jesus, e as mulheres. At 1,21-26: Matias. At 2,14: Pedro de pé com os onze. At 2,41: cerca de três mil batizados. O medo de Pedro: Mc 14,66-72.
 - Gl 5,22, do trecho da segunda leitura do ano B (Gl 5,16-25): alegria, paz e bondade, fruto do Espírito. O vídeo diz sem aspas.
 - Catecismo da Igreja Católica, 696 (o fogo), 726 (Maria com os Doze na manhã de Pentecostes), 731 (o fim das sete semanas da Páscoa) e 767 (a Igreja manifestada diante da multidão). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html. Conferido em 26/12/2026.

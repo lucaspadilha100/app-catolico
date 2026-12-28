@@ -1,6 +1,6 @@
 # Fontes: Vídeo da Ascensão do Senhor e do Dia das Mães (09/05/2027)
 
-- At 1,1-11, a primeira leitura do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 1,8 “sereis testemunhas em Jerusalém, em toda a Judeia e Samaria, e até os confins da terra.” e 1,11 “virá do mesmo modo”. Os quarenta dias são o versículo 3; a nuvem, o 9; os dois homens vestidos de branco, o 10.
+- At 1,1-11, a primeira leitura do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 1,8 “sereis minhas testemunhas em Jerusalém, em toda a Judeia e na Samaria, e até os confins da terra.” e 1,11 “virá do mesmo modo”. Os quarenta dias são o versículo 3; a nuvem, o 9; os dois homens vestidos de branco, o 10.
 - Lc 24,50-52: Betânia, as mãos erguidas, a bênção, e a volta “com grande alegria” (o vídeo conta sem aspas). Jo 14,2-3: vai preparar um lugar. Mt 28,20: “eu estou convosco todos os dias, até o fim do mundo.”
 - O ano é o B: o Evangelho da missa é Mc 16,15-20 (`src/liturgia/dados/lecionario.json`, dia `EW07-Ascension`). O vídeo conta a cena pela primeira leitura; o Evangelho do dia sai no Reels das 5h40.
 - Catecismo da Igreja Católica, 659 a 667: a nuvem e o céu, sinais da glória (659); só Cristo pode abrir ao homem o acesso à casa do Pai (661); ele nos precede no Reino (666) e intercede por nós sem cessar (667). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 26/12/2026.

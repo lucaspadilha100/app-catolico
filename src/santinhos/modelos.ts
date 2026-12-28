@@ -38,7 +38,7 @@ export const OCASIOES: Record<Ocasiao, ModeloDeOcasiao> = {
     lembranca: "Lembrança da Crisma",
     convite: "para a Crisma de",
     rotuloDoNome: "Nome",
-    frase: { texto: "Recebereis o poder do Espírito Santo, que descerá sobre vós, e sereis testemunhas.", referencia: "At 1,8", livro: "ACT", capitulo: 1, trechos: ["recebereis o poder do Espírito Santo, que descerá sobre vós, e sereis testemunhas"] },
+    frase: { texto: "Recebereis o poder do Espírito Santo, que descerá sobre vós, e sereis minhas testemunhas.", referencia: "At 1,8", livro: "ACT", capitulo: 1, trechos: ["recebereis o poder do Espírito Santo, que descerá sobre vós, e sereis minhas testemunhas"] },
   },
   casamento: {
     nome: "Casamento",

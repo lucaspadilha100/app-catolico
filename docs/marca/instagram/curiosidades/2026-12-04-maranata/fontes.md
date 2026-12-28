@@ -6,7 +6,7 @@
 - No Advento, os fiéis renovam o desejo da segunda vinda (nota 218: Ap 22,17): Catecismo, n. 524. Conferido.
 - 1Cor 16,21-22 ("Maran-Atá") e Ap 22,17-21 ("Vem, Senhor Jesus!"): texto da Bíblia do app (1CO.ef3e67b0f3.json, REV.bfcc148236.json). Conferido.
 - NÃO entrou: a língua de origem (aramaico). O Catecismo não diz; ficou de fora.
-- Arte: James Tissot, A Ascensão, domínio público (src/liturgia/dados/arte-evangelho.json). Liga-se à volta do Senhor (At 1,11, no app: "virá do mesmo modo como o vistes ir para o céu"), mas o post não cita At 1,11.
+- Arte: James Tissot, A Ascensão, domínio público (src/liturgia/dados/arte-evangelho.json). Liga-se à volta do Senhor (At 1,11, no app: "virá do mesmo modo como o vistes subir"), mas o post não cita At 1,11.
 
 ## Revisão (18/11/2026)
 - Capa trocada pela versão em alta resolução do mesmo quadro (a cópia do app tem 640 px): lote-b/arte/ascensao-hd.jpg (Commons, Brooklyn Museum, moldura recortada).

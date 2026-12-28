@@ -221,3 +221,18 @@ Não mudaram, porque encostam na fé ou na oração: Mt 5,32; 5,39; 6,11-13 (Pai
 - Horas do dia como se fala hoje; na Paixão continuam "hora sexta" e "hora nona".
 
 Ficaram como estavam, porque encostam na fé, na oração ou no jeito de Jesus falar: o Pai-Nosso (Lc 11,2-4), a instituição da Eucaristia (Lc 22,19-20), o prólogo de João no que é doutrina (Jo 1,1-14), "Mulher" (Jo 2,4; 19,26), "Eu sou" (Jo 8,58; 18,5), "ainda não vou" (Jo 7,8), "Paráclito" (Jo 14,16) e "Não me toques" (Jo 20,17).
+
+## Atos dos Apóstolos, versículo a versículo (28/12/2026)
+
+Mesmo trabalho dos quatro Evangelhos, nos 28 capítulos: a Ave-Maria só mostrou onde o nosso texto trava quem ouve, e cada frase foi reescrita a partir do Figueiredo e da Vulgata, depois lida de novo contra as duas fontes. Antes e depois em `releitura-nt/atos.json`. O que vale saber:
+
+- Cargos com o nome de hoje: "comandante" (tribuno), "governador" (procônsul), "juízes" de Filipos (magistrados), "tropa" (coorte), "advogado" (orador, At 24,1).
+- "Promessa" no lugar de "voto" (At 18,18; 21,23), quando é promessa feita a Deus.
+- Horas do dia como se fala hoje: três da tarde (At 3,1; 10,3), meio-dia (10,9), nove da noite (23,23).
+- At 1,20: "bispado", como no Salmo 108. At 9,15: "instrumento escolhido" (*vas electionis*).
+- At 19,19: "cinquenta mil moedas de prata".
+- At 27,28: "braças".
+
+Quando o Figueiredo e a Vulgata divergem, ficou o Figueiredo: At 8,33; 10,33; 10,37-38; 13,18; 13,32-33; 15,41; 17,6; 18,4; 19,35; 20,24; 21,16; 23,2 (bateram no rosto); 24,5 (é da seita, não o chefe dela); 25,19; 26,5; 27,2 (Adrumeto); 27,5 (Listra); 27,8 (Talassa); 27,9; 27,13 (Assos); 28,4; 28,25.
+
+As palavras que encostam na fé não mudaram: At 1,14 ("irmãos dele"); 2,24, 2,27 e 2,31; 2,38 ("Fazei penitência"); 2,42 ("fração do pão"); 4,12; 13,48 e 22,14 (predestinação); 14,23 ("ordenaram presbíteros"); 20,28 ("bispos").
