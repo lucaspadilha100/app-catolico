@@ -299,6 +299,8 @@ Nada de licença paga por ora. Então:
 | Horários informados por paróquias e fiéis; a planilha do Missas.com.br (decisão do dono, 11/11/2026, com crédito na página) | Dados copiados de outros sites sem decisão do dono |
 | Fontes e ícones de licença livre | Marca/logo da CNBB ou que sugira app "oficial" da Igreja |
 
+- **Frei Gilson** (dono, 28/12/2026): segundo o dono, o advogado do Frei Gilson liberou o uso das músicas e dos vídeos dele no app, desde que nada seja vendido nem renda dinheiro. Vale só para o que é do Frei Gilson; guardar a autorização por escrito antes de usar a gravação.
+- Cópia de segurança da nossa Bíblia: `docs/biblia/copia-de-seguranca.md`.
 - ⚠️ **Bíblia: reescrever SEMPRE a partir do texto do Figueiredo, versículo a
   versículo — nunca "de memória".** A memória traz frases da Ave-Maria/CNBB
   e devolve o problema de direitos.
