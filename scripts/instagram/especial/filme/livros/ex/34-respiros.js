@@ -1,0 +1,14 @@
+// inclui: elenco-8.js
+const M = MX7;
+const r = (d) => ({ d, t: "" });
+const planos = [
+  r((t, d, x) => { const X = LARGO_G ? x + 60 : 540, k = [540, 860, 1.02 + 0.05 * cl(t / 5)]; return DUN({ h: 0.34 })(k, t) + cam(k, rostoLuzEx8(M, X, vG(1330, 1200), vG(1.45, 1.5), t, { corpo: comTabuasEx8(t, M, X, vG(1330, 1200), vG(1.45, 1.5), { cara: "sereno" }, 0.33) }, 1)); }),
+  r(cenaG(DUN({ h: 0.95, estr: 1, lua: [vG(820, 1180), 430], gh: 0.6 }), [1.0, 1.06, 540, 850], (t) => [tendasEx5(t, ACAMPA_EX5, { luz: 0.5 }), sentadoEx7(t, "hebreuVelho2", vG(330, 280), 1262, 1.35, { pose: "contaG", cara: "sereno", fala: 1, olhar: 0.6 }), sentadoEx7(t, "hebMenino1", vG(640, 620), 1262, 1.4, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }), g(vG(860, 920), 1262, 1, caoG(0))], { h: 0.72 })),
+  r((t, d) => { const k = [540, 860, 1.12 - 0.09 * cl(t / 5)]; return DUN({ h: 0.33 })([540, 860, 1], t) + cam(k, feixe(540, -400, 540, 1000, 120, 760, 0.4) + acampaAltoEx7(t, { y: 860 }) + bando(200 + t * 50, 540, t, 5)); }),
+  r(cenaG(DUN({ h: 0.62 }), [1.0, 1.07, 540, 850], (t) => [colunaNuvemEx5(t, vG(900, 1340), 1190, 74, { H: 1500 }), marchaPovoEx5(t, vG(660, 1040), 1262, 1.0, 30, { n: vG(5, 9), k: 4 })])),
+  r(cenaG(TEN({ h: 0.92, cor: "#c08d62" }), [1.0, 1.08, 540, 850], (t) => [kG("hebreu2", vG(230, 170), 1262, 1.4, t, { ajoelha: 1, pose: "ora", cara: "reza" }), kG("hebMenina1", vG(450, 440), 1262, 1.45, t, { ajoelha: 1, pose: "ora", cara: "reza" }), kG("hebMenino2", vG(630, 640), 1262, 1.45, t, { ajoelha: 1, dir: -1, pose: "ora", cara: "reza" }), kG("hebreia3", vG(850, 910), 1262, 1.4, t, { ajoelha: 1, dir: -1, pose: "ora", cara: "reza" })])),
+  r((t, d) => { const k = [540, 860, 1.0 + 0.06 * cl(t / 5)]; return CAN({ h: 0.74, seco: 0, flor: 0, tendas: [] })(k, t) + cam(k, trigalG(t, 1130) + marchaEx(t, ["hebreu5", "hebMenina3", "hebreia1", "hebMenino2"].slice(0, vG(3, 4)), vG(620, 760), 1262, 1.25, 24) + trigalG(t + 1, 1300, 1.2, 16, -560, 146, 5)); }),
+  r((t, d) => { const k = [540, 840, 1.0 + 0.07 * cl(t / 5)]; return CUME7({ h: 0.95, luz: [540, 400, 1], esc: 0, nub: 0.8, estr: 1 })(k, t) + cam(k, clarao(540, 700, 640, 0.5) + kG(M, 540, vG(1262, 1180), 1.2, t, { ajoelha: 1, pose: "ora", cara: "reza" })) + luzG(0.5); }),
+  r(cenaG(DUN({ h: 0.4 }), [1.0, 1.06, 540, 850], (t) => [tendasEx5(t, ACAMPA_EX5), kG("hebMenino1", vG(230, 160) + t * 60, 1262, 1.35, t, { anda: "corre", cara: "riso", olhar: 0.5 }), kG("hebMenina2", vG(20, -60) + t * 60, 1262, 1.35, t, { anda: "corre", cara: "riso", olhar: 0.5 }), g(vG(520, 480) + t * 60, 1262, 0.8, cabraG(t, 1, { anda: 1 }))])),
+  r((t, d) => { const k = [540, 860, 1.1 - 0.08 * cl(t / 5)]; return DUN({ h: 0.94, estr: 1 })([540, 860, 1], t) + cam(k, tendasEx5(t, ACAMPA_EX5, { luz: 1 }) + g(540, 1200, 0.8, tendaAliancaEx8(t, 1, { luz: 1 })) + colunaNuvemEx5(t, 540, 1210, 80, { luz: 1 }) + clarao(540, 1000, 560, 0.45)); }),
+];
