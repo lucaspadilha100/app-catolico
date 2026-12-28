@@ -8,12 +8,12 @@ POSES.ouve26 = (t) => ({ d: [84, -214 + S(t * 5) * 3], e: [-60, -84], frente: 1 
 POSES.jura26 = (t) => ({ d: [92, -246 + S(t * 4) * 6], e: [-20, -120], frente: 1 });
 const planos = [
   M26("a", 69, "Pedro estava sentado", 0, { usa: [N14, "Enquanto Pedro estava embaixo, no pátio,"], tr: "funde", som: [[0.3, "vento"]] }),
-  M26("a", 69, "fora da casa, no pátio.", 0, { usa: ["14-sinedrio", "e ali se aquecia."] }),
+  M26("a", 69, "do lado de fora, no pátio.", 0, { usa: ["14-sinedrio", "e ali se aquecia."] }),
   M26("a", 69, "Uma criada se aproximou dele e disse:", 0, { usa: [N14, "chegou uma das criadas do sumo sacerdote."], som: [[0.1, "passos"], [0.7, "passos"]] }),
   M26("a", 69, "“Tu também estavas com Jesus, o Galileu.”", 0, { usa: [N14, "“Tu também estavas com Jesus Nazareno.”"] }),
   M26("b", 70, "Mas ele negou diante de todos, dizendo:", 0, { usa: [N14, "Mas ele negou, dizendo:"], tr: "funde" }),
   M26("b", 70, "“Não sei o que dizes.”", 0, { usa: [N14, "“Nem o conheço, nem sei o que dizes.”"] }),
-  M26("c", 71, "Quando ele saía para a porta,", 0, { usa: [N14, "E saiu para a entrada do pátio."], tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
+  M26("c", 71, "Quando ele ia saindo pela porta,", 0, { usa: [N14, "E saiu para a entrada do pátio."], tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
   M26("c", 71, "outra criada o viu", (t, d) => {
     const c = zum(t, d, 1.03, 1.11), u = ease(t / 0.9);
     return portico(c, t, { lua: [560, 560, 60] }) + cam(c, ap("pedro", lerp(420, 300, u), 1250, 2.1, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "abraca", cara: "triste", olhar: [[0, 0.5], [1.1, -0.6]], cima: -0.3 }) + outra26(820, 1250, 2.15, t, { dir: -1, pose: [[0, "jarro"], [0.8, "queixo"]], cara: [[0, "feliz"], [0.6, "surpresa"]], olhar: 0.7 }));
@@ -26,8 +26,8 @@ const planos = [
     const c = zum(t, d, 1.05, 1.13);
     return portico([540, 740, 1.15], t, { semTocha: 1 }) + cam(c, clarao(800, 900, 460, 0.4) + outra26(260, 1310, 2.35, t, { dir: 1, pose: "estende", fala: 1, cara: "surpresa", olhar: 0.7 }) + ap("pedro", 830, 1310, 2.4, t, { dir: 1, pose: "abraca", cara: "surpresa", olhar: [[0, -0.7], [0.9, 0.3]], cima: [[0, 0], [0.9, -0.6]] }));
   }),
-  M26("d", 72, "E ele negou pela segunda vez, com juramento:", 0, { usa: [N14, "Mas ele negou de novo."], tr: "funde", som: [[0.3, "sombra"]] }),
-  M26("d", 72, "“Juro que não conheço esse homem.”", (t, d) => portico([540, 740, 1.35], t, { semTocha: 1, lua: [250, 430, 70] }) + multiplica("#5a5490", 0.3) + clarao(540, 820, 600, 0.45) + ap("pedro", 520, 1490, lerp(3.2, 3.35, ease(t / d)), t, { pose: [[0, "peito"], [0.3, "jura26"], [1.5, "abraca"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.5], [1, -0.5], [1.7, 0]], cima: [[0, 0], [1.6, -0.7]] }), {}),
+  M26("d", 72, "E ele negou pela segunda vez e jurou:", 0, { usa: [N14, "Mas ele negou de novo."], tr: "funde", som: [[0.3, "sombra"]] }),
+  M26("d", 72, "“Eu não conheço esse homem.”", (t, d) => portico([540, 740, 1.35], t, { semTocha: 1, lua: [250, 430, 70] }) + multiplica("#5a5490", 0.3) + clarao(540, 820, 600, 0.45) + ap("pedro", 520, 1490, lerp(3.2, 3.35, ease(t / d)), t, { pose: [[0, "peito"], [0.3, "jura26"], [1.5, "abraca"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.5], [1, -0.5], [1.7, 0]], cima: [[0, 0], [1.6, -0.7]] }), {}),
   M26("e", 73, "Pouco depois, os que estavam ali", 0, { usa: [N14, "Pouco depois, os que estavam ali"], tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
   M26("e", 73, "se aproximaram e disseram a Pedro:", 0, { usa: [N14, "disseram outra vez a Pedro:"] }),
   M26("e", 73, "“Com certeza tu também és um deles,", 0, { usa: [N14, "“Na verdade, tu és um deles,"] }),

@@ -80,7 +80,7 @@ const planos = [
     const c = vem(t, d, 1, 1.12, 540, 760), a = Math.min(1, pop(t, 0.1, 0.5));
     return ret("#1d1838") + clarao(540, 700, 640, 0.35) + cam(c, sombra(540, 1220, 2.6, t, 1) + op(0.75, g(540, 740, 1.5, rolo(t * 1.4, 1, a, 6))) + fumaca(300, 1080, 1.5, t + 1, 0.85) + fumaca(800, 1080, 1.5, t + 4, 0.85) + fumaca(540, 1180, 1.6, t + 6, 0.8));
   }, { som: [[0.1, "sombra"]] }),
-  M4(7, 6, "‘Mandou aos seus anjos", (t, d) => {
+  M4(7, 6, "‘Ele mandou aos seus anjos", (t, d) => {
     const c = vem(t, d, 1.12, 1, 540, 760);
     return cam(c, ceu("ouro"), 0.08) + clarao(540, 200, 1100, 1) + raios(540, 120, 1500, t, 30, 0.5) + cam(c, [[540, 700, 1.05, 0], [300, 760, 1.15, 1], [780, 760, 1.15, 1], [80, 870, 1.3, 2], [1000, 870, 1.3, 2], [-190, 960, 1.4, 3], [1270, 960, 1.4, 3]].map(([x, y, s, k], i) => nuvem(x - 90, y + 40, s * 0.9, 0.95) + anjo(x, y + 40 * (1 - sai((t - k * 0.12) / 0.5)), s, t, { dir: x < 540 ? 1 : -1, pose: "ora", cara: i % 2 ? "feliz" : "reza", olhar: 0.3, k: i * 1.3 })).join("") + anjo(330, 1230, 1.85, t, { pose: [[0, "ora"], [0.8, "peito"]], cara: "feliz", olhar: 0.4, k: 4 }) + anjo(750, 1230, 1.85, t, { dir: -1, pose: [[0, "ora"], [0.9, "peito"]], cara: "feliz", olhar: 0.4, k: 6 }) + vezes(7, (i) => nuvem(-500 + i * 300 + S(t + i) * 14, 1230 + (i % 2) * 40, 1.5)));
   }, { tr: "luz", musica: "sereno", som: [[0, "coro"]] }),

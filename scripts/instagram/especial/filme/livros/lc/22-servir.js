@@ -18,7 +18,7 @@ const planos = [
     const c = zum(t, d, 1.1, 1);
     return corte(c, t) + cam(c, g(540, 1100, 1.55, trono) + P("rei", 540, 1120, 2.15, t, { ajoelha: 0.35, pose: "aponta", cara: "serio", olhar: 0.6 }) + gente22(t, [["soldado", 180, 1190, 1.9, { cara: "serio", olhar: 0.4 }], ["soldado", 900, 1190, 1.9, { dir: -1, cara: "serio", olhar: 0.4 }], ["homem", -110, 1250, 1.8, { pose: "maos", cara: "triste", olhar: 0.5, cima: -0.8 }], ["mulher", 1190, 1250, 1.8, { dir: -1, pose: "maos", cara: "triste", olhar: 0.5, cima: -0.8 }], ["idoso", -330, 1250, 1.75, { pose: "maos", cara: "triste", olhar: 0.5, cima: -0.8 }], ["homem2", 1400, 1250, 1.75, { dir: -1, pose: "maos", cara: "triste", olhar: 0.5, cima: -0.8 }]]));
   }, { tr: "funde", som: [[0.3, "batida"]] }),
-  L22(26, 25, "e os que têm autoridade sobre elas", (t, d) => {
+  L22(26, 25, "e os que têm autoridade", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = ease(t / d);
     return corte(c, t) + cam(c, gente22(t, [["homem", lerp(20, 230, u), 1200, 1.75, { anda: "anda", pose: "carrega", cara: "triste", olhar: 0.5, cima: -0.3, mao: "" }], ["homem2", lerp(-230, -20, u), 1215, 1.75, { anda: "anda", pose: "carrega", cara: "triste", olhar: 0.5, cima: -0.3 }]]) + [lerp(20, 230, u), lerp(-230, -20, u)].map((x) => g(x + 14, 1040, 1.1, `<rect x="-62" y="-60" width="124" height="96" rx="8" fill="#a56d3f"/><path d="M-62 -14 H62 M0 -60 V36" stroke="#6b4426" stroke-width="8"/>`)).join("") + P("rei", 760, 1225, 2.4, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.5, roupa: { tunica: "#a8323f", manto: "#5a2436" } }) + gente22(t, [["soldado", 1070, 1200, 2, { dir: -1, cara: "serio", olhar: 0.4 }], ["soldado", 1310, 1190, 1.95, { dir: -1, cara: "serio", olhar: 0.4 }]]));
   }),

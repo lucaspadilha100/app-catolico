@@ -18,7 +18,7 @@ const planos = [
     const c = [540, 790, lerp(1.06, 1.14, t / d)];
     return tesouro(c, t, "ouro", { cofres: [] }) + cam(c, P("homem2", 850, 1200, 2.15, t, { dir: -1, pose: [[0, "carrega"], [0.9, "lanca"]], cara: "feliz", olhar: 0.7, cima: -0.2 }) + P("mulher", 1080, 1190, 2, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + P("pastor", 200, 1190, 2.15, t, { pose: "impoe", cara: "riso", olhar: 0.7, cima: 0.2 }) + g(540, 1240, 1.35, cofre(1)) + P("menino", 305, 975, 1.7, t, { voa: 0.4, pose: [[0, "maos"], [0.4, "lanca"]], cara: "riso", olhar: 0.7, cima: -0.3 }) + cai12(t, 0.55, 420, 740, 535, 800, 24, 2) + cai12(t, 1.1, 700, 760, 545, 800, 24, 3));
   }, { som: [[1, "batida"], [1.6, "batida"]] }),
-  V(1, 41, "Muitos ricos depositavam com generosidade.", (t, d) => {
+  V(1, 41, "Muitos ricos depositavam muito dinheiro.", (t, d) => {
     const c = chaves(t, [[0, 640, 780, 1.12], [d, 500, 800, 1.04]]);
     return tesouro(c, t, "ouro", { cofres: [] }) + cam(c, [0, 1, 2].map((i) => rico(i)([800, 1040, 90][i], [1200, 1190, 1200][i], 2.25, t, { dir: i === 2 ? 1 : -1, pose: i === 1 ? "carrega" : "lanca", cara: i === 1 ? "feliz" : "riso", olhar: 0.7, cima: 0.2, mao: "" })).join("") + g(440, 1240, 1.45, cofre(1, { luz: 0.4 })) + g(1050, 1070, 0.9, bolsa(1, "#a87f4a", 1)) + g(640, 780, 0.95, bolsa(1, "#a87f4a", 1), -118) + cai12(t % 1.1, 0, 580, 790, 450, 780, 26, 5, moeda) + cai12(t % 1.1, 0.2, 250, 800, 430, 780, 26, 4, moeda) + vezes(4, (i) => moeda(300 + i * 90 + sem(i) * 40, 1262 + (i % 2) * 16, 1, 24)));
   }, { tr: "funde", som: [[0.3, "batida"], [0.9, "batida"], [1.5, "batida"]] }),

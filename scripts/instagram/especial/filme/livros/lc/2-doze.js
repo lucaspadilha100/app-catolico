@@ -104,7 +104,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return templo2(c, t, "ouro") + clarao(540, 760, 700, 0.9) + cam(c, jm(540, 1250, 2.75, t, { pose: "acolhe", cara: "riso", fala: 1, cima: 0.4 }) + maria(200, 1245, 2.2, t, { pose: "maos", cara: "feliz", olhar: 0.7 }) + jose(890, 1245, 2.25, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + (VISTA[0] ? g(-260, 1190, 1, candelabro(t)) + g(1340, 1190, 1, candelabro(t, 1, 3)) : ""));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  L2("a", 49, "do serviço de meu Pai?”", (t, d) => {
+  L2("a", 49, "de meu Pai?”", (t, d) => {
     const c = [540, lerp(900, 740, ease(t / d)), 1.05];
     return templo2(c, t, "ouro") + ceuDoPai(t, 1) + clarao(540, 420, 900, 1) + cam(c, feixe(540, -400, 540, 1240, 90, 330, 0.6) + jm(540, 1250, 2.8, t, { pose: "eleva7", cara: "riso", fala: 1, cima: 0.9 }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

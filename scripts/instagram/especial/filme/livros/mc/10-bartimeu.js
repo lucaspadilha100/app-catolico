@@ -84,7 +84,7 @@ const planos = [
     const c = [540, 790, 1.12];
     return jerico(c, t, "ouro") + cam(c, clarao(760, 820, 640, 0.9) + P("jesus", 790, 1200, 2.5, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, cima: -0.2 }) + bart(370, 1225, 2.45, t, { semCapa: 1, pose: [[0, "peito"], [0.3, "nosOlhos2"], [1.2, "ora"]], fala: 1, cara: "reza", cima: 0.6 }));
   }, { som: [[0.5, "coro"]] }),
-  V10(14, 52, "Jesus lhe disse: “Vai, a tua fé te curou.”", (t, d) => {
+  V10(14, 52, "Jesus lhe disse: “Vai, a tua fé te salvou.”", (t, d) => {
     const u = ease((t - 0.9) / 0.9), c = chaves(t, [[0, 560, 790, 1.06], [d, 560, 790, 1.2]]);
     return jerico(c, t, "ouro") + cam(c, clarao(560, 820, 800, 0.8 + 0.2 * u) + raios(560, 780, 1000 * u, t, 24, 0.55) + P("jesus", 770, 1200, 2.55, t, { dir: -1, pose: [[0, "maos"], [0.9, "alto"]], fala: 1, cara: "riso", olhar: 0.7, cima: -0.2 }) + bart(340, 1225, 2.4, t, { semCapa: 1, pose: "ora", cara: "reza", cima: 0.7 }));
   }, { tr: "luz", som: [[1, "coro"]] }),

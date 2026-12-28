@@ -118,7 +118,7 @@ const planos = [
     const x = 130 + t * 110, c = [540, 770, lerp(1, 1.08, t / d)];
     return decapole(c, t, "dia", { templo: 330 }) + cam(c, ["tiago", "andre", "jesus", "pedro"].map((p, i) => P(p, x - 120 + i * 220, 1205 + (i % 2) * 20, p === "jesus" ? 1.95 : 1.75, t, { anda: "anda", cara: p === "pedro" ? "surpresa" : "feliz", olhar: p === "pedro" ? S(t * 4) * 0.9 : 0.6, cima: p === "pedro" ? 0.6 : 0, k: i * 2 + 1 })).join("") + g(1370, 1240, [-1.2, 1.2], jumento(t))) + letras("Decápole", 540, 400, 128, t, 0.4, OURO);
   }, { tr: "desliza", som: [[0.1, "passos"], [1, "passos"]] }),
-  N(10, 32, "Trouxeram-lhe um surdo que era mudo", (t, d) => {
+  N(10, 32, "Trouxeram-lhe um homem surdo e mudo", (t, d) => {
     const x = lerp(260, 470, t / d), c = [540, 780, lerp(1.02, 1.12, t / d)];
     return decapole(c, t, "tarde", { templo: 760 }) + cam(c, P("menino2", x + 420, 1255, 2.3, t, { anda: "anda", pose: "m7solta", dir: 1, cara: "riso", olhar: -0.6, k: 7 }) + g(x + 480, 1130, 1, `<path d="M-60 -40 V40 Q0 66 60 40 V-40Z" fill="#c9563f"/><ellipse cy="-40" rx="60" ry="20" fill="#fff3da"/><path d="M-60 -30 L-30 48 L0 -20 L30 48 L60 -30" stroke="${OURO}" stroke-width="7" fill="none"/>`) + ondas(x + 480, 1090, -1, t, 3, "#fff3c0") + P("homem", x - 270, 1200, 2.15, t, { anda: "anda", pose: "m7leva", cara: "triste", olhar: 0.7, k: 2 }) + P("mulher2", x + 215, 1185, 1.95, t, { anda: "anda", pose: "acena", cara: "riso", fala: 1, olhar: -0.5, k: 6 }) + surdo(x, 1215, 2.3, t, { anda: "anda", pose: "peito", cara: "triste", olhar: [[0, 0], [0.9, -0.5], [1.7, 0.4]], cima: -0.2 }));
   }, { tr: "funde", som: [[0.2, "batida"], [0.8, "batida"], [1.4, "batida"]] }),

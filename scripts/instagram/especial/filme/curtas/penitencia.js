@@ -57,7 +57,7 @@ const planos = [
     const c = zoom(t, d, 1, 1.1, 540, 800);
     return colinas(c, t, "dia") + cam(c, `<path d="M-900 1130 Q540 1090 2000 1130 V2400 H-900Z" fill="#e3c89a"/>` + sicomoro(860, 1150, 1.05, t) + P("jesus", 270, 1240, 2.6, t, { olhar: 0.6, cima: -0.3, cara: "feliz", pose: "maos" }) + zaqueu(690, 1250, 1.8, t, { dir: -1, olhar: 0.6, cima: 0.6, cara: "riso", fala: 1, pose: "abre" }));
   }, { tr: "funde", som: [[0.2, "passaros"]] }),
-  Q(6, "“Devolverei quatro vezes mais.”", (t, d) => {
+  Q(6, "“Vou devolver quatro vezes mais.”", (t, d) => {
     const c = zoom(t, d, 1.04, 1.16, 560, 820);
     return colinas(c, t, "dia") + cam(c, `<path d="M-900 1130 Q540 1090 2000 1130 V2400 H-900Z" fill="#e3c89a"/>` + P("mulher2", 800, 1240, 2.2, t, { dir: -1, olhar: 0.7, cara: "riso", pose: "oferece", k: 8 }) + zaqueu(330, 1250, 2.2, t, { olhar: 0.7, cara: "riso", fala: 1, pose: "oferece" }) + [0, 1, 2, 3].map((i) => { const u = cl((t - 0.3 - i * 0.28) / 0.5); return u <= 0 ? "" : moeda(lerp(560, 640, u), lerp(930, 965 - i * 16, u) - 90 * S(u * PI), 1.1); }).join(""));
   }, { som: [[0.5, "estouro"], [0.9, "estouro"], [1.3, "estouro"]] }),

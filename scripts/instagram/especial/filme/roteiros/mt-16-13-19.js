@@ -39,7 +39,7 @@ const planos = [
     const c = chaves(t, [[0, 400, 800, 1.05], [d, 560, 800, 1.12]]), h = (i) => 0.35 + i * 0.13, um = (n, i, x) => { const b = t - h(i); return ap(n, b < 0 ? x - 160 + 160 * cl(t / h(i)) : x + 14 * S(cl(b * 5) * PI), 1210 + (i % 2) * 20, 1.9, t, { anda: b < 0 ? "anda" : 0, pose: b < 0 ? undefined : i === 3 ? "ergue" : "maos", cara: b < 0 ? "feliz" : "surpresa", tomba: b > 0 ? 15 * Math.exp(-b * 2.2) : 0, olhar: 0.7 }); };
     return cesareia(c, t) + cam(c, um("andre", 3, 60) + um("joao", 2, 240) + um("tiago", 1, 420) + um("pedro", 0, 600) + P("jesus", 870, 1210, 2.1, t, { dir: t < 0.3 ? 1 : -1, pose: [[0, "parado"], [0.7, "oferece"]], cara: "riso", fala: [[0, 0], [0.9, 1]], olhar: 0.6 }));
   }, { som: [[0.35, "batida"], [0.6, "batida"]] }),
-  V(2, "Mt 16,13", "“Quem dizem os homens", (t, d) => {
+  V(2, "Mt 16,13", "“Quem os homens dizem", (t, d) => {
     const q = Math.min(3, Math.floor(t / (d / 4))), gente = ["mulher", "idoso", "homem2", "idosa"];
     return mercado([540 + t * 40, 790, 1.12], t) + gente.map((n, i) => P(n, [130, 390, 660, 930][i], 1230 + (i % 2) * 18, 2.15, t, { dir: 1, pose: i === q ? "grita" : "peito", fala: i === q ? 1 : 0, cara: i === q ? "surpresa" : i < q ? "riso" : "serio", tomba: i === q ? 11 : 0, olhar: i === q ? 0.9 : i === q + 1 ? -0.7 : 0.5, k: i * 2 })).join("") + (q < 3 ? cochicho(t, [260, 520, 790][q], 760) : "");
   }, { tr: "desliza" }),

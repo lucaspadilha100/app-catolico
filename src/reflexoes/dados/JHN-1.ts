@@ -349,7 +349,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 8:31-42": {
       paragrafos: [
-        "Jesus fala aos judeus que tinham começado a crer nele: “Se permanecerdes na minha palavra, sereis de verdade meus discípulos. Conhecereis a verdade, e a verdade vos libertará.” Eles se ofendem. São descendentes de Abraão e dizem que nunca foram escravos de ninguém.",
+        "Jesus fala aos judeus que tinham começado a crer nele: “Se permanecerdes na minha palavra, sereis de verdade meus discípulos. E conhecereis a verdade, e a verdade vos libertará.” Eles se ofendem. São descendentes de Abraão e dizem que nunca foram escravos de ninguém.",
         "Jesus fala de outra escravidão: “quem comete pecado é escravo do pecado.” O pecado parece liberdade, mas prende. Só o Filho liberta de verdade. E ser filho de Abraão não é questão de sangue, mas de fazer as obras de Abraão, que creu e obedeceu. Quem ama a Deus reconhece aquele que Deus enviou.",
         "Muita gente pensa que a fé tira a liberdade. Jesus diz o contrário: é permanecendo na sua palavra que ficamos livres. Os vícios, as mágoas, as mentiras repetidas nos amarram. O Filho quer soltar essas correntes. Cada confissão é um passo de liberdade.",
       ],

@@ -4,7 +4,7 @@ const planos = [
   M21("a", 33, "Escutai outra parábola:", [RV, "“Escutai outra parábola:"], { tr: "funde" }),
   M21("a", 33, "O dono de umas terras plantou uma vinha,", [RV, "O dono de umas terras plantou uma vinha,"], { tr: "luz", som: [[0.4, "passaros"]] }),
   M21("a", 33, "pôs uma cerca em volta,", [RV, "pôs uma cerca em volta,"], {}),
-  M21("a", 33, "cavou um lagar", [RV, "cavou um lagar"], { som: [[0.3, "batida"], [0.9, "batida"]] }),
+  M21("a", 33, "cavou um tanque para pisar as uvas", [RV, "cavou um tanque para pisar as uvas"], { som: [[0.3, "batida"], [0.9, "batida"]] }),
   M21("a", 33, "e construiu uma torre.", [RV, "e construiu uma torre."], { som: [[0.4, "batida"]] }),
   M21("a", 33, "Depois arrendou a vinha a uns lavradores", [RV, "Depois arrendou a vinha a uns lavradores"], { tr: "funde" }),
   M21("a", 33, "e partiu para longe.", [RV, "e partiu para longe."], { som: [[0.3, "passos"]] }),

@@ -1,8 +1,8 @@
 // inclui: 23-monte-pecas.js
 const planos = [
-  L23(70, 44, "Era quase a hora sexta,", MOR("Desde a hora sexta, toda a terra"), { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
-  L23(70, 44, "e toda a terra ficou coberta de trevas", MOR("ficou coberta de trevas até a hora nona."), { tr: "funde", som: [[0.3, "sombra"]] }),
-  L23(70, 44, "até a hora nona.", MOR("Por volta da hora nona,"), { tr: "funde", pausa: 0.6 }),
+  L23(70, 44, "Era quase meio-dia,", MOR("Desde o meio-dia, toda a terra"), { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
+  L23(70, 44, "e toda a terra ficou coberta de trevas", MOR("ficou coberta de trevas até as três horas da tarde."), { tr: "funde", som: [[0.3, "sombra"]] }),
+  L23(70, 44, "até as três horas da tarde.", MOR("Por volta das três horas da tarde,"), { tr: "funde", pausa: 0.6 }),
   L23(71, 45, "O sol escureceu,", (t, d) => {
     const u = ease(t / (d * 0.85)), c = [540, 780, lerp(1.02, 1.07, t / d)];
     return cam(c, ceu("tempestade"), 0.08) + op(u, cam(c, ceu("breu"), 0.08)) + cam(c, clarao(540, 560, lerp(700, 420, u), lerp(1, 0.7, u)) + `<circle cx="540" cy="560" r="130" fill="#fff1c4"/>` + `<circle cx="${n1(lerp(330, 540, u))}" cy="${n1(lerp(500, 560, u))}" r="131" fill="#141a34" opacity="${n1(0.3 + 0.7 * u)}"/><circle cx="540" cy="560" r="134" fill="none" stroke="#ffe9b0" stroke-width="6" opacity="${n1(u)}"/>`, 0.3) + cam(c, nuvens15(t, "#1a2244", 0.95, 380), 0.25) + cam(c, monte(1030, 50, 1.2, "#141a34") + g(1000, 1090, 0.85, cidade15("#1c2244", "#161b38")), 0.5) + cam(c, `<path d="M-1200 1180 Q540 1140 2300 1180 V2400 H-1200Z" fill="#0d1124"/>`);

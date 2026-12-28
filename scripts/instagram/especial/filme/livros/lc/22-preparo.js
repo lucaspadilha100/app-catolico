@@ -1,6 +1,6 @@
 // inclui: 22-pecas.js
 const planos = [
-  L22(7, 7, "Chegou o dia dos pães ázimos,", QCE("Chegou o dia dos pães ázimos,"), { tr: "luz", musica: "caminho", som: [[0.3, "passaros"]] }),
+  L22(7, 7, "Chegou o dia dos pães sem fermento,", QCE("Chegou o dia dos pães sem fermento,"), { tr: "luz", musica: "caminho", som: [[0.3, "passaros"]] }),
   L22(7, 7, "em que se devia imolar o cordeiro pascal.", QCE("em que se devia imolar o cordeiro pascal."), { tr: "funde", som: [[0.3, "passos"]] }),
   L22(8, 8, "Jesus enviou Pedro e João,", QCE("Jesus enviou Pedro e João,"), { tr: "funde" }),
   L22(8, 8, "dizendo:", QCE("dizendo:")),
@@ -17,8 +17,8 @@ const planos = [
   L22(11, 10, "até a casa em que ele entrar.", CEI("ide atrás dele."), { som: [[0.2, "passos"]] }),
   L22(12, 11, "E dizei ao dono da casa:", CEI("Onde ele entrar, dizei ao dono da casa:"), { tr: "funde", som: [[0.3, "porta"]] }),
   L22(12, 11, "‘O Mestre pergunta:", CEI("‘O Mestre pergunta:")),
-  L22(12, 11, "Onde é a sala que me dás,", CEI("Onde é a sala em que poderei comer a Páscoa")),
-  L22(12, 11, "para eu comer a Páscoa com os meus discípulos?’", (t, d) => {
+  L22(12, 11, "Onde é a sala", CEI("Onde é a sala em que poderei comer a ceia da Páscoa")),
+  L22(12, 11, "em que vou comer a ceia da Páscoa com os meus discípulos?’", (t, d) => {
     const c = zum(t, d, 1.04, 1.12, 540, 840);
     return ceia22(t, c, { pose: "acolhe", olhar: [[0, -0.5], [1.4, 0.5]] }, (n, i) => ({ pose: i % 2 ? "peito" : "maos", cara: "feliz" }), { posta: 1, luz: 0.7 }) + lembranca(t);
   }, { tr: "luz" }),

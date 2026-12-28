@@ -103,7 +103,7 @@ const planos = [
     const u = ease(t / (d * 0.75)), c = [540, 790, 1.02], fila = [["idosa", 560], ["menina2", 395], ["mulher2", 235], ["idoso", 70], ["menino", -80]];
     return vila(c, t) + cam(c, porta(900, 1132, 330, 640, 1, "#ffe9ae") + clarao(900, 900, 420, 0.8) + fila.map(([p, x], i) => P(p, x, 1190, 1.75, t, { cara: u > 0.5 ? "surpresa" : "feliz", pose: i % 2 ? "maos" : "peito", olhar: 0.7, k: i * 2 })).join("") + P("homem", lerp(-360, 760, u), 1250, 2.1, t, { anda: u < 0.98 ? "corre" : 0, pose: u < 0.98 ? "empurra" : "abre", cara: u < 0.9 ? "serio" : "riso", olhar: 0.8, k: 3, roupa: { tunica: "#7a5a9a", manto: "#e0b04a" } }) + vezes(5, (i) => `<circle cx="${n1(lerp(-460, 640, u) - i * 60)}" cy="${1262 - (i % 2) * 14}" r="${26 - i * 3}" fill="#e8cfa0" opacity=".6"/>`));
   }, { tr: "luz", som: [[0, "passos"], [0.7, "passos"]] }),
-  Q(9, 35, "será o último de todos", (t, d) => {
+  Q(9, 35, "seja o último de todos", (t, d) => {
     const u = ease((t - 0.2) / (d * 0.8)), c = [540, 790, 1.02], fila = [["idosa", 560], ["menina2", 395], ["mulher2", 235], ["idoso", 70], ["menino", -80]], x = lerp(760, 60, u);
     return vila(c, t) + cam(c, porta(900, 1132, 330, 640, 1, "#ffe9ae") + clarao(900, 900, 480, 0.9) + fila.map(([p, x0], i) => { const q = x0 + 330 * u; return P(p, q, 1180, 1.75, t, { anda: "anda", cara: "riso", olhar: 0.7, k: i * 2 }); }).join("") + P("homem", x, 1250, 2.1, t, { dir: -1, anda: "anda", pose: "estende", cara: [[0, "surpresa"], [0.5, "feliz"]], olhar: [[0, 0.7], [0.8, 0]], k: 3, roupa: { tunica: "#7a5a9a", manto: "#e0b04a" } }));
   }, { som: [[0.2, "passos"], [0.9, "passos"]] }),

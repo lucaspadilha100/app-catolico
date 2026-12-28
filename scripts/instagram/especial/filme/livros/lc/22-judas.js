@@ -1,7 +1,7 @@
 // inclui: 22-pecas.js
 const planos = [
-  L22(1, 1, "Estava chegando a festa dos pães ázimos,", BET("Faltavam dois dias para a Páscoa,"), { som: [[0.3, "passaros"]] }),
-  L22(1, 1, "que se chama Páscoa.", BET("quando se começava a comer os pães ázimos."), { tr: "funde" }),
+  L22(1, 1, "Estava chegando a festa dos pães sem fermento,", BET("Faltavam dois dias para a Páscoa,"), { som: [[0.3, "passaros"]] }),
+  L22(1, 1, "que se chama Páscoa.", BET("quando se começava a comer os pães sem fermento."), { tr: "funde" }),
   L22(2, 2, "Os chefes dos sacerdotes e os escribas", BET("Os chefes dos sacerdotes e os escribas"), { tr: "funde", musica: "tenso" }),
   L22(2, 2, "procuravam um modo de matar Jesus,", BET("procuravam um modo de prender Jesus à traição,")),
   L22(2, 2, "mas tinham medo do povo.", (t, d) => {

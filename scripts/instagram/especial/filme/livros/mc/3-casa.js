@@ -143,7 +143,7 @@ const planos = [
     return ceu("ouro") + cam(c, clarao(180, 720, 900, 1) + raios(180, 700, 1100, t, 24, 0.5) + `<path d="M-900 1130 H620 V2400 H-900Z" fill="#c9b06a"/>` + vezes(5, (i) => g(-330 + i * 160, 1230 + (i % 2) * 40, 1.2, flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3]))) + `<rect x="560" y="-300" width="1500" height="2700" fill="#2a2548"/><rect x="560" y="1130" width="1500" height="1300" fill="#1f1b38"/><rect x="520" y="-300" width="64" height="2700" fill="#6b5a4a"/><rect x="510" y="560" width="84" height="576" rx="10" fill="#7d5230"/><path d="M552 580 V1120" stroke="#543420" stroke-width="8"/><rect x="590" y="820" width="120" height="34" rx="10" fill="#c3cad8"/><rect x="612" y="796" width="30" height="82" rx="8" fill="#8d97ab"/>` + `<path d="M594 1132 h150" stroke="#ffe39a" stroke-width="10" stroke-linecap="round" opacity=".9"/>` + senta("homem", 860, 1200, 2.2, t, { dir: 1, roupa: ISOLADO, pose: "cruza3", cara: "triste", olhar: [[0, 0.6], [d * 0.55, 0.6], [d * 0.8, -0.3]], cima: -0.5 }) + g(330, 780 + b, 1.5, ave(t)));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),
 
-  Q(11, 30, "Isso porque eles diziam:", (t, d) => {
+  Q(11, 30, "Jesus falou assim porque eles diziam:", (t, d) => {
     const c = chaves(t, [[0, 440, 780, 1.1], [d, 640, 780, 1.1]]);
     return rua(c, t, "tarde", "#c99868") + cam(c, [0, 1, 2].map((i) => esc(i, 130 + i * 405, 1270 + (i % 2) * 20, 2.35, t, { dir: 1, pose: i < 2 ? "ombro3" : [[0, "cruza3"], [d * 0.6, "procura"]], fala: t > i * d * 0.3 && t < (i + 1) * d * 0.33 + 0.1 && i < 2 ? 1 : 0, cara: i === 2 ? [[0, "serio"], [d * 0.55, "surpresa"]] : "serio", olhar: i === 2 ? -0.7 : 0.8, tomba: i < 2 ? 7 : -5 })).join(""));
   }, { tr: "desliza", som: [[0.2, "estouro"], [0.8, "estouro"]] }),

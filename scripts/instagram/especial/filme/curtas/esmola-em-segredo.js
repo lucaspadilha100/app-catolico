@@ -27,11 +27,11 @@ const planos = [
     const c = zu(t, d, 1, 1.1, 540, 800);
     return casaDentro(c, t) + cam(c, clarao(540, 760, 560, 0.7) + P("mulher", 340, 1240, 2.5, t, { cara: "riso", fala: 1, olhar: 0.5, pose: "peito" }) + P("mulher2", 800, 1245, 2.3, t, { dir: -1, cara: [[0, "surpresa"], [1.4, "serio"]], olhar: 0.5, pose: "maos", k: 4 }) + g(590, 450, 0.92 * pop(t, 0.3, 0.45), `<path d="M-290 -90 Q-290 -140 -240 -140 H240 Q290 -140 290 -90 V30 Q290 80 240 80 H-120 L-190 160 L-190 80 H-240 Q-290 80 -290 30Z" fill="#fff"/>` + txt(0, -30, 92, "Fui eu!", RUBRO)));
   }, { som: [[0.4, "estouro"]] }),
-  Q(3, "“Não saiba a tua esquerda", (t, d) => {
+  Q(3, "“Que a tua mão esquerda não saiba", (t, d) => {
     const c = zu(t, d, 1, 1.14, 540, 760);
     return ret("#5a6a9a") + clarao(540, 720, 900, 0.8) + raios(540, 720, 1300, t, 26, 0.25) + cam(c, g(320, 900, 1.6 * pop(t, 0, 0.5), `<g transform="scale(-1 1)">${palmaAberta("#e3ad7d", "", S(t * 3) * 5)}</g>` + g(0, 0, 1, olhinhos(t > 0.7), -S(t * 3) * 5)) + g(780, 940, 1.35, palmaAberta("#e3ad7d", "", S(t * 2) * 3)));
   }, { tr: "funde", som: [[0.6, "vento"]] }),
-  Q(3, "o que faz a tua direita.”", (t, d) => {
+  Q(3, "o que faz a tua mão direita.”", (t, d) => {
     const c = zu(t, d, 1, 1.14, 600, 760);
     return ret("#5a6a9a") + clarao(760, 720, 900, 0.9) + raios(760, 720, 1300, t, 26, 0.3) + cam(c, g(280, 940, 1.35, `<g transform="scale(-1 1)">${palmaAberta("#e3ad7d", "", S(t * 2) * 3)}</g>` + olhinhos(1)) + g(760, 880, 1.6, palmaAberta("#e3ad7d", moeda(-22, 8, 1.05) + moeda(22, 2, 1.05) + moeda(0, -26, 1.05), S(t * 3) * 5)) + faiscas(760, 860, t, 0.2, 16, 340));
   }, { som: [[0.2, "estouro"]] }),

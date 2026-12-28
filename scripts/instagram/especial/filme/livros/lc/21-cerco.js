@@ -15,7 +15,7 @@ const planos = [
     return porta(c, t, "madrugada", { luzPorta: 0.8 }) + cam(c, clarao(540, 960, 460, 0.7) + [["homem2", 0, { pose: "lampada", mao: g(0, 6, 0.9, lanterna(t, 1)) }], ["mulher", 1, { pose: "carrega" }], ["menino", 2, {}], ["idoso", 3, {}]].map(([n, i, o]) => { const v = cl(u * 1.05 - i * 0.12 + 0.42), l = i % 2 ? 1 : -1; return P(n, 540 + l * v * (170 + i * 60), lerp(1090, 1260, v), lerp(1, n === "menino" ? 2.1 : 2.15, v), t, { dir: l, anda: "anda", cara: "triste", olhar: 0.5, k: i * 2, ...o }); }).reverse().join(""));
   }, { som: [[0.3, "porta"], [0.8, "passos"]] }),
   L21(2, 21, "e os que estiverem no campo não entrem nela.", PRO("Quem estiver no campo não volte atrás"), { som: [[1.3, "passos"]] }),
-  L21(3, 22, "Pois esses serão dias de vingança,", (t, d) => {
+  L21(3, 22, "Pois esses serão dias de castigo,", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.1, t / d)];
     return nuvemEscura(c, t) + cam(c, g(560, 1010, 1.25, cidade(1, "madrugada")), 0.6) + multiplica("#5f5a86", 0.5) + cam(c, encosta("#4c4a66", 1040)) + chuva(t, 34, 0.3);
   }, { tr: "funde", som: [[0.4, "sombra"]] }),

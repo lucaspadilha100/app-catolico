@@ -121,7 +121,7 @@ const planos = [
     const c = [lerp(480, 580, t / d), 790, 1.05], h = t * 34;
     return viela(c, t, "tarde") + cam(c, clarao(540, 900, 640, 0.6) + P("homem", 150 + h, 1230, 2, t, { anda: "anda", cara: "sereno", olhar: 0.6, k: 3 }) + g(430 + h, 1235, 1.9, ovelha(t)) + P("menino", 640 + h, 1235, 1.8, t, { dir: -1, pose: "maos", cara: "sereno", olhar: 0.6, cima: -0.4, k: 2 }) + P("mulher", 960, 1230, 1.95, t, { dir: -1, pose: "carrega", mao: "", cara: "sereno", olhar: 0.5, k: 5 }) + g(950, 1060, 0.8, jarro15()) + P("idosa", -190, 1230, 1.9, t, { pose: "maos", cara: "sereno", olhar: 0.5, k: 4 }));
   }, { tr: "luz", som: [[0.2, "passos"]] }),
-  J19(21, 14, "quase a hora sexta.", (t, d) => {
+  J19(21, 14, "quase meio-dia.", (t, d) => {
     const u = ease(t / d), c = zum(t, d, 1.04, 1.12, 540, 850);
     return patio([540, 780, 1.1], t, "dia") + cam(c, clarao(540, 420, 520, 0.9) + `<circle cx="540" cy="360" r="84" fill="#fff3c9"/>` + g(540, 1230, 2.2, relogioDeSol(lerp(PI * 0.6, PI * 0.5, u))));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

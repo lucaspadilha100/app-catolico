@@ -114,7 +114,7 @@ const planos = [
     return areal(c, t, "tempestade") + nuvem(-300 + u * 160, 360, 2.6, 0.95, "#3f465c") + nuvem(260 + u * 120, 270, 2.8, 0.95, "#4d556e") + nuvem(860 + u * 90, 380, 2.6, 0.95, "#3f465c") + (b ? ret("#fff", 0.35) + `<path d="M800 420 L700 640 L790 640 L690 900" stroke="#fff6c4" stroke-width="16" fill="none" stroke-linejoin="round"/>` : "") + cam(c, povoB(t, 1230, 1.95, [["homem", 90], ["mulher", 300], ["idoso", 540], ["homem2", 770], ["mulher2", 990], ["idosa", -160], ["homem", 1240]], (i) => ({ pose: i % 2 ? "cobre" : "noPeito", cara: i % 2 ? "surpresa" : "triste", cima: 0.9, balanca: 1.4 }))) + rajada(t, 8);
   }, { tr: "funde", som: [[0.1, "vento"], [1, "trovao"]] }),
 
-  L3(10, 8, "Dai, portanto, frutos dignos de penitência,", (t, d) => {
+  L3(10, 8, "Dai, portanto, frutos que mostrem verdadeira penitência,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = pop(t, 0.5, 0.7);
     return colinas(c, t, "dia") + cam(c, clarao(700, 700, 520 * cl(u), 0.7) + g(700, 1190, 2.3, macieira(t, 1, cl(u, 0, 1.1))) + P("homem", 210, 1235, 2.1, t, { pose: [[0, "ora"], [1.3, "leva"]], cara: [[0, "reza"], [0.7, "surpresa"], [1.3, "riso"]], olhar: 0.7, cima: [[0.5, 0], [1, 0.6]], mao: t > 1.4 ? `<circle r="20" cy="-20" fill="#d9483a"/>` : "" }) + P("menina", 1000, 1260, 2, t, { dir: -1, pose: [[0, "maos"], [1.2, "alegria"]], cara: "riso", olhar: 0.6, cima: 0.8 }));
   }, { tr: "luz", som: [[0.5, "coro"]] }),
@@ -205,7 +205,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return margemPerto(c, t, "ouro", batistaS(400, 1240, 2.6, t, { pose: [[0, "peito"], [0.5, "leva"]], fala: 1, olhar: 0.7 }) + publ(0, 790, 1240, 2.2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }) + publ(1, 965, 1220, 1.95, t, { dir: -1, pose: "peito", cara: "serio", olhar: 0.7 }));
   }),
-  L3(17, 13, "“Não façais nada além", (t, d) => {
+  L3(17, 13, "“Não cobreis nada além", (t, d) => {
     const c = zum(t, d, 1.04, 1.12, 540, 820);
     return mercado([540, 740, 1.3], t) + cam(c, publ(0, 540, 1190, 2.4, t, { pose: [[0, "carrega"], [0.5, "nega"]], cara: "serio", olhar: [[0, -0.5], [0.5, 0.3]], cima: -0.3 }) + g(540, 1130, 1, mesa(430, vezes(10, (i) => `<ellipse cx="${-250 + (i % 5) * 34}" cy="${-34 - Math.floor(i / 5) * 14}" rx="24" ry="10" fill="${OURO}" stroke="#b5822a" stroke-width="4"/>`) + vezes(12, (i) => `<ellipse cx="${190 + (i % 3) * 48}" cy="${-34 - Math.floor(i / 3) * 14}" rx="24" ry="10" fill="${OURO}" stroke="#b5822a" stroke-width="4"/>`))));
   }, { tr: "desliza", som: [[0.3, "batida"]] }),

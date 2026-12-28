@@ -56,7 +56,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return cenaculo(c, t) + cam(c, clarao(540, 860, 620, 0.6) + ap("tiago", 540, 1240, 2.4, t, { pose: "peito", cara: "serio", olhar: 0.3, cima: -0.3 }) + g(690, 1130, 1.25, alforje(), S(t * 2) * 4) + cabo(t, [["andre", 130, 1220, 2.1, { pose: "queixo", cara: "surpresa", olhar: 0.7 }], ["joao", 1010, 1220, 2.1, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }], ["filipe", -140, 1200, 1.9, { pose: "maos", cara: "surpresa", olhar: 0.7 }], ["tome", 1270, 1200, 1.9, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.7 }]]));
   }),
-  L22(39, 36, "E quem não tem, venda a sua túnica", (t, d) => {
+  L22(39, 36, "E quem não tem nada disso, venda a sua túnica", (t, d) => {
     const c = zum(t, d, 1.03, 1.1), u = ease((t - 0.5) / 0.8);
     return rua(c, t, "tarde") + multiplica("#d99a7a", 0.2) + cam(c, clarao(540, 900, 560, 0.5) + P("homem", 300, 1235, 2.2, t, { pose: "oferece", cara: "serio", olhar: 0.7, k: 2 }) + P("homem2", 860, 1230, 2.15, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7, k: 5 }) + g(lerp(530, 610, u), 985, 1.1, `<path d="M-96 -30 Q-40 -52 0 -42 Q50 -56 98 -28 L88 40 Q0 62 -86 40Z" fill="#8a9a6a"/><path d="M-90 -4 Q0 18 92 -2 M-88 20 Q0 42 90 20" stroke="#6a7a4e" stroke-width="7" fill="none"/>`));
   }, { tr: "funde" }),

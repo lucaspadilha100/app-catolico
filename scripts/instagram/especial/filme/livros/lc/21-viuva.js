@@ -1,7 +1,7 @@
 // inclui: 21-pecas.js
 const planos = [
   L21(1, 1, "Jesus olhou e viu os ricos", VIU("Jesus estava sentado diante do cofre das ofertas"), { musica: "sereno", som: [[0.4, "passaros"]] }),
-  L21(1, 1, "que punham as suas ofertas", VIU("Muitos ricos depositavam com generosidade."), { som: [[0.3, "batida"], [0.9, "batida"]] }),
+  L21(1, 1, "que punham as suas ofertas", VIU("Muitos ricos depositavam muito dinheiro."), { som: [[0.3, "batida"], [0.9, "batida"]] }),
   L21(1, 1, "no cofre do templo.", VIU("depositava ali o dinheiro."), { som: [[1, "batida"]] }),
   L21(2, 2, "Viu também uma viúva muito pobre,", VIU("Chegou uma viúva pobre"), { tr: "luz", som: [[0.4, "passos"]] }),
   L21(2, 2, "que pôs duas pequenas moedas.", VIU("e lançou duas pequenas moedas,"), { som: [[1.5, "batida"], [1.95, "batida"]] }),

@@ -15,8 +15,8 @@ const planos = [
   L23(84, 53, "envolveu-o num lençol", SAB("envolveu-o num lençol"), { tr: "funde" }),
   L23(84, 53, "e o colocou num sepulcro escavado na rocha,", SAB("e o colocou num sepulcro escavado na rocha,"), { tr: "funde", som: [[0.3, "passos"]] }),
   L23(84, 53, "onde ninguém ainda tinha sido sepultado.", SAB("onde ninguém ainda tinha sido sepultado."), { tr: "funde", pausa: 1, som: [[0.4, "coro"]] }),
-  L23(85, 54, "Era o dia da preparação,", SE15("Era o dia da preparação,"), { tr: "funde", musica: "sereno" }),
-  L23(85, 54, "e o sábado já ia começar.", (t, d) => {
+  L23(85, 54, "Era o dia da preparação", SE15("Era o dia da preparação,"), { tr: "funde", musica: "sereno" }),
+  L23(85, 54, "para o sábado, que já ia começar.", (t, d) => {
     const u = ease(t / d), c = zoom2(t, d, 1.02, 1.08);
     return cam(c, ceu("tarde"), 0.08) + op(u * 0.85, cam(c, ceu("noite"), 0.08)) + cam(c, clarao(200, lerp(960, 1040, u), 700, 0.9 - 0.4 * u), 0.25) + cam(c, estrelinha(300, 420, 1.8 * u, 0, 0.9) + estrelinha(640, 330, 1.4 * cl(u * 1.6 - 0.4), 0, 0.9) + estrelinha(880, 470, 1.4 * cl(u * 1.6 - 0.6), 0, 0.9), 0.1) + cam(c, monte(1010, 50, 1.2, "#5f4a78") + g(420, 1040, 1.25, cidade15("#6a5084", "#574270", u)) + `<rect x="-1400" y="1036" width="3900" height="400" fill="#574270"/>`, 0.5) + cam(c, `<path d="M-1200 1150 Q540 1110 2300 1150 V2600 H-1200Z" fill="#3f3358"/>`);
   }, { tr: "funde", pausa: 0.8, som: [[0.4, "vento"]] }),

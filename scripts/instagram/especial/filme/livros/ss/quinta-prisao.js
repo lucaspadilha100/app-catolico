@@ -129,7 +129,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return noJardim(c, t, { luar: 0.32 }) + fogo(1100, 0.4) + cam(c, halo(400, 1290, 2.6, 0.85) + tropa2(t, [[1230, "t"], [1000, "rl"]], 1290, 2.1, () => ({ dir: -1, cara: "triste", olhar: [[0, 0.7], [1, 0.1]], cima: [[0, 0], [1, -0.7]] })) + guarda(1, 770, 1310, 2.2, t, { dir: -1, pose: [[0, "estende"], [0.9, "maos"]], cara: "triste", olhar: [[0, 0.7], [1, 0]], cima: [[0, 0], [1, -0.8]] }) + preso(390, 1300, 2.6, t, { fala: 1, olhar: 0.7 }));
   }, { tr: "funde" }),
-  L(18, "Lc 22,53", "Mas esta é a vossa hora e o poder das trevas.”", (t, d) => {
+  L(18, "Lc 22,53", "Mas esta é a vossa hora, a hora do poder das trevas.”", (t, d) => {
     const u = ease(t / (d * 0.8));
     return jardimPerto(t, 640) + luar(0.4) + multiplica("#10142e", 0.35 + 0.45 * u) + clarao(540, 820, lerp(900, 620, u), 0.95) + preso(540, 1440, lerp(3, 3.12, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "serio", olhar: [[0, 0.5], [1.4, 0]], cima: 0.1 }) + vezes(6, (i) => { const l = i % 2 ? 1 : -1, x = 540 + l * lerp(980, 640, u) + 40 * S(t * 1.1 + i); return `<ellipse cx="${n1(x + l * i * 20)}" cy="${430 + i * 130}" rx="420" ry="230" fill="url(#treva)" opacity=".8"/>`; });
   }, { silencio: 0.8, som: [[0.3, "sombra"], [1.4, "vento"]] }),

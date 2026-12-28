@@ -3,7 +3,7 @@ const sin6 = (c, t, dentro = "") => sinag(c, t, "dia") + cam(c, dentro);
 const olhar6 = (t, k) => [[0, -0.7], [1.2 + k * 0.1, 0.7]];
 
 const planos = [
-  L6("a", 1, "Num sábado, o segundo depois do primeiro,", (t, d) => {
+  L6("a", 1, "Num sábado,", (t, d) => {
     const c = zum(t, d, 1, 1.08);
     return trigal6(c, t, "ouro", g(800, 1210, 1.4, vaca(t)) + g(300, 1180, 1.1, `<path d="M-120 0 L60 -120 M20 -94 L120 0 M60 -120 L150 -176" stroke="#7d5230" stroke-width="22" stroke-linecap="round"/><path d="M-120 0 l-50 30 l70 10Z" fill="#8a8f9c"/>`)) + clarao(540, 620, 520, 0.7) + bando(200 + 300 * t / d, 420, t, 5, "#8a5a34");
   }, { tr: "luz", musica: "caminho", som: [[0.3, "passaros"], [1, "vento"]] }),
@@ -15,7 +15,7 @@ const planos = [
     const c = vai(t, d, 510, 570, 1.03), p = (k) => g(0, -30, 0.55, trigo(t, k), S(t * 6 + k) * 12);
     return trigal6(c, t, "dia", ap("pedro", 250, 1250, 2.3, t, { pose: "leva7", mao: p(1), cara: "riso", olhar: 0.4 }) + ap("filipe", 545, 1250, 2.25, t, { pose: "ergue7", mao: p(3), cara: "riso", olhar: -0.4 }) + ap("menor", 840, 1250, 2.2, t, { dir: -1, pose: "leva7", mao: p(5), cara: "feliz", olhar: 0.4 }) + ap("mateus", -130, 1250, 2.15, t, { pose: "leva7", mao: p(2), cara: "feliz" }) + ap("simao", 1200, 1250, 2.15, t, { dir: -1, pose: "leva7", mao: p(4), cara: "riso" }));
   }, { som: [[0.3, "vento"], [0.9, "papel"]] }),
-  L6("b", 1, "debulhavam as espigas com as mãos", (t, d) => {
+  L6("b", 1, "debulhavam com as mãos", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), k = S(t * 9) * 26;
     return trigal6(c, t, "dia", "", { trilha: 0 }) + clarao(540, 760, 520, 0.7) + cam(c, maozona(330, 860 + k * 0.4, -8, 2.5, "#5f7fae", PELE[1]) + vezes(16, (i) => `<ellipse cx="${n1(470 + (i % 8) * 24 + k * 0.4)}" cy="${n1(770 - (i % 3) * 16)}" rx="15" ry="9" fill="${i % 2 ? "#f0c964" : "#d99f38"}" transform="rotate(${i * 40} ${470 + (i % 8) * 24} ${770 - (i % 3) * 16})"/>`) + maozona(760, 750 - k * 0.4, 172, 2.5, "#5f7fae", PELE[1]) + vezes(18, (i) => { const u = (t * 0.7 + i / 18) % 1; return `<path d="M${n1(560 + 480 * u + S(i * 3) * 60)} ${n1(700 - 420 * u * (0.4 + sem(i)))} l16 -8" stroke="#f7e3a0" stroke-width="8" stroke-linecap="round" opacity="${n1(10 * (1 - u)) / 10}"/>`; }));
   }, { tr: "funde", som: [[0.2, "papel"], [0.8, "papel"]] }),

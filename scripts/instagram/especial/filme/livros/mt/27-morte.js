@@ -2,12 +2,12 @@
 const BREU27 = { treva: 0.85, luzTreva: [540, 520, 600, 0.8] };
 const NAT = { mad: "#1c1a33" };
 const planos = [
-  M27(45, 45, "Desde a hora sexta, toda a terra", (t, d) => {
+  M27(45, 45, "Desde o meio-dia, toda a terra", (t, d) => {
     const u = ease(t / (d * 0.8)), c = z27(t, d, 1.02, 1.1);
     return calvario(c, t, "tarde", { luz: [540, 420, 800] }) + cam(c, clarao(540, 330, 360, 1 - 0.7 * u) + `<circle cx="540" cy="330" r="88" fill="#fff2c8"/>` + [[-1, 0], [1, 60], [-1, 130], [1, -70]].map(([l, k], i) => nuvem(540 + l * lerp(1100, 60 + i * 60, u) + S(t + i) * 8, 330 + k, 2.4, 1, i % 2 ? "#3a3f66" : "#2f3358")).join(""), 0.2) + cam(c, cruz2(540, 1000, 0.72, t, { cabeca: 6 })) + multiplica("#4a4a86", 0.7 * u);
   }, { musica: "noite", tr: "funde", som: [[0.4, "sombra"]] }),
-  M27(45, 45, "ficou coberta de trevas até a hora nona.", 0, { usa: ["sexta2-morte", "ficou coberta de trevas até a hora nona.", { v: 1, z: 1.06 }] }),
-  M27("46a", 46, "Por volta da hora nona,", 0, { usa: ["15-morte", "À hora nona,", { v: 1, z: 1.05 }], tr: "funde", som: [[0.2, "vento"]] }),
+  M27(45, 45, "ficou coberta de trevas até as três horas da tarde.", 0, { usa: ["sexta2-morte", "ficou coberta de trevas até as três horas da tarde.", { v: 1, z: 1.06 }] }),
+  M27("46a", 46, "Por volta das três horas da tarde,", 0, { usa: ["15-morte", "Às três horas da tarde,", { v: 1, z: 1.05 }], tr: "funde", som: [[0.2, "vento"]] }),
   M27("46a", 46, "Jesus deu um grande grito:", 0, { usa: ["sexta2-morte", "Jesus deu um grande grito:", { v: 1, z: 1.05 }], som: [[0.2, "trovao"]] }),
   M27("46b", 46, "“Eli, Eli, lamma sabacthani?”, que quer dizer:", 0, { usa: ["sexta2-morte", "“Eli, Eli, lamma sabacthani?”, que quer dizer:", { v: 1, z: 1.04 }], som: [[0.3, "coro"]] }),
   M27("46b", 46, "“Meu Deus, meu Deus,", (t, d) => {
@@ -29,7 +29,7 @@ const planos = [
     return calvario([700, 960, 1.6], t, "noite", { semCidade: 1 }) + cam(c, clarao(540, 820, 560, 0.7) + `<path d="M-900 1090 H2000 V2400 H-900Z" fill="#3f3a5a"/><path d="M-900 1090 H2000 V1118 H-900Z" fill="#5a5478"/>` + g(830, 1092, 1.3, jarra2("#8a5a3a")) + g(lerp(560, 480, u), lerp(1040, 760, u), 2, esponja2()) + mao27(lerp(470, 390, u), lerp(1060, 790, u), -1, "#5f7088", PELE[3], 1.1));
   }),
   M27(48, 48, "em vinagre,", 0, { usa: ["15-morte", "ensopou uma esponja em vinagre,", { v: 1, z: 1.06 }], som: [[0.3, "agua"]] }),
-  M27(48, 48, "prendeu-a numa cana", 0, { usa: ["15-morte", "prendeu-a numa cana", { v: 1, z: 1.05 }] }),
+  M27(48, 48, "prendeu-a num caniço", 0, { usa: ["15-morte", "prendeu-a num caniço", { v: 1, z: 1.05 }] }),
   M27(48, 48, "e deu de beber a Jesus.", (t, d) => {
     const u = ease(t / 1), c = z27(t, d, 1.05, 1.15, 540, 640);
     return calvario(c, t, "noite", { luz: [540, 480, 800], semCidade: 1 }) + cam(c, clarao(540, 540, 420, 0.7) + cruz2(540, 1000, 1.15, t, { cabeca: -9 }) + vulto(P("homem", 230, 1160, 1.4, t, { pose: "ergue", cima: 0.7 }), "#1b1d3c") + g(352, 830, 0.78, vara2(430) + esponja2(-440, 1), lerp(-24, 12, u)));

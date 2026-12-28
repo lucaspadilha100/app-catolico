@@ -11,7 +11,7 @@ const contempla = (n, i) => ({ cara: i % 3 ? "feliz" : "surpresa", pose: ["ora",
 const tristes = (n, i) => ({ cara: "triste", pose: ["maos", "peito", "queixo"][i % 3], olhar: 0.6 });
 
 const planos = [
-  V(1, 12, "No primeiro dia dos pães ázimos,", (t, d) => {
+  V(1, 12, "No primeiro dia dos pães sem fermento,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return casaDentro(c, t) + cam(c, clarao(540, 900, 560, 0.5) + g(980, 1160, 1.35, `<path d="M-150 0 V-150 Q-140 -300 0 -300 Q140 -300 150 -150 V0Z" fill="#b5764a"/><path d="M-80 0 V-90 Q0 -180 80 -90 V0Z" fill="#3a1f18"/>${g(0, 0, 0.9, chama(t))}${g(36, 0, 0.6, chama(t + 1))}`) + P("mulher2", 640, 1200, 2.1, t, { pose: "leva", cara: "riso", olhar: [[0, 0.7], [1, -0.5]], mao: g(10, -26, 0.62, azimo()) }) + P("menino", 130, 1210, 2.2, t, { pose: [[0, "maos"], [0.8, "alegria"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + P("idoso", 350, 1200, 2, t, { pose: "maos", cara: "feliz", olhar: 0.7 }) + g(330, 1210, 1, mesa(330, vezes(5, (i) => g(-230 + i * 115, -34, 1 * pop(t, 0.1 + i * 0.15, 0.35), chato())))));
   }, { tr: "luz", musica: "caminho", som: [[0.3, "passaros"]] }),
@@ -27,7 +27,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return jerusalem([540, 740, 1.2], t, "dia", { semArvore: 1 }) + cam(c, ap("pedro", 300, 1370, 2.7, t, { pose: [[0, "maos"], [0.4, "acolhe"]], fala: 1, cara: "feliz", olhar: [[0, 0.7], [0.9, -0.2], [1.4, 0.7]] }) + ap("joao", 800, 1370, 2.65, t, { dir: -1, pose: "queixo", cara: "feliz", olhar: [[0, 0.5], [0.9, -0.4]], cima: 0.3 }));
   }),
-  V(2, 12, "o que é preciso para comeres a Páscoa?”", (t, d) => {
+  V(2, 12, "o que é preciso para comeres a ceia da Páscoa?”", (t, d) => {
     const n = pop(t, 0.1, 0.4), itens = [[-180, 60, () => chato(1.2)], [-50, 58, () => prato(0.9)], [80, 60, () => copo(1.3)], [190, 60, () => vela(t, 1, 1)]];
     return jerusalem([540, 740, 1.2], t, "dia", { semArvore: 1 }) + ap("joao", 540, 1490, 2.5, t, { pose: "maos", cara: "riso", olhar: [[0, -0.4], [1, 0.4]], cima: 0.9 }) + g(540, 520, 1.12 * n, `<circle cx="-120" cy="244" r="26" fill="#fff"/><circle cx="-82" cy="292" r="15" fill="#fff"/><rect x="-300" y="-200" width="600" height="400" rx="120" fill="#fff"/><rect x="-250" y="70" width="500" height="34" rx="12" fill="#a56d3f"/><path d="M-210 104 V168 M210 104 V168" stroke="#6b4426" stroke-width="20" stroke-linecap="round"/>${itens.map(([x, y, f], i) => g(x, y - 40 * (1 - pop(t, 0.5 + i * 0.28, 0.35)), pop(t, 0.5 + i * 0.28, 0.35), f())).join("")}`);
   }),
@@ -56,7 +56,7 @@ const planos = [
     return ruaDoCantaro([540, 780, 1], t) + cam(c, sobrado(t, 640, 1130, 1.25, 0, { aberta: 1 }) + clarao(480, 990, 300 * u, 0.7) + (u > 0.05 ? dono(lerp(480, 590, u), 1215, 2, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "maos", cara: "riso", olhar: 0.7 }) : "") + comCantaro(lerp(820, 880, ease(t)), 1225, 1.85, t, { dir: -1, cara: "feliz", olhar: 0.6 }) + ap("joao", 60, 1240, 2, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + ap("pedro", 255, 1250, 2.05, t, { pose: [[0, "maos"], [1, "peito"]], cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.6, "porta"]] }),
   V(6, 14, "‘O Mestre pergunta:", (t, d) => ruaDoCantaro([540, 740, 1.3], t) + ap("joao", 830, 1390, 2.6, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.2 }) + ap("pedro", 420, 1440, 3, t, { pose: [[0, "peito"], [0.6, "oferece"]], fala: 1, cara: "riso", olhar: 0.6 })),
-  V(6, 14, "Onde é a sala em que poderei comer a Páscoa", (t, d) => {
+  V(6, 14, "Onde é a sala em que poderei comer a ceia da Páscoa", (t, d) => {
     const c = chaves(t, [[0, 540, 940, 1.15], [d, 560, 620, 1.3]]), u = cl((t - 0.6) / 0.8);
     return rua(c, t, "tarde", 0) + cam(c, sobrado(t, 560, 1130, 1.25, u) + dono(230, 1215, 1.7, t, { pose: [[0, "maos"], [0.8, "alto"]], cara: "riso", olhar: 0.7, cima: 0.8 }));
   }, { tr: "funde" }),

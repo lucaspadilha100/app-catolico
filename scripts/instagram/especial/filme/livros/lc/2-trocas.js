@@ -32,7 +32,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return templo2(c, t, "ouro") + clarao(540, 820, 700, 0.6) + cam(c, comBebe("maria", 780, 1290, 2.6, t, { santo: 1, acordado: 1 }, { cara: [[0, "feliz"], [0.8, "surpresa"]], dir: -1, olhar: 0.6 }) + P("simeao", lerp(140, 270, sai(t / 0.6)), 1290, 2.6, t, { tomba: 4, pose: "peito", cara: [[0, "feliz"], [0.7, "surpresa"]], fala: 1, olhar: 0.8, k: 5 }));
   }),
-  L2("a", 34, "e para a salvação de muitos em Israel,", (t, d) => {
+  L2("a", 34, "e de salvação para muitos em Israel.", (t, d) => {
     const c = zum(t, d, 1.08, 1), q = (i) => ease((t - 0.35 - i * 0.18) / 0.45);
     return colinas(c, t, "ouro") + cam(c, clarao(540, 760, 800, 0.9) + raios(540, 760, 800, t, 22, 0.3) + P("jesus", 540, 1200, 2.4, t, { pose: "acolhe", cara: "riso", cima: -0.1 }) + [["idosa", -40], ["homem2", 200], ["mulher", 880], ["homem", 1120]].map(([n, x], i) => P(n, x, 1260, 1.85, t, { dir: i < 2 ? 1 : -1, tomba: 8 * (1 - q(i)), pose: q(i) > 0.4 ? "peito" : "cobre", cara: q(i) > 0.4 ? "riso" : "triste", olhar: 0.7, cima: 0.4, k: i * 2 })).join(""));
   }, { tr: "luz", som: [[0.4, "coro"]] }),

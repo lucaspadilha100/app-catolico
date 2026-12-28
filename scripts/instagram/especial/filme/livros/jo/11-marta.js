@@ -12,7 +12,7 @@ const planos = [
     const c = chaves(t, [[0, 300, 800, 1.12], [d, 640, 780, 1]]);
     return colinas(c, t, "tarde") + cam(c, g(860, 930, 0.95, temploLonge(1, 0)) + vezes(7, (i) => g(640 + i * 80, 960, 0.42, casa(190, 220 + (i % 3) * 50, TONS.dia[i % 4]))) + `<path d="M120 1240 Q520 1230 560 1100 Q600 1000 800 970 L860 970 Q690 1020 690 1110 Q680 1290 160 1330Z" fill="#efd9a0"/>` + [[-60, 1190, 1], [170, 1160, 0.9], [-280, 1160, 0.9]].map(([x, y, s], i) => g(x, y, s, casa(230, 250 + (i % 2) * 60, TONS.dia[i % 4], { luz: 0.6 }))).join("") + g(360, 1190, 1.2, oliveira(t, 1)));
   }, { tr: "funde", som: [[0.4, "passaros"]] }),
-  Q11(2, "18", "a uns quinze estádios de distância.)", (t, d) => {
+  Q11(2, "18", "a uns três quilômetros de distância.)", (t, d) => {
     const x = lerp(120, 940, t / d), c = [lerp(480, 600, t / d), LARGO ? 860 : 790, 1.05];
     return estrada11(c, t, "tarde") + cam(c, g(1110, 1000, 0.7, temploLonge(1, 0)) + vezes(8, (i) => g(60 + i * 130, 1270 - (i % 2) * 14, 0.5, pedra(0.7))) + P("idoso", x, 1230, 1.8, t, { anda: "anda", olhar: 0.7 }) + g(x - 210, 1235, 1.25, jumento(t, 1)));
   }, { som: [[0.2, "passos"], [0.9, "passos"]] }),

@@ -165,7 +165,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return areia5(c, t, "dia") + cam(c, g(670, 1190, 1.25, casaL6(t, { cor: "#f2c9a0" })) + P("homem", 260, 1250, 2.2, t, { k: 9, pose: "bate", cara: "riso", olhar: 0.6, roupa: TOLO6 }) + vezes(3, (i) => `<rect x="${-240 + i * 96}" y="1210" width="86" height="48" rx="8" fill="#d9b98a"/>`));
   }, { tr: "desliza", som: [[0.3, "batida"], [0.8, "batida"]] }),
-  L6("b", 49, "sobre terra solta.", (t, d) => {
+  L6("b", 49, "sobre terra solta, sem alicerce.", (t, d) => {
     const c = zum(t, d, 1.04, 1.14);
     return cenaCasa6(c, "dia", t, `<rect x="-1200" y="900" width="3500" height="1900" fill="#e9cf94"/><path d="M-1200 900 H2300 V940 Q540 970 -1200 940Z" fill="#f4e0b0"/>${vezes(90, (i) => `<circle cx="${n1(-560 + sem(i) * 2200)}" cy="${n1(960 + sem(i + 40) * 420)}" r="${n1(5 + sem(i + 80) * 8)}" fill="${i % 2 ? "#cfae6a" : "#f8ecc8"}"/>`)}`, g(540, 905, 1.35, casaL6(t, { cor: "#f2c9a0" }), S(t * 2) * 0.8) + vezes(18, (i) => { const q = (t * 0.8 + i / 18) % 1; return `<circle cx="${n1(270 + (i % 9) * 68 + S(i) * 20)}" cy="${n1(910 + 330 * q)}" r="9" fill="#fff3cf" opacity="${(1 - q).toFixed(2)}"/>`; }) + g(1230, 900, 1.2, palmeira(t)));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),

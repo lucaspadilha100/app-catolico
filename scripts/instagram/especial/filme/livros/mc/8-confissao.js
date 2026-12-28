@@ -30,7 +30,7 @@ const planos = [
     const x = 520 + t * 80, c = [x + 20, 790, 1.08], h = d * 0.45;
     return cesareia(c, t) + cam(c, [["andre", -400, 1190], ["joao", -230, 1225], ["pedro", -60, 1200]].map(([n, dx, y], i) => ap(n, x + dx, y, 2, t, { anda: "anda", cara: [[0, "feliz"], [h + i * 0.1, "surpresa"]], olhar: 0.7 })).join("") + P("jesus", x + 230, 1210, 2.25, t, { dir: t < h ? 1 : -1, anda: t < h ? "anda" : 0, pose: t < h ? undefined : "peito", cara: "feliz", fala: [[0, 0], [h, 1]], olhar: 0.6 }) + g(x + 470, 1255, 1.7, grilo(t)));
   }, { som: [[0.2, "passos"]] }),
-  V8(1, 27, "“Quem dizem os homens que eu sou?”", (t, d) => {
+  V8(1, 27, "“Quem os homens dizem que eu sou?”", (t, d) => {
     const q = Math.min(3, Math.floor(t / (d / 4))), gente = ["idosa", "homem2", "mulher", "idoso"], xs = [140, 410, 680, 940];
     return mercado([540 + t * 40, 790, 1.12], t) + gente.map((n, i) => P(n, xs[i], 1235 + (i % 2) * 18, 2.15, t, { pose: i === q ? "boca" : "peito", cara: i === q ? "surpresa" : i < q ? "riso" : "feliz", tomba: i === q ? 11 : 0, olhar: i === q ? 0.9 : i === q + 1 ? -0.7 : 0.5, k: i * 2 })).join("") + (q < 3 ? cochicho(t, xs[q] + 130, 740) : pergunta(930, 560, 170, t, d * 0.75));
   }, { tr: "desliza", som: [[0.4, "sombra"], [1.4, "risada"]] }),

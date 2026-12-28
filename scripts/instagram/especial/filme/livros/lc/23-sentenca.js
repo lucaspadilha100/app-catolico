@@ -23,11 +23,11 @@ const planos = [
     const c = zum(t, d, 1.1, 1.02);
     return pretorio([540, 740, 1.3], t, "dia") + sombrear(0.3) + cam(c, [[1, 180, 1], [0, 540, 1], [2, 890, -1], [3, -170, 1], [4, 1240, -1]].map(([i, x, l], k) => chefe(i, x, 1240 + (k === 1 ? 30 : 0), k === 1 ? 2.35 : 2.15, t, { dir: l, pose: k % 2 ? "cruzados" : "queixo", olhar: [[0, 0], [0.8, k % 2 ? -0.6 : 0.6]], cima: [[0, 0.4], [1.2, -0.2]] })).join(""));
   }),
-  L23(23, 15, "Herodes também não encontrou, pois eu vos mandei a ele,", (t, d) => {
+  L23(23, 15, "Herodes também não encontrou nenhum, quando eu vos mandei até ele.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return lembra23(corte(c, t, g(540, 1150, 2.1, trono) + herodes(540, 1125, 2.15, t, { pose: [[0, "queixo"], [0.8, "abre"]], cara: "sereno", olhar: [[0, -0.5], [1.2, 0.5]] }) + sold(1, 130, 1200, 1.9, t, { pose: "cruzados", olhar: 0.4 }) + sold(2, 950, 1200, 1.9, t, { dir: -1, pose: "cruzados", olhar: 0.4 })), 0.6);
   }, { tr: "luz" }),
-  L23(23, 15, "e nada se provou contra este homem que mereça a morte.", (t, d) => {
+  L23(23, 15, "E nada se provou contra este homem que mereça a morte.", (t, d) => {
     const u = ease(t / (d * 0.6)), c = zum(t, d, 1, 1.07);
     return parede(t, "dia") + cam(c, clarao(540, 700, 800, 0.9) + rolo23(540, lerp(700, 610, u), 1.35, u) + `<path d="M-900 1160 H2000 V2400 H-900Z" fill="#8a5a34"/><path d="M-900 1160 H2000 V1196 H-900Z" fill="#a9713f"/>` + g(180, 1170, 1.4, vela15(t)));
   }, { tr: "funde" }),

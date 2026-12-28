@@ -17,7 +17,7 @@ const planos = [
   }),
   L22(15, 15, "antes da minha Paixão.", QCE("antes da minha Paixão.”"), { som: [[0.3, "vento"]] }),
   L22(16, 16, "Pois eu vos digo:", (t, d) => fala22(t, d, { pose: [[0, "peito"], [1, "acolhe"]], olhar: [[0, -0.5], [1.3, 0.5]] })),
-  L22(16, 16, "não a comerei mais, até que ela se cumpra no Reino de Deus.”", (t, d) => {
+  L22(16, 16, "não comerei mais esta Páscoa, até que ela se cumpra no Reino de Deus.”", (t, d) => {
     const u = ease(t / d), c = [540, lerp(860, 780, u), 1.03];
     return gloria22(c, t, 520, u) + cam(c, nuvens(t, 1000, 9, "#ffe3b0"), 0.7) + cam(c, gente22(t, [["idosa", -240, 1160, 1.7, { pose: "ora", olhar: 0.7 }], ["homem2", -70, 1170, 1.75, { pose: "peito", olhar: 0.7 }], ["mulher", 110, 1180, 1.8, { pose: "alegria", olhar: 0.7 }], ["menino", 270, 1190, 1.7, { pose: "maos", olhar: 0.7 }], ["menina", 810, 1190, 1.7, { dir: -1, pose: "maos", olhar: 0.7 }], ["homem", 970, 1180, 1.8, { dir: -1, pose: "alegria", olhar: 0.7 }], ["mulher2", 1150, 1170, 1.75, { dir: -1, pose: "peito", olhar: 0.7 }], ["idoso", 1320, 1160, 1.7, { dir: -1, pose: "ora", olhar: 0.7 }]]) + J(540, 1190, 2.2, t, { pose: "bencao", roupa: VESTE }) + `<path d="M-900 1070 H2000 V1150 H-900Z" fill="#fffaf0"/><path d="M-900 1066 H2000" stroke="${OURO}" stroke-width="12"/>` + nuvens(t, 1210));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

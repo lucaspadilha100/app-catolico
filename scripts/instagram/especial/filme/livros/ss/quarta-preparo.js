@@ -4,7 +4,7 @@ const cesto = (s = 1, c = "") => g(0, 0, s, c + `<path d="M-74 -8 H74 L56 50 H-5
 const compras = `<path d="M-40 -12 q-14 -44 6 -66 q18 28 8 66Z M-14 -12 q-6 -52 14 -78 q20 34 6 78Z" fill="#6fa85a"/><circle cx="38" cy="-22" r="26" fill="#e8c188"/><circle cx="38" cy="-22" r="20" fill="#f8e6bd"/>`;
 
 const planos = [
-  Q(26, "Mt 26,17", "No primeiro dia dos pães ázimos,", (t, d) => {
+  Q(26, "Mt 26,17", "No primeiro dia dos pães sem fermento,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return casaDentro(c, t) + cam(c, clarao(540, 900, 560, 0.5) + P("mulher2", 760, 1200, 2.05, t, { dir: -1, pose: "amassa", cara: "riso", olhar: [[0, 0.5], [1, -0.4]], cima: -0.3 }) + P("idosa", 260, 1200, 1.95, t, { pose: "leva", cara: "feliz", olhar: 0.7, mao: g(10, -26, 0.62, azimo()) }) + P("menina", 980, 1215, 1.9, t, { dir: -1, pose: [[0, "maos"], [0.8, "alegria"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + P("menino", 40, 1220, 1.9, t, { pose: "maos", cara: "riso", olhar: 0.7, cima: 0.4 }) + g(540, 1215, 1, mesa(440, vezes(7, (i) => g(-300 + i * 100, -34, pop(t, 0.1 + i * 0.13, 0.35), chato(0.9)))))) + poeira(t, 12, "#fff0c0");
   }, { tr: "luz", som: [[0.3, "passaros"]] }),

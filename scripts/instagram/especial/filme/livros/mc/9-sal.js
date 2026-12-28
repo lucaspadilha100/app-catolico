@@ -23,7 +23,7 @@ POSES.salpica = (t) => ({ d: [92, -150 + S(t * 12) * 7], e: [-58, -84] });
 POSES.prova = (t) => ({ d: [36, -168 + S(t * 5) * 4], e: [-58, -84], frente: 1 });
 
 const planos = [
-  Q(1, 42, "Se alguém escandalizar", (t, d) => {
+  Q(1, 42, "Se alguém levar ao pecado", (t, d) => {
     const x = lerp(330, 780, t / d), c = [540, 790, 1.03];
     return colinas(c, t, "tarde") + multiplica("#8a7a9a", 0.3) + cam(c, chao() + P("menino", -90 + 60 * t, 1200, 1.8, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + fulano(x, 1200, 2.3, t, { anda: "anda", cara: "serio", olhar: [[0, 0.6], [d * 0.6, -0.7]], cima: [[0, -0.3], [d * 0.6, 0]] }) + g(420, 1262, 0.75, pedra(0.8)));
   }, { tr: "funde", musica: "noite", som: [[0.1, "batida"], [0.6, "passos"]] }),
@@ -60,7 +60,7 @@ const planos = [
     const h = d * 0.42, v = t > h, c = [540, 790, 1.06], x = v ? 480 - 130 * ease((t - h) / (d - h)) : 480;
     return caminhoEscuro(c, t) + cam(c, clarao(60, 900, 620 * ease((t - h) / 0.6), 0.8) + [0, 1, 2].map((i) => { const u = cl((t - h * 0.8 - i * 0.07) / 0.35); return g(600 + i * 70, lerp(990, 1225 + (i % 2) * 26, u * u), 1.4, bolsa(), u * (i - 1) * 40); }).join("") + g(660, 1270, 1.3, op(ease((t - h) / 0.3), moedas(9))) + fulano(x, 1220, 2.4, t, { dir: v ? -1 : 1, anda: t > h + 0.35 ? "anda" : 0, pose: t < h * 0.8 ? "oferece" : t < h + 0.35 ? "alegria" : "solta", cara: v ? (t > h + 0.5 ? "feliz" : "surpresa") : "surpresa", olhar: 0.7 }));
   }, { som: [[0.8, "batida"], [1.4, "passos"]] }),
-  Q(5, 44, "onde o verme que os rói não morre", (t, d) => {
+  Q(5, 44, "onde o verme não morre", (t, d) => {
     const u = ease(t / (d * 0.85)), c = [540, 790, lerp(1, 1.1, t / d)];
     return ret("#15112a") + cam(c, `<rect x="-1500" y="-900" width="4080" height="3600" fill="#2a2140"/>` + clarao(540, 760, 700, 0.35 + 0.4 * (1 - u)) + `<path d="M-900 500 Q-100 420 330 480 T1100 400 T2200 440" stroke="#1d1733" stroke-width="44" fill="none" stroke-linecap="round"/><path d="M450 470 Q520 520 575 ${n1(560 + 30 * u)}" stroke="#1d1733" stroke-width="16" fill="none"/>` + g(540, 860 + 30 * u, 1.9, maca(u), S(t * 1.6) * 3 * (1 - u * 0.5))) + folhas(t, 540, 480, 10);
   }, { tr: "funde", som: [[0.2, "vento"]] }),
@@ -89,7 +89,7 @@ const planos = [
     const x = lerp(560, 330, t / d), c = [540, 790, 1.06];
     return caminhoEscuro(c, t, 960) + cam(c, clarao(20, 860, 860 * ease(t / 0.5), 0.95) + P("homem", x, 1220, 2.4, t, { dir: -1, anda: "corre", cara: "feliz", olhar: 0.7, cima: 0.3, k: 6, roupa: { tunica: "#d98a4a", manto: "#4f7fa8", faixa: "#6b3a1c", pele: 3, cabelo: "#3a2413" } }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.7, "passos"]] }),
-  Q(8, 46, "onde o verme que os rói não morre", (t, d) => {
+  Q(8, 46, "onde o verme não morre", (t, d) => {
     const c = [540, 800, lerp(1.02, 1.12, t / d)];
     return ret("#15112a") + cam(c, `<rect x="-1500" y="-900" width="4080" height="3600" fill="#2a2140"/>`, 0.1) + cam(c, monte(1000, 46, 1, "#221a38"), 0.4) + cam(c, clarao(540, 820, 620, 0.35) + `<path d="M-900 1150 Q540 1110 2000 1150 V2400 H-900Z" fill="#1d1733"/><path d="M390 1160 Q440 940 400 760 Q300 700 230 560 M430 800 Q470 640 420 480 M560 780 Q640 640 610 450 M600 820 Q760 740 830 600 M640 1160 Q590 960 620 790 Q560 740 500 760 Q420 760 400 800" fill="#4a3550" stroke="#4a3550" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/><path d="M400 1160 Q440 940 404 790 Q430 700 470 730 Q510 660 552 726 Q610 690 622 790 Q590 960 640 1160Z" fill="#5a4360"/><path d="M470 1150 Q486 ${n1(1090 - 150 * ease(t / d))} 520 ${n1(1070 - 190 * ease(t / d))} Q566 ${n1(1090 - 130 * ease(t / d))} 574 1150Z" fill="#120e22"/>${[[428, 700, 12], [446, 640, 9], [606, 640, 12], [690, 690, 9], [436, 960, 11]].map(([x, y, r], i) => `<circle cx="${x}" cy="${y}" r="${n1(r * pop(t, 0.2 + i * 0.3, 0.3))}" fill="#120e22"/>`).join("")}`) + folhas(t, 540, 480, 12);
   }, { tr: "funde", som: [[0.2, "vento"]] }),
@@ -113,7 +113,7 @@ const planos = [
     const c = [540, 790, lerp(1, 1.12, t / d)];
     return ret("#0d0a1c") + cam(c, `<rect x="-1500" y="-900" width="4080" height="3600" fill="#1a1530"/><path d="M-900 1160 V640 Q-300 420 100 520 Q540 260 960 500 Q1500 420 2000 700 V1160Z" fill="#2e2548"/><path d="M280 1160 V860 Q540 520 800 860 V1160Z" fill="#0b0818"/>` + brasa(540, 1060, 330, t, 0.9) + `<path d="M-900 1150 Q540 1110 2000 1150 V2400 H-900Z" fill="#241c3c"/>` + vezes(12, (i) => { const u = i / 11, b = 0.6 + 0.4 * Math.abs(S(t * 5 + i)); return `<ellipse cx="${n1(lerp(-60, 540, u) + S(u * 6) * 60)}" cy="${n1(lerp(1330, 1150, u))}" rx="${n1(lerp(34, 14, u))}" ry="${n1(lerp(20, 8, u))}" fill="${OURO}" stroke="#b8862f" stroke-width="3" opacity="${b.toFixed(2)}"/>`; }) + seco(60, 1180, 1.2) + seco(1030, 1180, 1.2, 1));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  Q(11, 48, "onde o verme que os rói não morre", (t, d) => {
+  Q(11, 48, "onde o verme não morre", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)], w = (y) => S(t * 2 + y * 0.01) * 14;
     return casaDentro(c, t, { noite: 1 }) + multiplica("#5a4a7a", 0.45) + cam(c, clarao(540, 760, 560, 0.4) + `<path d="M170 470 H910" stroke="#6b4426" stroke-width="24" stroke-linecap="round"/><path d="M240 474 H840 L${n1(850 + w(900))} 1090 L${n1(780 + w(800))} 1050 L${n1(700 + w(700))} 1110 L${n1(610 + w(600))} 1056 L${n1(520 + w(500))} 1104 L${n1(430 + w(400))} 1050 L${n1(340 + w(300))} 1100 L${n1(232 + w(200))} 1060Z" fill="#7a4a8a"/><path d="M240 560 H846 M238 600 H848" stroke="${OURO}" stroke-width="12" opacity=".7"/>` + vezes(11, (i) => `<ellipse cx="${n1(300 + sem(i) * 480)}" cy="${n1(650 + sem(i + 7) * 340)}" rx="${n1((18 + sem(i + 3) * 26) * pop(t, i * 0.14, 0.35))}" ry="${n1((14 + sem(i + 9) * 22) * pop(t, i * 0.14, 0.35))}" fill="#4a3a5e"/>`) + [0, 1, 2].map((i) => g(540 + S(t * 2.2 + i * 2.1) * 280, 700 + C(t * 1.7 + i * 2) * 160, 0.7, borboleta(t + i, "#cbb9a0"))).join(""));
   }, { tr: "funde", som: [[0.2, "vento"]] }),

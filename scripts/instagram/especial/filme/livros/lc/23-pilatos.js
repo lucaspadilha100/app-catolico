@@ -6,7 +6,7 @@ const planos = [
   }, { tr: "luz", som: [[0.3, "passos"]] }),
   L23(1, 1, "e levaram Jesus a Pilatos.", JUD("levaram-no e o entregaram ao governador Pôncio Pilatos."), { tr: "funde", som: [[0.2, "passos"]] }),
   L23(2, 2, "E começaram a acusá-lo:", (t, d) => pretorio([400, 720, 1.45], t, "dia") + sombrear(0.2) + chefe(4, 820, 1420, 2.7, t, { dir: -1, pose: "queixo", olhar: 0.7 }) + chefe(3, 330, 1440, 2.95, t, { pose: [[0, "maos"], [0.6, "acolhe1"]], fala: [[0, 0], [0.6, 1]], olhar: [[0, 0], [0.6, 0.7]] }), { tr: "funde", musica: "tenso" }),
-  L23(3, 2, "“Descobrimos que este homem está pervertendo a nossa nação.", PIL1("“Descobrimos que este homem está pervertendo a nossa nação."), { tr: "funde", som: [[0.3, "passos"]] }),
+  L23(3, 2, "“Descobrimos que este homem está revoltando a nossa nação.", PIL1("“Descobrimos que este homem está revoltando a nossa nação."), { tr: "funde", som: [[0.3, "passos"]] }),
   L23(3, 2, "Ele proíbe pagar o imposto a César", PIL1("Ele proíbe pagar o imposto a César")),
   L23(3, 2, "e diz que é o Cristo Rei.”", PIL1("e diz que é o Cristo Rei.”"), { pausa: 0.5 }),
   L23(4, 3, "Pilatos lhe perguntou: “Tu és o rei dos judeus?”", PIL1("“Tu és o rei dos judeus?”"), { tr: "funde", pausa: 0.5 }),

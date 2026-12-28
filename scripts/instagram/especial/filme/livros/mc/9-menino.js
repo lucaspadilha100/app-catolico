@@ -70,7 +70,7 @@ const planos = [
     const h = d * 0.5, s = lerp(2.9, 3.3, ease(t / d));
     return aldeia([540, 740, 1.4], t) + clarao(820, 800, 700, 0.6) + P("jesus", 870, 1450, 2.9, t, { dir: -1, pose: [[0, "peito"], [h, "estende"]], cara: "triste", olhar: 0.7 }) + pai(310, 1470 + (s - 2.9) * 120, s, t, { pose: [[0, "maos"], [h, "cobre"], [d - 0.6, "peito"]], fala: t < h ? 1 : 0, cara: "triste", lagrima: 1, olhar: 0.6, cima: [[0, 0.1], [h, -0.7]] });
   }, { tr: "funde" }),
-  Q(5, 18, "e vai definhando.", (t, d) => {
+  Q(5, 18, "e vai perdendo as forças.", (t, d) => {
     const u = ease(t / (d * 0.9)), c = [540, 780, lerp(1.02, 1.12, t / d)];
     return casaDentro(c, t) + escuro(0.3 + 0.25 * u) + cam(c, g(860, 890, 1.35, planta(t, u)) + `<rect x="700" y="1000" width="330" height="26" rx="10" fill="#6b4426"/><path d="M740 1020 V1190 M990 1020 V1190" stroke="#6b4426" stroke-width="20"/>` + rapaz(430, 1225, 2.7, t, { ajoelha: [[0, 0], [d * 0.7, 1]], pose: "carrega", cara: "triste", olhar: 0.7, cima: [[0, 0.2], [d, -0.7]], tomba: 8 * u }));
   }, { som: [[0.2, "vento"]] }),
@@ -116,7 +116,7 @@ const planos = [
     const u = ease((t - 0.1) / 0.6), c = [540, lerp(790, 850, u), lerp(1.05, 1.18, u)];
     return aldeia(c, t, "tempestade") + escuro(0.5) + cam(c, fumaca(560, 1160, 1.5, t * 1.4, 0.8) + pai(lerp(150, 420, sai(t / 0.8)), 1195, 2.4, t, { ajoelha: [[0, 0], [0.7, 1]], pose: [[0, "estende"], [0.6, "maos"]], cara: "surpresa", olhar: 0.5, cima: -0.7 }) + erguido(700, 1235, 2.5, t, 1 - u, { cara: "triste", pose: "peito" })) + rajada(t, 8);
   }, { som: [[0.1, "vento"]] }),
-  Q(10, 20, "onde rolava, babando.", (t, d) => {
+  Q(10, 20, "onde rolava, espumando pela boca.", (t, d) => {
     const c = chaves(t, [[0, 700, 780, 1.1], [d, 430, 770, 1.2]]);
     return aldeia(c, t, "tempestade") + escuro(0.45) + cam(c, clarao(260, 820, 640, 0.9) + povo(t, [-300, -120, 700, 1240, 1420], 1110, 1.8, (i) => ({ dir: i < 2 ? 1 : -1, pose: "cobre", cara: "triste", cima: -0.4 })) + P("mulher", 960, 1215, 2.2, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.5, cima: -0.5 }) + P("menina", 850, 1245, 2, t, { pose: "cobre", cara: "reza", tomba: 10 }) + fumaca(640, 1290, 1, t * 1.4, 0.8) + P("jesus", lerp(180, 330, t / d), 1225, 2.55, t, { anda: "anda", pose: "estende", cara: "triste", olhar: 0.8, cima: -0.5, balanca: -0.8 })) + rajada(t, 7);
   }, { som: [[0.2, "vento"]] }),

@@ -3,7 +3,7 @@ const doisE = (t, x, y, s, f = () => ({}), a = 270) => viajante(0, x - a, y, s, 
 const planos = [
   L24(20, 13, "Naquele mesmo dia,", EMA("Naquele mesmo dia,"), { tr: "funde" }),
   L24(20, 13, "dois discípulos iam para uma aldeia chamada Emaús,", EMA("dois discípulos iam para uma aldeia chamada Emaús,"), { tr: "funde", som: [[0.2, "passos"], [1.1, "passos"]] }),
-  L24(20, 13, "a sessenta estádios de Jerusalém.", EMA("a sessenta estádios de Jerusalém."), { tr: "funde", pausa: 0.4 }),
+  L24(20, 13, "a uns onze quilômetros de Jerusalém.", EMA("a uns onze quilômetros de Jerusalém."), { tr: "funde", pausa: 0.4 }),
   L24(21, 14, "No caminho,", (t, d) => {
     const x = 540 + t * 60, c = [x, 780, 1.04];
     return estrada(c, t, "dia") + cam(c, vezes(5, (i) => g(-500 + i * 560, 1140, 1.6, oliveira15(t, i))) + viajante(1, x - 200, 1265, 2.35, t, { anda: "anda", pose: "prega", fala: t % 2 < 1 ? 1 : 0, cara: "triste", olhar: 0.7 }) + viajante(0, x + 190, 1255, 2.3, t, { anda: "anda", pose: "queixo", fala: t % 2 < 1 ? 0 : 1, cara: "triste", olhar: -0.7 }));

@@ -20,7 +20,7 @@ const planos = [
     const x = 560 + t * 30, c = [lerp(500, 580, t / d), 790, lerp(1.02, 1.1, t / d)];
     return viela(c, t, "tarde") + cam(c, vulto(P("mulher", 90, 1140, 1.5, t, { pose: "ora", k: 3 }) + P("idoso", 1010, 1140, 1.5, t, { dir: -1, pose: "maos", k: 6 }), "#8f5f5c") + clarao(x, 800, 620, 0.85) + comCruz2(x, 1225, 2.2, t, { cara: "triste", olhar: 0.3, cima: -0.2 }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  Q(2, "ele saiu para o lugar chamado Calvário.”", (t, d) => {
+  Q(2, "Jesus saiu para o lugar chamado Calvário.”", (t, d) => {
     const x = 300 + t * 62, c = [lerp(500, 590, t / d), 790, 1.03];
     return LADEIRA(c, t, "tarde", { luz: [820, 520, 800] }) + cam(c, clarao(x, 960, 460, 0.85) + comCruz2(x, 1205, 1.6, t, { cara: "triste" }) + soldadoV(2, x + 360, 1165, 1.35, t, { anda: "anda", olhar: -0.2 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "vento"]] }),

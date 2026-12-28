@@ -8,7 +8,7 @@ const missa = (t, c, eleva, o = {}) => igreja(c, t) + cam(c, eleva[0] + P("padre
 const PAULO = { tunica: "#b5653f", manto: "#3f6a5a", pele: 0, cabelo: "#54361d", calvo: 1, barba: 2, faixa: "#6b3a22" };
 
 const planos = [
-  L(1, "Lc 22,7", "Chegou o dia dos pães ázimos,", (t, d) => {
+  L(1, "Lc 22,7", "Chegou o dia dos pães sem fermento,", (t, d) => {
     const c = zum(t, d, 1, 1.08), k = S(t * 6);
     return cam(c, `<rect x="-900" y="-900" width="2900" height="3400" fill="#dcb27e"/>${vezes(24, (i) => `<rect x="${-860 + (i % 6) * 420 + (Math.floor(i / 6) % 2) * 200}" y="${60 + Math.floor(i / 6) * 200}" width="280" height="96" rx="16" fill="#000" opacity=".045"/>`)}` + clarao(540, 700, 760, 0.6) + P("mulher", 540, 1230, 2.5, t, { pose: "amassa", cara: "feliz", olhar: [[0, 0], [1, 0.6]], cima: -0.4 }) + P("menina", 950, 1260, 2.3, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.2 }) + P("idosa", 110, 1230, 2.1, t, { pose: "leva", cara: "feliz", olhar: 0.7 }) + `<rect x="-900" y="1035" width="2900" height="60" fill="#a56d3f"/><rect x="-900" y="1090" width="2900" height="700" fill="#8a5530"/>` + g(540 + k * 6, 1030, [1.5 + k * 0.08, 1.2 - k * 0.08], chato(1.3)) + [-330, -120, 130, 330, 760, 930, 1150, 1330].map((x, i) => g(x, 1026, 1.25 * pop(t, 0.1 + i * 0.12, 0.4), chato())).join(""));
   }, { tr: "luz", som: [[0.3, "passaros"]] }),

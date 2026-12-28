@@ -44,7 +44,7 @@ const planos = [
     const u = ease(t / d), c = zoom2(t, d, 1.02, 1.08);
     return LADEIRA(c, t, "ouro", { luz: [540, 520, 1000], semCidade: 1 }) + cam(c, clarao(640, 700, 620, 0.8) + g(660, 1190, 2.9, oliveira15(t, 1, ["#6f9a4f", "#84b05f", "#a4cc7c"])) + `<g opacity="${n1(0.75 * u)}">${sombraDaCruz(330, 1560, 0.9, -14, 0.45)}</g>` + halo(275, 1205 - 226 * 1.7, 82 * 1.7, 0.9) + comMadeiro(270, 1205, 1.7) + jesus2(270, 1205, 1.7, t, { pose: "segura", cara: "triste", olhar: 0.5, roupa: { aureola: 0 } }));
   }, { tr: "luz" }),
-  L23(46, 31, "o que não acontecerá com a seca?”", (t, d) => {
+  L23(46, 31, "o que vai acontecer com a árvore seca?”", (t, d) => {
     const c = zoom2(t, d, 1.02, 1.12);
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 700, 760, 0.8), 0.2) + cam(c, nuvens15(t * 1.6, "#8a5f80", 0.8), 0.2) + cam(c, monte(1040, 40, 1.4, "#a8644a"), 0.5) + cam(c, `<path d="M-1200 1160 Q540 1120 2300 1160 V2400 H-1200Z" fill="#8a5048"/>${vezes(9, (i) => `<path d="M${-700 + i * 260} ${1230 + (i % 2) * 40} l60 -16 l40 26 l70 -14" stroke="#5f3c44" stroke-width="7" fill="none" opacity=".6"/>`)}` + g(540, 1200, 1.35, seca23(t))) + rajada(t, 5);
   }, { tr: "funde", pausa: 1, som: [[0.2, "vento"]] }),

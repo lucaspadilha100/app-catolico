@@ -38,7 +38,7 @@ const planos = [
     const u = ease(t / d);
     return parede(t) + clarao(540, 640, 1100, 0.9) + op(0.35 + 0.4 * u, raios(540, 640, 1300, t, 28, 0.8)) + rei15(540, 1500, lerp(3.4, 3.6, u), t, { pose: "maos", cara: [[0, "reza"], [0.8, "sereno"]], olhar: 0, cima: [[0, -0.3], [1.2, 0.15]] });
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  V15(19, "Batiam na cabeça dele com uma cana,", (t, d) => {
+  V15(19, "Batiam na cabeça dele com um caniço,", (t, d) => {
     const u = cl((t - 0.3) / 0.6), c = [540, 800, lerp(1, 1.1, t / d)];
     return patio(c, t, "tarde") + multiplica("#6a5a80", 0.5) + cam(c, clarao(340, 960, 460, 0.6) + g(lerp(560, 470, u), lerp(860, 1075, u * u) - 40 * Math.abs(S(u * 9)) * (1 - u), 1.5, cana(1, lerp(-20, -92, u))) + sold(1, 800, 1200, 2.35, t, { pose: [[0, "maos"], [0.7, "nosOlhos"]], cara: "triste", olhar: [[0, -0.5], [0.8, 0.7]], cima: -0.4, inclina: 7 }));
   }, { tr: "funde", som: [[0.7, "sombra"]] }),

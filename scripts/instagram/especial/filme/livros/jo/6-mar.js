@@ -45,7 +45,7 @@ const planos = [
     const c = [540, 790, 1.02];
     return bravo6(c, t, bote6(t, 540, 1175, 1.95, aBordo(t, remar([["andre", -195], ["tiago", -70], ["simao", 65], ["pedro", 195]], (i) => (Math.floor(t * 3 + i) % 3 ? "serio" : "surpresa")), 1), { f: 1.8, vel: 2.2, extra: remos6(t, [-215, -90, 45, 165], 6) }) + espuma6(t, 1230)) + rajada(t, 7) + vezes(5, (i) => { const v = (t * 1.1 + i / 5) % 1; return `<circle cx="${n1(260 + i * 130)}" cy="${n1(740 + 200 * v * v)}" r="${n1(8 * (1 - v) + 2)}" fill="#bfe6ff" opacity="${n1(1 - v)}"/>`; });
   }, { som: [[0.2, "agua"], [1.1, "vento"]] }),
-  V6("a", 19, "uns vinte e cinco ou trinta estádios,", (t, d) => {
+  V6("a", 19, "uns cinco quilômetros,", (t, d) => {
     const u = t / d, c = [540, 790, lerp(1.06, 1, u)], x = lerp(120, 560, u);
     return bravo6(c, t, clarao(x, 1060, 340, 0.5) + bote6(t, x, 1110, 0.62, aBordo(t, remar([["andre", -190], ["tiago", -65], ["simao", 65], ["pedro", 190]], () => "serio"), 1), { f: 1.6, vel: 2.4, extra: remos6(t, [-215, -90, 45, 165], 7) }), { escuro: 0.3 }) + ondao(t, 1230, "#2c5a94", 70) + espuma6(t, 1180) + rajada(t, 9);
   }, { som: [[0.3, "agua"], [1.4, "trovao"]] }),

@@ -32,7 +32,7 @@ const planos = [
   M26("f", 62, "a essas acusações contra ti?”", 0, { usa: [S14, "a essas acusações contra ti?”"] }),
   M26("g", 63, "Mas Jesus ficou calado.", 0, { usa: [S14, "Mas ele ficou em silêncio"], tr: "funde", silencio: 1.2 }),
   M26("g", 63, "O sumo sacerdote lhe disse:", 0, { usa: [S14, "O sumo sacerdote o interrogou de novo:"], tr: "funde" }),
-  M26("g", 63, "“Pelo Deus vivo, eu te ordeno sob juramento:", (t, d) => {
+  M26("g", 63, "“Em nome do Deus vivo, eu te ordeno:", (t, d) => {
     const c = zum(t, d, 1.04, 1.14), u = ease((t - 0.3) / 0.8);
     return conselho(c, t) + op(0.7 * u, feixe(560, -300, 560, 1260, 110, 420, 0.7)) + cam(c, clarao(540, 480, 560, 0.7 * u) + chefe(0, 540, 1300, 2.6, t, { dir: 1, pose: [[0, "maos"], [0.4, "jura26"]], cara: "serio", fala: 1, olhar: 0.3, cima: [[0, 0], [0.5, 0.9]] }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),

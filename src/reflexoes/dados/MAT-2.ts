@@ -342,7 +342,7 @@ const parte: ParteDasReflexoes = {
     "MAT 24:42-51": {
       paragrafos: [
         "Jesus pede vigilância: “Vigiai, portanto, porque não sabeis a que hora virá o vosso Senhor.” Compara a sua vinda à de um ladrão, que não avisa a hora, e fala de dois servos a quem o senhor confiou a sua casa. O fiel cuida dos companheiros e lhes dá o alimento no tempo certo. O mau pensa que o senhor vai demorar e começa a maltratar os outros e a beber com os bêbados.",
-        "Vigiar não é viver com medo do fim, nem fazer contas sobre datas. É estar ocupado com o que o Senhor nos confiou, cada dia, como se ele pudesse chegar a qualquer momento. O servo mau não se perdeu de uma vez: começou com um pensamento, “Meu senhor demora a vir”. O descuido com Deus abre caminho para o descuido com os irmãos.",
+        "Vigiar não é viver com medo do fim, nem fazer contas sobre datas. É estar ocupado com o que o Senhor nos confiou, cada dia, como se ele pudesse chegar a qualquer momento. O servo mau não se perdeu de uma vez: começou com um pensamento, “Meu senhor vai demorar”. O descuido com Deus abre caminho para o descuido com os irmãos.",
         "Cada um de nós recebeu uma casa para cuidar: a família, o trabalho, a comunidade. Ser fiel no pouco de cada dia é a melhor maneira de esperar o Senhor, que vem ao nosso encontro na hora da morte e virá no fim dos tempos (CIC 1021, 1040).",
       ],
       pergunta: "Se o Senhor chegasse hoje, como ele me encontraria cuidando do que me confiou?",
@@ -390,7 +390,7 @@ const parte: ParteDasReflexoes = {
     "MAT 28:1-10": {
       paragrafos: [
         "Ao amanhecer do primeiro dia da semana, Maria Madalena e a outra Maria vão ver o sepulcro. A terra treme, um anjo do Senhor remove a pedra e senta-se sobre ela. Os guardas ficam como mortos, mas o anjo diz às mulheres: “Não tenhais medo!” Jesus não está ali: ressuscitou, como tinha dito.",
-        "As mulheres correm, com medo e grande alegria, para levar a notícia aos discípulos. No caminho, o próprio Jesus vem ao seu encontro. Elas abraçam os seus pés e o adoram. Não é um fantasma nem uma lembrança: é o mesmo Jesus crucificado, vivo, com um corpo verdadeiro e glorioso (CIC 645). Ele as envia: “Ide, levai a notícia aos meus irmãos.” E chama de irmãos aqueles que o tinham abandonado.",
+        "As mulheres correm, com medo e grande alegria, para levar a notícia aos discípulos. No caminho, o próprio Jesus vem ao seu encontro. Elas abraçam os seus pés e o adoram. Não é um fantasma nem uma lembrança: é o mesmo Jesus crucificado, vivo, com um corpo verdadeiro e glorioso (CIC 645). Ele as envia: “Ide avisar os meus irmãos.” E chama de irmãos aqueles que o tinham abandonado.",
         "A Ressurreição é o centro da nossa fé (CIC 638). A pedra que parecia fechar tudo foi removida. Jesus vai adiante dos discípulos para a Galileia, onde tudo tinha começado; também na nossa vida de todos os dias ele vai à frente, e é ali que o encontramos. Como as primeiras testemunhas, somos enviados a anunciar, com a vida e com a palavra, que Cristo ressuscitou.",
       ],
       pergunta: "Que pedra eu preciso entregar hoje ao Senhor ressuscitado?",

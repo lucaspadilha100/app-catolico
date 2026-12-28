@@ -16,7 +16,7 @@ const planos = [
     const u = ease((t - 0.3) / 1), c = zoom(t, d, 1.02, 1.12, 540, 800);
     return calvario(c, t, "tarde", { luz: [540, 460, 900], semCidade: 1 }) + cam(c, clarao(540, 840, 620, 0.9) + soldadoV(0, 190, 1215, 1.95, t, { pose: "maos", cara: "sereno", olhar: 0.5, cima: -0.4 }) + jesus2(520, 1235, 2.2, t, { pose: "amarrado", cara: "triste", olhar: 0, cima: [[0, 0], [1.2, -0.3]], roupa: u > 0.35 ? SEM_MANTO : {} }) + soldadoV(1, lerp(800, 880, u), 1225, 2, t, { dir: -1, pose: "leva", cara: "sereno", olhar: 0.5, cima: -0.3 }) + (u > 0.3 ? op((u - 0.3) * 4, g(lerp(620, 760, u), lerp(900, 960, u), 0.7, mantoVermelho())) : ""));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  Q(1, "“Fizeram delas quatro partes,", (t, d) => {
+  Q(1, "“E as dividiram em quatro partes,", (t, d) => {
     const c = [540, 780, lerp(0.92, 1.12, t / d)], u = ease((t - 0.2) / 0.8);
     return ret("#a98c74") + cam(c, vezes(18, (i) => `<rect x="${-560 + (i % 6) * 390 + (Math.floor(i / 6) % 2) * 160}" y="${240 + Math.floor(i / 6) * 330}" width="370" height="310" rx="26" fill="${i % 2 ? "#b89b82" : "#a08268"}" opacity=".7"/>`) + clarao(540, 740, 760, 0.5) + [[-1, -1], [1, -1], [-1, 1], [1, 1]].map(([a, b], i) => g(540 + a * lerp(60, 230, u), 740 + b * lerp(50, 205, u), 1.65, pano2(...PARTES4[i]), a * b * 5 * u)).join("") + `<g opacity="${n1(0.8 * u)}">${sombraDaCruz(540, 1500, 1.1, 0, 0.35)}</g>`);
   }, { tr: "funde" }),

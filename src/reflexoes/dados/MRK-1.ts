@@ -149,7 +149,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 4:26-34": {
       paragrafos: [
-        "Jesus compara o Reino de Deus a um homem que lança a semente na terra. Ele dorme e se levanta, e a semente brota e cresce “sem que ele saiba como”. A terra produz por si mesma: primeiro a erva, depois a espiga, por fim o grão. Quando o fruto amadurece, chega a colheita.",
+        "Jesus compara o Reino de Deus a um homem que lança a semente na terra. Ele dorme e se levanta, e a semente brota e cresce “sem que ele saiba como”. A terra produz por si mesma: primeiro a folha, depois a espiga, por fim o grão. Quando o fruto amadurece, chega a colheita.",
         "Depois fala do grão de mostarda, a menor das sementes, que cresce tanto que as aves do céu podem pousar à sua sombra. As duas parábolas falam de paciência e de confiança. O Reino começa pequeno, quase invisível, e cresce pela força de Deus, não pelo esforço humano. A Igreja nasceu de um pequeno grupo de homens simples e chegou ao mundo inteiro.",
         "Quem semeia o bem nem sempre vê o resultado: pais que rezam pelos filhos, catequistas, quem ajuda em silêncio. Esta palavra consola. A semente lançada não se perde; Deus a faz crescer no tempo dele. A nossa parte é semear com fidelidade e esperar com paciência, sem desanimar diante do que parece pequeno demais.",
       ],
@@ -310,7 +310,7 @@ const parte: ParteDasReflexoes = {
     "MRK 9:30-37": {
       paragrafos: [
         "Atravessando a Galileia, Jesus ensina aos discípulos que o Filho do Homem será entregue, morto, e ressuscitará ao terceiro dia. Eles não entendem e têm medo de perguntar. Pelo caminho discutem outra coisa: qual deles é o maior. Em casa, quando Jesus pergunta, ficam calados.",
-        "Jesus se senta, como mestre, chama os doze e ensina: “Se alguém quer ser o primeiro, será o último de todos e o servo de todos.” Depois coloca uma criança no meio deles e a abraça. A criança não tem posição a defender nem como retribuir. Jesus diz que quem a recebe em seu nome recebe a ele, e quem o recebe, recebe o Pai que o enviou.",
+        "Jesus se senta, como mestre, chama os doze e ensina: “Se alguém quer ser o primeiro, seja o último de todos e o servo de todos.” Depois coloca uma criança no meio deles e a abraça. A criança não tem posição a defender nem como retribuir. Jesus diz que quem a recebe em seu nome recebe a ele, e quem o recebe, recebe o Pai que o enviou.",
         "O contraste é grande: Jesus fala de dar a vida, e os discípulos pensam em posição. Também nós ficamos calados quando Jesus pergunta o que andamos discutindo. A grandeza que ele propõe é servir e acolher os pequenos, os que não podem retribuir: crianças, idosos, doentes, pobres. Neles o próprio Deus é recebido.",
       ],
       pergunta: "Quem é o pequeno que Jesus me pede para acolher em seu nome?",
@@ -333,7 +333,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 10:1-12": {
       paragrafos: [
-        "Os fariseus perguntam a Jesus, para pô-lo à prova, se é permitido ao marido repudiar a mulher. Moisés tinha permitido escrever uma carta de repúdio. Jesus explica que isso foi concedido “por causa da dureza do vosso coração” e volta ao princípio: Deus os fez homem e mulher, e os dois serão uma só carne.",
+        "Os fariseus perguntam a Jesus, para pô-lo à prova, se é permitido ao marido repudiar a mulher. Moisés tinha permitido escrever uma carta de divórcio. Jesus explica que isso foi concedido “por causa da dureza do vosso coração” e volta ao princípio: Deus os fez homem e mulher, e os dois serão uma só carne.",
         "A conclusão é clara: “o que Deus uniu, o homem não separe.” Em casa, Jesus confirma aos discípulos que quem repudia a mulher e se casa com outra comete adultério, e o mesmo vale para a mulher. A Igreja ensina, com base nessas palavras, que o matrimônio válido é indissolúvel (CIC 1614). Não é uma regra imposta de fora, mas a verdade do amor como Deus o criou.",
         "É uma palavra exigente, e muitas famílias conhecem a dor da separação. Jesus não fala para esmagar, mas para devolver ao matrimônio a sua grandeza. Quem vive situações difíceis não está fora do amor de Deus nem da Igreja (CIC 1651), e pode buscar o caminho com a ajuda de um padre. E todos podemos rezar pelos casais, para que sejam fiéis e se ajudem com a graça do sacramento.",
       ],
@@ -349,7 +349,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 10:17-27": {
       paragrafos: [
-        "Um homem vem correndo, ajoelha-se e pergunta o que deve fazer para alcançar a vida eterna. Jesus lembra os mandamentos, e ele diz que os observa desde a juventude. Então o texto diz: “Jesus olhou para ele com afeto.” E propõe: vender tudo, dar aos pobres e segui-lo.",
+        "Um homem vem correndo, ajoelha-se e pergunta o que deve fazer para alcançar a vida eterna. Jesus lembra os mandamentos, e ele diz que os observa desde a juventude. Então o texto diz: “Jesus olhou para ele com amor.” E propõe: vender tudo, dar aos pobres e segui-lo.",
         "O homem vai embora triste, “porque tinha muitos bens”. Era bom, mas estava preso. Jesus diz aos discípulos como é difícil para os que confiam nas riquezas entrar no Reino de Deus, e fala do camelo que passa pelo buraco de uma agulha. Os discípulos se espantam: “Então quem pode se salvar?” A resposta é de esperança: “para Deus tudo é possível.”",
         "Nem todos são chamados a vender tudo, mas todos são chamados a não prender o coração aos bens (CIC 2544). A pergunta é o que nos impede de seguir Jesus com liberdade. Pode ser o dinheiro, mas também o conforto, a posição, a segurança. O olhar de afeto de Jesus continua sobre nós, convidando a soltar o que seguramos.",
       ],
@@ -422,7 +422,7 @@ const parte: ParteDasReflexoes = {
     "MRK 10:46-52": {
       paragrafos: [
         "Saindo de Jericó, Jesus passa por um cego que pede esmola à beira do caminho, Bartimeu. Ao saber que é Jesus, ele começa a gritar: “Jesus, Filho de Davi, tem misericórdia de mim!” Muitos mandam que se cale, mas ele grita ainda mais.",
-        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu faça por ti?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te curou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
+        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu faça por ti?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te salvou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
         "O grito de Bartimeu tornou-se oração da Igreja, repetida por muitos cristãos ao longo dos séculos: Senhor Jesus, tem misericórdia de mim (CIC 2616, 2667). Ele nos ensina a insistir mesmo quando os outros mandam calar, a largar a capa que nos prende e a pedir com clareza o que precisamos. E a cura verdadeira se mostra quando passamos a seguir Jesus.",
       ],
       pergunta: "Se Jesus me perguntar agora “Que queres que eu faça por ti?”, o que vou responder?",
@@ -477,7 +477,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 12:38-44": {
       paragrafos: [
-        "Jesus adverte contra os escribas que gostam de roupas largas, de cumprimentos nas praças e dos primeiros lugares, e que “devoram as casas das viúvas com o pretexto de longas orações”. A religião usada para aparecer e para explorar os fracos merece um julgamento severo.",
+        "Jesus adverte contra os escribas que gostam de roupas compridas, de cumprimentos nas praças e dos primeiros lugares, e que “devoram os bens das viúvas com o pretexto de longas orações”. A religião usada para aparecer e para explorar os fracos merece um julgamento severo.",
         "Depois Jesus se senta diante do cofre das ofertas e observa. Muitos ricos depositam muito. Chega uma viúva pobre e lança duas pequenas moedas. Jesus chama os discípulos e diz que ela deu mais do que todos, porque os outros deram do que lhes sobrava, e ela deu tudo o que tinha para o seu sustento. Deus não olha a quantia, mas o coração e a entrega.",
         "As duas cenas se iluminam: de um lado, quem parece religioso e explora; de outro, uma mulher esquecida que se entrega inteira. Jesus vê o que ninguém vê. Os pequenos gestos dos pobres e dos idosos, a oferta, a oração, o serviço escondido, têm grande valor aos olhos dele. A pergunta não é quanto damos, mas quanto de nós vai junto.",
       ],
@@ -541,7 +541,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 14:12-16.22-26": {
       paragrafos: [
-        "No primeiro dia dos pães ázimos, quando se imolava o cordeiro pascal, Jesus manda dois discípulos à cidade. Encontram tudo como ele disse e preparam a Páscoa numa sala no andar de cima. O próprio Jesus cuida dos detalhes da Ceia que vai celebrar com os seus.",
+        "No primeiro dia dos pães sem fermento, quando se imolava o cordeiro pascal, Jesus manda dois discípulos à cidade. Encontram tudo como ele disse e preparam a Páscoa numa sala no andar de cima. O próprio Jesus cuida dos detalhes da Ceia que vai celebrar com os seus.",
         "Durante a refeição, ele toma o pão, abençoa, parte e diz: “Tomai, este é o meu Corpo.” Depois toma o cálice, dá graças, e todos bebem: “Este é o meu sangue da nova aliança, que será derramado por muitos.” Na Eucaristia, Cristo está presente de modo verdadeiro, real e substancial (CIC 1374), e o sacrifício da cruz se torna presente no altar (CIC 1366).",
         "Este sacramento é fonte e ápice de toda a vida cristã (CIC 1324). Por isso a Igreja adora o Santíssimo e o leva em procissão pelas ruas. Como os discípulos prepararam a sala, preparemos o coração para receber o Senhor: com a Confissão quando for preciso, com fé e reverência, e com o desejo de também nos darmos aos outros.",
       ],
@@ -597,7 +597,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 10:17-30": {
       paragrafos: [
-        "Um homem corre até Jesus, ajoelha-se e pergunta o que fazer para alcançar a vida eterna. Cumpre os mandamentos desde jovem. “Jesus olhou para ele com afeto” e o convidou a vender tudo, dar aos pobres e segui-lo. Mas ele foi embora triste, porque tinha muitos bens.",
+        "Um homem corre até Jesus, ajoelha-se e pergunta o que fazer para alcançar a vida eterna. Cumpre os mandamentos desde jovem. “Jesus olhou para ele com amor” e o convidou a vender tudo, dar aos pobres e segui-lo. Mas ele foi embora triste, porque tinha muitos bens.",
         "Jesus comenta como é difícil para quem confia nas riquezas entrar no Reino, mais difícil do que um camelo passar pelo buraco de uma agulha. Os discípulos se assustam, e ele os tranquiliza: para Deus tudo é possível. Quando Pedro lembra que eles deixaram tudo, Jesus promete cem vezes mais já agora, “com perseguições”, e no mundo que há de vir, a vida eterna.",
         "O homem rico tinha boa vontade, mas o coração dividido. O que o entristeceu não foi o convite de Jesus, mas o apego ao que possuía. Também nós podemos cumprir as regras e, ao mesmo tempo, guardar um canto do coração onde Deus não entra. A liberdade cristã começa quando confiamos mais em Deus do que no que temos (CIC 2544). E o que deixamos por ele nunca é perda.",
       ],

@@ -57,7 +57,7 @@ const planos = [
     const u = ease((t - 0.2) / 0.5);
     return ermo([540, 760, 1.3], t) + far(1, 190, 1430, 2.6, t, { pose: "conta", fala: 1, cara: "serio", olhar: 0.7 }) + far(2, 890, 1430, 2.6, t, { dir: -1, pose: "conta", cara: "serio", olhar: 0.7 }) + far(0, 540, 1450, 2.8, t, { pose: "parte1", fala: 1, cara: "feliz", olhar: S(t * 3) * 0.6 }) + g(540, 1100, 1, rolo(t * 1.6, 1, Math.max(0.1, u), 6));
   }, { tr: "funde", som: [[0.3, "batida"]] }),
-  V10(7, 4, "“Moisés permitiu escrever uma carta de repúdio", (t, d) => {
+  V10(7, 4, "“Moisés permitiu escrever uma carta de divórcio", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.04], [d, 560, 850, 1.24]]);
     return casaDentro(c, t, { noite: 1 }) + cam(c, ela(935, 1190, 1.95, t, { dir: -1, pose: "ora", cara: "triste", olhar: [[0, 0.6], [1.6, -0.2]], cima: -0.3 }) + ele(430, 1240, 2.35, t, { pose: "escreve", cara: "triste", olhar: 0.3, cima: -0.7, mao: `<path d="M0 10 Q20 -60 60 -100 Q50 -40 10 6Z" fill="#fff"/>` }) + `<path d="M-60 1130 H860 V1170 H-60Z" fill="#a56d3f"/><path d="M0 1170 V1400 M800 1170 V1400" stroke="#6b4426" stroke-width="30"/>` + g(500, 1108, [1.1, 0.42], rolo(t * 1.1, 1, 1, 6)) + g(150, 1112, 1.15, lamparina(t)) + clarao(180, 1060, 460, 0.7));
   }, { tr: "funde", som: [[0.4, "sombra"]] }),

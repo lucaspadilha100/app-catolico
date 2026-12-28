@@ -64,7 +64,7 @@ const planos = [
     return portico(c, t) + cam(c, clarao(370, 800, 540, 0.7) + jesus(370, 1210, 2.55, t, { pose: [[0, "maos"], [0.6, "oferece"]], fala: 1, cara: "feliz", olhar: 0.7 }) + G(t, [["menina", 640, 1290, 2, { dir: -1, pose: "maos", cara: "riso", cima: 0.5 }], ["pedro", 790, 1210, 2.15, { pose: "coca", cara: "feliz" }], ["joao12", 990, 1220, 2.1, { pose: "maos", cara: "feliz" }], ["andre", 1200, 1210, 2.1, { pose: "peito", cara: "feliz" }], ["mulher", 90, 1220, 2, { pose: "maos", cara: "feliz" }]]));
   }, { tr: "funde" }),
   V(8, 38, "“Cuidado com os escribas,", (t, d) => patio([540, 740, 1.5], t) + clarao(540, 700, 760, 0.5) + jesus(540, lerp(1490, 1530, t / d), lerp(3.35, 3.65, t / d), t, { pose: [[0, "maos"], [0.4, "um"]], fala: 1, cara: "serio", olhar: [[0, 0], [0.9, 0.7]] }), {  }),
-  V(8, 38, "que gostam de andar com roupas largas", (t, d) => {
+  V(8, 38, "que gostam de andar com roupas compridas", (t, d) => {
     const x = lerp(330, 740, t / d), c = [540, 790, 1.06];
     return aldeia(c, t) + cam(c, larga("#4a5f9e", x, 1225, t, 520) + g(x - 330, 1214, 1.15, pombinha(t, 1)) + g(x - 430, 1222, 1.1, pombinha(t, 2)) + g(x - 235, 1196, 1.25, gato(t, 0, { dorme: 1 })) + chefe(1)(x, 1220, 2.4, t, { anda: "anda", pose: "quadril", cara: "feliz", olhar: 0.4, cima: 0.7 }) + G(t, [["menino", 1090, 1260, 2.1, { pose: "boca", cara: "riso" }]])) + poeira(t, 14, "#e8cfa0");
   }, { tr: "desliza", som: [[0.2, "passos"], [0.8, "passos"], [1.3, "risada"]] }),
@@ -80,7 +80,7 @@ const planos = [
     const c = [540, 790, lerp(1.12, 1.04, t / d)], h = 0.9, e = ease((t - h) / 0.3);
     return casaDentro(c, t, {}) + cam(c, chefe(1)(300 + 60 * e, 1160, 2.3, t, { pose: [[0, "maos"], [h, "oferece"]], cara: "feliz", cima: -0.3, olhar: 0.7 }) + chefe(3)(560 + 80 * e, 1160, 2.3, t, { pose: [[0, "maos"], [h, "peito"]], cara: [[0, "feliz"], [h, "surpresa"]], olhar: -0.5, tomba: 9 * e }) + chefe(2)(830 + 70 * e, 1160, 2.3, t, { dir: -1, pose: "maos", cara: [[0, "feliz"], [h + 0.1, "surpresa"]], olhar: 0.6, tomba: -9 * e }) + g(540, 1240, 1.1, banquete(t)) + g(920 + 40 * e, 1040, 1.2, gato(t, 1, { cor: "#c98a4a" })));
   }, { tr: "desliza", som: [[0.9, "batida"], [1.3, "risada"]] }),
-  V(9, 40, "Eles devoram as casas das viúvas", (t, d) => {
+  V(9, 40, "Eles devoram os bens das viúvas", (t, d) => {
     const u = ease(t / (d * 0.8)), c = [540, 790, lerp(1.02, 1.12, t / d)];
     return aldeia(c, t, "noite") + cam(c, `<path d="M-1300 1110 H2400 V2400 H-1300Z" fill="#5a4f72"/>` + g(420, 1150, 1.25, `<path d="M-210 0 V-330 H210 V0Z" fill="#a08aa0"/><rect x="-234" y="-356" width="468" height="42" rx="10" fill="#7a5f6a"/><path d="M-60 0 V-180 Q0 -236 60 -180 V0Z" fill="#3a2c40"/><rect x="104" y="-250" width="62" height="74" rx="10" fill="#ffd27a"/>`) + clarao(500, 1000, 330, 0.9) + viuva(500, 1215, 2.05, t, { pose: "lampada", cara: "triste", olhar: 0.7, cima: 0.5 }) + g(lerp(1560, 1190, u), 1230, 1, `<path d="M-330 20 Q-300 -420 -190 -560 Q-160 -760 0 -790 Q160 -760 190 -560 Q330 -420 700 20Z" fill="#191430" opacity=".72"/><path d="M-200 -470 Q-380 ${n1(-430 + S(t * 3) * 14)} -470 -330" stroke="#191430" stroke-width="86" stroke-linecap="round" fill="none" opacity=".72"/>`));
   }, { tr: "funde", musica: "tenso", som: [[0.5, "sombra"]] }),

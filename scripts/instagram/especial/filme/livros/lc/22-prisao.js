@@ -26,7 +26,7 @@ const planos = [
     return noJardim(c, t, { luar: 0.4, lua: [540, 520, 170] }) + cam(c, clarao(540, 940, 560, 0.7) + tropa2(t, [[-180, "t"], [1270, "l"]], 1200, 1.75, () => ({ cara: "surpresa", olhar: 0.6 })) + ap("tiago", 930, 1215, 1.95, t, { dir: -1, pose: "cobre", cara: "surpresa", olhar: 0.7 }) + ap("pedro", 480, 1245, 2.3, t, { pose: [[0, "peito"], [0.4, "alto"]], cara: "serio", olhar: 0.6, mao: g(0, 0, 0.9, espada(1.2)) }));
   }, { tr: "funde", som: [[0.6, "vento"], [1.6, "batida"]] }),
   L22(55, 50, "e lhe cortou a orelha direita.", QPR("e lhe cortou a orelha direita."), { silencio: 0.4 }),
-  L22(56, 51, "Mas Jesus disse: “Deixai-os, basta!”", (t, d) => jardimPerto(t, 640) + luar(0.26) + clarao(540, 780, 820, 0.75) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: [[0, "maos"], [0.7, "prega"]], fala: [[0, 0], [0.8, 1], [d - 0.3, 0]], cara: "sereno", olhar: [[0, -0.5], [1.4, 0.3]] }), { tr: "funde", musica: "sereno" }),
+  L22(56, 51, "Mas Jesus disse: “Deixai! Já basta!”", (t, d) => jardimPerto(t, 640) + luar(0.26) + clarao(540, 780, 820, 0.75) + J(540, 1450, lerp(3, 3.2, ease(t / d)), t, { pose: [[0, "maos"], [0.7, "prega"]], fala: [[0, 0], [0.8, 1], [d - 0.3, 0]], cara: "sereno", olhar: [[0, -0.5], [1.4, 0.3]] }), { tr: "funde", musica: "sereno" }),
   L22(56, 51, "E tocou na orelha do homem e o curou.", QPR("E tocou na orelha do homem e o curou."), { tr: "funde", silencio: 0.8, som: [[0.9, "coro"]] }),
   L22(57, 52, "Depois disse aos chefes dos sacerdotes,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), v = t > 0.7;
@@ -41,7 +41,7 @@ const planos = [
   L22(57, 52, "como se eu fosse um ladrão?", PRI("como se eu fosse um ladrão?")),
   L22(58, 53, "Todos os dias eu estava convosco no templo,", QPR("“Todos os dias eu estava convosco no templo,"), { tr: "luz" }),
   L22(58, 53, "e não me prendestes.", QPR("e não me prendestes.")),
-  L22(58, 53, "Mas esta é a vossa hora e o poder das trevas.”", QPR("Mas esta é a vossa hora e o poder das trevas.”"), { tr: "funde", silencio: 0.8 }),
+  L22(58, 53, "Mas esta é a vossa hora, a hora do poder das trevas.”", QPR("Mas esta é a vossa hora, a hora do poder das trevas.”"), { tr: "funde", silencio: 0.8 }),
   L22(59, 54, "Então prenderam Jesus", CAS("Então prenderam Jesus"), { tr: "funde", som: [[0.3, "passos"]] }),
   L22(59, 54, "e o levaram à casa do sumo sacerdote.", CAS("e o levaram à casa do sumo sacerdote."), { som: [[0.2, "passos"], [0.9, "passos"]] }),
   L22(59, 54, "Pedro o seguia de longe.", CAS("Pedro o seguia de longe.")),

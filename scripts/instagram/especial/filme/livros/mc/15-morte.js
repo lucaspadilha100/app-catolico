@@ -8,7 +8,7 @@ const TRES = (y, s, t, o = {}) => [0, 1, 2].map((i) => dama(i, 540 + (i - 1) * 1
 const espiral = (x, y, r, u) => vezes(3, (i) => { const q = cl(u * 1.6 - i * 0.3); return `<circle cx="${x}" cy="${y}" r="${n1(r * (0.3 + q))}" fill="none" stroke="#ffe9b0" stroke-width="7" opacity="${(0.55 * (1 - q)).toFixed(2)}"/>`; });
 
 const planos = [
-  V15("33", "Quando chegou a hora sexta,", (t, d) => {
+  V15("33", "Quando chegou o meio-dia,", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1, 1.05, u)], v = ease(u);
     return cam(c, ceu("dia"), 0.08) + op(v * 0.85, cam(c, ceu("noite"), 0.08)) + cam(c, clarao(540, 480, 700, 1 - 0.7 * v) + `<circle cx="540" cy="480" r="110" fill="#fff3c8" opacity="${(1 - 0.75 * v).toFixed(2)}"/>`) + cam(c, vezes(5, (i) => nuvem(lerp(i < 3 ? -900 : 1900, 180 + i * 190, sai(u)), 430 + (i % 3) * 70, 2, 0.95, i % 2 ? "#3a4163" : "#2e3454"))) + cam(c, monte(1000, 50, 1.2, "#4f5a80") + g(540, 1090, 1.05, cidade15("#5c6488", "#4a5278", v)) + `<path d="M-1200 1130 H2300 V2400 H-1200Z" fill="#333a5c"/>`, 0.7);
   }, { musica: "noite", tr: "funde", som: [[0.3, "vento"]] }),
@@ -16,11 +16,11 @@ const planos = [
     const u = ease(t / d), c = [540, 790, 1.03];
     return viela(c, t, "noite") + multiplica("#4a4a80", 0.2 + 0.55 * u) + cam(c, [["homem", 130, 1.8, "surpresa"], ["mulher", 360, 1.85, "triste"], ["menino", 500, 1.8, "surpresa"], ["idoso", 760, 1.8, "triste"], ["mulher2", 980, 1.85, "surpresa"], ["pastor", -130, 1.8, "triste"], ["idosa", 1230, 1.8, "triste"]].map(([n, x, s, cara], i) => P(n, x, 1210 + (i % 2) * 20, s, t, { cara, k: i * 1.7, olhar: S(t + i) * 0.4, cima: 0.8, pose: i % 2 ? "noPeito" : "maos" })).join("")) + multiplica("#5a5a90", 0.75 * u) + cam(c, g(620, 1000, 1, `${clarao(0, -20, 330, 0.85 * u)}${lamparina(t, u)}`) );
   }, { tr: "funde", som: [[0.6, "sombra"]] }),
-  V15("33", "até a hora nona.", (t, d) => {
+  V15("33", "até as três horas da tarde.", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.1, t / d)];
     return calvario(c, t, "breu", { ...TREVA, treva: 0.6 }) + cam(c, tresCruzes(540, 1000, 0.95, t, { mad: "#1c1a33" }));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  V15("34a", "À hora nona,", (t, d) => {
+  V15("34a", "Às três horas da tarde,", (t, d) => {
     const c = [540, 760, lerp(1.05, 1.15, t / d)], a = lerp(PI * 0.3, PI * 0.22, t / d);
     return calvario([540, 900, 1.3], t, "breu", { semCidade: 1, treva: 0.5, luzTreva: [540, 700, 700, 0.6] }) + cam(c, g(480, 1150, 1.7, relogioDeSol(a))) + multiplica("#5a5a90", 0.5);
   }, { tr: "funde" }),
@@ -60,7 +60,7 @@ const planos = [
     const c = [540, 780, lerp(1, 1.09, t / d)], b = 60 * S(t * 3.2);
     return calvario([540, 980, 1.7], t, "noite", { semCidade: 1 }) + cam(c, clarao(540, 860, 620, 0.6) + `<path d="M-900 1070 H2000 V2400 H-900Z" fill="#3f3a5a"/><path d="M-900 1070 H2000 V1098 H-900Z" fill="#5a5478"/>` + `<ellipse cx="540" cy="862" rx="230" ry="56" fill="#6b4a30"/><ellipse cx="540" cy="866" rx="200" ry="42" fill="#7a2f42"/>` + g(540, 838 + b * 0.5, 1.7, esponja()) + `<path d="M1700 420 Q1000 420 ${n1(640)} ${n1(745 + b * 0.5)}" stroke="#5f7088" stroke-width="150" stroke-linecap="round" fill="none"/><path d="M690 ${n1(735 + b * 0.5)} L586 ${n1(800 + b * 0.5)}" stroke="${PELE[1]}" stroke-width="92" stroke-linecap="round"/>` + `<path d="M310 866 Q330 1070 420 1082 H660 Q750 1070 770 866 Q730 922 540 922 Q350 922 310 866Z" fill="#a8693f"/><path d="M322 940 Q540 1000 758 940" stroke="#7d4a2a" stroke-width="13" fill="none"/>`);
   }, { som: [[0.3, "agua"]] }),
-  V15("36", "prendeu-a numa cana", (t, d) => {
+  V15("36", "prendeu-a num caniço", (t, d) => {
     const u = sai(t / 0.6), c = [540, 790, lerp(1.02, 1.08, t / d)];
     return calvario(c, t, "noite", { semCidade: 1, luz: [260, 540, 560] }) + cam(c, crucificado(230, 950, 0.7, t, {}) + clarao(720, 860, 520, 0.5) + P("homem", 680, 1230, 2.4, t, { k: 2, pose: "leva", cara: "serio", olhar: 0.7, cima: 0.5, mao: g(0, 0, 0.55, vara(330) + op(u, esponja(-340 - 60 * (1 - u), 1))) }));
   }, { tr: "funde" }),

@@ -12,7 +12,7 @@ const planos = [
     const x = 380 + t * 56, c = [lerp(490, 580, t / d), 790, 1.03];
     return calvario(c, t, "tarde", { luz: [760, 500, 900] }) + cam(c, clarao(x, 900, 580, 0.85) + comCruz2(x, 1225, 1.8, t, { cara: "triste" }) + soldadoV(1, x + 430, 1200, 1.65, t, { anda: "anda", olhar: -0.3 }));
   }, { tr: "funde", som: [[0.1, "passos"], [1, "passos"]] }),
-  Q(1, "ali o crucificaram.”", (t, d) => {
+  Q(1, "ali crucificaram Jesus.”", (t, d) => {
     const u = ease(t / (d * 0.95)), c = [540, 800, lerp(1.02, 1.08, t / d)], k = lerp(-64, 0, u);
     return calvario([540, 940, 1.35], t, "tarde", { luz: [540, 480, 900], semCidade: 1 }) + cam(c, clarao(540, 460, 700, 0.7) + dama(0, 215, 1225, 2, t, { cara: "triste", pose: [[0, "maos"], [0.5, "noPeito"]], olhar: [[0, -0.5], [d * 0.9, 0.5]], cima: 0.7 }) + maria2(545, 1215, 2.1, t, { pose: "ora", olhar: [[0, -0.5], [d * 0.9, 0.1]], cima: 0.7 }) + joao2(860, 1225, 2.1, t, { pose: [[0, "maos"], [0.5, "noPeito"]], olhar: [[0, -0.6], [d * 0.9, -0.2]], cima: 0.7 }) + sombraDaCruz(540, 1560, 1.15, k, 0.55)) + multiplica("#6a4a80", 0.25 * u);
   }, { tr: "funde", som: [[0.1, "sombra"]] }),

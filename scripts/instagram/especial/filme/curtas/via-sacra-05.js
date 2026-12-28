@@ -16,7 +16,7 @@ const planos = [
     const x = 380 + t * 90, c = [lerp(500, 570, t / d), 790, 1.04];
     return memoria(lavoura2(c, t) + cam(c, cireneu2(x, 1220, 2.1, t, { anda: "anda", cara: "sereno", olhar: 0.4 })) + bando(820 - t * 60, 420, t, 4, "#8a5a50"));
   }, { tr: "luz", som: [[0.1, "passaros"]] }),
-  Q(1, "e puseram a cruz sobre ele,", (t, d) => LADEIRA([560, 740, 1.4], t, "tarde", { luz: [760, 460, 800] }) + clarao(560, 760, 640, 0.6) + comMadeiro(560, 1470, 2.8) + simao(560, 1470, lerp(2.8, 3, ease(t / d)), t, { pose: "segura", cara: [[0, "surpresa"], [0.9, "triste"]], olhar: [[0, 0], [0.9, 0.6]], cima: -0.1 }), { tr: "funde", som: [[0.1, "batida"]] }),
+  Q(1, "Puseram a cruz sobre ele,", (t, d) => LADEIRA([560, 740, 1.4], t, "tarde", { luz: [760, 460, 800] }) + clarao(560, 760, 640, 0.6) + comMadeiro(560, 1470, 2.8) + simao(560, 1470, lerp(2.8, 3, ease(t / d)), t, { pose: "segura", cara: [[0, "surpresa"], [0.9, "triste"]], olhar: [[0, 0], [0.9, 0.6]], cima: -0.1 }), { tr: "funde", som: [[0.1, "batida"]] }),
   Q(1, "para que a carregasse atrás de Jesus.”", (t, d) => {
     const x = 640 + t * 24, c = [lerp(500, 570, t / d), 800, lerp(1.02, 1.08, t / d)];
     return LADEIRA(c, t, "tarde", { luz: [760, 540, 900] }) + cam(c, clarao(x, 860, 640, 0.85) + juntos2(x, 1220, 1.75, t, { jesus: { olhar: 0.4, cara: "triste" }, simao: { olhar: 0.7 } }));

@@ -34,7 +34,7 @@ const planos = [
     return patio1(c, t, { lua: [420, 260, 56], dentro: vultoAlto(t) }) + cam(c, brasa(t, 760, 1100, 0.4) + g(820, 1120, 0.7, fogueira(t)) + servo(2, lerp(1200, 690, u), 1235, 2.05, t, { dir: -1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "queixo", fala: [[0, 0], [2, 1]], olhar: 0.7 }) + pedro(240, 1250, 2.15, t, { dir: -1, pose: "abraca", olhar: [[0, 0.4], [1.8, -0.7]] }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
   S1(53, 52, "Lc 22,58", "“Tu também és um deles.”", (t, d) => perto1(t, { x: 700 }) + brasa(t, 160, 1100, 0.5) + servo(2, 560, 1460, lerp(2.9, 3.05, ease(t / d)), t, { dir: -1, pose: "oferece", fala: 1, olhar: 0.7 })),
-  S1(54, 54, "Lc 22,58", "Mas Pedro respondeu: “Homem, não sou.”", (t, d) => {
+  S1(54, 54, "Lc 22,58", "Mas Pedro respondeu: “Não sou, homem!”", (t, d) => {
     const u = ease(t / d);
     return perto1(t, { x: 420 }) + multiplica("#5a5490", 0.3) + clarao(840, 1000, 560, 0.45) + pedro(500, 1480, lerp(3, 3.2, u), t, { pose: [[0, "maos"], [1.2, "nega"], [2.4, "abraca"]], fala: [[0, 0], [1.4, 1], [d - 0.5, 0]], olhar: [[0, 0.6], [1.3, -0.5], [2.4, 0]], cima: [[0, 0], [2.4, -0.7]], inclina: S(t * 6) * 2 });
   }, { pausa: 0.8 }),
@@ -52,7 +52,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return patio1(c, t, { claro: 0.4, dentro: vultoAlto(t) }) + cam(c, brasa(t, 540, 1080, 0.35) + servo(4, 850, 1230, 1.95, t, { dir: -1, pose: "maos", olhar: 0.7 }) + servo(0, 1060, 1220, 1.9, t, { dir: -1, pose: "maos", olhar: 0.7 }) + criada(60, 1220, 1.9, t, { pose: "maos", cara: "surpresa", olhar: 0.7 }) + pedro(420, 1250, 2.25, t, { pose: "nega", fala: [[0, 0], [0.6, 1]], olhar: S(t * 4) * 0.7 }));
   }),
-  S1(60, 59, "Lc 22,60", "“Homem, não sei o que estás dizendo.”", (t, d) => perto1(t, { claro: 0.4 }) + multiplica("#5a5490", 0.25) + clarao(540, 800, 620, 0.4) + pedro(540, 1500, lerp(3.4, 3.6, ease(t / d)), t, { pose: "nega", fala: 1, olhar: [[0, 0.6], [1.2, -0.6], [2.2, 0.5]], inclina: S(t * 7) * 3 })),
+  S1(60, 59, "Lc 22,60", "“Não sei o que estás dizendo, homem!”", (t, d) => perto1(t, { claro: 0.4 }) + multiplica("#5a5490", 0.25) + clarao(540, 800, 620, 0.4) + pedro(540, 1500, lerp(3.4, 3.6, ease(t / d)), t, { pose: "nega", fala: 1, olhar: [[0, 0.6], [1.2, -0.6], [2.2, 0.5]], inclina: S(t * 7) * 3 })),
   S1(61, 61, "Lc 22,60", "No mesmo instante, enquanto Pedro ainda falava,", (t, d) => {
     const u = ease(t / d), c = [lerp(480, 620, u), lerp(800, 700, u), lerp(1.12, 1.04, u)];
     return patio1(c, t, { claro: lerp(0.4, 0.7, u), dentro: servo(1, 860, 652, 0.6, t, { dir: -1, olhar: 0.6 }) + halo(720, 652, 0.62, 1) + PR(720, 652, 0.62, t, { dir: -1, anda: t < 1.4 ? "anda" : 0, olhar: 0.5 }) + servo(0, 580, 652, 0.6, t, { dir: -1 }) }) + cam(c, brasa(t, 640, 1080, 0.25) + g(660, 1125, 0.5, fogueira(t)) + servo(4, 900, 1230, 1.9, t, { dir: -1, pose: "maos", olhar: 0.7 }) + pedro(300, 1240, 2.15, t, { pose: [[0, "nega"], [1.8, "acolhe"]], fala: [[0, 1], [d - 0.2, 0]], olhar: 0.6 }));

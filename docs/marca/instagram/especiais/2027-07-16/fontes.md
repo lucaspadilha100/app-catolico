@@ -1,7 +1,7 @@
 # Fontes: Vídeo de Nossa Senhora do Carmo (16/07/2027)
 
 - Calendário (`src/liturgia`): sexta-feira, 16/07/2027, festa de Nossa Senhora do Carmo, branco.
-- 1Rs 18,1 e 42-45. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 43 “Não há nada.”; 44 “uma pequena nuvem”. Sem aspas: o rosto entre os joelhos (42), as sete vezes (43-44), a grande chuva (45). A oração de Elias pela chuva: Tg 5,17-18.
+- 1Rs 18,1 e 42-45. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 43 “Não há nada.”; 44 “uma nuvem pequena”. Sem aspas: o rosto entre os joelhos (42), as sete vezes (43-44), a grande chuva (45). A oração de Elias pela chuva: Tg 5,17-18.
 - Catecismo da Igreja Católica, 2583-2584 (Elias e a oração). https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap1_2566-2649_po.html. Conferido em 27/12/2026.
 - São João Paulo II, Ângelus de 16/07/2000 (Elias no Carmelo; no mesmo monte, no século XII, os eremitas dedicados à contemplação; dali veio a Ordem). https://www.vatican.va/content/john-paul-ii/en/angelus/2000/documents/hf_jp-ii_ang_20000716.html. Conferido em 27/12/2026.
 - Bento XVI, Ângelus de 16/07/2006 (o Carmelo, as grutas, Elias, os carmelitas e os seus santos). https://www.vatican.va/content/benedict-xvi/pt/angelus/2006/documents/hf_ben-xvi_ang_20060716.html. Conferido em 27/12/2026.

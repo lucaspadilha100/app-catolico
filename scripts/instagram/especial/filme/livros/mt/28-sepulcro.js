@@ -61,5 +61,5 @@ const planos = [
     const u = ease(t / 0.8), c = zum(t, d, 1.06, 1);
     return monteDaGalileia(c, t, "ouro", { luz: 1 }) + cam(c, jesus(540, 1170, 1.9, t, { pose: [[0, "maos"], [0.4, "abre"]], cara: "riso", luz: 0.6 + 0.4 * u }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  N28(7, 7, "Eis o que eu tinha para vos dizer.”", (t, d) => horto([720, 700, 1.5], t, "ouro", { semCruz: 1, flor: 0 }) + clarao(540, 740, 900, 0.95) + raios(540, 740, 1300, t, 28, 0.45) + P("anjo", 540, 1480, lerp(3.2, 3.05, ease(t / d)), t, { dir: -1, pose: [[0, "noPeito"], [0.9, "maos"]], fala: [[0, 1], [d - 0.4, 0]], cara: "riso", olhar: 0.4 }) + poeira(t, 20), { tr: "funde", pausa: 0.4 }),
+  N28(7, 7, "Era isto que eu tinha para vos dizer.”", (t, d) => horto([720, 700, 1.5], t, "ouro", { semCruz: 1, flor: 0 }) + clarao(540, 740, 900, 0.95) + raios(540, 740, 1300, t, 28, 0.45) + P("anjo", 540, 1480, lerp(3.2, 3.05, ease(t / d)), t, { dir: -1, pose: [[0, "noPeito"], [0.9, "maos"]], fala: [[0, 1], [d - 0.4, 0]], cara: "riso", olhar: 0.4 }) + poeira(t, 20), { tr: "funde", pausa: 0.4 }),
 ];

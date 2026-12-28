@@ -23,7 +23,7 @@ const planos = [
     const u = ease((t - 0.2) / (d * 0.6)), c = z27(t, d, 1, 1.08);
     return muro27(t) + multiplica("#7a6a80", 0.3) + cam(c, clarao(540, 720, 900, 0.9) + (u < 0.99 ? J(540, 1420, 3, t, { pose: "maos", cara: "reza", roupa: ESCARLATE }) + g(540, lerp(420, 688, u), 1.65, espinhos()) : rei27(540, 1420, 3, t, { cara: "reza" })));
   }, { som: [[0.9, "sombra"]] }),
-  M27("29a", 29, "e puseram uma cana na sua mão direita.", (t, d) => {
+  M27("29a", 29, "e puseram um caniço na sua mão direita.", (t, d) => {
     const c = z27(t, d, 1.02, 1.1), u = ease((t - 0.2) / 0.8);
     return muro27(t) + multiplica("#7a6a80", 0.25) + cam(c, clarao(540, 760, 820, 0.9) + rei27(560, 1330, 2.75, t, { dir: -1, pose: "cana27", mao: g(4, 10, lerp(1.1, 0.8, u), cana27(1, lerp(16, 4, u))), olhar: 0.1 }) + `<path d="M-900 ${n1(lerp(900, 1500, u))} Q-300 ${n1(lerp(960, 1400, u))} ${n1(lerp(300, -260, u))} ${n1(lerp(1010, 1250, u))}" stroke="#a8352c" stroke-width="150" stroke-linecap="round" fill="none"/>`);
   }, {}),
@@ -43,7 +43,7 @@ const planos = [
     const c = z27(t, d, 1, 1.06);
     return muro27(t) + multiplica("#5a4a78", 0.4) + clarao(540, 760, 700, 0.9) + cam(c, rei27(540, 1440, 3, t, { cara: "reza", inclina: 7, cima: -0.4, olhar: -0.3 }) + vulto(P("soldado", 1060, 1520, 3.3, t, { dir: -1, pose: "cruzados", olhar: 0.7 }), "#3a2438"));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  M27(30, 30, "pegavam a cana", (t, d) => {
+  M27(30, 30, "pegavam o caniço", (t, d) => {
     const c = z27(t, d, 1.02, 1.1), u = ease((t - 0.1) / 0.7);
     return patio([700, 820, 1.3], t, "tarde") + multiplica("#6a5a88", 0.45) + cam(c, clarao(270, 860, 460, 0.8) + rei27(280, 1260, 2.3, t, { pose: "maos", cara: "reza", cima: -0.2 }) + sold(2, 760, 1265, 2.35, t, { dir: -1, pose: "guarda27", mao: g(0, lerp(40, 0, u), 0.8, cana27(1, lerp(-20, 0, u))), olhar: 0.6 }));
   }, {}),

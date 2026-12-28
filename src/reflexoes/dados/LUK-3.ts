@@ -101,7 +101,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 17:20-25": {
       paragrafos: [
-        "Os fariseus querem saber quando virá o Reino de Deus, esperando talvez um sinal grandioso ou uma data. Jesus responde que o Reino não vem com sinais exteriores, que se possam apontar dizendo “Ei-lo aqui” ou “Ei-lo ali”. O Reino se manifesta na palavra, nas obras e na presença de Cristo, e acolher a sua palavra é acolher o próprio Reino (CIC 764).",
+        "Os fariseus querem saber quando virá o Reino de Deus, esperando talvez um sinal grandioso ou uma data. Jesus responde que o Reino não vem com sinais exteriores, que se possam apontar dizendo “Está aqui” ou “Está ali”. O Reino se manifesta na palavra, nas obras e na presença de Cristo, e acolher a sua palavra é acolher o próprio Reino (CIC 764).",
         "Aos discípulos, Jesus fala da sua vinda gloriosa: será clara como o relâmpago que ilumina o céu de um lado ao outro. Não será preciso correr atrás de quem anuncia datas e lugares. Mas antes ele vai sofrer muito e ser rejeitado. O caminho do Reino passa pela cruz.",
         "Ainda hoje há quem marque datas para o fim do mundo ou espalhe mensagens alarmantes. O cristão não precisa disso. O Reino cresce em silêncio, na oração, na caridade e na fidelidade de cada dia, e o Senhor virá quando o Pai quiser.",
       ],
@@ -166,7 +166,7 @@ const parte: ParteDasReflexoes = {
     "LUK 19:45-48": {
       paragrafos: [
         "Jesus entra no templo e expulsa os que vendiam e compravam ali. Cita a Escritura: “A minha casa é casa de oração.” O lugar que devia levar o povo a Deus tinha virado comércio, e Jesus o chama de “covil de ladrões”. O seu gesto nasce do zelo pela casa do Pai, que ele amava (CIC 584).",
-        "Depois disso, ensina todos os dias no templo. Os chefes procuram um modo de acabar com ele, mas o povo fica “suspenso ao ouvi-lo”. Purificado o templo, Jesus o enche com a sua palavra.",
+        "Depois disso, ensina todos os dias no templo. Os chefes procuram um modo de matá-lo, mas o povo o ouve “com toda a atenção”. Purificado o templo, Jesus o enche com a sua palavra.",
         "São Paulo ensina que o nosso corpo é templo do Espírito Santo (1Cor 6,19). Também o nosso coração pode virar mercado: interesses, barulho, cálculos, até na hora da oração. Precisamos deixar Jesus entrar e pôr ordem. E as nossas igrejas merecem silêncio e respeito, para que sejam de fato casas de oração.",
       ],
       pergunta: "O que Jesus precisaria expulsar do templo do meu coração?",
@@ -207,7 +207,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Alguns admiram a beleza do templo, com as suas pedras e ofertas. Jesus anuncia que dele não ficará pedra sobre pedra. Os discípulos perguntam quando será, e ele fala de enganadores, guerras, terremotos, fome e sinais no céu. Mas logo acrescenta: “não tenhais medo”, porque não será logo o fim.",
         "Antes de tudo isso, diz Jesus, os discípulos serão perseguidos, levados a tribunais, entregues até por parentes e amigos. Ele não esconde a dificuldade. Mas faz da perseguição uma ocasião de testemunho e promete a sua própria sabedoria na hora de falar. A Igreja sabe que passará por provações antes da vinda do Senhor (CIC 675), e sabe também que não caminha sozinha.",
-        "A palavra final é de confiança: “não se perderá um só cabelo da vossa cabeça. Pela vossa perseverança salvareis as vossas almas.” Em tempos de notícias ruins e de medo, o cristão não vive em pânico. Persevera, faz o bem que pode e sabe que a sua vida está nas mãos de Deus.",
+        "A palavra final é de confiança: “nem um só cabelo da vossa cabeça se perderá. Pela vossa perseverança salvareis as vossas almas.” Em tempos de notícias ruins e de medo, o cristão não vive em pânico. Persevera, faz o bem que pode e sabe que a sua vida está nas mãos de Deus.",
       ],
       pergunta: "Senhor, dá-me paciência e firmeza nas provações.",
     },

@@ -30,11 +30,11 @@ const planos = [
   L22(46, 43, "Então apareceu a Jesus um anjo do céu, que o confortava.", HOR("Então apareceu a Jesus um anjo do céu, que o confortava."), { tr: "luz", som: [[0, "coro"]] }),
   L22(47, 43, "Em agonia,", HOR("Em agonia,"), { tr: "funde", som: [[0.2, "vento"]] }),
   L22(47, 43, "Jesus orava com mais insistência.", HOR("Jesus orava com mais insistência.")),
-  L22(48, 44, "Veio-lhe um suor como de gotas de sangue,", (t, d) => {
+  L22(48, 44, "O seu suor ficou como gotas de sangue,", (t, d) => {
     const u = ease(t / d), s = lerp(3.2, 3.35, u);
     return jardimPerto(t, 640) + luar(0.4) + clarao(540, 760, 780, 0.95) + raios(540, 740, 1000, t, 26, 0.25) + grave22(J(540, 1450, s, t, { pose: "ora", cara: "reza", olhar: 0, cima: -0.2, inclina: 4 })) + [[-146, 0, 640], [142, 0.4, 650], [-84, 0.6, 940], [30, 0.95, 960], [104, 1.25, 940], [-30, 1.6, 960], [-120, 1.9, 930], [66, 2.2, 955], [-146, 1.7, 640], [142, 2, 650]].map(([x, q, y]) => { const v = cl((t - q) / 1.5); return t < q || v >= 1 ? "" : gota(540 + x, y + (y > 900 ? 190 : 50) * v * v, 1.7 * ease(v * 3), 1 - ease((v - 0.8) / 0.2)); }).join("");
   }, { tr: "luz", som: [[0.4, "vento"]] }),
-  L22(48, 44, "que escorria até a terra.", (t, d) => {
+  L22(48, 44, "que escorriam até a terra.", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 860);
     return cam(c, `<rect x="-900" y="-300" width="2900" height="2700" fill="#3f4c74"/>${vezes(26, (i) => { const x = -420 + sem(i) * 1900, y = 480 + sem(i + 11) * 700; return `<path d="M${n1(x)} ${n1(y)} q-6 -26 -18 -38 M${n1(x + 5)} ${n1(y)} q2 -30 4 -46 M${n1(x + 10)} ${n1(y)} q8 -22 22 -32" stroke="#5f7c98" stroke-width="7" fill="none" stroke-linecap="round"/>`; })}` + g(170, 1010, 0.6, rocha()) + clarao(540, 880, 620, 0.85)) + feixe(540, -200, 540, 1000, 110, 420, 0.45) + cam(c, vezes(5, (i) => { const x = 360 + i * 92, y = 900 + (i % 2) * 56, q = i * 0.28, u = cl((t - q) / 0.5), w = ease((t - q - 0.45) / 0.6); return (u < 1 && t > q ? gota(x, lerp(240, y, u * u), 1.5) : "") + (w > 0 ? clarao(x, y, 130 * w, 0.9) + `<ellipse cx="${x}" cy="${y + 8}" rx="${n1(38 * w)}" ry="${n1(10 * w)}" fill="#ffe6ae" opacity=".7"/>` : ""); }) + g(770, 1030, 2, flor(t, 3, "#f3ecff", ease((t - 1.2) / 0.8))));
   }, { silencio: 1.1 }),

@@ -72,7 +72,7 @@ const planos = [
     const c = [540, 800, lerp(1.04, 1.14, t / d)];
     return casaDentro(c, t) + multiplica("#ffd9a0", 0.35) + cam(c, clarao(540, 900, 600, 0.6) + P("idoso", 760, 1200, 2.3, t, { dir: -1, pose: "estende", fala: 1, cara: "riso", olhar: 0.6, cima: -0.4 }) + P("menino", 330, 1235, 3, t, { pose: "parte1", cara: [[0, "serio"], [0.6, "riso"]], fala: [[0, 0], [0.6, 1]], olhar: 0.2, cima: -0.4, roupa: { tunica: RICO.tunica, manto: RICO.tunica, faixa: OURO, pele: 0, cabelo: "#4a2c16", turbante: RICO.turbante } }) + g(330, 1055, 0.72, rolo(t * 1.5, 1, 1, 5)) + g(560, 1290, 1.1, `<g transform="scale(-1 1)">${ovelha(t)}</g>`));
   }, { tr: "luz", som: [[0.8, "risada"]] }),
-  V10(7, 21, "Jesus olhou para ele com afeto e lhe disse:", (t, d) => {
+  V10(7, 21, "Jesus olhou para ele com amor e lhe disse:", (t, d) => {
     const u = ease(t / d);
     return estrada([540, 730, 1.5], t, "ouro") + clarao(600, 700, 1000, 0.9) + raios(600, 700, 1100, t, 22, 0.3) + P("jesus", 620, lerp(1530, 1570, u), lerp(3.6, 3.95, u), t, { dir: -1, pose: [[0, "parado"], [0.6, "peito"]], cara: "feliz", fala: [[0, 0], [d * 0.72, 1]], olhar: [[0, 0.1], [0.5, 0.65]], cima: [[0, 0.1], [0.6, -0.4]], inclina: [[0, 0], [0.9, 8]] }) + rico(90, 1560, 2.3, t, { pose: "ora", cara: "riso", olhar: 0.7, cima: 0.8 });
   }, { tr: "funde", musica: "sereno", som: [[0.4, "coro"]] }),

@@ -92,7 +92,7 @@ const planos = [
     return mercado(c, t) + cam(c, P("homem", 160, 1215, 2, t, { pose: "peito", cara: "serio", olhar: 0.7, tomba: 24 * S(cl(t * 1.3) * PI) }) + P("mulher", 940, 1215, 2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, tomba: 24 * S(cl((t - 0.7) * 1.3) * PI) }) + vaidoso(x, 1235, 2.3, t, { anda: "anda", pose: "acena", cara: "feliz", cima: 0.7, olhar: S(t * 4) * 0.7 }));
   }, { tr: "desliza", som: [[0.2, "passos"]] }),
   V(8, "Mt 23,7", "e de ser chamados de mestres.", (t, d) => mercado([540, 740, 1.5], t) + P("homem", 120, 1470, 2.5, t, { pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + P("idosa", 980, 1470, 2.5, t, { dir: -1, pose: "grita", fala: 1, cara: "riso", olhar: 0.8, cima: 0.3 }) + vaidoso(540, 1500 - 30 * sai(t / 1.2), 3.5, t, { pose: "peito", cara: [[0, "surpresa"], [0.6, "reza"]], cima: 0.5, tomba: S(t * 4) * 7 }) + [[260, 420, 0.5], [800, 360, 0.95], [420, 280, 1.4]].map(([x, y, q], i) => letreiro("mestre", x, y + S(t * 4 + i) * 12, [96, 116, 84][i], t, q, i === 1 ? OURO : "#fff", 0.03)).join("")),
-  V(9, "Mt 23,8", "Mas vós não queirais ser chamados de mestres,", (t, d) => {
+  V(9, "Mt 23,8", "Mas vós não aceiteis que vos chamem de mestres,", (t, d) => {
     const h = d * 0.55, v = ease((t - h) / 0.35);
     return colinas([540, 780, 1.12], t) + g(730, 1215, 1, pedra(1.05)) + P("tiago", 980, 1240, 2, t, { dir: -1, pose: [[0, "abre"], [h, "cobre"]], cara: "riso", olhar: 0.7, cima: 0.5 }) + P("pedro", lerp(730, 690, v), lerp(1100, 1250, v), 2.05, t, { dir: -1, pose: [[0, "abre"], [h, "cobre"]], cara: [[0, "serio"], [h, "surpresa"], [h + 0.4, "riso"]], cima: [[0, 0.9], [h, 0.9], [h + 0.3, -0.3]], olhar: [[0, 0], [h, 0.6]] }) + P("jesus", 270, 1240, 2.4, t, { pose: [[0, "maos"], [0.5, "nega"], [h + 0.6, "estende"]], fala: 1, cara: "riso", olhar: 0.8, cima: 0.2 });
   }, { tr: "luz" }),
@@ -104,7 +104,7 @@ const planos = [
     const ps = ["homem", "menina2", "mulher2", "fariseu", "menino", "idosa", "homem2", "mulher"].map((q, i) => { const a = t * 0.9 + (i / 8) * 2 * PI; return [S(a), q, 540 + C(a) * 400, 1130 + S(a) * 110, i]; }).sort((a, b) => a[0] - b[0]);
     return colinas([540, 800, 1], t) + clarao(540, 900, 600, 0.5) + ps.map(([z, q, x, y, i]) => P(q, x, y - Math.abs(S(t * 7 + i)) * 24, (1.55 + z * 0.3) * (TIPOS[q].crianca ? 1.15 : 1), t, { pose: "abre", cara: "riso", olhar: C(t + i) * 0.4, k: i * 2 })).join("") + petalas(t);
   }, { som: [[0.1, "risada"]] }),
-  V(10, "Mt 23,9", "E não chameis a ninguém na terra de vosso pai,", (t, d) => {
+  V(10, "Mt 23,9", "E, na terra, não chameis a ninguém de vosso pai,", (t, d) => {
     const c = [540, 780, 1.06];
     return palacio(c, t) + cam(c, g(700, 1140, 1.25, trono) + P("homem", 700, 1080, 1.85, t, { dir: -1, pose: [[0, "peito"], [0.6, "aponta"]], cara: "serio", olhar: 0.3, cima: 0.6, roupa: { tunica: "#a83a4a", manto: "#e0b04a", pele: 0, cabelo: "#3b2412" } }) + P("menino2", 170, 1230, 2, t, { pose: [[0, "peito"], [0.9, "abre"]], cara: [[0, "surpresa"], [0.9, "serio"]], olhar: [[0, 0.7], [0.9, 0.7], [1.3, 0]], tomba: t < 0.9 ? 14 : 0 }) + P("menina", 390, 1250, 2, t, { pose: [[0, "maos"], [1.1, "abre"]], cara: "surpresa", olhar: [[0, 0.7], [1, 0.7], [1.4, -0.8]], cima: 0.4 }));
   }, { tr: "desliza" }),

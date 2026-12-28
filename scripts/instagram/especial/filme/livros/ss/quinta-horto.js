@@ -149,11 +149,11 @@ const planos = [
     return noJardim(c, t, { semLua: 1, luar: 0.45 }) + cam(c, clarao(560, 1060, 520, 0.55) + g(1040, 1220, 1.3, rocha()) + curvado(430, 1240, 2.4, t)) + folhas(t, 14, "#6f8a90") + rajada(t * 0.5, 3);
   }, { tr: "funde", som: [[0.2, "vento"]] }),
   L(22, "Lc 22,43", "Jesus orava com mais insistência.", (t, d) => jardimPerto(t, 640) + luar(0.42) + doCeu(540, 1400, t, 0.7, 1.4) + clarao(540, 800, 640, 0.5) + J(540, 1450, lerp(3.2, 3.4, ease(t / d)), t, { pose: "ora", fala: 1, cara: "reza", inclina: [[0, 0], [1, 5]], cima: [[0, 0.3], [1.2, -0.2]] })),
-  L(23, "Lc 22,44", "Veio-lhe um suor como de gotas de sangue,", (t, d) => {
+  L(23, "Lc 22,44", "O seu suor ficou como gotas de sangue,", (t, d) => {
     const c = chao(t, d, 1.1, 1, 540), l = getsemani(c, t, { lua: [540, 640, 170] });
     return l + luar(0.35) + cam(c, clarao(540, 860, 700, 0.55) + `<path d="M-900 1235 Q540 1190 2300 1235 V2400 H-900Z" fill="#141b3a"/>` + recorte(rezando(540, 1225, 2.2, t, { roupa: { aureola: 0 }, inclina: 14, cima: -0.6 }), "#141b3a") + `<circle cx="${n1(540)}" cy="${n1(1225 - 156 * 2.2)}" r="180" fill="none" stroke="${OURO}" stroke-width="10" opacity=".9"/>` + vezes(6, (i) => { const u = (t * 0.55 + i / 6) % 1; return `<ellipse cx="${n1(600 + (i % 3) * 34)}" cy="${n1(960 + 250 * u * u)}" rx="6" ry="10" fill="#d99a8a" opacity="${(0.9 * S(u * PI)).toFixed(2)}"/>`; }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  L(23, "Lc 22,44", "que escorria até a terra.", (t, d) => {
+  L(23, "Lc 22,44", "que escorriam até a terra.", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 860);
     return chaoDoHorto(t, c) + luar(0.3) + clarao(540, 760, 620, 0.55) + cam(c, vezes(5, (i) => { const x = 360 + i * 92, y = 930 + (i % 2) * 50, q = i * 0.28, u = cl((t - q) / 0.45), w = ease((t - q - 0.42) / 0.5); return (u < 1 && t > q ? `<ellipse cx="${x}" cy="${n1(lerp(180, y, u * u))}" rx="9" ry="16" fill="#9a4a48"/>` : "") + (w > 0 ? `<ellipse cx="${x}" cy="${y + 6}" rx="${n1(40 * w)}" ry="${n1(11 * w)}" fill="#5f2f42" opacity=".75"/>` : ""); }) + g(760, 1010, 2, flor(t, 3, "#f3ecff")));
   }, { silencio: 1.1 }),

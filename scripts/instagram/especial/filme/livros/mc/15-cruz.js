@@ -23,7 +23,7 @@ const planos = [
     const c = [540, 790, lerp(1.1, 1.02, t / d)];
     return calvario(c, t, "tarde", { luz: [300, 520, 800], semCidade: 1 }) + cam(c, crucificado(250, 1010, 0.62, t, {}) + sold(2, 930, 1210, 1.9, t, { dir: 1, anda: "anda", olhar: 0.3 }) + sold(1, 600, 1220, 2.4, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7, cima: [[0, -0.6], [0.9, 0.7]] }) + g(590, 1030, 0.95, dobradas(1, { semBranca: 1 })) + `<circle cx="500" cy="1012" r="34" fill="${PELE[0]}"/><circle cx="680" cy="1012" r="34" fill="${PELE[0]}"/>`);
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  V15("25", "Era a hora terceira", (t, d) => {
+  V15("25", "Eram nove horas da manhã", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)], a = lerp(PI * 0.97, PI * 0.82, ease(t / d));
     return calvario([540, 900, 1.3], t, "ouro", { semCidade: 1 }) + cam(c, clarao(lerp(960, 900, t / d), lerp(560, 470, t / d), 460, 1) + `<circle cx="${n1(lerp(960, 900, t / d))}" cy="${n1(lerp(560, 470, t / d))}" r="70" fill="#fff3c8"/>` + g(480, 1150, 1.7, relogioDeSol(a)));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
@@ -31,11 +31,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 700, 1.2]]);
     return calvario(c, t, "ouro", { luz: [540, 560, 1000] }) + cam(c, raios(540, 480, 900, t, 26, 0.35) + crucificado(540, 1000, 1.15, t, { rosto: 1, pele: "#d9a981", cabelo: "#5c3a1f", mad: "#6f4a30", pano: "#fdf6ea", tabua: "#d9b27a" }) + vulto(P("mulher", 170, 1190, 0.95, t, { ajoelha: 1, pose: "ora", inclina: 8 }) + P("homem2", 900, 1190, 0.95, t, { dir: -1, pose: "noPeito", inclina: 8, k: 4 }), "#5f3c34"));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  V15("26", "O motivo da condenação", (t, d) => {
+  V15("26", "A inscrição com o motivo da condenação", (t, d) => {
     const c = [540, 780, lerp(1, 1.08, t / d)], q = t * 5;
     return ret("#6e5a52") + cam(c, clarao(540, 700, 900, 0.7) + `<path d="M-900 900 H2000 V2400 H-900Z" fill="#8a6f5a"/><path d="M-900 900 H2000 V930 H-900Z" fill="#a88a70"/>` + g(500, 800, 1.35, inscricao(1, 0), -3) + `<path d="M210 770 Q260 730 330 772 T440 770" stroke="#3a2212" stroke-width="13" fill="none" stroke-linecap="round" pathLength="100" stroke-dasharray="${n1(100 * ease(t / d))} 100"/>` + g(470 + S(q) * 12 + 70 * ease(t / d), 790 + C(q) * 8, 1, `<path d="M0 0 L140 -190" stroke="#c9a062" stroke-width="17" stroke-linecap="round"/><path d="M-16 24 Q-6 -10 10 -16 L20 -2 Q12 14 -16 24Z" fill="#3a2212"/><path d="M96 -120 Q300 40 1300 190" stroke="#a8352c" stroke-width="150" stroke-linecap="round" fill="none"/><circle cx="100" cy="-120" r="62" fill="${PELE[3]}"/>`));
   }, { tr: "funde" }),
-  V15("26", "estava escrito na inscrição:", (t, d) => {
+  V15("26", "dizia:", (t, d) => {
     const c = chaves(t, [[0, 540, 900, 1.5], [d, 540, 500, 1.5]]);
     return calvario(c, t, "tarde", { luz: [540, 460, 900] }) + cam(c, crucificado(540, 1010, 1.15, t, {}));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

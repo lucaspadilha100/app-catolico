@@ -77,7 +77,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 5:17-19": {
       paragrafos: [
-        "Jesus afasta um mal-entendido: ele não veio destruir a lei nem os profetas, mas dar-lhes cumprimento. Nada da lei de Deus se perde, nem “um só i ou um til”. Quem guarda os mandamentos e ensina a guardá-los será considerado grande no Reino dos Céus.",
+        "Jesus afasta um mal-entendido: ele não veio destruir a lei nem os profetas, mas dar-lhes cumprimento. Nada da lei de Deus se perde, “nem uma letra, nem um só traço”. Quem guarda os mandamentos e ensina a guardá-los será considerado grande no Reino dos Céus.",
         "Em Jesus, a lei dada a Moisés chega à sua plenitude. Ele não a joga fora; revela o seu sentido mais profundo, que é o amor a Deus e ao próximo. O Catecismo ensina que Cristo cumpre a Lei e a leva à perfeição, indo até o coração do homem (CIC 577-582). Por isso os Dez Mandamentos continuam obrigando o cristão (CIC 2068).",
         "Há quem pense que, por ser tempo de graça, os mandamentos já não importam tanto. Jesus diz o contrário: até as coisas pequenas contam. A fidelidade se prova no dia a dia, na palavra cumprida, no domingo guardado, no respeito aos pais. E quem vive assim ensina mais com o exemplo do que com discursos.",
       ],
@@ -110,7 +110,7 @@ const parte: ParteDasReflexoes = {
     "MAT 5:27-32": {
       paragrafos: [
         "Jesus retoma o mandamento “Não cometerás adultério” e o leva até o coração: quem olha para uma mulher cobiçando-a já pecou por dentro. Depois usa imagens fortes: arrancar o olho, cortar a mão que leva a pecar. Não manda ferir o corpo; mostra com que seriedade devemos cortar as ocasiões de pecado.",
-        "Em seguida fala do casamento. A lei de Moisés permitia dar carta de repúdio, mas Jesus volta ao projeto de Deus desde o princípio: a união do homem e da mulher é para sempre. Por fidelidade a estas palavras, a Igreja ensina que o matrimônio ratificado e consumado entre batizados não pode ser dissolvido por nenhum poder humano (CIC 1640; 2382).",
+        "Em seguida fala do casamento. A lei de Moisés permitia dar carta de divórcio, mas Jesus volta ao projeto de Deus desde o princípio: a união do homem e da mulher é para sempre. Por fidelidade a estas palavras, a Igreja ensina que o matrimônio ratificado e consumado entre batizados não pode ser dissolvido por nenhum poder humano (CIC 1640; 2382).",
         "Jesus não fala para esmagar ninguém, mas para proteger o amor. A pureza do olhar, o cuidado com o que se vê e se deseja, a fidelidade no casamento são caminhos de liberdade. E para quem caiu, ou vive situações difíceis na família, a Igreja oferece acolhida, a confissão e o acompanhamento de um sacerdote.",
       ],
       pergunta: "Que ocasião de pecado preciso cortar com coragem?",
@@ -118,10 +118,10 @@ const parte: ParteDasReflexoes = {
     "MAT 5:33-37": {
       paragrafos: [
         "Entre os antigos, o juramento era a forma de garantir a palavra diante de Deus. Jesus vai mais longe: “não jureis de modo algum”. Não se jura pelo céu, que é trono de Deus, nem pela terra, nem por Jerusalém, nem pela própria cabeça, porque nada disso está em nosso poder.",
-        "O que Jesus quer é uma palavra tão verdadeira que dispense juramento: “sim, sim; não, não.” Quem fala sempre a verdade não precisa jurar para ser acreditado. A Igreja entende que o juramento continua possível por causa grave e justa, como diante de um tribunal (CIC 2154), mas o centro do ensinamento é a verdade na boca do discípulo.",
+        "O que Jesus quer é uma palavra tão verdadeira que dispense juramento: que o “sim” seja sim, e o “não” seja não. Quem fala sempre a verdade não precisa jurar para ser acreditado. A Igreja entende que o juramento continua possível por causa grave e justa, como diante de um tribunal (CIC 2154), mas o centro do ensinamento é a verdade na boca do discípulo.",
         "Quantas vezes dizemos “juro por Deus” por coisas pequenas, ou prometemos o que sabemos que não vamos cumprir. Jesus nos convida a uma palavra limpa: dizer a verdade com simplicidade, cumprir o que combinamos, não enfeitar a mentira. Isso vale para as conversas em casa, para os negócios e até para as mensagens que repassamos no celular.",
       ],
-      pergunta: "As minhas palavras de cada dia são “sim, sim; não, não”?",
+      pergunta: "Nas minhas palavras de cada dia, o meu “sim” é sim, e o meu “não” é não?",
     },
     "MAT 5:38-42": {
       paragrafos: [
@@ -221,7 +221,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 9:18-26": {
       paragrafos: [
-        "Um chefe se aproxima de Jesus com uma dor enorme: a filha acaba de morrer. Mesmo assim pede: “vem, põe a tua mão sobre ela, e ela viverá.” No caminho, uma mulher doente havia doze anos toca a orla da veste de Jesus, certa de que ficará curada. Jesus se volta e lhe diz: “Tem confiança, filha; a tua fé te curou.”",
+        "Um chefe se aproxima de Jesus com uma dor enorme: a filha acaba de morrer. Mesmo assim pede: “vem, põe a tua mão sobre ela, e ela viverá.” No caminho, uma mulher doente havia doze anos toca a orla da veste de Jesus, certa de que ficará curada. Jesus se volta e lhe diz: “Tem confiança, filha; a tua fé te salvou.”",
         "Na casa do chefe já estão os tocadores de flauta e a multidão em alvoroço. Jesus diz que a menina não está morta, mas dorme, e zombam dele. Ele entra, toma a menina pela mão, e ela se levanta. Para Jesus, a morte não é a última palavra.",
         "Duas pessoas, duas situações sem saída aos olhos do mundo: uma doença longa e uma morte. As duas são alcançadas pela fé. A mulher, escondida no meio da multidão, não é esquecida; Jesus a chama de filha. O pai, que já não tinha esperança humana, confia mesmo assim. Podemos levar a Jesus as nossas dores mais antigas e os nossos lutos, certos de que ele se volta para nós.",
       ],
@@ -270,7 +270,7 @@ const parte: ParteDasReflexoes = {
     "MAT 10:34-11:1": {
       paragrafos: [
         "Jesus diz palavras que assustam: não veio trazer paz, mas espada, e os inimigos do homem serão os da sua própria casa. Não quer dizer que Jesus deseje a briga. Quer dizer que a escolha por ele às vezes divide, porque nem todos o aceitam.",
-        "Por isso ele pede o primeiro lugar no coração: quem ama pai, mãe, filho ou filha mais do que a ele não é digno dele. Pede também a cruz: tomá-la e segui-lo. “Quem perder a sua vida por mim a achará.” E, no fim, promete recompensa até para quem der um copo de água fria a um dos seus pequeninos.",
+        "Por isso ele pede o primeiro lugar no coração: quem ama pai, mãe, filho ou filha mais do que a ele não é digno dele. Pede também a cruz: tomá-la e segui-lo. “Quem perde a sua vida por amor de mim vai encontrá-la.” E, no fim, promete recompensa até para quem der um copo de água fria a um dos seus pequeninos.",
         "Amar Jesus acima de tudo não diminui o amor à família; ao contrário, o purifica e o torna mais verdadeiro. A cruz de cada dia se carrega no cuidado com os de casa, na doença, no trabalho. E nenhum gesto de bondade se perde, por menor que seja: um copo de água dado por amor a Cristo fica guardado diante de Deus.",
       ],
       pergunta: "Jesus ocupa o primeiro lugar no meu coração, antes de tudo e de todos?",
@@ -374,7 +374,7 @@ const parte: ParteDasReflexoes = {
     "MAT 13:44-46": {
       paragrafos: [
         "Duas parábolas curtas. Um homem encontra um tesouro escondido num campo; esconde-o de novo e, cheio de alegria, vende tudo o que tem para comprar aquele campo. Um negociante procura boas pérolas; encontra uma de grande valor, vende tudo e a compra.",
-        "Os dois fazem a mesma coisa: vendem tudo. Mas não é por tristeza nem por obrigação. O primeiro age “pela alegria de tê-lo achado”. Quem encontrou Deus de verdade percebe que nada se compara a ele. Deixar outras coisas, então, não é perda, é escolha feliz. Assim viveram os santos, e assim vivem os que se consagram a Deus.",
+        "Os dois fazem a mesma coisa: vendem tudo. Mas não é por tristeza nem por obrigação. O primeiro vai “cheio de alegria”. Quem encontrou Deus de verdade percebe que nada se compara a ele. Deixar outras coisas, então, não é perda, é escolha feliz. Assim viveram os santos, e assim vivem os que se consagram a Deus.",
         "Nem todos são chamados a vender tudo ao pé da letra. Mas todos somos chamados a pôr Deus acima de tudo. Às vezes encontramos o tesouro sem procurar, como o homem do campo; outras vezes, depois de muito buscar, como o negociante. Em qualquer caso, o tesouro pede uma resposta. E a alegria vem antes da renúncia, não depois.",
       ],
       pergunta: "Por qual tesouro tenho trocado o tempo e as forças da minha vida?",
@@ -430,7 +430,7 @@ const parte: ParteDasReflexoes = {
     "MAT 9:27-31": {
       paragrafos: [
         "Dois cegos seguem Jesus gritando: “Tem misericórdia de nós, Filho de Davi!” Chamam-no pelo título do Messias esperado. Jesus os deixa chegar até a casa e lhes pergunta: “Credes que eu posso fazer isso por vós?” Eles respondem: “Sim, Senhor.”",
-        "Jesus lhes toca os olhos e diz: “Que vos seja feito conforme a vossa fé.” E os olhos se abrem. A fé deles foi insistente: gritaram pelo caminho, seguiram até a casa, confessaram que ele podia. Jesus pede segredo, mas eles não se contêm e espalham o seu nome por toda a região.",
+        "Jesus lhes toca os olhos e diz: “Que vos aconteça conforme a vossa fé.” E os olhos se abrem. A fé deles foi insistente: gritaram pelo caminho, seguiram até a casa, confessaram que ele podia. Jesus pede segredo, mas eles não se contêm e espalham o seu nome por toda a região.",
         "O grito dos cegos é uma das orações mais antigas da Igreja: Senhor, tende piedade. Também nós temos as nossas cegueiras: não vemos a mão de Deus na nossa história, não enxergamos a necessidade do outro, não reconhecemos os próprios erros. Jesus nos faz a mesma pergunta que fez a eles: “Credes que eu posso fazer isso por vós?”",
       ],
       pergunta: "Que cegueira minha posso pedir hoje a Jesus que cure?",
@@ -446,7 +446,7 @@ const parte: ParteDasReflexoes = {
     "MAT 3:1-12": {
       paragrafos: [
         "João Batista aparece no deserto da Judeia pregando: “Fazei penitência, porque está perto o Reino dos Céus.” Veste pele de camelo, come gafanhotos e mel silvestre. É a voz que Isaías anunciou: “Preparai o caminho do Senhor.” Gente de toda a região vai até ele, confessa os pecados e é batizada no Jordão.",
-        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão como pai”; é preciso dar “frutos dignos de penitência”. O machado já está encostado na raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
+        "Aos fariseus e saduceus, João fala com dureza. Não basta dizer “Temos Abraão como pai”; é preciso dar “frutos que mostrem verdadeira penitência”. O machado já está encostado na raiz das árvores. E João aponta para outro: aquele que vem depois dele é mais poderoso e batizará no Espírito Santo e no fogo. João não prega a si mesmo; prepara o caminho.",
         "Preparar o caminho do Senhor é endireitar o que está torto na nossa vida. A confissão dos pecados, que o povo fazia junto ao Jordão, a Igreja nos oferece no sacramento da Reconciliação. Não basta ter sido batizado ou vir de família católica: a conversão se mostra em frutos concretos, como reconciliar-se, ajudar quem precisa, mudar um hábito ruim.",
       ],
       pergunta: "Que caminho torto na minha vida preciso endireitar para receber o Senhor?",
@@ -501,7 +501,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 2:13-15.19-23": {
       paragrafos: [
-        "Depois da visita dos magos, um anjo aparece em sonho a José: Herodes vai procurar o menino para matá-lo. José se levanta, toma de noite o menino e sua mãe e foge para o Egito. Mais tarde, morto Herodes, o anjo lhe manda voltar. José volta e, prudente, vai morar em Nazaré, na Galileia.",
+        "Depois da visita dos magos, um anjo aparece em sonho a José: Herodes vai procurar o menino para matá-lo. José se levanta ainda de noite, toma o menino e sua mãe e foge para o Egito. Mais tarde, morto Herodes, o anjo lhe manda voltar. José volta e, prudente, vai morar em Nazaré, na Galileia.",
         "A Sagrada Família conheceu o medo, a fuga, o exílio, a vida de migrante em terra estrangeira. Deus não poupou o seu Filho das dificuldades de tantas famílias pobres. E em cada passo José escuta e obedece: “Levanta-te, toma o menino e sua mãe”. Ele protege, decide, trabalha, sempre a serviço dos dois que Deus lhe confiou.",
         "Nenhuma família é perfeita nem vive sem provações. Mas a família de Nazaré mostra o que sustenta um lar: a escuta de Deus, o cuidado de uns com os outros, a coragem nas horas difíceis. Podemos confiar a Jesus, Maria e José as nossas famílias, sobretudo as que estão divididas, longe de casa ou em perigo.",
       ],
@@ -526,7 +526,7 @@ const parte: ParteDasReflexoes = {
     "MAT 5:17-37": {
       paragrafos: [
         "Jesus diz que não veio destruir a lei, mas dar-lhe cumprimento, e pede uma justiça maior que a dos escribas e fariseus. Depois, quatro vezes, retoma o que “foi dito aos antigos” e acrescenta: “Mas eu vos digo”. Fala do homicídio, do adultério, do repúdio da esposa e do juramento, e leva cada mandamento até a raiz, que é o coração.",
-        "Não basta não matar: é preciso vencer a raiva e reconciliar-se antes de levar a oferta ao altar. Não basta não cometer adultério: é preciso guardar o olhar e o desejo. O casamento é para sempre, segundo o projeto de Deus (CIC 2382). A palavra deve ser tão verdadeira que dispense juramentos: “sim, sim; não, não.” Jesus fala com autoridade própria, como Senhor da lei.",
+        "Não basta não matar: é preciso vencer a raiva e reconciliar-se antes de levar a oferta ao altar. Não basta não cometer adultério: é preciso guardar o olhar e o desejo. O casamento é para sempre, segundo o projeto de Deus (CIC 2382). A palavra deve ser tão verdadeira que dispense juramentos: que o “sim” seja sim, e o “não” seja não. Jesus fala com autoridade própria, como Senhor da lei.",
         "A fé cristã não é só evitar o pecado grave; é deixar que Deus mude o coração. Isso parece pedir demais, e de fato não conseguimos sozinhos. Por isso Jesus não dá apenas a lei, mas também a graça. A cada confissão e a cada Comunhão, ele vai formando em nós o coração novo que a lei pede.",
       ],
       pergunta: "Em qual desses pontos Jesus me pede hoje um coração mais limpo?",
@@ -607,7 +607,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Jesus explica aos discípulos a parábola do semeador. A semente é a palavra do Reino. Quem a ouve e não a entende perde-a para o Maligno, como a semente comida pelas aves. Quem a recebe com alegria, mas sem raiz, desanima na primeira perseguição. Quem a deixa entre os espinhos a vê sufocada pelos cuidados do mundo e pelo engano das riquezas.",
         "Só na boa terra a semente dá fruto: em quem “ouve a palavra, a entende e dá fruto”. Ouvir, entender e dar fruto são três passos. Não basta ouvir; é preciso deixar a Palavra entrar e transformar a vida. E o fruto não é igual para todos: cem, sessenta, trinta.",
-        "Jesus fala de “engano das riquezas”. O dinheiro promete segurança e acaba tomando o espaço de Deus. As preocupações deste mundo, as de cada dia, também podem sufocar. Para preparar a boa terra, ajuda reservar todos os dias um momento de silêncio com o Evangelho.",
+        "Jesus fala da “ilusão das riquezas”. O dinheiro promete segurança e acaba tomando o espaço de Deus. As preocupações deste mundo, as de cada dia, também podem sufocar. Para preparar a boa terra, ajuda reservar todos os dias um momento de silêncio com o Evangelho.",
       ],
       pergunta: "Que espinhos estão sufocando a Palavra de Deus no meu coração?",
     },

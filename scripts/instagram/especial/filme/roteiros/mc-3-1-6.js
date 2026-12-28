@@ -36,7 +36,7 @@ const planos = [
     const q = 0.16 * Math.max(0, S(cl((t - 0.4) / 1.1) * PI)), fx = 830 - t * 190 + S(t * 4) * 60, fy = 280 + t * 420;
     return ret("#6d6488") + clarao(540, 640, 760, 0.35) + ele(300, 1500, 3.3, t, { pose: "parado", curado: 1, cara: "triste", olhar: 0.7, cima: -0.5 }) + g(740, 800 + S(t * 24) * 6 * (q > 0.05 ? 1 : 0), 1.75, mao(t, q, 5), 4) + g(fx, fy, 1.5, `<path d="M-40 0 Q0 -34 44 0 Q0 30 -40 0Z" fill="#b5792e"/><path d="M-56 4 L36 0" stroke="#7d4f1e" stroke-width="5" stroke-linecap="round"/>`, S(t * 4) * 50) + [[-1, 200, 420], [1, 960, 1050]].map(([l, x, y], i) => g(x + S(t * 3 + i) * 50 - t * 60, y + t * 200, 1, `<path d="M-40 0 Q0 -34 44 0 Q0 30 -40 0Z" fill="#c98a3a"/>`, S(t * 4 + i) * 60)).join("");
   } },
-  { f: 2, ref: "Mc 3,2", t: "Os judeus observavam Jesus para ver", tr: "desliza", som: [[0.2, "estouro"], [0.45, "estouro"], [0.7, "estouro"]], d: (t, d) => {
+  { f: 2, ref: "Mc 3,2", t: "Alguns observavam Jesus para ver", tr: "desliza", som: [[0.2, "estouro"], [0.45, "estouro"], [0.7, "estouro"]], d: (t, d) => {
     const x = lerp(520, 1000, t / d), s = (i) => 260 * (1 - pop(t, 0.1 + i * 0.24, 0.4)), ol = [[0.7, 0.1], [d, 0.95]];
     return sinagoga([540, 780, 1.1], t) + clarao(x, 860, 380, 0.5) + P("jesus", x, 1170, 1.75, t, { anda: "anda", cara: "feliz", olhar: 0.3 }) + [2, 1, 0].map((i) => fari(i, 285 - s(i), 1010 + (2 - i) * 215, 2.15, t, { cara: ["serio", "bravo", "surpresa"][i], olhar: ol, pose: "peito", inclina: 9 })).join("") + g(-10, 90, 1.5, coluna(60, 1000));
   } },

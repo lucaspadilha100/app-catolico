@@ -16,7 +16,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, 760), x = t * 60;
     return jerusalem(c, t, "tarde") + cam(c, [["idoso", 640, 1190, 1.15], ["mulher", 500, 1215, 1.2], ["menino", 400, 1240, 1.35], ["homem", 250, 1235, 1.3]].map(([p, px, y, s], i) => P(p, px + x, y, s, t, { anda: "anda", cara: i % 2 ? "riso" : "feliz", olhar: 0.5, k: i * 1.7 })).join("") + g(100 + x, 1245, 0.75, ovelha(t * 2)) + g(0 + x, 1255, 0.7, ovelha(t * 2, 2))) + bando(200 + t * 120, 330, t, 5, "#7a4a3a");
   }, { tr: "luz", som: [[0.3, "passaros"], [1, "passos"]] }),
-  V(1, 1, "quando se começava a comer os pães ázimos.", (t, d) => {
+  V(1, 1, "quando se começava a comer os pães sem fermento.", (t, d) => {
     const c = zum(t, d, 1.1, 1.02);
     return casaDentro(c, t) + cam(c, clarao(540, 900, 560, 0.5) + P("mulher", 540, 1180, 2.25, t, { pose: "amassa", cara: "riso", olhar: [[0, 0], [1.2, -0.7]], cima: -0.3 }) + P("menina", 200, 1195, 2.35, t, { pose: [[0, "maos"], [0.9, "leva"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + P("menino2", 890, 1195, 2.35, t, { dir: -1, pose: [[0, "maos"], [1.3, "boca"]], cara: "riso", olhar: 0.7, k: 4, mao: t > 1.3 ? g(0, -4, 0.4, azimo()) : "" }) + tabua(1080, [180, 320, 760, 900, 1040, 60].map((x, i) => g(x, 1048, 1.15 * pop(t, 0.15 + i * 0.18, 0.35), chato())).join("") + g(540, 1044, 1.2, `<ellipse rx="70" ry="${n1(24 + S(t * 6) * 4)}" fill="#fbeecb"/>`)));
   }, { som: [[0.3, "batida"], [1.6, "risada"]] }),

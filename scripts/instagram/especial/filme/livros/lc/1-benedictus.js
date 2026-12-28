@@ -44,11 +44,11 @@ const planos = [
     const c = vai(t, d, 450, 630, 1.05);
     return ermo(c, t, "tarde") + clarao(540, 300, 800, 0.8) + cam(c, [[90, { tunica: "#e6d3b0", manto: "#4f6fa8", faixa: "#2f4a7a", calvo: 0, turbante: "#efe3c8" }, "prega"], [400, { tunica: "#cfbfa0", manto: "#7a4a3a", faixa: "#4a2a20", calvo: 0, longo: 1, cabelo: "#b9b0a0", pele: 1 }, "ergue7"], [710, { tunica: "#efe0c0", manto: "#5f7a4a", faixa: "#3a4f2e", calvo: 0, turbante: "#dfe8c8", cabelo: "#d8d0c0", pele: 3 }, "ora"], [1020, { tunica: "#e8d8c8", manto: "#8a4f86", faixa: "#5a2f5a", calvo: 1, pele: 0 }, "peito"], [-230, { tunica: "#dcc8a0", manto: "#a8703f", faixa: "#6b4426", calvo: 0, turbante: "#f3ead6", pele: 2 }, "ora"], [1330, { tunica: "#e6dcc8", manto: "#3f7480", faixa: "#2a4f5a", calvo: 0, longo: 1, pele: 1 }, "prega"]].map(([x, r, p], i) => P("idoso", x, 1245 + (i % 2) * 14, 2.25, t, { roupa: r, pose: p, cara: i % 2 ? "feliz" : "riso", fala: i % 2 ? 0 : fala2(t, i), cima: 0.4, k: i * 2.7, mao: p === "ergue7" ? g(0, -10, 0.9, rolinho(), 20) : "" })).join(""));
   }, { tr: "funde" }),
-  L1("a", 70, "dos seus santos profetas:", (t, d) => {
+  L1("a", 70, "dos seus santos profetas.", (t, d) => {
     const c = vai(t, d, 640, 440, 1.03);
     return ermo(c, t, "ouro") + cam(c, `<path d="M-300 1090 L60 640 L420 1090Z" fill="#c99a5a"/><path d="M60 640 L420 1090 H200Z" fill="#a87a42"/>` + [640, 860, 1080].map((x, i) => colunaT(x, 1100, 330 - (i % 2) * 130, 0.9, "tarde")).join(""), 0.8) + cam(c, vezes(5, (i) => { const v = (t * 0.16 + i / 5) % 1; return P(["idoso", "pastor", "homem", "idosa", "mulher"][i], lerp(-500, 1500, v), 1245, 1.7, t, { anda: "anda", pose: "bastaoL", cara: "feliz", olhar: 0.5, k: i * 2 }); })) + vezes(16, (i) => { const v = (t * 0.3 + sem(i)) % 1; return `<circle cx="${n1(-450 + v * 2000)}" cy="${n1(700 + sem(i + 4) * 500)}" r="${n1(4 + sem(i + 8) * 6)}" fill="#fff0c8" opacity=".6"/>`; });
   }, { som: [[0.2, "vento"]] }),
-  L1("a", 71, "ele nos salvaria dos nossos inimigos", (t, d) => {
+  L1("a", 71, "Ele prometeu nos salvar dos nossos inimigos", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = ease((t - 0.4) / 1);
     return serra(c, t, "noite", { semVila: 1 }) + clarao(430, 860, 640, 0.9) + cam(c, P("pastor", 520, 1245, 2.4, t, { pose: "cajado", mao: cajado, cara: "feliz", olhar: 0.7 }) + [[330, 0], [150, 2], [-40, 4], [-240, 6]].map(([x, k]) => g(x, 1245 + (k % 4) * 5, 1.35, ovelha(t, k))).join("") + op(1 - u * 0.9, vezes(3, (i) => { const x = 850 + i * 220 + u * 260; return `<g transform="translate(${n1(x)} ${1170 + i * 16})"><path d="M-90 40 Q-100 -40 -30 -50 L-10 -86 L10 -52 L34 -84 L44 -40 Q80 -20 90 40Z" fill="#141029"/><ellipse cx="-34" cy="-18" rx="9" ry="6" fill="#ffd36a"/><ellipse cx="4" cy="-18" rx="9" ry="6" fill="#ffd36a"/></g>`; })));
   }, { tr: "funde", som: [[0.3, "vento"], [0.7, "batida"]] }),
@@ -64,15 +64,15 @@ const planos = [
     const c = vai(t, d, 470, 610, 1.05);
     return acampamento(c, t, "ouro") + clarao(540, 300, 760, 0.9) + cam(c, quem("abraao", 250, 1245, 2.3, t, { pose: "peito", cara: "riso", cima: 0.5 }) + P("idosa", 510, 1245, 2.15, t, { roupa: { tunica: "#f3dcc0", manto: "#8a4f86", veu: "#e6c9e0" }, pose: "ora", cara: "riso", cima: 0.5 }) + P("homem", 790, 1245, 2.25, t, { dir: -1, roupa: { tunica: "#f0dcb0", manto: "#b5623f", turbante: "#efe0bd" }, pose: "peito", cara: "riso", cima: 0.5 }) + P("menino", 1000, 1255, 2.05, t, { dir: -1, pose: "alegria", cara: "riso", cima: 0.6 }) + g(20, 1245, 1.35, ovelha(t)));
   }, { tr: "funde", som: [[0.3, "passaros"]] }),
-  L1("a", 72, "e se lembrar da sua santa aliança,", (t, d) => {
+  L1("a", 72, "e se lembrar da sua santa aliança", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return ret("#5a2f4a") + cam(c, vezes(9, (i) => `<path d="M${-640 + i * 290} -300 H${-500 + i * 290} V1200 H${-640 + i * 290}Z" fill="#7a3f5e"/>`), 0.7) + clarao(540, 720, 900, 1) + raios(540, 720, 1000, t, 28, 0.45) + cam(c, `<path d="M-1200 1090 H2300 V2400 H-1200Z" fill="#3f2038"/><path d="M200 1090 H880 L930 1160 H150Z" fill="#e2c78f"/>` + g(540, 1096, 1.5, arca(t)) + nuvens6(t, 1230, 9, "#ffe9c4"));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  L1("a", 73, "segundo o juramento que fez ao nosso pai Abraão,", (t, d) => {
+  L1("a", 73, "e do juramento que fez ao nosso pai Abraão.", (t, d) => {
     const c = [540, lerp(860, 760, ease(t / d)), 1.04];
     return cam(c, ceu("noite"), 0.08) + estrelas(t, 180, 1050) + ceuDoPai(t, 0.55) + cam(c, `<path d="M-1200 1090 Q500 1010 2300 1090 V2400 H-1200Z" fill="#6a5a4a"/>` + g(980, 1110, 1.7, oliveira(t, 2, OLIVA.noite)) + quem("abraao", 430, 1250, 2.4, t, { ajoelha: 1, pose: "ora", cara: [[0, "surpresa"], [1, "riso"]], cima: 0.9 }) + g(-220, 1240, 1.35, ovelha(t))) + vezes(8, (i) => estrelinha(180 + (i * 227) % 780, 280 + (i * 137) % 260, 1.6 + sem(i), t * 40 + i * 30, 0.5 + 0.5 * S(t * 3 + i)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  L1("a", 73, "de nos conceder esta graça:", (t, d) => {
+  L1("a", 73, "Ele jurou nos conceder esta graça:", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 780);
     return patio(c, t, "noite") + clarao(540, 860, 520, 0.8) + cam(c, zacBebe(t, 460, 1250, 2.5, { cara: "riso", cima: [[0, 0.7], [1.2, -0.4]] }) + quem("isa", 820, 1245, 2.2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde" }),
@@ -120,7 +120,7 @@ const planos = [
     const s = 1 + 0.05 * S(t * 4), u = pop(t, 0.1, 0.7);
     return ret("#b5463a") + clarao(540, 680, 1200, 1) + raios(540, 680, 1300, t, 34, 0.45) + g(540, 640, 5.2 * s * u, coracao(0, 0, 1, 0)) + clarao(540, 660, 320, 0.7) + vezes(14, (i) => { const v = (t * 0.45 + i / 14) % 1, a = i * 2.4; return estrelinha(540 + C(a) * (260 + 420 * v), 660 + S(a) * (260 + 420 * v), 1.6, t * 60 + i * 30, S(v * PI)); });
   }, { tr: "luz", som: [[0.3, "batida"], [1, "batida"]] }),
-  L1("a", 78, "o sol do Oriente nos visitou lá do alto,", (t, d) => {
+  L1("a", 78, "a luz do sol que nasce nos visitou lá do alto,", (t, d) => {
     const c = [540, 780, lerp(1.08, 1, ease(t / d))], y = lerp(980, 560, ease(t / d));
     return serra(c, t, "madrugada", { semVila: 1 }) + clarao(540, y, 1000, 1) + raios(540, y, 1300, t, 36, 0.5) + `<circle cx="540" cy="${n1(y)}" r="130" fill="#fff6d8"/>` + cam(c, `<path d="M-1200 1010 Q500 930 2300 1010 V2400 H-1200Z" fill="#a3967a"/>` + g(250, 1010, 0.9, cidadezinha(0, 0, 0.9, "madrugada", 0.3, 2)) + g(860, 1010, 0.9, cidadezinha(0, 0, 0.8, "madrugada", 0.3, 5)) + g(150, 1240, 1.3, galo(t, 0, t > 0.8 ? 1 : 0)) + g(900, 1245, 1.35, ovelha(t))) + bando(200 + 400 * t / d, 420, t, 6, "#fff");
   }, { tr: "luz", som: [[0.4, "coro"], [1, "passaros"]] }),

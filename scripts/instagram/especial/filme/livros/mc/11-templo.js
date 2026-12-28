@@ -72,7 +72,7 @@ const planos = [
     const c = chaves(t, [[0, 760, 800, 1.12], [d, 430, 800, 1.06]]), v = (i) => sai((t - 0.35 - i * 0.3) / 0.45);
     return galeria(c, t, "tarde") + cam(c, [[0, 90, -1], [3, 540, 1], [1, 990, 1]].map(([i, x, e], j) => chefe(i, x + e * lerp(30, 175, v(j)), 1190 + (j === 1 ? 14 : 0), 2.1, t, { dir: -e, pose: j === 1 ? "queixo" : "ouvido", cara: [[0, "serio"], [0.8 + j * 0.3, "surpresa"]], olhar: 0.6, mao: "" }) + colunaT(x, 1235, 940, 1.35, "tarde")).join(""));
   }, { tr: "desliza", som: [[0.4, "passos"], [1.6, "sombra"]] }),
-  V11(18, 18, "e procuravam um modo de acabar com ele;", (t, d) => {
+  V11(18, 18, "e procuravam um modo de matá-lo;", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)], gente = (o) => [[0, 330, 1], [4, 545, 1], [1, 760, -1]].map(([i, x, e], j) => chefe(i, x, 1210 + (j === 1 ? -20 : 0), 2, t, { dir: e, pose: j === 1 ? "queixo" : "cochicha", fala: Math.floor(t * 1.6) % 2 === (j === 0 ? 0 : 1) && j !== 1 ? 1 : 0, cara: "serio", olhar: 0.7, tomba: j === 1 ? 0 : 6, ...o })).join("");
     return ret("#3a3150") + cam(c, `<rect x="-900" y="-300" width="2900" height="1430" fill="#51456c"/>${vezes(24, (i) => `<rect x="${-560 + (i % 6) * 380 + (Math.floor(i / 6) % 2) * 170}" y="${180 + Math.floor(i / 6) * 230}" width="250" height="96" rx="16" fill="#fff" opacity=".035"/>`)}<rect x="-900" y="1120" width="2900" height="1300" fill="#3f3557"/>` + clarao(540, 1100, 900, 0.5) + `<g transform="translate(540 1120) scale(1.45) translate(-545 -1190)" opacity=".5">${silhueta("#1f1932", gente({}), "a")}</g>` + gente({}) + g(545, 1330, 1.7, lamparina(t)));
   }, { som: [[0.3, "sombra"]] }),

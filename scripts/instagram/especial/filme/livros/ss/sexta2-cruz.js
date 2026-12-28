@@ -124,11 +124,11 @@ const planos = comPausas([
     const c = chaves(t, [[0, 700, 720, 1.3], [d, 300, 720, 1.42]]);
     return calvario(c, t, "tarde", { luz: [540, 540, 850] }) + cam(c, tres2(540, 1000, 1.05, t));
   }, { musica: "sereno", tr: "funde" }),
-  V2("Lc 23,40", "“Nem tu temes a Deus, tu que sofres o mesmo castigo?", (t, d) => {
+  V2("Lc 23,40", "“Tu não temes a Deus, tu que sofres o mesmo castigo?", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.07, t / d)];
     return calvario(c, t, "tarde", { luz: [540, 460, 900], semCidade: 1 }) + cam(c, cruz2(540, 940, 0.72, t, { cabeca: 0 })) + cam([540, 780, 1], ladrao2(1, 215, 1380, 2.05, t, { fala: 1, olhar: 0.8, cima: 0.1 }) + ladrao2(0, 865, 1380, 2.05, t, { cara: [[0, "bravo"], [1.4, "triste"]], olhar: [[0, -0.6], [1.4, -0.1]], cima: [[0, 0], [1.6, -0.6]] }));
   }, { tr: "funde", pausa: 0.6 }),
-  V2("Lc 23,41", "Nós sofremos com justiça,", (t, d) => calvario([420, 740, 1.4], t, "tarde", { luz: [900, 480, 700], semCidade: 1 }) + cruz2(925, 960, 0.72, t, {}) + ladrao2(1, 420, 1510, lerp(3.05, 3.15, t / d), t, { fala: 1, olhar: [[0, 0.3], [1, 0]], cima: [[0, 0], [0.9, -0.7]], inclina: [[0.4, 0], [1.2, 7]] }), { tr: "funde" }),
+  V2("Lc 23,41", "O nosso castigo é justo,", (t, d) => calvario([420, 740, 1.4], t, "tarde", { luz: [900, 480, 700], semCidade: 1 }) + cruz2(925, 960, 0.72, t, {}) + ladrao2(1, 420, 1510, lerp(3.05, 3.15, t / d), t, { fala: 1, olhar: [[0, 0.3], [1, 0]], cima: [[0, 0], [0.9, -0.7]], inclina: [[0.4, 0], [1.2, 7]] }), { tr: "funde" }),
   V2("Lc 23,41", "porque recebemos", (t, d) => {
     const x = 300 + t * 150, c = [lerp(480, 600, t / d), 790, 1.04];
     return viela(c, t, "noite") + multiplica("#5a5a90", 0.35) + cam(c, P("homem", x, 1220, 2, t, { anda: "corre", k: 3.4, cara: "triste", olhar: [[0, 0.4], [0.5, -0.8]], roupa: { ...LADRAO2[1], tunica: "#7a6a58", manto: "#4a4658" }, pose: "abraca", mao: g(-26, 10, 0.72, `<path d="M-58 16 Q-78 -48 -24 -72 H24 Q78 -48 58 16 Q0 34 -58 16Z" fill="#9a6f42"/><path d="M-28 -72 H28" stroke="#5a3a22" stroke-width="11"/>`) }) + vezes(4, (i) => { const u = cl((t - 0.2 - i * 0.3) / 0.6); return u <= 0 ? "" : `<circle cx="${280 + i * 95}" cy="${n1(lerp(1010, 1225, u * u))}" r="13" fill="#e8c46a"/>`; }));
