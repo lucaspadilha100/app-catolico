@@ -54,7 +54,8 @@ export function curtosQueFaltam(dias, enviados) {
 async function principal(pasta, registroEm) {
   if (!temChaves()) return console.log("YouTube: faltam as chaves do YouTube.");
   const registro = existsSync(registroEm) ? JSON.parse(readFileSync(registroEm, "utf8")) : {};
-  const { paraCriancas } = JSON.parse(readFileSync(CONFIG, "utf8"));
+  const { paraCriancas, ligado } = JSON.parse(readFileSync(CONFIG, "utf8"));
+  if (ligado !== true) return console.log("YouTube: o envio automático espera o sim do dono.");
   const dias = readdirSync(pasta)
     .filter((f) => f.endsWith(".json"))
     .sort()

@@ -23,6 +23,7 @@ const SEMANA_SANTA = {
 
 const [acao, registroEm] = process.argv.slice(2);
 const teste = process.env.TESTE === "true";
+const ligado = () => teste || JSON.parse(readFileSync(CONFIG, "utf8")).ligado === true;
 const registro = () => (existsSync(registroEm) ? JSON.parse(readFileSync(registroEm, "utf8")) : {});
 
 export function proximo(fila, enviados, agora = Date.now()) {
@@ -65,7 +66,7 @@ export function dadosDoVideo(capitulo, legenda, { data, hora = HORA_DO_CAPITULO,
 const item = () => (teste ? { capitulo: process.env.CAPITULO || "mc/1", data: "2100-01-01" } : proximo(JSON.parse(readFileSync(FILA, "utf8")), registro()));
 
 if (acao === "falta") {
-  const motivo = !temChaves() ? "faltam as chaves do YouTube" : !item() ? "nenhum capítulo aprovado para os próximos dias" : null;
+  const motivo = !temChaves() ? "faltam as chaves do YouTube" : !ligado() ? "o envio automático espera o sim do dono (docs/marca/filmes/youtube.json)" : !item() ? "nenhum capítulo aprovado para os próximos dias" : null;
   console.log(motivo ? `YouTube: ${motivo}.` : `YouTube: vai ${item().capitulo}.`);
   process.exit(motivo ? 1 : 0);
 }
