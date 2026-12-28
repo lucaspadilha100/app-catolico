@@ -43,3 +43,8 @@ export async function criarPost(input) {
   if (!createPost.post) throw new Error(`Buffer recusou o post: ${createPost.message}`);
   return createPost.post.id;
 }
+
+export async function comoFoi(id) {
+  const { post } = await perguntar("query($i: PostId!) { post(input: { id: $i }) { status externalLink error { message } } }", { i: id });
+  return { situacao: post.status, link: post.externalLink, erro: post.error?.message };
+}

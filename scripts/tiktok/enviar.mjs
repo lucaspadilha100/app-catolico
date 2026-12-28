@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { curtosQueFaltam } from "../youtube/curtos.mjs";
-import { canalDoTikTok, criarPost, guardarVideo, temChave } from "./buffer.mjs";
+import { canalDoTikTok, comoFoi, criarPost, guardarVideo, temChave } from "./buffer.mjs";
 
 const CONFIG = "docs/marca/filmes/tiktok.json";
 const PEDIDO = "docs/marca/filmes/tiktok-pedido.json";
@@ -33,22 +33,47 @@ export const pedido = (canal, video, legenda, quando) => ({
   ...(quando ? { mode: "customScheduled", dueAt: quando } : { mode: "addToQueue", saveToDraft: true }),
 });
 
+async function conferirPublicados(registro, registroEm) {
+  let recusados = 0;
+  for (const [chave, e] of Object.entries(registro.enviados)) {
+    if (e.link || e.erro || Date.parse(e.sai) > Date.now() - 10 * MINUTO) continue;
+    try {
+      const { situacao, link, erro } = await comoFoi(e.id);
+      if (link) e.link = link;
+      if (erro) {
+        e.erro = erro;
+        recusados++;
+      }
+      console.log(`${erro ? "::error::" : ""}TikTok: ${chave}, ${situacao} ${link ?? erro ?? ""}`.trim());
+    } catch (falha) {
+      console.log(`::warning::TikTok: não deu para conferir ${chave}: ${falha.message}`);
+      break;
+    }
+  }
+  writeFileSync(registroEm, JSON.stringify(registro, null, 1));
+  return recusados;
+}
+
 async function principal(pasta, registroEm, teste) {
   if (!temChave()) return console.log("TikTok: falta a chave do Buffer.");
   if (!teste && JSON.parse(readFileSync(CONFIG, "utf8")).ligado !== true) return console.log("TikTok: o envio automático espera o sim do dono.");
   const registro = existsSync(registroEm) ? JSON.parse(readFileSync(registroEm, "utf8")) : {};
   const limite = new Date(Date.now() - DIAS_NO_REGISTRO * 86400000).toISOString().slice(0, 10);
   registro.enviados = Object.fromEntries(Object.entries(registro.enviados ?? {}).filter(([k]) => k >= limite));
+  let falhas = teste ? 0 : await conferirPublicados(registro, registroEm);
   const dias = readdirSync(pasta)
     .filter((f) => f.endsWith(".json"))
     .sort()
     .map((f) => ({ data: f.slice(0, 10), publicados: JSON.parse(readFileSync(join(pasta, f), "utf8")) }));
   const marcados = Object.values(registro.enviados).map((e) => Date.parse(e.sai)).filter((t) => t > Date.now());
   const faltam = teste ? [JSON.parse(readFileSync(PEDIDO, "utf8"))] : curtosQueFaltam(dias, registro.enviados).slice(0, Math.max(0, NA_FILA - marcados.length));
-  if (!faltam.length) return console.log("TikTok: nada novo para enviar.");
+  if (!faltam.length) {
+    console.log("TikTok: nada novo para enviar.");
+    if (falhas) process.exitCode = 1;
+    return;
+  }
   const canal = await canalDoTikTok();
   const quando = horarios(faltam.length, Math.max(0, ...marcados), Date.now());
-  let falhas = 0;
   for (const [i, { data, chave, item }] of faltam.entries()) {
     try {
       const video = await guardarVideo(item.video, canal.organizacao, `${data}-${chave.replace(/\W/g, "-")}.mp4`);
