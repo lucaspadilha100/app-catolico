@@ -61,7 +61,7 @@ export const INTRODUCOES_NT: Record<string, string[]> = {
   ],
   "2TI": [
     "A Segunda Carta a Timóteo é, segundo a tradição, o último escrito de São Paulo. O apóstolo está preso em Roma, sente próxima a morte e escreve ao seu querido discípulo Timóteo como quem deixa um testamento. É a mais pessoal das cartas pastorais, cheia de lembranças, saudades e pedidos.",
-    "Paulo pede a Timóteo que reavive o dom recebido pela imposição das mãos (2Tm 1,6), que não se envergonhe do Evangelho e que pregue a Palavra a tempo e fora de tempo. Lembra que toda a Escritura é inspirada por Deus (2Tm 3,16). Para começar, o capítulo 4 traz o adeus do apóstolo: “Combati o bom combate, terminei a minha carreira, guardei a fé”.",
+    "Paulo pede a Timóteo que reavive o dom recebido pela imposição das mãos (2Tm 1,6), que não se envergonhe do Evangelho e que pregue a Palavra a tempo e fora de tempo. Lembra que toda a Escritura é inspirada por Deus (2Tm 3,16). Para começar, o capítulo 4 traz o adeus do apóstolo: “Combati o bom combate, terminei a minha corrida, guardei a fé”.",
   ],
   TIT: [
     "A Carta a Tito é uma das cartas pastorais, atribuída pela tradição a São Paulo. Tito era um colaborador de confiança, de origem pagã, que o apóstolo tinha deixado na ilha de Creta para organizar as comunidades e estabelecer presbíteros em cada cidade (Tt 1,5). É uma carta breve e prática.",
