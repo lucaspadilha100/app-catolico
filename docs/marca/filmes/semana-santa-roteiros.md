@@ -81,7 +81,7 @@ Então um dos doze, chamado Judas Iscariotes, foi ter com os chefes dos sacerdot
 
 “Se vos parece bem, dai-me o salário que me é devido; se não, deixai isso.” Então me pagaram como salário trinta moedas de prata. (Zc 11,12)
 
-Se o meu inimigo tivesse falado mal de mim, eu certamente o teria suportado. Mas eras tu, homem de um só coração comigo, meu guia e meu conhecido, que comias comigo doces alimentos; na casa do Senhor andávamos em harmonia. (Sl 54(55),13-15)
+Se o meu inimigo tivesse falado mal de mim, eu certamente o teria suportado. Mas eras tu, homem igual a mim, meu companheiro e meu confidente, com quem eu partilhava uma doce amizade; na casa de Deus andávamos no meio da multidão. (Sl 54(55),13-15)
 
 No primeiro dia dos pães ázimos, os discípulos foram até Jesus e perguntaram: “Onde queres que preparemos a ceia da Páscoa para ti?” Jesus respondeu: “Ide à cidade, à casa de um certo homem, e dizei: ‘O Mestre manda dizer: O meu tempo está próximo. Em tua casa quero celebrar a Páscoa com os meus discípulos.’” Os discípulos fizeram como Jesus lhes tinha ordenado e prepararam a Páscoa. (Mt 26,17-19)
 

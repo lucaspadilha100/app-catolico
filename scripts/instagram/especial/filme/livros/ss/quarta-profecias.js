@@ -37,19 +37,19 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return noiteAntiga(c, t, { estrela: [800, 400] }) + cam(c, clarao(500, 900, 600, 0.6) + g(-190, 1290, 1.7, ovelha(t)) + g(1210, 1300, 1.8, ovelha(t, 2)) + harpista(500, 1400, 2.85, t, { cara: "triste", olhar: 0.2, cima: -0.3, fala: [[0, 1], [d - 0.4, 0]] })) + notas(720, 900, t);
   }),
-  Q(22, "Sl 54(55),14", "Mas eras tu, que tinhas comigo um só coração,", (t, d) => {
+  Q(22, "Sl 54(55),14", "Mas eras tu, homem igual a mim,", (t, d) => {
     const c = zum(t, d, 1, 1.1);
     return lembranca(colinas([540, 740, 1.15], t, "ouro") + cam(c, clarao(540, 840, 640, 0.85) + J(340, 1370, 2.65, t, { pose: [[0, "maos"], [0.6, "peito"]], cara: "feliz", olhar: 0.7 }) + judas(760, 1370, 2.6, t, { dir: -1, pose: [[0, "maos"], [1, "peito"]], cara: "feliz", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.3, "passaros"]] }),
-  Q(22, "Sl 54(55),14", "meu guia e meu conhecido,", (t, d) => {
+  Q(22, "Sl 54(55),14", "meu companheiro e meu confidente,", (t, d) => {
     const c = [540, 780, 1.03], x = lerp(400, 520, t / d);
     return lembranca(colinas([lerp(480, 620, t / d), 780, 1.03], t, "dia") + cam(c, `<path d="M-900 1150 Q300 1110 2300 1160 V1300 Q1100 1260 -900 1320Z" fill="#f0dba6"/>` + ["pedro", "andre"].map((q, i) => P(q, x - 420 - i * 200, 1215, 1.75, t, { k: i, anda: "anda", cara: "feliz", olhar: 0.6 })).join("") + clarao(x + 60, 900, 460, 0.7) + judas(x + 190, 1235, 2.1, t, { anda: "anda", cara: "feliz", olhar: [[0, 0.5], [0.6, -0.8]] }) + J(x - 60, 1235, 2.15, t, { anda: "anda", pose: "abraca", cara: "feliz", olhar: 0.7 })), 0.7) + bando(260 + t * 110, 380, t, 5, "#fff");
   }, { som: [[0.2, "passos"], [0.9, "passos"]] }),
-  Q(24, "Sl 54(55),15", "que comias comigo doces alimentos;", (t, d) => {
+  Q(24, "Sl 54(55),15", "com quem eu partilhava uma doce amizade;", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return lembranca(casaDentro(c, t) + cam(c, clarao(540, 940, 600, 0.75) + P("evangelista", 1190, 1190, 1.8, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7, roupa: { aureola: 0 } }) + P("pedro", -100, 1190, 1.85, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + J(330, 1230, 2.3, t, { pose: [[0, "maos"], [0.4, "oferece"]], cara: "feliz", olhar: 0.7 }) + judas(780, 1230, 2.25, t, { dir: -1, pose: [[0, "maos"], [0.7, "oferece"]], cara: "feliz", olhar: 0.7 }) + g(lerp(560, 590, ease((t - 0.6) / 0.8)), 945, 1.25, paes(1)) + g(540, 1215, 1, mesa(470, g(-300, -30, 1, paes(2)) + g(300, -30, 1, `<ellipse rx="96" ry="22" fill="#a8643a"/>${[[-46, -22], [-8, -30], [34, -22], [12, -50]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="24" fill="${i % 2 ? "#8a4f9a" : "#7a3f8a"}"/>`).join("")}`)))));
   }),
-  Q(24, "Sl 54(55),15", "na casa do Senhor andávamos em harmonia.", (t, d) => {
+  Q(24, "Sl 54(55),15", "na casa de Deus andávamos no meio da multidão.", (t, d) => {
     const q = d * 0.6, u = ease((t - q) / 0.8), x = lerp(430, 500, cl(t / q)), c = [540, 780, lerp(1, 1.08, ease(t / d))];
     return templo(c, t) + clarao(540, 620, 800, 0.6 * (1 - u)) + cam(c, clarao(x, 900, 420, 0.7) + J(x, 1225, 2.05, t, { anda: t < q ? "anda" : 0, pose: t < q ? undefined : "maos", cara: [[0, "feliz"], [q + 0.25, "triste"]], olhar: [[0, 0.7], [q, 0.7], [q + 0.6, 0.8]], cima: [[0, 0], [q, 0], [q + 0.8, -0.2]] }) + op(1 - u, judas(x + 230, 1225, 2, t, { anda: t < q ? "anda" : 0, dir: 1, cara: "feliz", olhar: -0.7 }))) + multiplica("#4a4a86", 0.5 * u);
   }, { tr: "funde", som: [[0.2, "passos"], [2, "vento"]] }),

@@ -70,7 +70,7 @@ const preces = (salmoDasPreces: Bloco[]): Bloco[] => [
 ];
 
 const vesperas: Bloco[] = [
-  ...comAntifona("Agradarei ao Senhor na terra dos vivos.", salmo("PSA 116:1-9", "Salmo 114", "Eu amei")),
+  ...comAntifona("Agradarei ao Senhor na terra dos vivos.", salmo("PSA 116:1-9", "Salmo 114", "Eu amo")),
   ...comAntifona(
     "Ai de mim, Senhor, porque o meu exílio se prolongou!",
     salmo("PSA 120:1-7", "Salmo 119", "Quando me vi atribulado"),

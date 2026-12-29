@@ -84,7 +84,7 @@ Divinum Officium é transcrição digital.
   no Figueiredo; o mesmo no 7º responsório ("no inferno não há redenção") e no
   responsório "de viis inferni" (a descida de Cristo à mansão dos mortos).
 - "Placebo Domino in regione vivorum": "Agradarei ao Senhor na terra dos vivos",
-  igual ao Sl 114,9 da nossa Bíblia.
+  a tradução da antífona (o Sl 114,9 da nossa Bíblia diz "Andarei diante do Senhor").
 - "Si iniquitates observaveris": "Se observardes as iniquidades, Senhor, Senhor,
   quem poderá se manter de pé?", próximo do nosso Sl 129,3.
 - "Regem, cui omnia vivunt": "Ao Rei, para quem todos vivem, vinde, adoremos."

@@ -426,7 +426,7 @@ const noa = (t: Tempo) =>
     t,
     4,
     [
-      salmo("PSA 126:1-6", "Salmo 125", "Quando o Senhor trouxer de volta"),
+      salmo("PSA 126:1-6", "Salmo 125", "Quando o Senhor trouxe de volta"),
       salmo("PSA 127:1-5", "Salmo 126", "Se o Senhor não edificar"),
       salmo("PSA 128:1-6", "Salmo 127", "Bem-aventurados todos"),
     ],
