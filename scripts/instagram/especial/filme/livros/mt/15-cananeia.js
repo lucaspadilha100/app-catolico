@@ -20,7 +20,7 @@ const planos = [
   Z15(25, "“Senhor, socorre-me!”", estrada15("ouro"), [520, 780, 1.12], [520, 800, 1.26], (t) => clarao(820, 560, 640, 0.9) + maeSiria(490, 1310, 3.1, t, { ajoelha: 1, pose: [[0, "ora"], [0.5, "estende"]], fala: 1, cara: "triste", olhar: 0.6, cima: 0.8, lagrima: 1 }), { som: [[0.2, "vento"]] }),
   Z15(26, "Ele respondeu: “Não é bom tirar", estrada15("ouro"), [600, 780, 1.08], [660, 780, 1.18], (t) => clarao(720, 780, 520, 0.7) + maeSiria(270, 1260, 2.3, t, { ajoelha: 1, pose: "ora", cara: "surpresa", olhar: 0.7, cima: 0.7 }) + J(740, 1240, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.6, "oferece"]], fala: 1, cara: "feliz", olhar: 0.7, cima: -0.4 }), { tr: "funde" }),
   A15(26, "o pão dos filhos", [EF, "os filhos fiquem saciados,"], { tr: "funde", som: [[0.3, "risada"]] }),
-  A15(26, "e jogá-lo aos cachorrinhos.”", [EF, "e jogá-lo aos cachorrinhos.”"], { som: [[0.4, "passos"]] }),
+  A15(26, "e jogá-lo aos cachorrinhos.”", [EF, "e jogá-lo aos cães.”"], { som: [[0.4, "passos"]] }),
   Z15(27, "Ela replicou: “É verdade, Senhor;", estrada15("ouro"), [470, 790, 1.08], [430, 800, 1.2], (t) => clarao(400, 800, 460, 0.6) + J(880, 1230, 2.4, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, cima: -0.3 }) + maeSiria(390, 1270, 2.75, t, { ajoelha: 1, pose: [[0, "ora"], [0.5, "peito"]], fala: 1, cara: [[0, "surpresa"], [0.5, "feliz"]], olhar: 0.7, cima: 0.6 }), { tr: "desliza", som: [[0.2, "agua"]] }),
   A15(27, "mas também os cachorrinhos", [EF, "mas também os cachorrinhos, debaixo da mesa,"], { som: [[0.3, "risada"]] }),
   A15(27, "comem as migalhas", [EF, "comem das migalhas"], { som: [[0.3, "passos"]] }),

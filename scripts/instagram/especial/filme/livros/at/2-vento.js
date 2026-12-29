@@ -40,7 +40,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 760), l = [["maria", 540, 1370, 2.8, { cara: "reza", pose: "noPeito" }], ["dama0", 60, 1330, 2.4, { cara: "reza", pose: "ora" }], ["joao", 1010, 1330, 2.4, { cara: "reza", pose: "ora" }], ["dama1", -300, 1310, 2.3, { cara: "reza", pose: "peito" }], ["parente3", 1360, 1310, 2.3, { cara: "reza", pose: "peito" }]];
     return quartoA(0)(c, t) + multiplica("#8a7a9a", 0.18) + cam(c, doAlto(t, 540, 0.8) + turmaA(t, l.slice(1)) + turmaA(t, l.slice(0, 1)) + fogos2(l.slice(1), t) + sobreA(540, 1370, 2.8, t, 0, 1, 330));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  A2("4a", "e começaram a falar em várias línguas,", (t, d) => {
+  A2("4a", "e começaram a falar em outras línguas,", (t, d) => {
     const c = [lerp(450, 630, ease(t / d)), 760, 1.05], l = [["pedro", 200, 1290, 2.3, { pose: "contaA", dir: -1 }], ["andre", 560, 1300, 2.3, { pose: "maos" }], ["mateus", 910, 1290, 2.3, { pose: "contaA", dir: 1 }], ["tiago", -170, 1280, 2.2, { pose: "maos" }], ["bartolomeu", 1250, 1280, 2.2, { pose: "maos" }]];
     return quartoA(1)(c, t) + cam(c, clarao(540, 700, 760, 0.8) + turmaA(t, l, { fala: 1, cara: "riso", olhar: 0.5 }) + fogos2(l, t));
   }, { tr: "desliza", som: [[0.2, "risada"]] }),

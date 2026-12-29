@@ -21,7 +21,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, 760);
     return viela(c, t, "ouro") + cam(c, turmaA(t, [["egipcio", 210, 1340, 2.8, { pose: "tapa" }], ["panfilia", 860, 1340, 2.8, { pose: "pasmoA" }], ["mesopotamio", -240, 1310, 2.6, { pose: "queixo" }], ["libio", 1310, 1310, 2.6, { pose: "tapa" }]], { cara: "surpresa", olhar: 0.3, cima: 0.4 }));
   }, { tr: "luz" }),
-  A2("6a", "porque cada um ouvia os discípulos falarem na língua dele.", (t, d) => {
+  A2("6a", "porque cada um ouvia os discípulos falarem na sua própria língua.", (t, d) => {
     const c = [lerp(460, 640, ease(t / d)), 760, 1.05], l = [["andre", 160, 1280, 2.25, { fala: 1, pose: "maos", cara: "riso", dir: 1 }], ["egipcio", 470, 1290, 2.2, { dir: -1, cara: "surpresa", pose: "peito" }], ["filipeApostolo", 790, 1280, 2.25, { fala: 1, pose: "maos", cara: "riso", dir: 1 }], ["arabe", 1100, 1290, 2.2, { dir: -1, cara: "riso", pose: "peito" }], ["asiana", -140, 1275, 2.1, { cara: "surpresa" }], ["capadocio", 1380, 1275, 2.1, { cara: "riso" }]];
     return sobradoA("dia", { luz: 1 })(c, t) + cam(c, turmaA(t, l, { olhar: 0.7 }) + chamas2(l, t));
   }, { tr: "funde", som: [[0.4, "risada"]] }),
@@ -29,14 +29,14 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return vila(c, t, "dia") + cam(c, rodaA(t, 0, 7, { x0: -280, passo: 250, y: 1250, s: 2.15, p: (i) => ({ fala: i % 2 }) }));
   }, { tr: "desliza" }),
-  A2("7a", "“Todos estes homens que estão falando", (t, d) => {
-    const c = [540, 770, 1.06], l = [["tome", 40, 1180, 1.8], ["joao", 250, 1185, 1.8], ["tiagoAlfeu", 460, 1180, 1.8], ["mateus", 670, 1185, 1.8], ["simaoZelote", -170, 1185, 1.8]];
-    return sobradoA("dia", { luz: 1 })(c, t) + cam(c, turmaA(t, l, (i) => ({ fala: 1, cara: "riso", pose: varia(i, ["maos", "abre", "peito"]) })) + chamas2(l, t) + turmaA(t, [["romano", 960, 1300, 2.4, { dir: -1, pose: "pasmoA", cara: "surpresa", fala: 1, olhar: 0.7 }], ["romana", 1290, 1290, 2.2, { dir: -1, cara: "surpresa" }]]));
-  }),
-  A2("7a", "não são galileus?", lembraA((t, d) => {
+  A2("7a", "“Não são galileus", lembraA((t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return cam(c, ceu("dia"), 0.08) + cam(c, nuvensA(t, "dia"), 0.15) + cam(c, monte(960, 60, 1.2, "#a9cfa0"), 0.35) + cam(c, agua2(t, 1000, 1400, "#4fa8d2") + g(540, 1190 + S(t * 2) * 8, 1.35, barco(t, turmaA(t, [["andre", -130, -56, 1.45, { cara: "riso", pose: "abraca" }], ["pedro", 130, -56, 1.45, { cara: "riso", pose: "acena" }]]))) + g(-160 + t * 30, 1130 - Math.abs(S(t * 2)) * 90, 1.2, peixe(1.2)) + g(1210, 1150 - Math.abs(S(t * 2 + 1)) * 80, 1.1, peixe(1.2, "#c9a05c"))) + bando(100 + t * 90, 480, t, 4, "#fff");
   }), { tr: "luz", som: [[0.2, "agua"]] }),
+  A2("7a", "todos estes homens que estão falando?", (t, d) => {
+    const c = [540, 770, 1.06], l = [["tome", 40, 1180, 1.8], ["joao", 250, 1185, 1.8], ["tiagoAlfeu", 460, 1180, 1.8], ["mateus", 670, 1185, 1.8], ["simaoZelote", -170, 1185, 1.8]];
+    return sobradoA("dia", { luz: 1 })(c, t) + cam(c, turmaA(t, l, (i) => ({ fala: 1, cara: "riso", pose: varia(i, ["maos", "abre", "peito"]) })) + chamas2(l, t) + turmaA(t, [["romano", 960, 1300, 2.4, { dir: -1, pose: "pasmoA", cara: "surpresa", fala: 1, olhar: 0.7 }], ["romana", 1290, 1290, 2.2, { dir: -1, cara: "surpresa" }]]));
+  }),
   A2("8a", "Como é, então, que cada um de nós os ouve falar", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return viela(c, t, "dia") + cam(c, turmaA(t, [["frigio", 170, 1330, 2.6, { pose: "contaA", dir: -1, fala: 1, cara: "surpresa" }], ["cretense", 560, 1345, 2.6, { pose: "ouvidos", cara: "surpresa" }], ["meda", 950, 1330, 2.6, { pose: "queixo", cara: "surpresa" }], ["pontico", -260, 1300, 2.4, { cara: "surpresa" }], ["parto", 1330, 1300, 2.4, { cara: "surpresa", pose: "peito" }]]));

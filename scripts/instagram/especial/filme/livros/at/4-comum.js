@@ -24,7 +24,7 @@ const planos = [
     const c = zum(t, d, 1.05, 1);
     return galeria4(c, t, "dia") + cam(c, at("tiago", 130, 1225, 2, t, { pose: "abre", fala: 1, cara: "riso", olhar: -0.4 }) + at("andre", 930, 1225, 2, t, { pose: "prega", fala: 1, cara: "riso", olhar: 0.4 }) + pedroAt(530, 1240, 2.25, t, { pose: [[0, "peito"], [0.6, "acolhe"]], fala: 2, cara: "riso", olhar: S(t * 2) * 0.7 }) + plateia(t, [[1390, 1.9]], { bracos: 0.25, k: 4 }));
   }, { tr: "funde", musica: "caminho" }),
-  A4(44, 33, "da Ressurreição de Jesus Cristo, nosso Senhor,", (t, d) => {
+  A4(44, 33, "da Ressurreição do Senhor Jesus,", (t, d) => {
     const c = zum(t, d, 1.08, 1);
     return noPe(c, t, { luz: 1 }) + cam(c, jesus(660, 1230, 2.4, t, { pose: [[0, "acolhe"], [1, "abre"]], cara: "riso", olhar: 0, luz: ease(t / 0.8) }) + g(150, 1270, 1, lirio(0, 0, 1.6)) + g(990, 1280, 1, lirio(0, 0, 1.5)));
   }, { tr: "luz", musica: "gloria", som: [[0.2, "coro"]] }),

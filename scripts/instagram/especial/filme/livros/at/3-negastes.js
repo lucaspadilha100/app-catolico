@@ -23,11 +23,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09, 540, 770);
     return pretorio(c, t, "dia") + cam(c, pilatos(770, 1110, 1.95, t, { dir: -1, pose: "maos", olhar: 0.5, cara: "sereno" }) + manso3(420, 1110, 1.95, t, { dir: 1, cima: -0.2 }) + povoA(t, 1270, 1.7, 16, { bracos: 1 }));
   }, 0.85), { tr: "funde", som: [[0.2, "batida"]] }),
-  A3("13a", "quando Pilatos queria soltá-lo.", lembraA((t, d) => {
+  A3("13a", "quando ele já tinha decidido soltá-lo.", lembraA((t, d) => {
     const c = zum(t, d, 1.03, 1.12, 540, 770);
     return pretorio(c, t, "dia") + cam(c, manso3(310, 1300, 2.4, t, { dir: 1, cima: -0.1 }) + pilatos(760, 1310, 2.5, t, { dir: -1, fala: 1, pose: [[0, "queixo"], [0.8, "maos"]], olhar: [[0, 0.6], [1, -0.4]], cara: "sereno" }) + sold(2, 1150, 1250, 2, t, { dir: -1 }) + sold(3, -90, 1250, 2, t, { dir: 1 }));
   }, 0.85), {}),
-  A3("14a", "Vós negastes aquele que era santo e justo,", lembraA((t, d) => {
+  A3("14a", "Vós negastes o Santo e o Justo,", lembraA((t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 780);
     return pretorio(c, t, "dia") + cam(c, clarao(540, 900, 420, 0.8) + manso3(540, 1115, 2.1, t, { cima: -0.2 }) + gritam3(t, 4, (i, n, x) => ({ dir: x < 540 ? 1 : -1, pose: i % 2 ? "cruzados" : "nega", cara: "serio", olhar: 0.6 })));
   }, 0.85), { tr: "funde", som: [[0.3, "sombra"]] }),

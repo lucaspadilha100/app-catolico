@@ -42,7 +42,7 @@ const planos = [
   A24(44, "Por isso, ficai preparados também vós,", [V, "Ficai preparados também vós,"], { tr: "luz" }),
   A24(44, "porque o Filho do Homem virá numa hora que não sabeis.", [V, "porque o Filho do Homem virá numa hora em que não pensais.”"], { som: [[0.3, "coro"]] }),
   A24(45, "Quem é o servo fiel e prudente,", [V, "o administrador fiel e prudente,"], { tr: "desliza", musica: "caminho" }),
-  A24(45, "que o seu senhor encarregou de cuidar dos outros servos da casa", [V, "que o seu senhor encarregou de cuidar dos servos da casa,"], { som: [[0.4, "batida"]] }),
+  A24(45, "que o seu senhor encarregou de cuidar dos outros servos da casa", [V, "que o seu senhor encarregará de cuidar dos servos da casa,"], { som: [[0.4, "batida"]] }),
   A24(45, "e de lhes dar o alimento na hora certa?", [V, "para dar a cada"], { som: [[0.4, "risada"]] }),
   A24(46, "Feliz esse servo,", [V, "Bem-aventurado esse servo,"], { tr: "luz" }),
   Q24(46, "se o seu senhor, ao chegar,", vila24("tarde", 1), [480, 780, 1.04], [560, 780, 1.08], (t, d) => { const v = 90 * t / d; return clarao(800, 1000, 420, 0.9) + g(880, 1220, 1.25, `<rect x="-190" y="-430" width="420" height="434" fill="#e0a87a"/><rect x="-212" y="-462" width="470" height="42" rx="12" fill="#a5703f"/><path d="M-84 4 V-240 Q0 -330 84 -240 V4Z" fill="#ffdf9a"/>`) + gente24(t, [senhor24, 260 + v, 1255, 2.3, "ombro", "feliz", { dir: 1, anda: "anda", olhar: 0.7 }]); }, { som: [[0.2, "passos"], [0.9, "passos"]] }),

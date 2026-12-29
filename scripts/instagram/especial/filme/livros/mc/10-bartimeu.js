@@ -27,7 +27,7 @@ const planos = [
     const h = d * 0.5, u = cl((t - h + 0.35) / 0.35), c = [500, 790, 1.12], x = lerp(980, 720, sai(t / 0.6));
     return jerico(c, t) + cam(c, pedraDele(330, 1235) + sentado(330, 1215, 2.3, t, { pose: "esmola", fala: [[0, 1], [h, 0]], cara: [[0, "reza"], [h, "reza"]], cima: 0.4 }) + P("idosa", x, 1205, 2.1, t, { dir: -1, anda: t < 0.6 ? "anda" : 0, pose: t < 0.6 ? undefined : "estende", cara: "riso", olhar: 0.7, cima: -0.4 }) + g(575, 1010, 1.15, cuia(1, t > h ? 2 : 0)) + (u > 0 && u < 1 ? g(580, lerp(900, 985, u * u), 0.85, moeda(), 200 * u) : ""));
   }, { som: [[0.8, "batida"]] }),
-  V10(4, 47, "Ao ouvir que era Jesus Nazareno que passava,", (t, d) => {
+  V10(4, 47, "Ao ouvir que era Jesus Nazareno,", (t, d) => {
     const c = [540, 780, 1.05], h = d * 0.42;
     return jerico(c, t) + cam(c, passando(t, -420 + 130 * t, 1120, 1.45, [2, 7, 1, 5, 4, 3, 0, 6]) + pedraDele(330, 1245) + sentado(330, 1225, 2.35, t, { pose: [[0, "ouvido"], [h + 0.3, "maos"]], cara: "reza", inclina: [[0, 9], [h + 0.4, 0]], cima: 0.4 }) + P("menino", 640, 1260, 2.3, t, { dir: -1, pose: "boca", fala: 1, cara: "riso", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.8, "passos"], [1.5, "batida"]] }),

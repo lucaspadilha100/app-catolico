@@ -16,7 +16,7 @@ const planos = [
     return galeria4([540, 740, 1.15], t, "tarde") + cam(c, todos4(t, [["ch1", -230, 1290, 2.1], ["alexandre", 150, 1300, 2.2], ["joaoS", 930, 1300, 2.2], ["ch4", 1310, 1290, 2.1]], (q, i, x) => ({ dir: x < 540 ? 1 : -1, pose: ["cruzados", "cochicha", "queixo", "maos"][i], fala: i === 1 ? 1 : 0, cara: "serio", olhar: 0.7 })) + at("caifas", 540, 1345, 2.55, t, { pose: [[0, "maos"], [1, "cruzados"]], cara: [[0, "serio"], [1.6, "bravo"]], olhar: S(t * 1.6) * 0.5 }));
   }, { tr: "funde", musica: "tenso", som: [[0.2, "passos"]] }),
   A5(29, 17, "do grupo dos saduceus,", (t, d) => plenario4(chaves(t, [[0, 700, 720, 1.25], [d, 460, 720, 1.2]]), t, (i) => ({ pose: ["cruzados", "queixo", "cochicha"][i % 3], cara: "serio", olhar: i % 2 ? 0.7 : -0.6 })), { tr: "funde" }),
-  A5(29, 17, "ficaram cheios de inveja e de ciúme.", (t, d) => {
+  A5(29, 17, "se levantaram, cheios de inveja.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), y = (i) => lerp(1410, 1340, ease((t - 0.2 - i * 0.2) / 0.35));
     return salaPerto4(t, 540, 1.25) + multiplica("#8f7a5a", 0.25) + cam(c, at("ch1", 170, y(0), 2.4, t, { pose: [[0, "maos"], [0.4, "ergue"]], cara: "bravo", olhar: 0.5 }) + at("caifas", 545, y(1) + 30, 2.6, t, { pose: [[0, "maos"], [0.5, "cruzados"], [1.4, "umDedo4"]], cara: "bravo", fala: [[0, 0], [1.3, 1]], olhar: S(t * 2.4) * 0.6 }) + at("alexandre", 920, y(2), 2.4, t, { dir: -1, pose: [[0, "maos"], [0.7, "queixo"]], cara: "bravo", olhar: 0.5 }));
   }),

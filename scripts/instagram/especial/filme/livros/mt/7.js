@@ -9,7 +9,7 @@ const planos = [
   { f: 0, t: "Evangelho de Jesus Cristo segundo São Mateus. Capítulo 7.", limpo: 1, musica: "gloria", pausa: 0.9, som: [[0.2, "vento"], [0.6, "passaros"], [1.1, "coro"]], d: capa("MATEUS", 7, (t, d, x) => R[0].d(t, d, x)) },
   ...trecho("7-julgar", 1, 6),
   respiro(2.8, R[1].d, { k: 1, som: [[0.3, "agua"]] }),
-  ...trecho(PEDI, 7, 12, { ajustes: semAspas({ 1: { tr: "luz", d: cena("11-amigo", "Por isso eu vos digo: pedi, e vos será dado;") }, 4: { d: cena("11-amigo", "Pois todo aquele que pede recebe,") }, 15: { d: R[5].d }, 8: { d: cena("11-amigo", "será que o pai lhe dará uma pedra?"), som: [[0.5, "batida"]] }, 10: { d: cena("11-amigo", "lhe dará uma serpente em lugar do peixe?") }, 13: { musica: "gloria" } }) }),
+  ...trecho(PEDI, 7, 12, { ajustes: semAspas({ 1: { tr: "luz", d: cena("11-amigo", "Por isso eu vos digo: pedi, e vos será dado;") }, 4: { d: cena("11-amigo", "Pois todo aquele que pede recebe,") }, 15: { d: R[5].d }, 8: { d: cena("11-amigo", "lhe dará uma pedra?"), som: [[0.5, "batida"]] }, 10: { d: cena("11-amigo", "lhe dará uma serpente em lugar do peixe?") }, 13: { musica: "gloria" } }) }),
   respiro(2.8, R[2].d, { k: 1, som: [[0.6, "porta"]] }),
   ...trecho("7-porta", 13, 20),
   respiro(2.8, R[3].d, { k: 1, som: [[0.3, "passaros"]] }),

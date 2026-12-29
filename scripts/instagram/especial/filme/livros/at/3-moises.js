@@ -82,11 +82,11 @@ const planos = [
     const c = [540, lerp(860, 750, ease(t / d)), 1.05];
     return ceuA("ouro", 540, 520, 1200)(c, t) + cam(c, clarao(540, 520, 460, 1) + g(540, 900, 0.8, jerusA("ouro")) + chao2a("#c9c06c", "#b3b05a", 940) + g(540, 1110, 0.9, sobrado3(t)) + [[90, 1230, 1.5, 3], [250, 1250, 1.55, 8], [830, 1250, 1.55, 12], [990, 1230, 1.5, 17], [-90, 1240, 1.5, 21], [1180, 1240, 1.5, 24]].map(([x, y, s, i]) => gentA(x, y, s, i, t, { bracos: i % 2 })).join("")) + pombaDeLuz(540, 380 + S(t * 2) * 10, 0.8, t);
   }, { tr: "luz", musica: "gloria", som: [[0.2, "coro"]] }),
-  A3("25a", "Vós sois os filhos dos profetas.", (t, d) => {
+  A3("25a", "Vós sois os filhos dos profetas", (t, d) => {
     const c = [lerp(470, 610, ease(t / d)), 790, 1.05];
     return portico3("ouro")(c, t) + cam(c, turmaA(t, [["pedro", 300, 1290, 2.4, { dir: 1, fala: 1, cara: "riso", pose: "maos", olhar: 0.7, cima: -0.3 }], ["menina2", 580, 1310, 2.1, { dir: -1, cara: "riso", pose: "maos", olhar: 0.7, cima: 0.5 }], ["menino", 780, 1310, 2.1, { dir: -1, cara: "riso", pose: "alegria", olhar: 0.7, cima: 0.5 }], ["moca1", 1010, 1285, 2.2, { dir: -1, cara: "riso", pose: "ora", olhar: 0.6 }], ["avo1", 1250, 1280, 2.1, { dir: -1, cara: "feliz", olhar: 0.6 }]]) + quemA("coxo", 30, 1285, 2.15, t, { dir: 1, cara: "riso", pose: "peito", olhar: 0.7 }) + quemA("parente2", -210, 1275, 2.1, t, { dir: 1, cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde", musica: "sereno", som: [[0.3, "risada"]] }),
-  A3("25a", "É para vós a aliança que Deus fez com nossos pais,", (t, d) => {
+  A3("25a", "e da aliança que Deus fez com nossos pais,", (t, d) => {
     const c = [540, lerp(840, 760, ease(t / d)), 1.04];
     return deserto3("noite")(c, t) + cam(c, doAlto(t, 540, 1, 1.3) + g(540, 1200, 1.35, `<ellipse cy="6" rx="190" ry="16" fill="#000" opacity=".2"/>${[[-110, 0], [-36, 0], [38, 0], [112, 0], [-74, -62], [0, -62], [74, -62]].map(([x, y], i) => `<rect x="${x - 40}" y="${y - 60}" width="80" height="60" rx="20" fill="${i % 2 ? "#a89aa8" : "#bfb2b8"}"/>`).join("")}` + g(0, -126, 1, chama(t, 1.8))) + turmaA(t, [["abraao", 160, 1310, 2.25, { dir: 1, ajoelha: 1, cima: 0.9, pose: "ergue", cara: "feliz" }], ["isaac", 930, 1310, 2.15, { dir: -1, ajoelha: 1, cima: 0.9, pose: "ora", cara: "feliz" }], ["jaco", 1180, 1300, 2.1, { dir: -1, ajoelha: 1, cima: 0.9, pose: "ora", cara: "feliz" }], ["sara3", -90, 1290, 2.1, { dir: 1, ajoelha: 1, cima: 0.9, pose: "ora", cara: "feliz" }]]));
   }, { tr: "luz", musica: "noite", som: [[0.3, "coro"]] }),
@@ -102,7 +102,7 @@ const planos = [
     const c = [540, 790, lerp(1.12, 1, ease(t / d))];
     return ceuA("ouro", 540, 620, 1100)(c, t) + cam(c, g(540, 1560, 2.6, globoA(200, t * 0.6)) + [[-130, -34, "homemC", "moca1", "menina"], [150, -15, "parente2", "moca2", "menino2"], [540, 0, "homemA", "avo1", "menino"], [930, 15, "homemB", "parente3", "menina2"], [1210, 34, "parente1", "moca1", "menina"]].map(([x, a, p, m, f], i) => `<g transform="translate(${x} ${n1(1050 + Math.abs(a) ** 1.7 * 0.62)}) rotate(${a * 0.5})">${quemA(p, -84, 0, 1.45, t, { cara: "riso", dir: 1, pose: "maos", k: i })}${quemA(m, 84, 0, 1.4, t, { cara: "riso", dir: -1, pose: "maos", k: i + 2 })}${quemA(f, 0, 36 - Math.abs(S(t * 4 + i)) * 16, 1.3, t, { cara: "riso", pose: "alegria", k: i + 4 })}</g>`).join("")) + bando(120 + t * 120, 420, t, 6, "#fff");
   }, { tr: "luz", som: [[0.3, "risada"], [0.9, "passaros"]] }),
-  A3("26a", "Deus ressuscitou o seu Servo", (t, d) => {
+  A3("26a", "Deus fez surgir o seu Servo", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 770);
     return portico3("ouro")(c, t) + cam(c, clarao(540, 300, 480, 0.8) + turmaA(t, [["homemB", 60, 1280, 2.1, { dir: 1, cara: "surpresa" }], ["moca2", 1020, 1280, 2.1, { dir: -1, cara: "surpresa", pose: "peito" }], ["menino2", -160, 1290, 2, { dir: 1 }], ["avoh", 1250, 1275, 2.1, { dir: -1, pose: "ora" }]], { olhar: 0.7 }) + at("pedro", 540, 1380, 2.85, t, { fala: 1, cara: "feliz", pose: "maos", olhar: S(t * 2) * 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

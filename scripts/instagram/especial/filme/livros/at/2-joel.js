@@ -35,7 +35,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 780);
     return joelDiz2(c, t) + cam(c, clarao(540, 720, 640, 0.8) + quemA("joel", 540, 1270, 2.7, t, { pose: "segura28", cara: "feliz", fala: 1, cima: [[0, -0.4], [1.2, 0.8]] }) + g(540, 1040 + S(t * 2) * 4, 1, rolo(t, 1, ease(t / 0.7), 6)) + g(-190, 1240, 1.3, ovelha(t)) + g(1210, 1240, 1.3, ovelha(t, 2))) + nomeA("Joel", 540, 380, t, 0.2, 110);
   }, { tr: "luz", musica: "noite", som: [[0.2, "papel"], [0.8, "vento"]] }),
-  A2("17a", "‘Nos últimos dias, diz o Senhor,", (t, d) => {
+  A2("17a", "‘Nos últimos dias, diz Deus,", (t, d) => {
     const c = [540, lerp(840, 740, ease(t / d)), 1.05];
     return noiteAntiga(c, t, { estrela: [540, 380] }) + cam(c, clarao(540, 380, 700, 0.9) + raios(540, 380, 1000, t, 26, 0.35) + quemA("joel", 260, 1270, 2.1, t, { cima: 1, dir: 1, olhar: 0.5, pose: "ergue", cara: "feliz" }) + g(840, 1240, 1.2, ovelha(t)) + g(990, 1260, 1.1, ovelha(t, 2)));
   }, { tr: "funde", som: [[0.2, "coro"]] }),

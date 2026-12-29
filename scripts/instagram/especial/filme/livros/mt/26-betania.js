@@ -33,7 +33,7 @@ const planos = [
   M26("e", 12, "ela me preparou para a sepultura.", 0, { usa: [B, "para a sepultura."], tr: "funde", som: [[0.3, "vento"]] }),
   M26("f", 13, "Em verdade vos digo:", 0, { usa: [B, "Em verdade vos digo:"], tr: "funde" }),
   M26("f", 13, "em qualquer lugar do mundo", 0, { usa: [B, "em qualquer lugar do mundo"], tr: "luz", som: [[0.3, "coro"]] }),
-  M26("f", 13, "onde este Evangelho for pregado,", 0, { usa: [B, "onde este Evangelho for pregado,"], tr: "funde", som: [[0.3, "coro"]] }),
+  M26("f", 13, "onde este Evangelho for pregado,", 0, { usa: [B, "onde o Evangelho for pregado,"], tr: "funde", som: [[0.3, "coro"]] }),
   M26("f", 13, "também se contará, em memória dela,", 0, { usa: [B, "também se contará, em memória dela,"], tr: "funde", som: [[0.5, "risada"]] }),
   M26("f", 13, "o que ela fez.”", 0, { usa: [B, "o que ela fez.”"], tr: "luz", som: [[0.3, "coro"]] }),
 ];

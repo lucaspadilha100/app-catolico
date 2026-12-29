@@ -14,7 +14,7 @@ const GLORIA6 = (t, d) => {
 };
 
 const planos = [
-  A6(11, 7, "A palavra do Senhor se espalhava,", (t, d) => {
+  A6(11, 7, "A palavra de Deus se espalhava,", (t, d) => {
     const u = ease(t / (d * 0.85)), c = chaves(t, [[0, 540, 900, 1.25], [d, 540, 760, 1]]);
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 700, 800, 0.8) + g(540, 940, 0.9, cidade15("#f3dfb4", "#dcc08c")), 0.45) + cam(c, `<path d="M-1200 1010 Q540 950 2300 1010 V2400 H-1200Z" fill="#c9a860"/>` + vezes(3, (r) => vezes(24, (i) => { const x = -640 + i * 104 + (r % 2) * 52, y = 1080 + r * 80, h = (150 + sem(i + r * 9) * 50) * cl(u * 1.5 - Math.abs(x - 540) / 1900), a = S(t * 1.8 + i * 0.5 + r) * 10; return h < 6 ? "" : `<path d="M${x} ${y} Q${n1(x + a * 0.4)} ${n1(y - h * 0.5)} ${n1(x + a)} ${n1(y - h)}" stroke="#6f9a4a" stroke-width="9" fill="none"/><ellipse cx="${n1(x + a)}" cy="${n1(y - h - 20)}" rx="${n1(14 * u)}" ry="${n1(34 * u)}" fill="#f4d06a"/>`; }))) + poeira(t, 20);
   }, { tr: "luz", musica: "gloria", som: [[0.2, "vento"], [0.8, "passaros"]] }),

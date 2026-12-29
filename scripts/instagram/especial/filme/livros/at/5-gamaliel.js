@@ -161,7 +161,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.07);
     return imaginado(campo4([540, 740, 1.05], t, "dia") + cam(c, `<path d="M-1200 1200 H2300 V2400 H-1200Z" fill="#d9bd8a"/>` + pilha5(t, 0) + at("h1", 190, 1255, 2.1, t, { pose: [[0, "carrega"], [1, "alegria"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + at("h6", 890, 1255, 2.1, t, { dir: -1, pose: [[0, "queixo"], [1.2, "maos"]], cara: "feliz", olhar: 0.7, cima: 0.3 })));
   }, { tr: "luz" }),
-  A5(57, 38, "vai acabar sozinha.", (t, d) => {
+  A5(57, 38, "vai acabar por si mesma.", (t, d) => {
     const c = zum(t, d, 1.07, 1.02);
     return imaginado(campo4([540, 740, 1.05], t, "dia") + cam(c, `<path d="M-1200 1200 H2300 V2400 H-1200Z" fill="#d9bd8a"/>` + at("h1", 150, 1255, 2.1, t, { pose: [[0, "alegria"], [0.3, "tapa"]], cara: "surpresa", olhar: 0.7 }) + at("h6", 930, 1255, 2.1, t, { dir: -1, pose: [[0, "maos"], [0.4, "nosOlhos"]], cara: "surpresa", olhar: 0.7 }) + pilha5(t, cl((t - 0.1) / 0.9))));
   }, { som: [[0.2, "batida"], [0.7, "batida"]], pausa: 0.4 }),
@@ -169,7 +169,7 @@ const planos = [
     const c = zum(t, d, 1.08, 1), v = 0.6 + 0.4 * Math.abs(S(t * 2));
     return cam(c, ceu("tempestade"), 0.06) + clarao(540, 700, 900, 0.95) + raios(540, 700, 1300, t, 28, 0.4) + cam(c, `<path d="M-1200 1180 Q540 1100 2300 1180 V2400 H-1200Z" fill="#6f8a5a"/><path d="M230 1240 Q250 1080 380 1060 H700 Q830 1080 860 1240Z" fill="#a8a29a"/><path d="M230 1240 Q300 1120 420 1110 Q600 1090 860 1240Z" fill="#8f8a84"/>` + g(540, 1090, 2.5, `<path d="M-40 0 Q-20 -70 -34 -130 H34 Q20 -70 44 0Z" fill="#7d5230"/>${[[0, -165, 74], [-90, -170, 70], [90, -176, 72], [0, -230, 92], [-60, -110, 54], [64, -112, 54]].map(([x, y, r], i) => `<circle cx="${n1(x + S(t * 5 + i) * 5 * v)}" cy="${y}" r="${r}" fill="${i % 2 ? "#5fa55a" : "#4f9550"}"/>`).join("")}`, S(t * 3) * 1.6)) + rajada(t, 14);
   }, { tr: "luz", musica: "gloria", som: [[0.1, "vento"], [1.2, "coro"]] }),
-  A5(58, 39, "Cuidado, para que não pareça que estais lutando contra Deus!”", (t, d) => {
+  A5(58, 39, "Cuidado, para não estardes lutando contra Deus!”", (t, d) => {
     const c = zum(t, d, 1.02, 1.09), u = ease((t - 0.5) / 1);
     return salaPerto4(t, 540, 1.28) + doAlto(t, 540, u, 1.2) + cam(c, at("gamaliel", 540, 1400, 2.65, t, { pose: [[0, "peito"], [0.9, "apontaAlto"]], fala: 1, cara: "sereno", olhar: 0.1, cima: [[0, 0], [1, 0.6]] }) + at("ch2", 120, 1330, 2.2, t, { pose: [[0, "cruzados"], [1.3, "queixo"]], cara: "surpresa", olhar: 0.6, cima: 0.4 }) + at("ch3", 970, 1330, 2.2, t, { dir: -1, pose: [[0, "cruzados"], [1.6, "maos"]], cara: "serio", olhar: 0.6, cima: 0.4 }));
   }, { tr: "funde" }),

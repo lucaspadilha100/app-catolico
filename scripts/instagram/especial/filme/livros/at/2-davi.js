@@ -63,7 +63,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 740);
     return ceuA("ouro", 540, 300, 1300)(c, t) + cam(c, clarao(540, 260, 620, 1) + turmaA(t, [["jesus", 540, 1300, 2.6, { voa: 1, pose: "maos", cara: "feliz", cima: 0.7 }]]) + pombaDeLuz(540, lerp(330, 420, ease(t / d)) + S(t * 2) * 8, 1.1, t) + nuvem(-60, 1290, 2.3, 1, "#fff8e6") + nuvem(1140, 1290, 2.3, 1, "#fff8e6"));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  A2("33a", "E ele o derramou sobre nós, como vós mesmos estais vendo e ouvindo.", (t, d) => {
+  A2("33a", "E ele o derramou, como vós mesmos estais vendo e ouvindo.", (t, d) => {
     const c = [540, 780, lerp(1.1, 1, ease(t / d))], l = [["joao", 60, 1280, 2.1], ["andre", 300, 1290, 2.1], ["pedro", 540, 1300, 2.2, { fala: 1 }], ["tiago", 780, 1290, 2.1], ["matias", 1020, 1280, 2.1], ["mateus", -190, 1275, 2], ["tome", 1270, 1275, 2]];
     return sobradoA("ouro", { luz: 1 })(c, t) + cam(c, doAlto(t, 540, 1, 1.6) + pombaDeLuz(540, 320, 0.8, t) + turmaA(t, l, (i) => ({ cara: "riso", pose: varia(i, ["maos", "peito", "ergue"]), cima: 0.4 })) + fogos2(l, t, (i) => ease((t - i * 0.08) / 0.8)));
   }, { tr: "luz", som: [[0.2, "vento"], [0.7, "coro"]] }),

@@ -12,7 +12,7 @@ const planos = [
     const c = [540, lerp(860, 800, ease(t / d)), lerp(1.16, 1, ease(t / d))];
     return quartoA(1)(c, t) + cam(c, clarao(540, 860, 520, 0.6) + `<rect x="330" y="1010" width="420" height="120" rx="12" fill="#8a5a34"/><rect x="310" y="990" width="460" height="34" rx="10" fill="#a8703f"/>` + pedroFala(t, 540, 1000, 1.55, { cara: "feliz" }) + [[-300, 1050], [-120, 1040], [60, 1050], [230, 1040], [850, 1040], [1020, 1050], [1200, 1040], [1380, 1050]].map(([x, y], i) => gentA(x, y + 30, 1.2, i + 60, t, { frente: 1 })).join("") + povoA(t, 1160, 1.35, 20) + povoA(t, 1250, 1.65, 17) + povoA(t, 1360, 1.95, 15));
   }, { tr: "funde", som: [[0.4, "risada"]] }),
-  A1("16a", "“Irmãos, é preciso que se cumpra o que está na Escritura.", (t, d) => {
+  A1("16a", "“Irmãos, era preciso que se cumprisse o que está na Escritura.", (t, d) => {
     const c = zum(t, d, 1, 1.09, 540, 760);
     return quartoA(2)(c, t) + cam(c, pedroFala(t, 540, 1330, 2.9, { pose: "segura28", cara: "serio", cima: [[0, -0.5], [1.2, 0.1]] }) + g(540, 1066 + S(t * 2) * 4, 1.05, rolo(t, 1, ease(t / 0.6), 6)) + turmaA(t, [["joao", 60, 1310, 2.4, { olhar: 0.7 }], ["mateus", 1030, 1310, 2.4, { olhar: 0.7 }]]));
   }, { som: [[0.2, "papel"]] }),
@@ -64,7 +64,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return quartoA(2, { noite: 1, breu: 0.25 })(c, t) + cam(c, clarao(540, 900, 620, 0.9) + turmaA(t, [["pedro", 130, 1280, 2.3, { pose: "maos", fala: 1, cara: "serio", olhar: 0.7, cima: -0.3 }], ["mateus", 950, 1280, 2.3, { pose: "segura", cara: "feliz", olhar: 0.6, cima: -0.3 }]]) + g(540, 990 + S(t * 2) * 5, 0.95, rolo(t, 1.1, ease(t / 0.7), 6)));
   }, { tr: "luz", musica: "sereno", som: [[0.2, "papel"]] }),
-  A1("20a", "‘Fique deserta a morada deles,", (t, d) => {
+  A1("20a", "‘Fique deserta a morada dele,", (t, d) => {
     const c = zum(t, d, 1, 1.08), b = S(t * 5) * 0.12;
     return cam(c, ceu("madrugada"), 0.08) + cam(c, nuvensA(t, "madrugada"), 0.15) + cam(c, `<path d="M-1300 1080 H2400 V2400 H-1300Z" fill="#b99a86"/><rect x="190" y="520" width="700" height="580" fill="#c9a89c"/><path d="M190 520 V470 H250 V520 M340 520 V440 H470 V520 M600 520 V480 H680 V520 M810 520 V450 H890 V520" fill="#c9a89c"/><path d="M700 520 L660 640 L720 730 L690 860" stroke="#8f6f70" stroke-width="9" fill="none"/><path d="M280 780 V660 Q340 600 400 660 V780Z M690 780 V660 Q750 600 810 660 V780Z" fill="#4a3a4c"/><path d="M450 1100 V800 Q540 710 630 800 V1100Z" fill="#3a2e40"/><g transform="translate(450 0) scale(${n1(3 + b * 10) / 10} 1)"><path d="M0 1100 V800 Q90 710 180 800 V1100Z" fill="#7a5a48"/></g>` + g(-200, 1110, 1.2, secaA(t)) + g(1280, 1110, 1.3, secaA(t + 2))) + ventoA(t, 8, "#f3e6e0") + folhasA(t, 12);
   }, { tr: "funde", som: [[0.1, "vento"], [0.9, "porta"]] }),

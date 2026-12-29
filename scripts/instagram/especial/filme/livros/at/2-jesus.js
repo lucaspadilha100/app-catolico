@@ -13,7 +13,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 780), u = ease((t - 0.7) / 0.6);
     return vila(c, t, "dia") + cam(c, clarao(420, 880, 460, 0.7) + J(330, 1270, 2.5, t, { dir: 1, cara: "feliz", pose: "leva", olhar: 0.6 }) + clarao(690, 800, 260 * u, 0.9) + quemA("homemC", 790, 1270, 2.4, t, { dir: -1, pose: u < 0.3 ? "nosOlhos" : "alegria", cara: u < 0.3 ? "reza" : "riso", olhar: 0.6 }) + turmaA(t, [["menina", 1090, 1265, 2.1, { cara: "riso", pose: "alegria" }], ["avo1", -60, 1250, 2.1, { cara: "surpresa", pose: "ora" }], ["homemA", 1330, 1250, 2.1, { cara: "surpresa" }]]));
   }), { tr: "funde", som: [[0.7, "coro"], [1.2, "risada"]] }),
-  A2("22a", "que Deus realizou por meio dele no meio de vós,", lembraA((t, d) => {
+  A2("22a", "que Deus realizou por ele no meio de vós,", lembraA((t, d) => {
     const c = zum(t, d, 1, 1.08, 540, 780);
     return olivalA("ouro", { x: 1300 })(c, t) + cam(c, clarao(540, 850, 460, 0.8) + turmaA(t, [["homemA", 20, 1090, 1.5], ["moca1", 200, 1095, 1.5], ["avo1", 880, 1090, 1.5], ["homemB", 1060, 1095, 1.5], ["menina2", -160, 1100, 1.5], ["menino2", 1230, 1100, 1.5]], { cara: "riso", pose: "maos" }) + turmaA(t, [["filipeApostolo", 170, 1280, 2, { pose: "abraca", mao: g(10, 0, 0.8, cesto(g(-26, -44, 0.8, pao()) + g(28, -48, 0.8, pao()))), cara: "riso", olhar: 0.6 }], ["andre", 910, 1280, 2, { pose: "abraca", mao: g(10, 0, 0.8, cesto(g(-20, -46, 0.8, peixe()) + g(20, -58, 0.8, pao()))), cara: "riso", olhar: 0.6 }]]) + J(540, 1260, 2.4, t, { pose: "ergue", cara: "feliz", cima: 0.9 }) + g(540, 1290, 0.95, cesto(vezes(5, (i) => g(-56 + i * 28, -44 - (i % 2) * 18, 0.7, pao(1))))));
   }), { tr: "funde", som: [[0.5, "risada"]] }),

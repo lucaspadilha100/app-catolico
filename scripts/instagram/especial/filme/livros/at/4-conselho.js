@@ -95,7 +95,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return moldura(atrio4([540, 760, 1.25], t, "ouro") + cam(c, noChao4("curado", 470, 1230, 2.2, t, { pose: [[0, "maos"], [0.6, "estende"]], cara: "triste", olhar: [[0, 0.7], [1.2, 0.3]], cima: 0.4 }) + at("m5", lerp(700, 1130, t / d), 1190, 2, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + at("h5", lerp(-420, 40, t / d), 1180, 1.95, t, { anda: "anda", cara: "feliz", olhar: 0.6 })), 0.75);
   }, { tr: "luz" }),
-  A4(12, 9, "e quereis saber com que poder ele foi curado.", (t, d) => {
+  A4(12, 9, "e quereis saber em nome de quem ele foi curado.", (t, d) => {
     const u = ease((t - 0.7) / 0.9), c = zum(t, d, 1.04, 1.1);
     return moldura(atrio4([540, 760, 1.25], t, "ouro") + doAlto(t, 620, u) + cam(c, at("joao", 60, 1230, 2, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + pedroAt(330, 1255, 2.3, t, { pose: "puxa4", cara: "riso", olhar: 0.7, fala: [[0, 1], [0.8, 0]] }) + (u < 0.05 ? noChao4("curado", 740, 1250, 2.2, t, { dir: -1, pose: "puxa4", cara: "surpresa", olhar: 0.7 }) : at("curado", 735, 1250 + 30 * (1 - u) + salto(t, 1.8, 90, 0.5) + salto(t, 2.5, 110, 0.5), 2.2, t, { dir: -1, ajoelha: [[0.7, 1], [1.5, 0]], pose: [[0, "puxa4"], [1.7, "alegria"]], cara: [[0, "surpresa"], [1.2, "riso"]], olhar: 0.6 }))), 0.75);
   }, { som: [[0.8, "coro"]] }),
