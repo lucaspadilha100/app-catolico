@@ -142,7 +142,7 @@ export function equilibrarAspas(anteriores: string[], trecho: string[]): string[
 }
 
 const TITULO_DO_SALMO =
-  /^(Ao regente do coro|Para o primeiro dia|Para Iditum|Para Salomão|Para instrução|Para o dia|Salmo|Cântico|Oração|Instrução|Louvor|Aleluia|De Davi|Do (próprio|mesmo) Davi|Do servo do Senhor|Dos filhos de (Coré|Jonadab)|Aos filhos de Coré|Sobre |Com acompanhamento|Com instrumentos|Com a cítara|Maskil|Miktham|Testemunho|Quando (estava|se edificava|mudou|fugia)|Na (conclusão|dedicação)|Em (lembrança|memória)|Yonath|Al'|Não destruas|Davi pôs|Para voz|De Ageu|Ele disse:$)/;
+  /^(Ao regente do coro|Para o primeiro dia|Para Iditun|Para Salomão|Para instrução|Para o dia|Salmo|Cântico|Oração|Instrução|Louvor|Aleluia|De Davi|Do (próprio|mesmo) Davi|Do servo do Senhor|Dos filhos de (Coré|Jonadab)|Aos filhos de Coré|Sobre |Com acompanhamento|Com instrumentos|Com a cítara|Maskil|Miktham|Testemunho|Quando (estava|se edificava|mudou|fugia)|Na (conclusão|dedicação)|Em (lembrança|memória)|Yonath|Al'|Não destruas|Davi pôs|Para voz|De Ageu|Ele disse:$)/;
 
 export function semTituloDoSalmo(texto: string): string {
   const frases = texto.split(/(?<=\.)\s+/);
