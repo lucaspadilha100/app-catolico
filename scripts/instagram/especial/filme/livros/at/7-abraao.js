@@ -82,11 +82,11 @@ const planos = [
     const c = [540 + S(t * 40) * 4 * cl(1 - Math.abs(t - 1)), 780, lerp(1, 1.06, t / d)];
     return salaoFarao(c, t, { escuro: 1 }) + cam(c, g(540, 1120, 1.6, trono)) + luz7(t, 540, ease(t / 0.7), 0.9) + cam(c, E(t, [["farao2", 250, 1245, 2.3, { pose: [[0, "cruzados"], [0.7, "nosOlhos"]], cara: [[0, "serio"], [0.6, "surpresa"]], olhar: 0.5, cima: 0.7 }], ["egipcio", 880, 1245, 2.1, { dir: -1, pose: [[0, "maos"], [0.7, "esconde"]], cara: "surpresa", cima: 0.7 }]]));
   }, { tr: "luz", som: [[0.3, "trovao"]] }),
-  A7("7a2", "que os fizer escravos.", (t, d) => {
+  A7("7a2", "que os fizer escravos’, disse o Senhor.", (t, d) => {
     const c = zum(t, d, 1.05, 1.12, 540, 860), cai = ease((t - 0.5) / 0.5);
     return olaria(c, t, "madrugada") + luz7(t, 540, 0.9, 0.8) + cam(c, E(t, [["hebA", 330, 1250, 2.2, { pose: [[0, "carga7"], [0.7, "abre"]], cara: [[0, "triste"], [0.9, "surpresa"]], cima: 0.8 }], ["hebD", 700, 1250, 2.15, { dir: -1, pose: "ora", cara: "surpresa", cima: 0.8 }]]) + g(lerp(330, 480, cai), lerp(560, 1240, cai * cai), 2, tijolo7, cai * 80));
   }, { som: [[0.9, "porta"]] }),
-  A7("7a3", "Depois disso", (t, d) => noite7([540, 780, 1], t) + luz7(t, 540, lerp(0.9, 1.15, t / d)) + poeira(t, 24) + cam([540, 780, 1], quem("abraao", 540, 1250, 1.7, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.3 })), { tr: "funde", som: [[0.1, "coro"]] }),
+  A7("7a3", "‘Depois disso", (t, d) => noite7([540, 780, 1], t) + luz7(t, 540, lerp(0.9, 1.15, t / d)) + poeira(t, 24) + cam([540, 780, 1], quem("abraao", 540, 1250, 1.7, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.3 })), { tr: "funde", som: [[0.1, "coro"]] }),
   A7("7b1", "eles sairão de lá", (t, d) => {
     const u = t / d, c = [lerp(460, 620, u), 780, 1.02], x = lerp(-80, 260, u);
     return egitoM(c, t, "madrugada") + clarao(1100, 700, 700, 0.9) + cam(c, fila7(t, ["hebC", "menina2", "hebD", "hebE", "menino", "hebA", "hebF", "hebB"], x - 560, 190, 1230, 2, (i) => ({ anda: "anda", cara: "riso", olhar: 0.7, pose: i % 3 === 1 ? "alegria" : undefined })) + g(x + 1020, 1250, 1.3, cabra(t, 1, { anda: 1 })));

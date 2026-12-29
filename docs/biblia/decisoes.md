@@ -57,7 +57,7 @@ Sl 7,3 | Figueiredo: "nem quem me reduza a pó e me salve" | Vulgata: qui redima
 Sl 7,6 | Figueiredo: "e reduza minha glória" | Vulgata: in pulverem deducat; Douay-Rheims: bring down my glory to the dust; hebraico 7,6: le'afar (ao pó) | decidido: "e reduza a pó a minha glória" | erro evidente da edição: o "a pó" foi parar no v3; o revisor tinha posto "abata"
 Sl 13,6 | Figueiredo: "confundiste o conselho do pobre" (tu) | Vulgata: confudistis (vós); Douay-Rheims: you have confounded; hebraico 14,6: tavishu (vós) | decidido: "Frustrastes o conselho do pobre" | erro evidente da edição: falta uma letra; o salmo fala aos que praticam a iniquidade, no plural
 Sl 17,34 | Figueiredo: "como de servos" | Vulgata: cervorum; Douay-Rheims: harts; hebraico 18,34: ayyalot (corças) | decidido: "cervos" (como já estava) | erro evidente da edição: uma letra
-Sl 18,7 | Figueiredo: sem "e o seu percurso vai até a outra extremidade" | Vulgata: et occursus ejus usque ad summum ejus; Douay-Rheims: and his circuit even to the end thereof; hebraico 19,7: tequfato al qetsotam | decidido: mantido sem a frase | mantido o Figueiredo: falta uma frase inteira e o versículo faz sentido
+Sl 18,7 | Figueiredo: sem "e o seu percurso vai até a outra extremidade" | Vulgata: et occursus ejus usque ad summum ejus; Douay-Rheims: and his circuit even to the end thereof; hebraico 19,7: tequfato al qetsotam | decidido (29/12/2026): frase posta de volta, "e o seu percurso vai até a outra extremidade" | restaurado pela Vulgata: sem ela o caminho do sol fica pela metade
 Sl 24,3 | Figueiredo: "Nem me insultem meus amigos" | Vulgata: inimici mei; Douay-Rheims: my enemies; hebraico 25,2: oyevai (meus inimigos) | decidido: "nem os meus inimigos zombem de mim" | erro evidente da edição: "amigos" contradiz o salmo
 Sl 31,11 | Figueiredo: "gloriai-vos no reto do coração" | Vulgata: omnes recti corde; Douay-Rheims: all ye right of heart; hebraico 32,11: kol yishrei lev | decidido: mantido "gloriai-vos na retidão do coração" | mantido o Figueiredo: outra construção, não tropeço de letra, e faz sentido
 Sl 41,8 | Figueiredo: "Tôdas as tuas coisas altas" | Vulgata: omnia excelsa tua; Douay-Rheims: all thy heights; hebraico 42,8: mishbarekha (as tuas vagas) | decidido: "Todas as tuas alturas" | volta ao Figueiredo: o revisor tinha posto "vagalhões"; vale a Vulgata quando o hebraico difere
@@ -236,3 +236,15 @@ Mesmo trabalho dos quatro Evangelhos, nos 28 capítulos: a Ave-Maria só mostrou
 Quando o Figueiredo e a Vulgata divergem, ficou o Figueiredo: At 8,33; 10,33; 10,37-38; 13,18; 13,32-33; 15,41; 17,6; 18,4; 19,35; 20,24; 21,16; 23,2 (bateram no rosto); 24,5 (é da seita, não o chefe dela); 25,19; 26,5; 27,2 (Adrumeto); 27,5 (Listra); 27,8 (Talassa); 27,9; 27,13 (Assos); 28,4; 28,25.
 
 As palavras que encostam na fé não mudaram: At 1,14 ("irmãos dele"); 2,24, 2,27 e 2,31; 2,38 ("Fazei penitência"); 2,42 ("fração do pão"); 4,12; 13,48 e 22,14 (predestinação); 14,23 ("ordenaram presbíteros"); 20,28 ("bispos").
+
+## A Bíblia inteira, versículo a versículo (29/12/2026)
+
+Pedido do dono (28 e 29/12/2026): os 73 livros comparados com a Ave-Maria, versículo a versículo, sem amostra. A Ave-Maria só mostrou onde o nosso texto trava quem ouve; nenhuma frase dela entrou, e cada mudança foi reescrita a partir do Figueiredo e da Vulgata. Os Evangelhos já tinham sido comparados assim em 28/12; os outros livros somaram 32.068 versículos, e 445 mudaram. A lista completa, antes e depois, está em `docs/biblia/comparacao-2026-12-29.json`.
+
+- Frases que a edição de 1950 perdeu e a Vulgata tem voltaram ao texto: Gn 3,17; Ex 22,8; 24,5; 29,20; 34,24; Jz 3,16; Rt 3,7; 2Rs 9,12; 15,23; 21,18; Sl 18,7; 70,15; Eclo 24,42.
+- "General do exército" para Nabuzardan em Jeremias, como em 2 Reis.
+- "Jacinto", quando é cor: "tecidos cor de jacinto", "fios cor de jacinto".
+- "Quem dentre vós pertence ao povo do Senhor?", igual em 2Cr 36,23 e Esd 1,3.
+- O juramento de 1Sm 14,44 usa a mesma fórmula dos outros: "Que Deus me castigue com todo o seu rigor".
+- At 13,28 e 24,5 ficaram como estavam.
+- Pontos que encostam na fé não mudaram e esperam o dono: `docs/biblia/releitura-nt/esperam.json` e a lista de 29/12.
