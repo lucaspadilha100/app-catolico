@@ -85,7 +85,7 @@ O teste garante que todo Evangelho que o app mostra de 2025 a 2036 tem a sua.
   leituras do lecionário, então o v. 43 aparece inteiro.
 
 ## Mateus 1 a 13 (MAT-1)
-- "Irmãos" de Jesus como parentes próximos; "não a conheceu enquanto…" com a
+- "Irmãos" de Jesus como parentes próximos; "sem que ele a tivesse conhecido" com a
   virgindade perpétua (CIC 499-500).
 - Mt 5,32 e 19,9: a exceção "a não ser por causa de fornicação" não foi
   interpretada; só a indissolubilidade (CIC 1640, 2382).

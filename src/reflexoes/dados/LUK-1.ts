@@ -125,7 +125,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 4:16-21": {
       paragrafos: [
-        "Na sinagoga de Nazaré, Jesus lê Isaías: “O Espírito do Senhor repousou sobre mim; por isso ele me consagrou com a sua unção.” Depois afirma: “Hoje se cumpriu esta Escritura que acabais de ouvir.” Jesus é o Ungido, o Cristo, consagrado pelo Espírito para anunciar o Evangelho aos pobres, curar os de coração quebrantado e libertar os oprimidos (CIC 1286).",
+        "Na sinagoga de Nazaré, Jesus lê Isaías: “O Espírito do Senhor está sobre mim; por isso ele me consagrou com a sua unção.” Depois afirma: “Hoje se cumpriu esta Escritura que acabais de ouvir.” Jesus é o Ungido, o Cristo, consagrado pelo Espírito para anunciar o Evangelho aos pobres, curar os de coração quebrantado e libertar os oprimidos (CIC 1286).",
         "Na Missa do Crisma, celebrada pelo bispo com os seus padres, são abençoados os óleos dos enfermos e dos catecúmenos e consagrado o santo crisma. Por meio deles, a unção de Cristo chega aos que são batizados, crismados e ordenados, e aos doentes. Os sacerdotes renovam as promessas feitas na ordenação. Todo o povo de Deus participa da unção de Cristo, e os padres a servem de modo próprio.",
         "Esta página convida a rezar pelos padres que conhecemos, pelo nosso bispo e pelas vocações. E a lembrar que também nós fomos ungidos no Batismo e na Crisma: o Espírito que repousou sobre Jesus nos envia a levar consolo a quem sofre.",
       ],

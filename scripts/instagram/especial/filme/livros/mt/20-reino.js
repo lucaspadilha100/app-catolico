@@ -2,7 +2,7 @@
 const RT20 = "mt-20-17-28", SB20 = "10-subida";
 const planos = [
   M20("a", 17, "Quando Jesus subia para Jerusalém,", (t, d) => { const c = vai(t, d, 470, 610, 1.03), x = lerp(0, 110, t / d); return ruaDeFesta19(c, t, "ouro") + cam(c, J(690 + x, 1262, 2.35, t, { anda: "anda", pose: "carrega", cara: "feliz", olhar: 0.7 }) + ap("pedro", 440 + x, 1255, 2.05, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + ap("andre", 220 + x, 1262, 2, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + largo20(ap("filipe", 0 + x, 1255, 1.95, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + ap("tadeu", -220 + x, 1262, 1.95, t, { anda: "anda", cara: "feliz", olhar: 0.6 }))); }, { tr: "desliza", som: [[0.2, "passos"], [1, "passos"]] }),
-  M20("a", 17, "chamou à parte os doze discípulos e lhes disse:", [RT20, "chamou à parte os doze discípulos e lhes disse:"], { tr: "funde", som: [[0.4, "vento"]] }),
+  M20("a", 17, "chamou à parte os doze discípulos e, no caminho, lhes disse:", [RT20, "chamou à parte os doze discípulos e, no caminho, lhes disse:"], { tr: "funde", som: [[0.4, "vento"]] }),
   M20("a", 18, "“Eis que vamos para Jerusalém,", [RT20, "“Eis que vamos para Jerusalém,"], { tr: "luz" }),
   M20("a", 18, "e o Filho do Homem será entregue", [RT20, "e o Filho do Homem será entregue"], { tr: "funde", som: [[0.3, "passos"]] }),
   M20("a", 18, "aos chefes dos sacerdotes e aos escribas,", [RT20, "aos chefes dos sacerdotes e aos escribas,"], { som: [[0.4, "sombra"]] }),
@@ -11,7 +11,7 @@ const planos = [
   M20("a", 19, "o açoitem e o crucifiquem.", [RT20, "o açoitem e o crucifiquem."], { som: [[0.3, "vento"]] }),
   M20("a", 19, "Mas ao terceiro dia ele ressuscitará.”", [RT20, "Mas ao terceiro dia ele ressuscitará.”"], { tr: "luz", som: [[0.3, "coro"]] }),
 
-  M20("a", 20, "Então a mãe de Tiago e João, os filhos de Zebedeu,", [RT20, "Então a mãe de Tiago e João, os filhos de Zebedeu,"], { tr: "desliza", som: [[0.4, "risada"]] }),
+  M20("a", 20, "Então a mãe dos filhos de Zebedeu", [RT20, "Então a mãe dos filhos de Zebedeu"], { tr: "desliza", som: [[0.4, "risada"]] }),
   M20("a", 20, "aproximou-se de Jesus com os seus filhos", [RT20, "aproximou-se de Jesus com os seus filhos"], { som: [[0.3, "passos"]] }),
   M20("a", 20, "e o adorou, para lhe fazer um pedido.", [RT20, "e o adorou, para lhe fazer um pedido."], {}),
   M20("a", 21, "Ele lhe perguntou: “Que queres?”", [RT20, "Ele lhe perguntou: “Que queres?”"], { tr: "funde" }),

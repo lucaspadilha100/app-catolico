@@ -48,7 +48,7 @@ const planos = [
   M26("h", 64, "e vindo sobre as nuvens do céu.”", 0, { usa: [S14, "vindo sobre as nuvens do céu.”"], tr: "funde", silencio: 0.8 }),
   M26("i", 67, "Então uns lhe cuspiram no rosto", 0, { usa: [S14, "Alguns começaram a cuspir nele,"], tr: "funde", musica: "noite", som: [[0.4, "sombra"]] }),
   M26("i", 67, "e lhe deram socos,", 0, { usa: [S14, "E os guardas lhe davam bofetadas."], tr: "funde" }),
-  M26("i", 67, "e outros lhe deram bofetadas no rosto,", 0, { usa: [CASA, "e perguntavam:"], tr: "funde" }),
+  M26("i", 67, "e outros o esbofetearam,", 0, { usa: [CASA, "e perguntavam:"], tr: "funde" }),
   M26("i", 68, "dizendo: “Adivinha, Cristo:", 0, { usa: [S14, "a cobrir-lhe o rosto,"], tr: "funde", som: [[0.4, "sombra"]] }),
   M26("i", 68, "quem foi que te bateu?”", 0, { usa: [CASA, "“Adivinha: quem foi que te bateu?”"], tr: "funde", silencio: 1 }),
 ];

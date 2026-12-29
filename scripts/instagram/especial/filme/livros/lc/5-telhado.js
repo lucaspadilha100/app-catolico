@@ -24,7 +24,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return sala5([360, 760, 1.15], t) + cam(c, quem("dan", 230, 1240, 2.2, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: [[0, -0.4], [0.8, 0.8]] }) + quem("idosa", 540, 1240, 2.15, t, { ajoelha: 1, pose: "peito", cara: "feliz", olhar: [[0, -0.4], [0.8, 0.8]] }) + quem("rapaz", 830, 1255, 2.3, t, { ajoelha: 1, pose: "ombrinhos", cara: "surpresa", olhar: 0.8 }) + quem("rute", -90, 1240, 2.1, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.7 }) + doutores(t, [[3, 1210], [0, 1450]], 1230, 2.1, { ajoelha: 1, pose: "maos", olhar: 0.3 }));
   }, { tr: "desliza", som: [[0.3, "passos"]] }),
-  L5("b", 17, "alguns fariseus e doutores da lei,", (t, d) => {
+  L5("b", 17, "fariseus e doutores da lei,", (t, d) => {
     const c = vai(t, d, 510, 570, 1.02);
     return sala5(c, t) + cam(c, doutores(t, [[0, 230], [2, 540], [1, 850], [3, -110], [4, 1190], [0, 1500], [2, -420]], 1215, 2.15, (i) => ({ ajoelha: 1, pose: ["queixo", "peito", "maos"][i % 3], olhar: S(t * 1.6 + i) * 0.6 })) + g(540, 1085, 0.62, rolo(t + 3, 1, 0.75)) + banco5(1245));
   }, { tr: "desliza", som: [[0.4, "papel"]] }),

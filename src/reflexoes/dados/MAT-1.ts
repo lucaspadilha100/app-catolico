@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:5-17": {
       paragrafos: [
-        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dize uma só palavra, e o meu criado ficará curado.” Jesus se admira: não encontrou tamanha fé em Israel.",
+        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dize uma só palavra, e o meu criado ficará curado.” Jesus se admira: não encontrou tamanha fé em ninguém de Israel.",
         "Depois Jesus entra na casa de Pedro e toca a mão da sogra dele, que está com febre. Ela se levanta e começa a servi-los. Ao entardecer, cura muitos doentes e expulsa os demônios com a sua palavra. Mateus vê ali cumprida a profecia de Isaías: “Ele mesmo tomou sobre si as nossas enfermidades e carregou as nossas doenças.”",
         "As palavras do centurião passaram para a Missa: nós as repetimos, de modo parecido, antes de comungar (CIC 1386). É a humildade de quem sabe que não merece e a confiança de quem sabe que a palavra de Jesus basta. A sogra de Pedro mostra o que vem depois da cura: levantar-se para servir.",
       ],
@@ -254,7 +254,7 @@ const parte: ParteDasReflexoes = {
     "MAT 10:16-23": {
       paragrafos: [
         "Jesus não esconde dos discípulos o que os espera: “eu vos envio como ovelhas no meio de lobos”. Haverá tribunais, açoites, ódio até dentro das famílias. E pede deles duas coisas que parecem opostas: ser prudentes como as serpentes e simples como as pombas.",
-        "No meio disso vem uma promessa. Quando forem levados diante de governadores e reis, não precisam se preocupar com o que dizer, porque “não sois vós que falais, mas é o Espírito do vosso Pai que falará em vós”. A força do mártir não vem dele, vem de Deus. E a palavra final é de esperança: “aquele que perseverar até o fim, esse será salvo.”",
+        "No meio disso vem uma promessa. Quando forem levados diante de governadores e reis, não precisam se preocupar com o que dizer, porque “não sois vós que falais, mas é o Espírito do vosso Pai que fala em vós”. A força do mártir não vem dele, vem de Deus. E a palavra final é de esperança: “aquele que perseverar até o fim, esse será salvo.”",
         "Em muitos lugares do mundo, cristãos ainda sofrem perseguição. Entre nós, a provação pode ser mais discreta: zombaria, desprezo, conflitos em casa por causa da fé. A prudência evita expor-se sem necessidade; a simplicidade guarda o coração sem malícia. E o Espírito Santo não abandona quem dá testemunho.",
       ],
       pergunta: "Confio que o Espírito Santo me dará as palavras quando eu precisar defender a minha fé?",
@@ -310,7 +310,7 @@ const parte: ParteDasReflexoes = {
     "MAT 12:14-21": {
       paragrafos: [
         "Depois de curar no sábado, Jesus sabe que os fariseus tramam a sua morte. Ele se retira, mas não deixa de fazer o bem: muitos o seguem, e ele cura a todos. E pede que não revelem quem ele é.",
-        "Mateus vê nisso a profecia de Isaías sobre o Servo escolhido de Deus. Ele não discute, não grita, ninguém ouve a sua voz nas praças. “Não quebrará o caniço vergado, nem apagará o pavio que ainda fumega.” Jesus é o Messias manso, que não se impõe pela força e não descarta ninguém.",
+        "Mateus vê nisso a profecia de Isaías sobre o Servo escolhido de Deus. Ele não discute, não grita, ninguém ouve a sua voz nas praças. “Não quebrará o caniço rachado, nem apagará o pavio que ainda fumega.” Jesus é o Messias manso, que não se impõe pela força e não descarta ninguém.",
         "Todos nós já fomos cana machucada ou pavio quase apagado: fé fraca, pouca esperança, forças no fim. Jesus não nos despreza nessas horas. Ele cuida do que ainda resta e o faz crescer. E ensina um jeito de agir: fazer o bem sem barulho, tratar com delicadeza quem está ferido, não apagar a pouca luz que há no outro.",
       ],
       pergunta: "Quem ao meu redor é cana machucada e precisa da minha delicadeza?",
@@ -429,9 +429,9 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 9:27-31": {
       paragrafos: [
-        "Dois cegos seguem Jesus gritando: “Tem misericórdia de nós, Filho de Davi!” Chamam-no pelo título do Messias esperado. Jesus os deixa chegar até a casa e lhes pergunta: “Credes que eu posso fazer isso por vós?” Eles respondem: “Sim, Senhor.”",
+        "Dois cegos seguem Jesus gritando: “Tem misericórdia de nós, Filho de Davi!” Chamam-no pelo título do Messias esperado. Jesus os deixa chegar até a casa e lhes pergunta: “Credes que eu posso fazer isso?” Eles respondem: “Sim, Senhor.”",
         "Jesus lhes toca os olhos e diz: “Que vos aconteça conforme a vossa fé.” E os olhos se abrem. A fé deles foi insistente: gritaram pelo caminho, seguiram até a casa, confessaram que ele podia. Jesus pede segredo, mas eles não se contêm e espalham o seu nome por toda a região.",
-        "O grito dos cegos é uma das orações mais antigas da Igreja: Senhor, tende piedade. Também nós temos as nossas cegueiras: não vemos a mão de Deus na nossa história, não enxergamos a necessidade do outro, não reconhecemos os próprios erros. Jesus nos faz a mesma pergunta que fez a eles: “Credes que eu posso fazer isso por vós?”",
+        "O grito dos cegos é uma das orações mais antigas da Igreja: Senhor, tende piedade. Também nós temos as nossas cegueiras: não vemos a mão de Deus na nossa história, não enxergamos a necessidade do outro, não reconhecemos os próprios erros. Jesus nos faz a mesma pergunta que fez a eles: “Credes que eu posso fazer isso?”",
       ],
       pergunta: "Que cegueira minha posso pedir hoje a Jesus que cure?",
     },

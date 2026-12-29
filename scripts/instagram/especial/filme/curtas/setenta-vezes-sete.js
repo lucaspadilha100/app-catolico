@@ -22,7 +22,7 @@ const planos = [
     const c = zu(t, d, 1, 1.12, 540, 800);
     return colinas(c, t, "ouro") + clarao(700, 700, 700, 0.7) + cam(c, P("pedro", 270, 1240, 2.3, t, { cara: "surpresa", olhar: 0.6, pose: "maos" }) + P("jesus", 720, 1240, 2.7, t, { dir: -1, fala: 1, cara: "feliz", olhar: 0.6, pose: [[0, "maos"], [0.4, "peito"]] }));
   }, { tr: "luz", som: [[0.1, "coro"]] }),
-  Q(2, "“Até setenta vezes sete vezes.”", (t, d) => {
+  Q(2, "“Até setenta vezes sete.”", (t, d) => {
     const c = zu(t, d, 1, 1.12, 540, 800);
     return colinas(c, t, "ouro") + clarao(540, 700, 800, 0.8) + cam(c, P("jesus", 340, 1240, 2.7, t, { fala: 1, cara: "feliz", olhar: 0.5, pose: [[0, "maos"], [0.5, "oferece"]] }) + g(780, 620 + S(t * 4) * 10, 0.88 * pop(t, 0.5, 0.5), txt(0, 0, 200, "70×7", "#fff")));
   }, { som: [[0.5, "estouro"]] }),

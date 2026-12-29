@@ -54,11 +54,11 @@ const planos = [
     return quarto(c, t, "") + multiplica("#5a5a9a", 0.35) + cam(c, op(0.95 * u, clarao(700, 640, 620, 0.95) + J(720, 1030, 2.1, t, { cara: "triste", olhar: -0.3, cima: 0 })) + `<g opacity="${(0.5 * u).toFixed(2)}">${nuvem(480, 1010, 1.3, 0.8, "#cfc8f0")}${nuvem(900, 1030, 1.3, 0.8, "#cfc8f0")}</g>` + claudia(300, 1290, 2.5, t, { pose: "noPeito", lagrima: 1, olhar: 0.7, cima: 0.4 }));
   }, { tr: "funde", pausa: 0.8, som: [[0.5, "sombra"]] }),
   S1(121, 121, "Mt 27,20", "Mas os chefes dos sacerdotes e os anciãos", (t, d) => pretorio([400, 720, 1.4], t, "tempestade") + chefe(0, VISTA[0] ? 260 : 330, 1440, 2.8, t, { pose: "cochicha", fala: 1, olhar: [[0, 0.2], [0.6, 0.8]] }) + chefe(2, 790, 1440, 2.7, t, { dir: -1, pose: "queixo", olhar: [[0, 0.7], [1.2, 0.2]] }), { tr: "funde", musica: "tenso", som: [[0.2, "vento"]] }),
-  S1(122, 121, "Mt 27,20", "convenceram o povo a pedir Barrabás", (t, d) => {
+  S1(122, 121, "Mt 27,20", "convenceram o povo a pedir a libertação de Barrabás", (t, d) => {
     const x = lerp(120, 330, ease(t / d)), c = [540, 790, 1.06];
     return pretorio(c, t, "tempestade") + cam(c, um(3, 590, 1200, 2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 }) + um(0, 830, 1210, 2.05, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.4 }) + chefe(1, x, 1235, 2.2, t, { anda: t < d * 0.7 ? "anda" : 0, pose: "cochicha", fala: 1, olhar: 0.8 }) + chefe(0, 1090, 1240, 2.15, t, { dir: -1, pose: "cochicha", fala: 1, olhar: 0.8 }) + um(2, -100, 1200, 1.95, t, { pose: "cruzados", cara: "triste", olhar: 0.2, cima: -0.5 }) + chora(1, 1340, 1210, 2, t, { dir: -1 }));
   }, { som: [[0.1, "passos"]] }),
-  S1(123, 121, "Mt 27,20", "e a pedir a morte de Jesus.", (t, d) => {
+  S1(123, 121, "Mt 27,20", "e a morte de Jesus.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return pretorio(c, t, "tempestade") + multiplica("#5a5a88", 0.35) + cam(c, clarao(540, 720, 560, 0.9) + preso(540, 1064, 2.25, t, { olhar: 0, cima: -0.2 }) + vulto(chefe(1, 80, 1240, 2.1, t, { pose: "leva" }) + chefe(0, 1000, 1240, 2.1, t, { dir: -1, pose: "leva" }), "#2a2746") + plateia(t, [[1330, 1.7]], { k: 9 }));
   }, { pausa: 0.4, som: [[0.3, "sombra"]] }),

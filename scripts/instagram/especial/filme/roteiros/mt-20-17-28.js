@@ -33,7 +33,7 @@ const planos = [
     const x = 60 + t * 95, c = [x + 230, naLadeira(x) - 220, 1], a = (n, dx, o) => ap(n, x + dx, naLadeira(x + dx) + 8, 1.55, t, { anda: "anda", cara: "feliz", olhar: 0.6, cima: 0.4, ...o });
     return ladeira(c, t, "ouro", g(1130, naLadeira(1130) + 60, 1, cidade(0, 0, 1.05)) + a("andre", -60, { cara: "riso" }) + a("tiago", 110) + a("joao", 280, { cara: "riso" }) + a("pedro", 440, { cara: "surpresa", tomba: 10 }) + P("jesus", x + 640, naLadeira(x + 640) + 8, 1.75, t, { anda: "anda", cara: "serio", olhar: 0.6, cima: 0.6 }));
   }, { tr: "desliza", som: [[0.1, "passos"], [1.2, "passos"]] }),
-  V(1, "Mt 20,17", "chamou à parte os doze discípulos e lhes disse:", (t, d) => {
+  V(1, "Mt 20,17", "chamou à parte os doze discípulos e, no caminho, lhes disse:", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.18], [d, 540, 790, 1]]), u = (i) => sai((t - i * 0.05) / 0.7), l = NOMES;
     return colinas(c, t, "tarde") + g(1000, 1130, 3.2, arvore(t, 2, "#6f8f4a", "#5a7a3c")) + cam(c, l.slice(0, 7).map((n, i) => ap(n, lerp(i < 3 ? -260 : 1340, 90 + i * 150, u(i)), 1085 + (i % 2) * 16, 1.4, t, { dir: i < 3 ? 1 : -1, anda: u(i) < 0.96 ? "anda" : 0, cara: "surpresa", olhar: 0.5, cima: -0.2 })).join("") + P("jesus", 540, 1185, 2.05, t, { pose: [[0, "abre"], [0.9, "maos"]], cara: [[0, "feliz"], [1.4, "serio"]], fala: [[0, 0], [1.6, 1]], olhar: S(t * 2) * 0.5 }) + l.slice(7).map((n, i) => ap(n, lerp(i < 2 ? -260 : 1340, [60, 250, 800, 940, 1060][i], u(i + 6)), 1300 - (i % 2) * 20, 1.65, t, { dir: i < 2 ? 1 : -1, anda: u(i + 6) < 0.96 ? "anda" : 0, cara: "surpresa", olhar: 0.7, cima: 0.4 })).join(""));
   }),
@@ -65,7 +65,7 @@ const planos = [
     const u = ease((t - 0.3) / 0.8), v = ease((t - 0.9) / 0.6), c = chaves(t, [[0, 540, 840, 1.2], [d, 540, 780, 1]]);
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + cam(c, monte(1020, 50, 1, "#9a8a7a"), 0.4) + cam(c, monte(1140, 16, 2, "#8fae62") + sepulcro(560, 1150, 1.5, u, t) + (v > 0 ? op(v, gloria(530, 1180 + 30 * v, lerp(1.4, 2.1, v), t, 1, { pose: [[0, "peito"], [1.3, "abre"]], cara: "riso" })) : "") + vezes(9, (i) => g(20 + i * 130, 1225 + (i % 2) * 24, 0.9 * pop(t, 0.7 + i * 0.07), flor(t, i, ["#ff8fa6", "#fff1a0", "#b9a2ff"][i % 3])))) + faiscas(540, 850, t, 0.8, 30, 620);
   }, { tr: "luz", som: [[0.3, "porta"], [0.7, "coro"]] }),
-  V(4, "Mt 20,20", "Então a mãe de Tiago e João, os filhos de Zebedeu,", (t, d) => {
+  V(4, "Mt 20,20", "Então a mãe dos filhos de Zebedeu", (t, d) => {
     const p = S(t * 13), h = d * 0.5;
     return mercado([540, 770, 1.3], t) + ap("tiago", 190, 1470, 2.9, t, { pose: "parado", cara: t < h ? "triste" : "riso", olhar: 0.6, tomba: t < h ? p * 2.5 : 0 }) + ap("joao", 890, 1470, 2.8, t, { dir: -1, pose: "maos", cara: t < h ? "riso" : "triste", olhar: 0.6, tomba: t > h ? p * 2.5 : 0 }) + mae(545, 1440, 2.2, t, { dir: t < h ? -1 : 1, pose: "bate", cara: "feliz", olhar: 0.8, cima: 0.3, tomba: 5 }) + (t < h ? g(250 + p * 26, 985, 1.15, `<rect x="-60" y="-14" width="120" height="26" rx="8" fill="#a56d3f"/>${vezes(9, (i) => `<rect x="${-56 + i * 13}" y="8" width="6" height="40" rx="3" fill="#a56d3f"/>`)}`, 74) : g(845 + p * 14, 985 + C(t * 13) * 12, 1, `<path d="M-50 -34 Q0 -50 50 -30 L42 44 Q0 30 -44 46Z" fill="#fff"/>`, p * 10));
   }, { tr: "desliza", som: [[0.4, "risada"]] }),

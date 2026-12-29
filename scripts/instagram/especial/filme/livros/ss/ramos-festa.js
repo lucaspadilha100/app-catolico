@@ -77,7 +77,7 @@ const planos = [
     return campo(c, t, "tarde", { cidade: [900, 900, 1.35], luz: 0.4, semArvore: 1 }) + cam(c, g(-160, 1150, 1.5, oliveira(t, 1, OLIVA.tarde)) + clarao(300, 860, 520, 0.6) + montado(lerp(140, 290, u), 1235, 2.05, t, { anda: u < 0.96 ? 1 : 0, cara: [[0, "feliz"], [d * 0.62, "triste"]], olhar: 0.7, cima: 0.2 }) + g(1230, 1160, 1.5, oliveira(t, 3, OLIVA.tarde)));
   }, { tr: "luz", musica: "sereno", som: [[0.2, "passos"], [1.2, "vento"]] }),
   cena("Lc 19,41", "lc41", "Jesus chorou sobre ela, dizendo:", (t, d) => campo([700, 760, 1.35], t, "tarde", { cidade: [980, 860, 1], luz: 0.5, semArvore: 1 }) + clarao(500, 780, 860, 0.7) + P("jesus", 500, 1500, lerp(3.35, 3.6, ease(t / d)), t, { pose: "peito", cara: "triste", lagrima: 1, olhar: [[0, 0.7], [1.2, 0.5]], cima: [[0, 0.1], [1.3, -0.4]], inclina: 3 }), { som: [[0.4, "vento"]] }),
-  cena("Lc 19,42", "lc42a", "“Ah, Jerusalém, se também tu conhecesses, ao menos neste dia que te foi dado,", (t, d) => {
+  cena("Lc 19,42", "lc42a", "“Ah, se também tu conhecesses, ao menos neste dia que te foi dado,", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1, 1.08, ease(u))];
     return campo(c, t, "tarde", { cidade: [540, 830, 1.35], luz: 0.6, semArvore: 1, atras: cam(c, clarao(540, 500, 720, 0.9) + `<circle cx="540" cy="${n1(lerp(430, 520, u))}" r="84" fill="#ffe3a0"/>`, 0.2) }) + cam(c, clarao(540, 960, 420, 0.7) + P("jesus", 540, 1290, 2.3, t, { pose: [[0, "peito"], [0.7, "ombros"]], cara: "triste", lagrima: 1, fala: 1, olhar: [[0, -0.5], [1.6, 0.5]] }) + ap("pedro", 130, 1310, 2, t, { pose: "peito", cara: "triste", olhar: 0.7 }) + ap("joao", 950, 1310, 2, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.7 }));
   }, {}),

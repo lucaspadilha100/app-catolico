@@ -21,7 +21,7 @@ const planos = [
     return sinedrio(c, t, "") + multiplica("#5a5490", 0.5) + cam(c, op(0.6, vulto([[-90, 1], [130, 1], [950, -1], [1170, -1]].map(([x, l], i) => chefe(i + 1, x, 1200, 2.2, t, { dir: l, pose: i % 2 ? "cruzados" : "aponta" })).join(""), "#231a30")) + clarao(540, 820, 520, 0.9) + preso(540, 1220, 2.3, t, { olhar: 0, cima: [[0, -0.5], [1, 0.1]] }));
   }, { pausa: 0.5, som: [[0.4, "sombra"]] }),
   S1(72, 72, "Mt 27,2", "Amarraram Jesus,", (t, d) => { const x = 500 + t * 90; return viela([x, 760, 1.5], t, "madrugada", { luz: 0.4 }) + multiplica("#8a7ab0", 0.3) + clarao(560, 800, 640, 0.8) + guarda(1, 60, 1400, 2.6, t, { anda: "anda", olhar: 0.5 }) + guarda(2, 1090, 1390, 2.6, t, { anda: "anda", olhar: 0.3 }) + preso(560, 1420, 2.75, t, { anda: "anda", olhar: 0.5 }); }, { tr: "funde", som: [[0.1, "passos"]] }),
-  S1(73, 72, "Mt 27,2", "levaram-no e o entregaram ao governador Pôncio Pilatos.", (t, d) => {
+  S1(73, 72, "Mt 27,2", "levaram-no e o entregaram ao governador Pilatos.", (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.16], [d, 540, 780, 1]]), u = sai(t / (d * 0.7)), an = u < 0.96 ? "anda" : 0;
     return pretorio(c, t, "madrugada") + clarao(320, 780, 520, 0.4) + cam(c, pilatos(lerp(720, 800, u), 1060, 2.05, t, { dir: -1, pose: [[0, "cruzados"], [1.2, "queixo"]], olhar: 0.6 }) + sold(3, 1080, 1066, 1.85, t, { dir: -1, olhar: 0.5 }) + chefe(0, lerp(-60, 100, u), 1200, 2, t, { pose: [[0, "cruzados"], [0.8, "leva"]], olhar: 0.8, anda: an }) + preso(lerp(250, 420, u), 1200, 2.2, t, { anda: an, olhar: 0.6, cima: 0.2 }) + guarda(1, lerp(-330, -150, u), 1210, 1.95, t, { anda: an, olhar: 0.6 }));
   }, { pausa: 0.7, som: [[0.1, "passos"], [1.1, "passos"]] }),

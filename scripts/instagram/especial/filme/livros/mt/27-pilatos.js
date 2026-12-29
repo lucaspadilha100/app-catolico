@@ -4,7 +4,7 @@ const planos = [
     const c = z27(t, d, 1.03, 1.1), u = sai(t / 1.5);
     return sala(c, t, "madrugada") + cam(c, `<path d="M-1200 1150 H2300 V2400 H-1200Z" fill="#7a5a5f" opacity=".35"/>` + pilatosSentado(780, 1060, 2.1, t, { dir: -1, pose: [[0, "maos"], [1, "queixo"]], olhar: 0.7 }) + clarao(330, 860, 460, 0.75) + sold(1, lerp(-120, 60, u), 1190, 1.95, t, { anda: u < 0.97 ? "anda" : 0 }) + preso(lerp(80, 340, u), 1215, 2.25, t, { anda: u < 0.97 ? "anda" : 0, olhar: 0.6 }));
   }, { tr: "funde", musica: "tenso", som: [[0.1, "passos"]] }),
-  M27("11a", 11, "e o governador lhe perguntou:", 0, { usa: ["sexta1-pilatos", "chamou Jesus e lhe perguntou:", { v: 1, z: 1.08 }] }),
+  M27("11a", 11, "que lhe perguntou:", 0, { usa: ["sexta1-pilatos", "chamou Jesus e lhe perguntou:", { v: 1, z: 1.08 }] }),
   M27("11a", 11, "“Tu és o rei dos judeus?”", 0, { usa: ["15-pilatos", "“Tu és o rei dos judeus?”", { v: 1, z: 1.05 }] }),
   M27("11b", 11, "Jesus lhe respondeu: “Tu o dizes.”", (t, d) => {
     const u = ease((t - 0.6) / 1.4);
@@ -52,11 +52,11 @@ const planos = [
   M27("19b", 19, "sofri muito por causa dele.”", 0, { usa: ["sexta1-povo", "sofri muito por causa dele.”", { v: 1, z: 1.06 }], pausa: 0.8 }),
   M27(20, 20, "Mas os chefes dos sacerdotes e os anciãos", 0, { usa: ["sexta1-povo", "Mas os chefes dos sacerdotes e os anciãos", { v: 1, z: 1.05 }], tr: "funde", musica: "tenso" }),
   // cochichos: um se deixa levar, outros não
-  M27(20, 20, "convenceram o povo a pedir Barrabás", (t, d) => {
+  M27(20, 20, "convenceram o povo a pedir a libertação de Barrabás", (t, d) => {
     const c = z27(t, d, 1.02, 1.09);
     return pretorio([420, 780, 1.2], t, "dia") + cam(c, um27(4, 30, 1150, 1.7, t, { cara: "triste", olhar: 0.6 }) + um27(2, 1080, 1150, 1.7, t, { dir: -1, cara: "triste", pose: "maos", olhar: 0.6 }) + chefe(1, 330, 1240, 2.3, t, { pose: "cochicha", fala: 1, olhar: 0.7 }) + um27(5, 640, 1250, 2.25, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: [[0, 0.7], [1.6, -0.3]] }) + um27(3, 890, 1245, 2.2, t, { dir: -1, pose: "maos", cara: "sereno", olhar: 0.6 }));
   }),
-  M27(20, 20, "e a pedir a morte de Jesus.", 0, { usa: ["sexta1-povo", "e a pedir a morte de Jesus.", { v: 1, z: 1.06 }], pausa: 0.6 }),
+  M27(20, 20, "e a morte de Jesus.", 0, { usa: ["sexta1-povo", "e a morte de Jesus.", { v: 1, z: 1.06 }], pausa: 0.6 }),
   M27("21a", 21, "O governador tornou a perguntar:", (t, d) => {
     const c = z27(t, d, 1.08, 1);
     return pretorio(c, t, "dia") + cam(c, pilatos(540, 1062, 2.05, t, { pose: [[0, "maos"], [0.5, "pare"]], fala: [[0, 0], [0.7, 1]], olhar: 0.1, cima: -0.4 }) + sold(1, 260, 1062, 1.75, t, {}) + sold(2, 820, 1062, 1.75, t, { dir: -1 }) + plateia(t, FILAS, { k: 9, bracos: 0.15 }));

@@ -41,7 +41,7 @@ const planos = [
     const u = ease(t / d), c = [lerp(150, 300, u), 800, 1.05];
     return dentro(c, t, { panos: 700 }) + cam(c, clarao(500, 900, 560, 0.9) + P("anjo", 510, 1200, 1.9, t, { pose: "leva", cara: "riso", fala: 1, olhar: 0.7 }) + asDuas(t, [lerp(-120, 190, u), lerp(-340, -60, u)], 1250, 2, () => ({ anda: "anda", cara: "surpresa", olhar: 0.8 })));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  N28(6, 6, "onde o Senhor estava.", (t, d) => {
+  N28(6, 6, "onde ele foi colocado.", (t, d) => {
     const c = chaves(t, [[0, 760, 860, 1.12], [d, 790, 900, 1.32]]);
     return dentro(c, t, { semPanos: 1 }) + cam(c, feixe(800, 200, 800, 1010, 130, 320, 0.75) + clarao(800, 960, 560, 0.9) + g(755, 992, 1.7, lencois) + [560, 1010, 1130].map((x, i) => lirio(x, 1230, 1.3 * pop(t, 0.3 + i * 0.2, 0.5))).join("")) + poeira(t, 28);
   }, { som: [[0.3, "vento"]] }),

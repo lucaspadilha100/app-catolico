@@ -113,11 +113,11 @@ const planos = [
   de(9, 9, "que ele tinha ressuscitado dos mortos.", "segunda-lazaro", 7, { z: [1.04, 1.16], em: [520, 880] }, { som: [[0.2, "coro"]] }),
   de(10, 10, "Então os chefes dos sacerdotes", "segunda-hora", 4, { z: [1.02, 1.1], em: [560, 860] }, { tr: "funde", musica: "noite", som: [[0.3, "sombra"]] }),
   de(10, 10, "decidiram matar também Lázaro,", "segunda-hora", 5, { z: [1.14, 1.04], em: [540, 840] }, { som: [[0.4, "vento"]] }),
-  Q12(11, 11, "porque, por causa de Lázaro,", (t, d) => {
+  Q12(11, 11, "porque muitos judeus, por causa de Lázaro,", (t, d) => {
     const c = zum(t, d, 1.04, 1.13);
     return rua(c, t, "ouro", 0) + cam(c, clarao(540, 880, 560, 0.7) + P("idosa", 150, 1250, 2.1, t, { pose: "ora", cara: "surpresa", olhar: 0.7 }) + P("homem", 900, 1250, 2.15, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7 }) + P("homem2", 1110, 1240, 2.05, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + P("mulher2", -60, 1240, 2.05, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + lazaro(520, 1265, 2.5, t, { pose: [[0, "peito"], [0.7, "acolhe"]], fala: 1, cara: "riso", olhar: [[0, -0.6], [0.9, 0.6]] }));
   }, { tr: "luz", musica: "caminho", som: [[0.4, "risada"]] }),
-  Q12(11, 11, "muitos judeus se afastavam", (t, d) => {
+  Q12(11, 11, "se afastavam", (t, d) => {
     const c = chaves(t, [[0, 400, 800, 1.12], [d, 640, 800, 1.04]]), x = t * 95;
     return rua(c, t, "tarde", 0.3) + cam(c, [[1, 40, 1.7], [4, -120, 1.65], [0, 200, 1.75]].map(([i, X, s]) => cchefe(i, X, 1190, s, t, { pose: i ? "peito" : "queixo", cara: "triste", olhar: 0.7 })).join("") + [["mulher", 0], ["homem", 250], ["menino", 460], ["idoso", 700], ["mulher2", 950]].map(([n, X], i) => P(n, 330 + X + x, 1235 + (i % 2) * 22, n === "menino" ? 2.1 : 2, t, { anda: "anda", cara: "feliz", olhar: 0.7, k: i * 2 })).join(""));
   }, { som: [[0.2, "passos"], [1, "passos"]] }),

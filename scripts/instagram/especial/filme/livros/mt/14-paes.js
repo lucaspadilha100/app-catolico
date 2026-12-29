@@ -3,7 +3,7 @@ const P34 = "mc-6-34-44", P30 = "mc-6-30-34";
 const planos = [
   M14("a", 13, "Quando Jesus recebeu a notícia,", C13(campo14("tarde"), [1.04, 1.16], (t) => J(540, 1340, 2.7, t, { pose: "noPeito5", cara: "triste", cima: -0.4 })), { tr: "funde", som: [[0.4, "vento"]] }),
   M14("a", 13, "partiu dali num barco", C13(aguas14("tarde"), [1.02, 1.1], (t) => bote14(t, 420 + t * 30, 1130, 1.35, J(60, -30, 1.35, t, { pose: "maos", cara: "triste", olhar: 0.6 }) + ap("andre", -160, -30, 1.2, t, { pose: "rema", cara: "feliz", olhar: 0.6 }))), { som: [[0.2, "agua"]] }),
-  M14("a", 13, "para um lugar deserto.", [P30, "a um lugar deserto"], { tr: "funde", som: [[0.3, "vento"]] }),
+  M14("a", 13, "para um lugar deserto, a sós.", [P30, "a um lugar deserto"], { tr: "funde", som: [[0.3, "vento"]] }),
   M14("a", 13, "O povo soube para onde ele ia, saiu das cidades", C13(F5.vila("dia"), [1.02, 1.08], (t) => [["dan", 170, 1230], ["rute", 400, 1260], ["menino", 610, 1290], ["noe", 850, 1250]].map(([n, x, y], i) => quem(n, x + t * 34, y, n === "menino" ? 2.1 : 1.95, t, { anda: "corre", pose: i % 2 ? "acena" : "corre", cara: "riso", olhar: 0.6 })).join("") + largo5(quem("menina2", -80 + t * 34, 1270, 2, t, { anda: "corre", pose: "alegria", cara: "riso", olhar: 0.6 }))), { tr: "desliza", som: [[0.1, "passos"], [0.6, "passos"]] }),
   M14("a", 13, "e o seguiu a pé.", [P30, "De todas as cidades correram para lá a pé"], { som: [[0.1, "passos"], [0.6, "passos"]] }),
   M14("a", 14, "Ao desembarcar, Jesus viu uma grande multidão,", [P30, "Ao desembarcar, Jesus viu uma grande multidão"], { tr: "luz", som: [[0.3, "agua"]] }),

@@ -23,7 +23,7 @@ const planos = [
     const u = ease((t - 0.2) / (d * 0.6)), c = z27(t, d, 1, 1.08);
     return muro27(t) + multiplica("#7a6a80", 0.3) + cam(c, clarao(540, 720, 900, 0.9) + (u < 0.99 ? J(540, 1420, 3, t, { pose: "maos", cara: "reza", roupa: ESCARLATE }) + g(540, lerp(420, 688, u), 1.65, espinhos()) : rei27(540, 1420, 3, t, { cara: "reza" })));
   }, { som: [[0.9, "sombra"]] }),
-  M27("29a", 29, "e puseram um caniço na sua mão direita.", (t, d) => {
+  M27("29a", 29, "e na mão direita colocaram um caniço.", (t, d) => {
     const c = z27(t, d, 1.02, 1.1), u = ease((t - 0.2) / 0.8);
     return muro27(t) + multiplica("#7a6a80", 0.25) + cam(c, clarao(540, 760, 820, 0.9) + rei27(560, 1330, 2.75, t, { dir: -1, pose: "cana27", mao: g(4, 10, lerp(1.1, 0.8, u), cana27(1, lerp(16, 4, u))), olhar: 0.1 }) + `<path d="M-900 ${n1(lerp(900, 1500, u))} Q-300 ${n1(lerp(960, 1400, u))} ${n1(lerp(300, -260, u))} ${n1(lerp(1010, 1250, u))}" stroke="#a8352c" stroke-width="150" stroke-linecap="round" fill="none"/>`);
   }, {}),

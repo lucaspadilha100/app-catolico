@@ -18,7 +18,7 @@ const planos = [
     const x = 380 + t * 90, c = [540 + t * 30, 780, 1.03], l = (q) => 1180 - (q - 380) * 0.1;
     return cam(c, ceu("madrugada"), 0.08) + cam(c, clarao(700, 640, 1000, 1), 0.2) + cam(c, nuvens15(t, "#ffd0b8", 0.8, 280), 0.2) + cam(c, monte(1040, 40, 1.3, "#b58a98") + g(1080, 1030, 0.8, cidade15("#c79aa0", "#ad8496", 0.6)), 0.4) + cam(c, `<path d="M-1200 1360 L2300 990 V2400 H-1200Z" fill="#5f4a68"/>` + vulto(P("homem", x + 300, l(x + 300), 1.55, t, { anda: "anda", k: 2, pose: "guarda27", mao: g(0, 6, 1, lanca27) }) + P("homem", x - 290, l(x - 290), 1.55, t, { anda: "anda", k: 5 }) + P("fariseu", x - 530, l(x - 530), 1.5, t, { anda: "anda", k: 7 }) + P("fariseu", x - 740, l(x - 740), 1.5, t, { anda: "anda", k: 9 }), "#3a2c48") + jesusVulto(x, l(x), 1.75, t, { anda: "anda", pose: "amarrado", cor: "#3a2c48" }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.9, "passos"]] }),
-  M27(2, 2, "levaram-no e o entregaram ao governador Pôncio Pilatos.", 0, { usa: ["sexta1-judas", "levaram-no e o entregaram ao governador Pôncio Pilatos.", { v: 1, z: 1.05 }], pausa: 0.6 }),
+  M27(2, 2, "levaram-no e o entregaram ao governador Pilatos.", 0, { usa: ["sexta1-judas", "levaram-no e o entregaram ao governador Pilatos.", { v: 1, z: 1.05 }], pausa: 0.6 }),
   M27("3a", 3, "Judas, o traidor, viu", 0, { usa: ["sexta1-judas", "Judas, o traidor, viu", { v: 1, z: 1.06 }], tr: "funde", musica: "noite", som: [[0.2, "passos"]] }),
   M27("3a", 3, "que Jesus tinha sido condenado", (t, d) => {
     const x = 430 + t * 70, c = z27(t, d, 1.04, 1.12);

@@ -6,7 +6,7 @@ const planos = [
   M12(46, "procurando falar com ele.", ["3-casa", "Ficaram do lado de fora"], {}),
   M12(47, "Alguém lhe disse:", ["3-casa", "e lhe disseram:"], { tr: "funde" }),
   M12(47, "“Olha, tua mãe e teus irmãos estão lá fora", ["3-casa", "“Tua mãe e teus irmãos estão lá fora"], {}),
-  M12(47, "e te procuram.”", ["3-casa", "e te procuram.”"], { tr: "luz", som: [[0.3, "passaros"]] }),
+  M12(47, "e querem falar contigo.”", ["3-casa", "e querem falar contigo.”"], { tr: "luz", som: [[0.3, "passaros"]] }),
   C12(48, "Ele respondeu a quem lhe falava:", SALA, [540, 800, 1.05], [540, 790, 1.13], (t) => clarao(400, 800, 480, 0.8) + gente(t, ["jesus", 370, 1205, 2.4, "abraca11m", "feliz", { fala: 1, olhar: 0.7, cima: -0.3 }], ["menino", 800, 1250, 2.1, "junto11m", "feliz", { olhar: 0.7, cima: 0.5 }]), { tr: "desliza" }),
   M12(48, "“Quem é minha mãe,", ["3-casa", "“Quem é minha mãe"], {}),
   M12(48, "e quem são os meus irmãos?”", ["3-casa", "e quem são meus irmãos?”"], { som: [[0.2, "estouro"]] }),

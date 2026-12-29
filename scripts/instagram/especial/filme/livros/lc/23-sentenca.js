@@ -38,7 +38,7 @@ const planos = [
   L23(25, 17, "No dia da festa, Pilatos tinha de soltar um preso", POV("o governador costumava soltar um preso, aquele que o povo quisesse."), { tr: "funde", som: [[0.3, "porta"]] }),
   L23(25, 17, "para o povo.", POV("No dia da festa,"), { pausa: 0.5, som: [[0.2, "passos"]] }),
   L23(26, 18, "Por isso todo o povo gritou a uma só voz:", POV("Todos responderam: “Seja crucificado!”"), { tr: "funde", musica: "tenso", som: [[1.3, "trovao"]] }),
-  L23(26, 18, "“Morte a este homem!", POV("e a pedir a morte de Jesus."), { som: [[0.2, "sombra"]] }),
+  L23(26, 18, "“Morte a este homem!", POV("e a morte de Jesus."), { som: [[0.2, "sombra"]] }),
   L23(26, 18, "Solta-nos Barrabás!”", PIL15("a pedir que Pilatos soltasse Barrabás, e não Jesus."), { pausa: 0.5 }),
   L23(27, 19, "Barrabás estava preso", POV("Naquela ocasião, havia um preso famoso,"), { tr: "funde", som: [[0.3, "sombra"]] }),
   L23(27, 19, "por causa de uma revolta na cidade", PIL15("porque num motim tinha"), { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"]] }),

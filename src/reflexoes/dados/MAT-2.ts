@@ -46,7 +46,7 @@ const parte: ParteDasReflexoes = {
     "MAT 15:21-28": {
       paragrafos: [
         "Na região de Tiro e de Sidônia, fora da terra de Israel, uma mulher cananeia grita atrás de Jesus pedindo socorro para a filha atormentada pelo demônio. Primeiro, ele não responde. Os discípulos querem que ele a despeça. Jesus diz que foi enviado às ovelhas perdidas da casa de Israel. Mas ela se aproxima, o adora e insiste: “Senhor, socorre-me!”",
-        "Jesus ainda usa uma imagem dura, a do pão dos filhos que não se dá aos cães. Ela não se ofende e responde com humildade: também os cachorrinhos comem as migalhas que caem da mesa. Jesus então lhe diz: “Ó mulher, grande é a tua fé!” E desde aquela hora a filha fica curada.",
+        "Jesus ainda usa uma imagem dura, a do pão dos filhos que não se joga aos cachorrinhos. Ela não se ofende e responde com humildade: também os cachorrinhos comem as migalhas que caem da mesa. Jesus então lhe diz: “Ó mulher, grande é a tua fé!” E desde aquela hora a filha fica curada.",
         "O silêncio de Jesus não era desprezo. Foi o caminho para revelar uma fé que nem os discípulos conheciam. Esta mulher estrangeira nos ensina a rezar com perseverança, com humildade e com confiança na bondade de Deus. E mostra que a salvação, anunciada primeiro a Israel, se abre a todos os povos (CIC 543).",
       ],
       pergunta: "Continuo a rezar com confiança mesmo quando Deus parece calado?",
@@ -165,7 +165,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 18:21-19:1": {
       paragrafos: [
-        "Pedro quer um limite para o perdão e pensa que sete vezes já é muito. Jesus responde que é preciso perdoar até setenta vezes sete vezes, e conta a parábola de dois devedores. O primeiro devia ao rei uma fortuna e foi perdoado de tudo. Logo depois, cobrou com violência uma dívida pequena de um companheiro. O rei, indignado, mandou cobrar dele toda a dívida.",
+        "Pedro quer um limite para o perdão e pensa que sete vezes já é muito. Jesus responde que é preciso perdoar até setenta vezes sete, e conta a parábola de dois devedores. O primeiro devia ao rei uma fortuna e foi perdoado de tudo. Logo depois, cobrou com violência uma dívida pequena de um companheiro. O rei, indignado, mandou cobrar dele toda a dívida.",
         "A diferença entre as duas dívidas é enorme de propósito. O que devemos a Deus não se compara ao que os outros nos devem. Quem entende o tamanho da misericórdia recebida já não consegue contar as ofensas alheias com tanta exatidão. O trecho termina dizendo que Jesus partiu da Galileia rumo à Judeia: é o caminho que o leva a Jerusalém, onde ele mesmo vai dar a vida pelo perdão dos pecados.",
         "Perdoar do íntimo do coração é uma graça que se pede. Podemos começar rezando pela pessoa que nos feriu, mesmo sem vontade. Deus faz o resto.",
       ],
@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 18:21-35": {
       paragrafos: [
-        "Pedro pergunta quantas vezes deve perdoar ao irmão e propõe um número generoso: sete vezes. Jesus responde: “até setenta vezes sete vezes”, isto é, sempre. Para explicar, conta a parábola do servo que devia ao rei dez mil talentos, uma dívida impossível de pagar, e recebeu o perdão de tudo.",
+        "Pedro pergunta quantas vezes deve perdoar ao irmão e propõe um número generoso: sete vezes. Jesus responde: “até setenta vezes sete”, isto é, sempre. Para explicar, conta a parábola do servo que devia ao rei dez mil talentos, uma dívida impossível de pagar, e recebeu o perdão de tudo.",
         "Ao sair dali, o mesmo servo encontra um companheiro que lhe devia cem denários, uma quantia pequena, e o manda para a cadeia. O rei, ao saber, pergunta: “Não devias também tu ter compaixão do teu companheiro, assim como eu tive compaixão de ti?” O perdão recebido de Deus tem de passar adiante. Quem fecha o coração ao irmão fecha-o também à misericórdia do Pai (CIC 2840).",
         "Perdoar não é fingir que nada aconteceu, nem deixar de buscar justiça. É não guardar a dívida no coração, renunciar ao rancor e desejar o bem de quem nos feriu. Às vezes leva tempo e pede muita oração. Começa quando lembramos quanto Deus já nos perdoou em cada confissão. E toda vez que rezamos o Pai-Nosso, pedimos ser perdoados assim como perdoamos.",
       ],
@@ -207,7 +207,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Depois que o jovem rico vai embora triste, Jesus diz aos discípulos que é difícil um rico entrar no Reino dos Céus, mais difícil do que um camelo passar pelo buraco de uma agulha. Os discípulos se espantam e perguntam quem, então, poderá salvar-se. Jesus responde: “Para os homens isso é impossível, mas para Deus tudo é possível.”",
         "A salvação é obra de Deus, e não conquista nossa. Riqueza, poder ou méritos não compram o Céu. O perigo da riqueza é fazer o coração confiar nela em vez de confiar em Deus. Pedro lembra que eles deixaram tudo, e Jesus promete que nada do que se deixa por amor do seu nome fica sem recompensa: cem vezes mais e a vida eterna.",
-        "Esta promessa vale para os que deixaram a família para servir a Deus, mas também para todo aquele que renuncia a alguma coisa por amor a Cristo. Deus é sempre mais generoso do que nós. E a frase final nos guarda da vaidade: muitos primeiros serão os últimos, e muitos últimos serão os primeiros.",
+        "Esta promessa vale para os que deixaram a família para servir a Deus, mas também para todo aquele que renuncia a alguma coisa por amor a Cristo. Deus é sempre mais generoso do que nós. E a frase final nos guarda da vaidade: muitos dos primeiros serão os últimos, e muitos dos últimos serão os primeiros.",
       ],
       pergunta: "Em que eu confio mais: nas minhas seguranças ou no Deus para quem tudo é possível?",
     },
@@ -333,7 +333,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 24:37-44": {
       paragrafos: [
-        "Jesus compara a sua vinda aos dias de Noé. Antes do dilúvio, as pessoas comiam, bebiam e se casavam, e não perceberam nada até que a água chegou. O problema não era comer nem casar, que são coisas boas da vida. Era viver distraído, como se Deus não existisse. De dois que estiverem no campo, um será levado e o outro deixado.",
+        "Jesus compara a sua vinda aos dias de Noé. Antes do dilúvio, as pessoas comiam, bebiam e casavam-se, e não perceberam nada até que a água chegou. O problema não era comer nem casar, que são coisas boas da vida. Era viver distraído, como se Deus não existisse. De dois que estiverem no campo, um será levado e o outro deixado.",
         "Por isso Jesus insiste: “Vigiai, portanto, porque não sabeis a que hora virá o vosso Senhor.” Ninguém sabe o dia. O dono da casa vigiaria se soubesse a hora do ladrão. Como não sabemos, a única maneira de estar prontos é estar sempre preparados.",
         "O Advento começa com este chamado. Antes de preparar a festa do Natal, a Igreja nos lembra que Cristo veio na humildade de Belém, vem hoje na Palavra, nos sacramentos e nos irmãos, e virá na glória. Vigiar é acordar da rotina que nos faz esquecer Deus: voltar à oração, procurar a confissão, reconciliar-se, fazer o bem que estamos adiando.",
       ],

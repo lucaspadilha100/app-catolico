@@ -358,7 +358,7 @@ const parte: ParteDasReflexoes = {
     "MRK 10:28-31": {
       paragrafos: [
         "Depois do encontro com o homem rico, Pedro lembra a Jesus: “Nós deixamos tudo e te seguimos.” É quase uma pergunta: e o que vamos receber?",
-        "Jesus responde com uma promessa generosa. Quem deixou casa, família ou terras por amor dele e do Evangelho receberá cem vezes mais já neste tempo, e no mundo que há de vir, a vida eterna. Mas acrescenta duas palavras importantes: “com perseguições”. Seguir Jesus não livra das dificuldades. E termina dizendo que muitos primeiros serão últimos, e muitos últimos serão primeiros.",
+        "Jesus responde com uma promessa generosa. Quem deixou casa, família ou terras por amor dele e do Evangelho receberá cem vezes mais já neste tempo, e no mundo que há de vir, a vida eterna. Mas acrescenta duas palavras importantes: “com perseguições”. Seguir Jesus não livra das dificuldades. E termina dizendo que muitos dos primeiros serão os últimos, e muitos dos últimos serão os primeiros.",
         "O cem vezes mais se vê na vida de tantos religiosos, missionários e leigos que, ao deixar alguma coisa por Deus, ganharam uma família maior, a Igreja. Deus não se deixa vencer em generosidade. O que entregamos a ele não se perde; volta multiplicado, ainda que de um jeito diferente do que esperávamos.",
       ],
       pergunta: "O que já deixei por Jesus, e como ele me retribuiu?",

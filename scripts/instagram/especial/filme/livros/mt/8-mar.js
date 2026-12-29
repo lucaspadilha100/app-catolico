@@ -21,7 +21,7 @@ const planos = [
   M8(26, "“Por que tendes medo,", tempo8((t) => clarao(540, 780, 720, 1) + bote(t, 540, 1370, 2.5, mestre8(0, -30, 1.18, t, { dir: 1, pose: "maos", fala: 1, cara: "sereno", olhar: S(t * 2) * 0.5 }), { f: 0.8, vel: 1.8, semVela: 1 }), { a: 1.04, b: 1.16, escuro: 0.16, gotas: 26 }), { som: [[0.3, "coro"]] }),
   M8(26, "homens de pouca fé?”", tempo8((t) => bote(t, 540, 1330, 2, grupo8(t, [-160, 0, 160], (i) => ({ dir: i > 1 ? -1 : 1, pose: ["junto8", "maos", "cobre"][i], cara: "triste", olhar: S(t * 2 + i) * 0.5, cima: i === 1 ? -0.3 : 0.3, mao: i === 1 ? g(0, -6, 0.5, `<path d="M-50 -20 Q-44 10 0 10 Q44 10 50 -20Z" fill="#c9713f"/>` + clarao(0, -60, 150 + 30 * S(t * 11), 0.9) + g(0, -18, 0.8 + 0.25 * S(t * 9), chama(t * 1.6))) : "" })), { f: 1, vel: 2.2, semVela: 1 }), { a: 1.04, b: 1.1, escuro: 0.28, gotas: 36 }), { tr: "desliza", som: [[0.3, "vento"]] }),
   M8(26, "Então se levantou,", ["8-tempestade", "Jesus se levantou"], { tr: "luz", som: [[0.3, "coro"]] }),
-  M8(26, "deu ordens ao mar e aos ventos,", ["8-tempestade", "e as ondas."], { som: [[0.2, "vento"], [0.6, "agua"]] }),
+  M8(26, "deu ordens aos ventos e ao mar,", ["8-tempestade", "e as ondas."], { som: [[0.2, "vento"], [0.6, "agua"]] }),
   M8(26, "e logo houve uma grande calmaria.", ["8-tempestade", "Logo tudo parou,"], { tr: "luz", musica: "gloria", som: [[0.1, "coro"], [1, "agua"]] }),
   M8(27, "Os homens ficaram admirados e diziam:", ["8-tempestade", "Cheios de temor e admirados,"], { tr: "desliza", som: [[0.3, "vento"]] }),
   M8(27, "“Quem é este,", ["8-tempestade", "“Quem é este,"], { tr: "luz", som: [[0.3, "coro"]] }),

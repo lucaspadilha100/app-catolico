@@ -18,7 +18,7 @@ const planos = [
   fimDoCapitulo((t, d) => R[0].d(t + 2, d + 2, 540), "Continua no capítulo 23"),
 ];
 const MUSICA = {
-  "Jesus tomou de novo a palavra": "sereno",
+  "Jesus tomou a palavra": "sereno",
   "Mandou os seus servos chamar os convidados": "caminho",
   "Outros agarraram os servos do rei,": "tenso",
   "Então disse aos seus servos:": "caminho",

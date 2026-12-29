@@ -22,7 +22,7 @@ const planos = [
 const MUSICA = {
   "Quando se aproximaram de Jerusalém": "caminho",
   "Trouxeram a jumenta e o jumentinho,": "gloria",
-  "Jesus entrou no templo de Deus": "tenso",
+  "Jesus entrou no templo": "tenso",
   "Cegos e mancos aproximaram-se dele no templo,": "gloria",
   "E, deixando-os, Jesus saiu da cidade,": "noite",
   "De manhã, quando voltava para a cidade,": "caminho",

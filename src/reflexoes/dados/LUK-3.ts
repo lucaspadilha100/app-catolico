@@ -157,7 +157,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 19:41-44": {
       paragrafos: [
-        "Ao ver Jerusalém, Jesus chora sobre ela. Não é um choro de raiva, mas de amor ferido. A cidade estava recebendo a visita de Deus e não percebeu: “Ah, Jerusalém, se também tu conhecesses, ao menos neste dia que te foi dado, o que pode te trazer a paz!” Jesus anuncia a destruição que viria, e que de fato aconteceu poucas décadas depois, quando os romanos cercaram e arrasaram a cidade.",
+        "Ao ver Jerusalém, Jesus chora sobre ela. Não é um choro de raiva, mas de amor ferido. A cidade estava recebendo a visita de Deus e não percebeu: “Ah, se também tu conhecesses, ao menos neste dia que te foi dado, o que pode te trazer a paz!” Jesus anuncia a destruição que viria, e que de fato aconteceu poucas décadas depois, quando os romanos cercaram e arrasaram a cidade.",
         "As lágrimas de Jesus mostram o coração de Deus diante de quem recusa a salvação. Deus não se alegra com a ruína de ninguém. Ele visita, chama e insiste, mas respeita a nossa liberdade, e a recusa traz consequências que ele mesmo lamenta.",
         "Também a nossa vida tem os seus dias de visita: uma palavra que toca, uma pessoa que Deus põe no caminho, um convite à confissão, uma doença que faz pensar. Podemos deixar passar sem perceber. Hoje é dia de reconhecer o tempo em que Deus nos visita.",
       ],

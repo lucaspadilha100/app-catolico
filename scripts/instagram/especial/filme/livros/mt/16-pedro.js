@@ -9,7 +9,7 @@ const planos = [
   A16(21, "que precisava ir a Jerusalém,", ["10-subida", "“Eis que subimos a Jerusalém,"], { tr: "desliza", som: [[0.3, "passos"]] }),
   A16(21, "sofrer muito", [CF, "que o Filho do Homem sofresse muito,"], { tr: "funde", som: [[0.3, "vento"]] }),
   A16(21, "nas mãos dos anciãos,", [CF, "que fosse rejeitado pelos anciãos,"], { som: [[0.3, "sombra"]] }),
-  A16(21, "dos escribas e dos chefes dos sacerdotes,", [CF, "pelos chefes dos sacerdotes e pelos escribas,"], { som: [[0.3, "sombra"]] }),
+  A16(21, "dos chefes dos sacerdotes e dos escribas,", [CF, "pelos chefes dos sacerdotes e pelos escribas,"], { som: [[0.3, "sombra"]] }),
   A16(21, "ser morto", [CF, "que fosse morto"], { tr: "funde", som: [[0.4, "trovao"]] }),
   A16(21, "e ressuscitar ao terceiro dia.", [CF, "e que ressuscitasse depois de três dias."], { tr: "luz", som: [[0.2, "coro"]] }),
   A16(22, "Pedro o chamou à parte", [CF, "Então Pedro o chamou à parte"], { tr: "funde", som: [[0.4, "passos"]] }),

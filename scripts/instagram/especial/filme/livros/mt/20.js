@@ -27,7 +27,7 @@ const MUSICA = {
   "Mas ele respondeu a um deles:": "sereno",
   "Quando Jesus subia para Jerusalém,": "noite",
   "Mas ao terceiro dia ele ressuscitará.”": "gloria",
-  "Então a mãe de Tiago e João, os filhos de Zebedeu,": "caminho",
+  "Então a mãe dos filhos de Zebedeu": "caminho",
   "Jesus respondeu: “Não sabeis o que pedis.": "sereno",
   "Ouvindo isso, os outros dez discípulos": "tenso",
   "Jesus os chamou e lhes disse:": "sereno",
