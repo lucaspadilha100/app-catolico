@@ -370,7 +370,8 @@ Nada de licença paga por ora. Então:
   4 capítulos e Malaquias 3. `src/biblia/dados/numeracao-antiga.json` diz para
   onde foi cada versículo antigo: `fonteNaNumeracaoAtual` refaz o Figueiredo
   na numeração nova (conferir, lado-a-lado, gerador). Gn 49,32, Ex 40,14 e
-  Ct 1,1 ficam vazios (a Vulgata não tem o texto; o leitor pula o número).
+  Ct 1,1, que a Vulgata antiga não tinha, foram preenchidos em 29/12/2026 (Nova
+  Vulgata e hebraico): nenhum versículo desses livros fica vazio.
 - ⚠️ O que a pessoa guardou com o número antigo passa UMA vez
   (`src/biblia/numeracao.ts`): grifos/notas (`santinho-marcas`, chave
   `numeracao`), leitura (`santinho-leitura`, campo `numeracao`) e leitura de

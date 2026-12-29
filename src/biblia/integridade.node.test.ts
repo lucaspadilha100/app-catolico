@@ -15,7 +15,7 @@ const NUMERACAO_MODERNA = [
   ...["ISA", "JER", "LAM", "EZK", "HOS", "JOL", "AMO", "OBA", "JON", "MIC", "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL"],
   ...["MAT", "MRK", "LUK", "JHN", "ACT", "2CO", "1TH", "2TH", "3JN"],
 ];
-const SEM_TEXTO_NA_VULGATA = ["GEN 49,32", "EXO 40,14", "SNG 1,1"];
+const SEM_TEXTO_NA_VULGATA: string[] = [];
 
 const livro = (codigo: string): string[][] =>
   JSON.parse(readFileSync(join(raiz, "public/biblia/f1", ESTADO[codigo]!.arquivo), "utf8")).capitulos;
