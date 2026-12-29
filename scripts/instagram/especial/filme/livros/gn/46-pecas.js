@@ -28,7 +28,7 @@ const CASA_46 = {
   zabulon: [["Sared", "menino", 1], ["Elon", "menino", 0], ["Jaelel", "menino", 1]],
   gad: [["Sefion", "homem2", 0], ["Agi", "menino", 1], ["Suni", "menino", 0], ["Esebon", "menino", 2], ["Heri", "menino", 1], ["Arodi", "menino", 0], ["Areli", "menino", 3]],
   aser: [["Jemna", "homem2", 1], ["Jesua", "menino", 0], ["Jessui", "menino", 2], ["Beria", "homem2", 0], ["Sara", "menina", 9], ["Héber", "menino", 1], ["Melquiel", "menino", 3]],
-  benjamimRapaz: [["Bela", "menino", 0], ["Becor", "menino", 1], ["Asbel", "menino", 2], ["Gera", "menino", 3], ["Naaman", "menino", 0], ["Equi", "menino", 1], ["Ros", "menino", 2], ["Mofim", "menino", 0], ["Ofim", "menino", 1], ["Ared", "menino", 3]],
+  benjamimRapaz: [["Bela", "menino", 0], ["Bocor", "menino", 1], ["Asbel", "menino", 2], ["Gera", "menino", 3], ["Naaman", "menino", 0], ["Equi", "menino", 1], ["Ros", "menino", 2], ["Mofim", "menino", 0], ["Ofim", "menino", 1], ["Ared", "menino", 3]],
   da: [["Husim", "menino", 1]],
   neftali: [["Jasiel", "homem2", 0], ["Guni", "menino", 1], ["Jeser", "menino", 2], ["Salem", "menino", 0]],
 };
