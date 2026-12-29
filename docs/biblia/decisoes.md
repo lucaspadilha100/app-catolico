@@ -250,6 +250,7 @@ Pedido do dono (28 e 29/12/2026): os 73 livros comparados com a Ave-Maria, vers�
 - Pontos que encostam na fé: aprovados pelo dono em 29/12/2026 ("pode fazer o recomendado, segue o catecismo, a ave maria etc para a base não mude e deixe nada fora do comum"). Lista, antes e depois, em `docs/biblia/aprovados-2026-12-29.json`. Régua da decisão: o sentido comum das Bíblias católicas e a Nova Vulgata (texto oficial, conferido no vatican.va).
   - Êx 21,6; 22,7-8; 22,27: "Deus", não "deuses" (Nova Vulgata: "ad Deum", "Deo non detrahes").
   - Gn 37,35: "morada dos mortos" (CIC 633). Lv 19,18: "teu próximo" (CIC 2196).
+  - Êx 32,25: "sem freio", não "nu" (Nova Vulgata: "effrenatus"). Êx 32,28: "cerca de três mil", não "vinte e três mil" (Nova Vulgata: "quasi tria milia").
   - Mq 7,11: "as tuas fronteiras irão mais longe" (Nova Vulgata: "dilatabuntur fines tui"). Pr 20,25: voto feito sem pensar (Nova Vulgata). Dn 9,23; 10,11; 10,19: "homem muito amado".
   - Jo 14,16 fica "Paráclito". Ez 14,9 e 20,25 ficam como estão: a Nova Vulgata diz o mesmo.
   - "Espírito" com maiúscula quando é o Espírito de Deus (Gn 1,2; Juízes; 1 Samuel; Joel; Romanos 8; Gálatas; Jo 3).
