@@ -35,7 +35,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "ISA 11:1-3" },
         {
           texto:
-            "O profeta anuncia que sobre o Messias repousaria o espírito do Senhor com os seus dons. A Igreja ensina que esses sete dons pertencem plenamente a Cristo, completam as virtudes de quem os recebe e o tornam dócil às inspirações de Deus (CIC 1830-1831). O primeiro é a sabedoria, que nos faz saborear as coisas de Deus e ver tudo a partir dele. Peçamos que ela ordene a nossa vida, para que Deus esteja em primeiro lugar.",
+            "O profeta anuncia que sobre o Messias repousaria o Espírito do Senhor com os seus dons. A Igreja ensina que esses sete dons pertencem plenamente a Cristo, completam as virtudes de quem os recebe e o tornam dócil às inspirações de Deus (CIC 1830-1831). O primeiro é a sabedoria, que nos faz saborear as coisas de Deus e ver tudo a partir dele. Peçamos que ela ordene a nossa vida, para que Deus esteja em primeiro lugar.",
         },
         {
           linhas: [

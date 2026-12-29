@@ -58,7 +58,7 @@ describe("leituras na numeração das Bíblias de hoje", () => {
   it("Jl 3,1-5: o espírito derramado sobre toda a carne", async () => {
     const v = await versiculos("JOL 3:1-5");
     expect(v).toHaveLength(5);
-    expect(v[0]!.texto).toMatch(/^Depois disto derramarei o meu espírito/);
+    expect(v[0]!.texto).toMatch(/^Depois disto derramarei o meu Espírito/);
     expect(v[4]!.texto).toMatch(/todo aquele que invocar o nome do Senhor será salvo/);
   });
 

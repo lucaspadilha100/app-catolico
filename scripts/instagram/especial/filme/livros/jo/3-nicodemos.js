@@ -71,7 +71,7 @@ const planos = [
     const c = chaves(t, [[0, 460, 800, 1.12], [d, 540, 800, 1.02]]);
     return casaDentro(c, t) + cam(c, clarao(500, 900, 560, 0.75) + P("mulher", 420, 1215, 2.3, t, { pose: "maos", cara: "riso", olhar: 0.3, cima: -0.7, colo: { acordado: 1 } }) + P("homem", 790, 1215, 2.2, t, { dir: -1, pose: [[0, "peito"], [0.8, "alegria"]], cara: "riso", olhar: 0.7, cima: -0.3 }) + P("menina2", 120, 1240, 2.2, t, { pose: "alegria", cara: "riso", olhar: 0.7, cima: 0.7 }) + g(1240, 1240, 1.4, galinha(t)) + g(-240, 1230, 1.3, cabra(t)));
   }, { tr: "funde", som: [[0.4, "risada"]] }),
-  V3(10, 6, "e o que nasceu do espírito é espírito.", (t, d) => {
+  V3(10, 6, "e o que nasceu do Espírito é espírito.", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.1], [d, 540, 770, 1]]), u = ease(t / (d * 0.6));
     return ret("#e9d2a4") + cam(c, `<rect x="-900" y="-300" width="2900" height="1450" fill="#f3e2ba"/>${[-420, 60, 540, 1020, 1500].map((x) => `<path d="M${x - 130} 960 V480 Q${x} 330 ${x + 130} 480 V960Z" fill="${x === 540 ? "#fff8dc" : "#c9e6f0"}"/>`).join("")}<rect x="-900" y="1140" width="2900" height="1500" fill="#cfae78"/>`) + clarao(540, 420, 800 * u, 1) + feixe(540, 180, 560, 1080, 50, 280, 0.7 * u) + cam(c, P("padre", 270, 1220, 2.25, t, { pose: "batiza", cara: "feliz", olhar: 0.7, cima: -0.5, mao: concha }) + P("mulher", 850, 1215, 2.2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.5, cima: -0.6, colo: { acordado: 1, manta: "#ffffff" } }) + P("homem", 1120, 1210, 2.2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.6 }) + P("idosa", -60, 1220, 2.05, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + g(560, 1330, 1.15, pia(t)) + fio(530, 640, 560, 1080, t, 14)) + op(u, g(560, lerp(200, 400, u), 1.2, pombaClara(t, 1.1)));
   }, { tr: "luz", larga: [540, 790, 0.92], som: [[0.2, "agua"], [0.9, "coro"]] }),
@@ -80,7 +80,7 @@ const planos = [
     return terraco(c, t) + cam(c, sentados(t, { fala: 1, pose: "segue3", cara: "riso", olhar: 0.7 }, { cara: "surpresa", pose: [[0, "peito"], [1.1, "queixo"]], olhar: 0.7 }));
   }, { tr: "funde" }),
   V3(11, 7, "‘É preciso que vós nasçais de novo.’", (t, d) => terraco([330, 640, 1.42], t) + luzVela(900, 1300, 640, t) + clarao(500, 840, 640, 0.65) + J3(510, 1500, 3.35, t, { pose: [[0, "bencao"], [1, "peito"]], fala: 1, cara: "feliz", olhar: [[0, 0.7], [1, 0.1]] }), { som: [[0.3, "coro"]] }),
-  V3(12, 8, "O espírito sopra onde quer.", (t, d) => {
+  V3(12, 8, "O Espírito sopra onde quer.", (t, d) => {
     const c = [lerp(420, 660, t / d), 790, 1.02];
     return vila(c, t, "noite") + cam(c, [[-120, 1240, 1.9], [980, 1230, 1.9]].map(([x, y, s], i) => g(x, y, s, `<g transform="skewX(${n1(-7 + S(t * 5 + i) * 4)})">${oliveira(t * 3, i, OLIVA.madrugada)}</g>`)).join("") + `<path d="M-500 560 Q200 640 1600 540" stroke="#6b4426" stroke-width="6" fill="none"/>${[["#f3e6cf", 80], ["#c9785a", 300], ["#7fa3b8", 520], ["#fff6e0", 740]].map(([k, x], i) => `<path d="M${x} 596 h150 Q${n1(x + 230 + S(t * 8 + i) * 26)} 690 ${n1(x + 250 + S(t * 8 + i) * 34)} ${n1(770 + S(t * 9 + i) * 20)} L${n1(x + 90 + S(t * 8 + i) * 30)} ${n1(790 + S(t * 7 + i) * 18)} Q${x + 60} 690 ${x} 596Z" fill="${k}"/>`).join("")}` + g(560, 1290, 1.4, galinha(t))) + sopro(t, 10, 0.8) + folhas3(t, 14);
   }, { tr: "desliza", som: [[0, "vento"], [1, "vento"]] }),
@@ -93,7 +93,7 @@ const planos = [
     const c = [540, 770, lerp(1.12, 1, t / d)], u = t / d;
     return ermoN(c, t) + cam(c, vezes(12, (i) => g(-600 + i * 210, 1190 + (i % 3) * 40, 1.3, capim(t * 2.4, i))) + P("menino", 330, 1240, 2.6, t, { pose: [[0, "aponta"], [0.8, "acena"]], cara: "riso", olhar: 0.8, cima: 0.5, balanca: 1.6 }) + g(60, 1250, 1.6, ovelha(t, 1))) + vezes(9, (i) => { const v = cl(u * 1.2 - i * 0.03); return g(lerp(500 + i * 60, 1180 + i * 20, v), lerp(980 - i * 70, 360 - i * 14, v), lerp(1.6, 0.5, v), `<path d="M-26 0 Q0 -20 26 0 Q0 20 -26 0Z" fill="${["#a7c98a", "#7fae6a", "#e0c06a"][i % 3]}"/>`, t * 300 + i * 40); }) + sopro(t + 1, 9, 0.6);
   }, { som: [[0.1, "vento"]] }),
-  V3(13, 8, "Assim é todo aquele que nasceu do espírito.”", (t, d) => {
+  V3(13, 8, "Assim é todo aquele que nasceu do Espírito.”", (t, d) => {
     const x = t * 120, c = [540, 790, lerp(1.08, 1, t / d)], l = [["homem2", -330], ["mulher2", -110], ["idoso", 130], ["menina", 350], ["mulher", 560], ["homem", 790], ["menino2", 1000], ["idosa", 1220]];
     return colinas(c, t, "ouro") + clarao(900, 520, 900, 0.9) + cam(c, l.map(([n, px], i) => P(n, px - 90 + x, 1210 + (i % 2) * 40, TIPOS[n].crianca ? 2.2 : 1.95, t, { anda: "anda", pose: ["abre", "ora", 0, "alegria"][i % 4], cara: "riso", olhar: 0.5, cima: 0.4, balanca: 1.3, k: i * 2, roupa: { manto: "#fffaf0" } })).join("")) + sopro(t, 9, 0.75) + g(lerp(260, 800, t / d), 400 + S(t * 2) * 24, 1.2, pombaClara(t, 1));
   }, { tr: "luz", som: [[0, "vento"], [0.8, "coro"]] }),

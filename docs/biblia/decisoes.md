@@ -247,4 +247,9 @@ Pedido do dono (28 e 29/12/2026): os 73 livros comparados com a Ave-Maria, vers�
 - "Quem dentre vós pertence ao povo do Senhor?", igual em 2Cr 36,23 e Esd 1,3.
 - O juramento de 1Sm 14,44 usa a mesma fórmula dos outros: "Que Deus me castigue com todo o seu rigor".
 - At 13,28 e 24,5 ficaram como estavam.
-- Pontos que encostam na fé não mudaram e esperam o dono: `docs/biblia/releitura-nt/esperam.json` e a lista de 29/12.
+- Pontos que encostam na fé: aprovados pelo dono em 29/12/2026 ("pode fazer o recomendado, segue o catecismo, a ave maria etc para a base não mude e deixe nada fora do comum"). Lista, antes e depois, em `docs/biblia/aprovados-2026-12-29.json`. Régua da decisão: o sentido comum das Bíblias católicas e a Nova Vulgata (texto oficial, conferido no vatican.va).
+  - Êx 21,6; 22,7-8; 22,27: "Deus", não "deuses" (Nova Vulgata: "ad Deum", "Deo non detrahes").
+  - Gn 37,35: "morada dos mortos" (CIC 633). Lv 19,18: "teu próximo" (CIC 2196).
+  - Mq 7,11: "as tuas fronteiras irão mais longe" (Nova Vulgata: "dilatabuntur fines tui"). Pr 20,25: voto feito sem pensar (Nova Vulgata). Dn 9,23; 10,11; 10,19: "homem muito amado".
+  - Jo 14,16 fica "Paráclito". Ez 14,9 e 20,25 ficam como estão: a Nova Vulgata diz o mesmo.
+  - "Espírito" com maiúscula quando é o Espírito de Deus (Gn 1,2; Juízes; 1 Samuel; Joel; Romanos 8; Gálatas; Jo 3).

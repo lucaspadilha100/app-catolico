@@ -387,6 +387,8 @@ Nada de licença paga por ora. Então:
   conferida em 10/11/2026 (RLS ligada, 1 regra).
 - `fontes/vulgata/`: latim da Vulgata Clementina (domínio público), régua da
   conferência de fidelidade; não aparece no app.
+- **Bíblia inteira comparada com a Ave-Maria, versículo a versículo, em 29/12/2026** (só como régua de leitura, nunca copiada): `docs/biblia/decisoes.md`. Critério do dono para o que encosta na fé: seguir o Catecismo e o sentido comum das Bíblias católicas, nada fora do comum; na dúvida, a Nova Vulgata no vatican.va. Mudou versículo, procurar quem o cita (roteiros e vozes dos desenhos, reflexões, novenas, recortes `inicio`/`fim` do ofício).
+- A Ave-Maria só entra no app pela API da YouVersion, DENTRO do app (nunca mandar a pessoa para fora), quando a editora a liberar lá: `scripts/biblia/ave-maria-na-plataforma.cjs` confere toda semana.
 - Leitura da liturgia que começa no meio de uma fala ganha as aspas que faltam
   (`equilibrarAspas`).
 - ⚠️ **Nunca usar outra tradução como modelo de frase** (Ave-Maria, CNBB,

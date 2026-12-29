@@ -287,7 +287,7 @@ const capitulo = (leitura: string, inicio?: string, fim?: string): Bloco => ({
   ...(fim && { fim }),
 });
 
-const RAIZ_DE_JESSE = capitulo("ISA 11:1-2", undefined, "o espírito do Senhor");
+const RAIZ_DE_JESSE = capitulo("ISA 11:1-2", undefined, "o Espírito do Senhor");
 const A_VIRGEM_CONCEBERA = capitulo("ISA 7:14-15", "Eis que uma virgem");
 
 const matinas = (t: Tempo): Bloco[] => [

@@ -33,7 +33,7 @@ const planos = [
     const c = chaves(t, [[0, 560, 770, 1], [d, 600, 760, 1.12]]);
     return cana([600, 760, 1.4], t, "tarde") + clarao(740, 760, 700, 0.6) + cam(c, mae(240, 1500, 2.8, t, { pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.1 }) + J2(760, 1510, 3.3, t, { dir: -1, pose: [[0, "maos"], [d * 0.4, "segue2"]], fala: [[0, 0], [d * 0.45, 1]], olhar: 0.7 }));
   }, { tr: "funde" }),
-  V2(4, 4, "que importa isso a mim e a vós?", (t, d) => {
+  V2(4, 4, "que importa isso a mim e a ti?", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1.03], [d, 540, 780, 1.13]]);
     return cana(c, t, "noite") + cam(c, clarao(540, 900, 640, 0.8) + noivo(-60, 1190, 1.7, t, { pose: "palmas", olhar: 0.5 }) + noiva(-250, 1190, 1.6, t, { pose: "alegria", olhar: 0.5 }) + P("homem2", 1130, 1190, 1.7, t, { dir: -1, pose: "ergue", cara: "riso", mao: pandeiro(t, 0.9) }) + P("menina", 1310, 1200, 1.9, t, { dir: -1, pose: "alegria", cara: "riso" }) + mae(310, 1240, 2.3, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.2 }) + J2(760, 1240, 2.45, t, { dir: -1, pose: [[0, "maos"], [d * 0.5, "peito"]], fala: 1, olhar: 0.7 }));
   }, { som: [[0.4, "vento"]] }),
