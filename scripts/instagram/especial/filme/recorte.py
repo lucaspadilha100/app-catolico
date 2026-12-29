@@ -26,7 +26,7 @@ def falas_do_recorte(planos):
 def juntar_voz(planos, fontes, saida):
     """Junta as falas já gravadas dos capítulos num zip com o texto do recorte (só as aspas podem mudar). Devolve as que faltam."""
     guardadas = {}
-    for z in [COMUM, *(os.path.join(AQUI, "livros", os.path.dirname(f), "voz", os.path.basename(f) + ".zip") for f in fontes)]:
+    for z in [COMUM, *(os.path.join(AQUI, "livros", os.path.dirname(f), "voz", os.path.basename(f) + fim) for f in fontes for fim in (".zip", ".novas.zip"))]:
         if os.path.exists(z):
             with zipfile.ZipFile(z) as zz:
                 for texto, fala in json.loads(zz.read("falas.json")).items():

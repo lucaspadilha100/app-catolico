@@ -1,4 +1,4 @@
-# python narrar.py <planos.json> <pasta> [voz.zip]: narra cada fala, acha o tempo de cada palavra e grava <pasta>/tempos.json. Fala que está em voz.zip não é narrada de novo
+# python narrar.py <planos.json> <pasta> [voz.zip]: narra cada fala, acha o tempo de cada palavra e grava <pasta>/tempos.json. Fala que está em voz.zip ou em voz.novas.zip não é narrada de novo
 import asyncio, json, os, re, subprocess, sys, time, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -30,7 +30,7 @@ async def ouvir(texto, mp3, ritmo=None):
 
 
 def da_guarda(texto, wav):
-    for guardadas in [*sys.argv[3:4], os.path.join(AQUI, "pedido.zip")]:
+    for guardadas in [*sys.argv[3:4], *(v.replace(".zip", ".novas.zip") for v in sys.argv[3:4]), os.path.join(AQUI, "pedido.zip")]:
         if not os.path.exists(guardadas):
             continue
         with zipfile.ZipFile(guardadas) as z:

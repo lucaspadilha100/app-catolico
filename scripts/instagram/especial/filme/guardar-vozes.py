@@ -1,4 +1,4 @@
-# python guardar-vozes.py <roteiro.js ...>: narra e guarda em <pasta>/voz/<nome>.zip, para o robô gravar sem depender do serviço de voz. Fala que o serviço recusar fica para a próxima vez. Sem argumentos: todos os de roteiros/ e os de curtas/ que têm data marcada
+# python guardar-vozes.py <roteiro.js ...>: narra e guarda em <pasta>/voz/<nome>.zip (se ele já existe, só o que mudou vai para <nome>.novas.zip, para o repositório não crescer), para o robô gravar sem depender do serviço de voz. Fala que o serviço recusar fica para a próxima vez. Sem argumentos: todos os de roteiros/ e os de curtas/ que têm data marcada
 import asyncio, glob, json, os, re, subprocess, sys, tempfile, time, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +40,14 @@ def guardar(roteiro):
         subprocess.run(["node", os.path.join(AQUI, "quadros.cjs"), "planos", roteiro, lista], check=True, stdout=subprocess.DEVNULL)
         planos = json.load(open(lista))
         textos, prontas = falas_do(planos), {}
+        if os.path.exists(destino):
+            with zipfile.ZipFile(destino) as z:
+                textos = [t for t in textos if t not in json.loads(z.read("falas.json"))]
+            destino = destino.replace(".zip", ".novas.zip")
+        if not textos:
+            if os.path.exists(destino):
+                os.remove(destino)
+            return
         if os.path.exists(destino):
             with zipfile.ZipFile(destino) as z:
                 f = json.loads(z.read("falas.json"))
