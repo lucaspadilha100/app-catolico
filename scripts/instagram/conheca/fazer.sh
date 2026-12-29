@@ -1,6 +1,6 @@
 #!/bin/bash
 # fazer.sh <pasta> "<Título>": a pasta tem falas.json (a última fala vai no cartão final) e roteiro.cjs (um passo por fala, menos a última).
-# PYTHON: o python com piper-tts==1.8.0; VOZ_PIPER: o pt_BR-faber-medium.onnx (padrão em ~/.cache/piper).
+# PYTHON: o python com edge-tts==7.3.1.
 set -e
 export LANG=pt_BR.UTF-8 LANGUAGE=pt_BR
 [ -f /root/.ccr/ca-bundle.crt ] && export SSL_CERT_FILE=/root/.ccr/ca-bundle.crt

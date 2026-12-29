@@ -1,7 +1,7 @@
-import json, os, subprocess, sys
+import glob, json, os, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from falar import sintetizar
+from falar import SemVoz, sintetizar
 
 TRILHA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "trilha.m4a")
 T, ANTES, DEPOIS = 0.5, 0.3, 0.7
@@ -71,11 +71,22 @@ if __name__ == "__main__":
     pasta = sys.argv[1]
     dia_json = os.path.join(pasta, "dia.json")
     dia = json.load(open(dia_json))
+    faltou = False
     for item in dia["itens"]:
-        if item.get("reel"):
+        if not item.get("reel") or item.get("video"):
+            continue
+        try:
             video, segundos = montar(pasta, item["reel"])
-            item["video"] = video
-            for q in json.load(open(os.path.join(pasta, f"{item['reel']}.json")))["quadros"]:
-                os.remove(os.path.join(pasta, q))
-            print(f"{item['slot']}: {video}, {segundos} s")
+        except SemVoz as e:
+            faltou = True
+            print(f"::warning::{item['slot']}: {e}; o vídeo fica para a próxima tentativa, sem trocar de voz.", flush=True)
+            for f in glob.glob(os.path.join(pasta, f"{item['reel']}-fala*.wav")):
+                os.remove(f)
+            continue
+        item["video"] = video
+        for q in json.load(open(os.path.join(pasta, f"{item['reel']}.json")))["quadros"]:
+            os.remove(os.path.join(pasta, q))
+        json.dump(dia, open(dia_json, "w"), ensure_ascii=False, indent=1)
+        print(f"{item['slot']}: {video}, {segundos} s", flush=True)
     json.dump(dia, open(dia_json, "w"), ensure_ascii=False, indent=1)
+    sys.exit(3 if faltou else 0)

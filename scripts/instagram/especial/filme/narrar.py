@@ -3,12 +3,12 @@ import asyncio, json, os, re, subprocess, sys, time, zipfile
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "../../reel"))
-from falar import RITMO_NEURAL, VOZ_NEURAL, piper
+from falar import RITMO_NEURAL, VOZ_NEURAL, SemVoz
 from montar import duracao
 
 LETRAS = re.compile(r"[^0-9a-zà-úâêôãõç]", re.I)
 ENTRE_FALAS = 0.28
-ESPERAS = [2, 6, 15, 30]
+ESPERAS = [2, 6, 15, 30, 60]
 
 
 def limpa(t):
@@ -42,7 +42,6 @@ def da_guarda(texto, wav):
 
 
 def narrar(texto, wav, ritmo=None):
-    global ESPERAS
     guardado = wav + ".json"
     if os.path.exists(wav) and os.path.exists(guardado):
         marcas = json.load(open(guardado))
@@ -62,13 +61,9 @@ def narrar(texto, wav, ritmo=None):
             os.remove(mp3)
             break
         except Exception as e:
-            if espera is not None:
-                time.sleep(espera)
-            else:
-                ESPERAS = []
-                print(f"::warning::A voz neural falhou ({e}); a narração sai na voz livre.", file=sys.stderr)
-                piper(texto, wav)
-                marcas = []
+            if espera is None:
+                raise SemVoz(f"a voz do Antonio não respondeu ({e})") from e
+            time.sleep(espera)
     json.dump(marcas, open(guardado, "w"), ensure_ascii=False)
     return marcas
 

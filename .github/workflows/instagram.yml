@@ -120,11 +120,9 @@ jobs:
             set -e
             command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
             python3 -m venv /tmp/voz
-            /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
-            mkdir -p ~/.cache/piper
-            for e in onnx onnx.json; do curl -sfL -o ~/.cache/piper/pt_BR-faber-medium.$e "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$e"; done
+            /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
             /tmp/voz/bin/python scripts/instagram/reel/montar.py ".ig-novo/$D"
-          ) || echo "::warning::O Reels do dia não foi gerado; o Evangelho sai em imagem."
+          ) || echo "::warning::Faltou vídeo narrado do dia; a próxima passada tenta de novo."
           limite=$(TZ=America/Sao_Paulo date -d "7 days ago" +%F)
           git worktree add --orphan -b instagram .ig
           if [ -n "$anterior" ]; then
@@ -137,6 +135,28 @@ jobs:
           git -C .ig add -A
           git -C .ig commit -qm "Instagram: $D"
           git -C .ig push -f origin HEAD:refs/heads/instagram
+
+      - name: Vídeo narrado que faltou
+        if: ${{ !cancelled() }}
+        env:
+          D: ${{ steps.h.outputs.data }}
+        run: |
+          [ -f ".ig/$D/dia.json" ] || exit 0
+          [ "$(jq '[.itens[]|select(.reel and (.video|not))]|length' ".ig/$D/dia.json")" -gt 0 ] || exit 0
+          (
+            set -e
+            command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+            if [ ! -x /tmp/voz/bin/python ]; then
+              python3 -m venv /tmp/voz
+              /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
+            fi
+            /tmp/voz/bin/python scripts/instagram/reel/montar.py ".ig/$D"
+          ) || echo "::warning::O vídeo narrado ainda não saiu; a próxima passada tenta de novo."
+          if [ -n "$(git -C .ig status --porcelain)" ]; then
+            git -C .ig add -A
+            git -C .ig commit -qm "Instagram: vídeo narrado $D"
+            git -C .ig push origin HEAD:refs/heads/instagram
+          fi
 
       - name: Desenho do dia (novena)
         if: ${{ !cancelled() }}
@@ -155,9 +175,7 @@ jobs:
             command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
             if [ ! -x /tmp/voz/bin/python ]; then
               python3 -m venv /tmp/voz
-              /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
-              mkdir -p ~/.cache/piper
-              for e in onnx onnx.json; do curl -sfL -o ~/.cache/piper/pt_BR-faber-medium.$e "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$e"; done
+              /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
             fi
             /tmp/voz/bin/python scripts/instagram/especial/desenho/do-dia.py "$D" ".ig/$D"
           ) || { echo "::warning::O desenho do Evangelho não saiu hoje."; exit 0; }
@@ -209,9 +227,7 @@ jobs:
             command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
             if [ ! -x /tmp/voz/bin/python ]; then
               python3 -m venv /tmp/voz
-              /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
-              mkdir -p ~/.cache/piper
-              for e in onnx onnx.json; do curl -sfL -o ~/.cache/piper/pt_BR-faber-medium.$e "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/pt_BR-faber-medium.$e"; done
+              /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
             fi
             /tmp/voz/bin/python scripts/instagram/especial/desenho/do-dia.py "$D" ".ig/$D"
           ) || { echo "::warning::O desenho do Evangelho não saiu hoje."; exit 0; }
@@ -238,7 +254,7 @@ jobs:
           command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
           if [ ! -x /tmp/voz/bin/python ]; then
             python3 -m venv /tmp/voz
-            /tmp/voz/bin/pip install --quiet piper-tts==1.8.0 edge-tts==7.3.1
+            /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
           fi
           PYTHON=/tmp/voz/bin/python node scripts/instagram/capitulo.mjs gravar ".ig/$D" "$D"
           if [ -n "$(git -C .ig status --porcelain)" ]; then
