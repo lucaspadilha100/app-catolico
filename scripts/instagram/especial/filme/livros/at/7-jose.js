@@ -30,11 +30,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 800);
     return salaoFarao(c, t) + luz7(t, 540, 0.8, 0.8) + quem("joseE", 540, 1470, 3.5, t, { pose: [[0, "peito"], [0.7, "mostra"]], cara: "riso", olhar: S(t * 1.2) * 0.5, cima: 0.3 }) + vezes(7, (i) => { const a = PI + (i + 0.5) * PI / 7; return g(540 + C(a) * 400, 760 + S(a) * 380, 0.8 * pop(t, 0.2 + i * 0.12), trigo(t, i), (i - 3) * 14); });
   }, { tr: "luz", musica: "caminho" }),
-  A7("10b2", "diante do Faraó, rei do Egito,", (t, d) => {
+  A7("10b2", "diante do faraó, rei do Egito,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09, 540, 860);
     return salaoFarao(c, t) + cam(c, g(830, 1150, 1.5, trono) + E(t, [["farao", 800, 1235, 2.35, { dir: -1, pose: [[0, "queixo"], [1, "maos"]], cara: [[0, "surpresa"], [1, "feliz"]], olhar: 0.6 }], ["joseE", 320, 1250, 2.2, { pose: "mostra", cara: "feliz", olhar: 0.7, cima: 0.2 }], ["egipcio", 1230, 1240, 2.05, { dir: -1, pose: "ombrinhos", cara: "surpresa" }], ["aia", -150, 1240, 2, { pose: "maos", cara: "feliz", olhar: 0.7 }]]));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  A7("10b3", "e o Faraó fez de José o governador do Egito", (t, d) => {
+  A7("10b3", "e o faraó fez de José o governador do Egito", (t, d) => {
     const c = zum(t, d, 1.05, 1.12, 540, 860), u = ease((t - 0.3) / 0.7);
     return salaoFarao(c, t) + clarao(540, 820, 560, 0.7) + cam(c, E(t, [["joseG", 380, 1250, 2.35, { pose: "peito", cara: "riso", olhar: 0.5 }], ["farao", 770, 1245, 2.35, { dir: -1, pose: "daM", cara: "riso", olhar: 0.6 }], ["egipcio2", -150, 1235, 2, { pose: "alegria", cara: "riso" }], ["princesa", 1230, 1235, 2, { dir: -1, pose: "maos", cara: "feliz" }]]) + g(lerp(650, 380, u), lerp(1000, 1052, u) - 50 * S(u * PI), 1.05, `<path d="M-70 -34 Q0 44 70 -34" stroke="${OURO}" stroke-width="17" fill="none"/><circle cy="22" r="22" fill="#2f7f8a" stroke="${OURO}" stroke-width="8"/>`));
   }, { som: [[0.6, "coro"]] }),
@@ -83,7 +83,7 @@ const planos = [
     const u = ease(t / 0.8), c = zum(t, d, 1.02, 1.1, 540, 880);
     return salaoFarao(c, t) + clarao(540, 900, 620, 0.9) + cam(c, E(t, [[2, 160, 1225, 2, { pose: "nosOlhos", cara: "riso", lagrima: 1, olhar: 0.6 }], [6, 930, 1225, 2, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }], [4, -140, 1235, 1.95, { pose: "alegria", cara: "surpresa" }], [7, 1230, 1235, 1.95, { dir: -1, pose: "nosOlhos", cara: "riso", lagrima: 1 }], ["joseG", lerp(330, 430, u), 1255, 2.3, { pose: "abracaL", cara: "riso", lagrima: 1, olhar: 0.6 }], [9, lerp(800, 660, u), 1255, 2.2, { dir: -1, pose: "abraco", cara: "riso", lagrima: 1, olhar: 0.6 }]]));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
-  A7("13b1", "e o Faraó ficou sabendo", (t, d) => {
+  A7("13b1", "e o faraó ficou sabendo", (t, d) => {
     const c = zum(t, d, 1.02, 1.09, 540, 860);
     return salaoFarao(c, t) + cam(c, g(330, 1150, 1.5, trono) + E(t, [["farao", 350, 1235, 2.35, { pose: [[0, "ouvido"], [0.9, "ombros"]], cara: [[0, "serio"], [0.9, "riso"]], olhar: 0.7 }], ["egipcio", 760, 1245, 2.2, { dir: -1, pose: "cochicha", cara: "feliz", fala: 1, olhar: 0.7 }], ["princesa", -180, 1240, 2, { pose: "ouvido", cara: "surpresa", olhar: 0.7 }], ["aia", 1220, 1240, 2, { dir: -1, pose: "ouvido", cara: "surpresa" }]]));
   }, { tr: "funde", som: [[0.7, "risada"]] }),

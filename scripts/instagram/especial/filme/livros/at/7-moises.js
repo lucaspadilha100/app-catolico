@@ -24,7 +24,7 @@ const planos = [
     const c = zum(t, d, 1, 1.1, 500, 960);
     return nilo(c, t, "madrugada", g(500 + S(t) * 16, 1180 + S(t * 1.7) * 6, 1.25, cestinho(t, { acordado: 0 }), S(t * 1.5) * 4), quem("miriam", 960, 1330, 2, t, { dir: -1, pose: "cobre", cara: "triste", olhar: 0.7 }) + vezes(4, (i) => junco(860 + i * 60, 1400, 200 + (i % 2) * 60, i, t)));
   }, { tr: "funde", musica: "noite", som: [[0.2, "agua"], [0.9, "passaros"]] }),
-  A7("21b1", "e a filha do Faraó o recolheu", (t, d) => {
+  A7("21b1", "e a filha do faraó o recolheu", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 900), u = ease((t - 0.2) / 0.8);
     return nilo(c, t, "dia", clarao(560, 1000, 460, 0.6), quem("princesa", 330, 1310, 2.35, t, { pose: "pega7", cara: [[0, "surpresa"], [0.9, "riso"]], olhar: 0.5, cima: -0.4 }) + g(lerp(690, 560, u), lerp(1230, 1110, u), 1.2, cestinho(t)) + quem("aia", 880, 1310, 2.1, t, { dir: -1, pose: "cobre", cara: "riso", olhar: 0.6 }) + quem("aia", -160, 1300, 2, t, { pose: "maos", cara: "riso", k: 4, roupa: { tunica: "#f3e2bc", manto: "#7da36c" } }));
   }, { tr: "luz", musica: "sereno", som: [[0.3, "agua"], [1, "risada"]] }),

@@ -31,7 +31,7 @@ const planos = [
   f(16, "a bacia com a sua base;", risca("bacia", { mais: (t) => dedos(t, vG(850, 930) - 540 + 200, 1090, "medi") }), { som: [[0.2, "papel"], [0.8, "papel"]] }),
 
   f(17, "as cortinas do átrio com as suas colunas e as suas bases,", risca("atrio"), { tr: "luz", som: [[0.2, "papel"], [0.9, "papel"], [1.6, "papel"]] }),
-  q(17, "e o véu da entrada do vestíbulo;", OFIC10, { h: 0.52, toldo: 0 }, Z12, (t) => [g(vG(600, 640), 1250, 1, tearAltoEx10(t, vG(620, 900), 660, 0.45 + 0.06 * t)), kG("bordaEx10", vG(160, 50), 1276, 1.5, t, { pose: "teceEx10", cara: "feliz", olhar: 0.7 }), g(vG(960, 1240), 1286, 1.0, `<g transform="scale(-1 1)">${ovelha(t)}</g>`)], { som: [[0.3, "papel"], [0.9, "papel"]] }),
+  q(17, "e o véu da entrada do átrio;", OFIC10, { h: 0.52, toldo: 0 }, Z12, (t) => [g(vG(600, 640), 1250, 1, tearAltoEx10(t, vG(620, 900), 660, 0.45 + 0.06 * t)), kG("bordaEx10", vG(160, 50), 1276, 1.5, t, { pose: "teceEx10", cara: "feliz", olhar: 0.7 }), g(vG(960, 1240), 1286, 1.0, `<g transform="scale(-1 1)">${ovelha(t)}</g>`)], { som: [[0.3, "papel"], [0.9, "papel"]] }),
   f(18, "as estacas do tabernáculo e do átrio", risca("estaca", { y: 880, r: 0.6 }), { tr: "luz", som: [[0.2, "papel"], [0.8, "batida"]] }),
   q(18, "com os seus cordões;", DUN, { h: 0.4 }, Z12, (t) => [torcidoEx10(t, vG(150, -260), vG(930, 1340), 1010, ["#e6d6b0", "#c9ab72"], 30, 160), kG("hebreu6", vG(150, -230), 1262, 1.55, t, { pose: "puxaCordaEx7", cara: "riso", olhar: 0.6, tomba: -7 }), kG("hebMenino1", vG(740, 1010), 1276, 1.6, t, { dir: -1, pose: "puxaG", cara: "riso", olhar: 0.6, tomba: -8 }), kG("mediEx10", vG(930, 1210), 1284, 1.6, t, { dir: -1, pose: "puxaG", cara: "surpresa", olhar: 0.6, tomba: -10 })], { som: [[0.3, "passos"], [0.8, "risada"]] }),
 

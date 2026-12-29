@@ -77,7 +77,7 @@ describe("leituras na numeração das Bíblias de hoje", () => {
     expect(luta.at(-1)!.texto).toMatch(/não comem o nervo/);
     expect(leitura("2023-10-29", null, "EXO")).toBe("EXO 22:20-26");
     const estrangeiro = await versiculos("EXO 22:20-26");
-    expect(estrangeiro[0]!.texto).toMatch(/^Não magoarás nem oprimirás o estrangeiro/);
+    expect(estrangeiro[0]!.texto).toMatch(/^Não maltratarás nem oprimirás o estrangeiro/);
     expect(estrangeiro.at(-1)!.texto).toMatch(/porque sou misericordioso/);
     const leoes = await versiculos("DAN 6:12-28");
     expect(leoes[0]!.texto).toMatch(/encontraram Daniel rezando/);

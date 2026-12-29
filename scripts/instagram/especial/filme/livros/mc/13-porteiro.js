@@ -26,7 +26,7 @@ const planos = [
     const c = chaves(t, [[0, 420, 800, 1.1], [d, 620, 800, 1.06]]), h = 0.6;
     return solar(c, t, "dia", { aberta: 0.8 }) + cam(c, senhor(250, 1235, 2.2, t, { pose: [[0, "peito"], [0.3, "oferece"]], fala: 1, cara: "riso", olhar: 0.7 }) + servo(0, 570, 1235, 1.95, t, { dir: -1, pose: "lampada", cara: "riso", olhar: 0.7, mao: t > h ? vassoura : "" }) + servo(1, 780, 1215, 1.95, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: 0.7 }) + (t > h + 0.4 ? g(780, 1080, 0.95 * pop(t, h + 0.4, 0.35), cantaro) : "") + servo(3, 980, 1260, 2.1, t, { dir: -1, pose: "ergue", cara: "riso", olhar: 0.7 }) + (t > h + 0.8 ? g(965, 800, 0.62 * pop(t, h + 0.8, 0.35), cesto(vezes(4, (i) => g(-45 + i * 30, -40, 0.6, pao())))) : ""));
   }, { tr: "funde", som: [[0.6, "batida"], [1, "batida"], [1.4, "batida"]] }),
-  V13(34, 34, "o seu trabalho", (t, d) => {
+  V13(34, 34, "o seu trabalho,", (t, d) => {
     const c = [540, 800, 1.04], v = S(t * 7);
     return solar(c, t, "dia", { aberta: 0.8 }) + cam(c, servo(0, 230, 1230, 2, t, { pose: "abraco", cara: "riso", olhar: 0.6, tomba: v * 4 }) + g(400 + v * 34, 1100, 1.35, vassoura, -12 - v * 12) + po11(470, 1260, t, 0.2, 7, 0.8, "#fff3d0") + po11(480, 1260, t, 1.1, 7, 0.8, "#fff3d0") + servo(1, lerp(980, 640, t / d), 1200, 1.95, t, { dir: -1, anda: "anda", pose: "ergue", cara: "surpresa", olhar: 0.5 }) + g(lerp(980, 640, t / d), 600, 1.05, cantaro, S(t * 8) * 7) + servo(3, 830 + t * 90, 1280, 2, t, { anda: "corre", pose: "estende", cara: "riso", olhar: 0.7 }) + g(1010 + t * 100, 1290, 1.4, galinha(t * 1.4, 0, { anda: 1 })));
   }, { som: [[0.2, "passos"], [0.9, "risada"]] }),
