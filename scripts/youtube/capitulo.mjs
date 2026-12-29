@@ -36,7 +36,7 @@ export function aAcertar(fila, enviados, agora = Date.now()) {
     if (!e?.id || !e.data || Date.parse(`${e.data}T${e.hora ?? HORA_DO_CAPITULO}:00-03:00`) < agora + 5 * 60000) return [];
     const marcado = fila.find((x) => x.capitulo === capitulo && x.aprovado);
     if (!marcado) return [];
-    if (!e.pedido) return [{ capitulo, ...e, refazer: true }];
+    if (!e.pedido || marcado.refazer === e.id) return [{ capitulo, ...e, refazer: true }];
     const hora = marcado.hora ?? HORA_DO_CAPITULO;
     return marcado.data === e.data && hora === (e.hora ?? HORA_DO_CAPITULO) ? [] : [{ capitulo, ...e, para: { data: marcado.data, hora } }];
   });
@@ -88,7 +88,7 @@ if (acao === "acertar" && !teste && ligado() && temChaves()) {
       guardado.trocados = { ...guardado.trocados, [id]: capitulo };
     } else guardado[capitulo] = { ...guardado[capitulo], ...para };
     writeFileSync(registroEm, JSON.stringify(guardado, null, 1));
-    console.log(`YouTube: ${capitulo} (${id}) ${refazer ? "saiu da agenda e será enviado de novo com o final novo" : `mudou para ${para.data} ${para.hora}`}.`);
+    console.log(`YouTube: ${capitulo} (${id}) ${refazer ? "saiu da agenda e será enviado de novo com o texto de agora" : `mudou para ${para.data} ${para.hora}`}.`);
   }
   for (const [capitulo, e] of Object.entries(registro())) {
     if (!e?.id || !e.data || e.legenda) continue;
