@@ -29,7 +29,7 @@ const planos = [
   A24(23, "não acrediteis.", [K, "não acrediteis."]),
   A24(24, "Pois surgirão falsos cristos e falsos profetas,", [K, "Pois surgirão falsos cristos e falsos profetas,"], { tr: "funde", som: [[0.3, "sombra"]] }),
   A24(24, "que farão grandes sinais e prodígios,", [K, "que farão sinais e prodígios"], { som: [[0.4, "estouro"]] }),
-  A24(24, "para enganar, se fosse possível,", [K, "para enganar"]),
+  A24(24, "para enganar, se fosse possível,", [K, "para enganar, se for possível,"]),
   A24(24, "até os próprios eleitos.", [K, "até os próprios eleitos."], { tr: "luz", som: [[0.3, "coro"]] }),
   A24(25, "Ficai atentos: eu já vos avisei.", [K, "eu vos preveni de tudo."], { tr: "funde" }),
   Q24(26, "Se vos disserem: ‘O Cristo está no deserto’,", deserto24("tarde"), [500, 780, 1.04], [580, 780, 1.1], (t) => vezes(6, (i) => g(700 + i * 62, 1200 - i * 26, 1 - i * 0.1, `<ellipse rx="20" ry="8" fill="#c99a62"/>`)) + gente24(t, [falsoB24, 480, 1255, 2.25, "aponta", "riso", { dir: 1, fala: 1, olhar: -0.5 }], [pai24, 170, 1258, 2.15, "queixo", "sereno", { dir: 1 }], [mae24, -80, 1258, 2.1, "maos", "sereno", { dir: 1 }]), { tr: "desliza", som: [[0.4, "vento"]] }),

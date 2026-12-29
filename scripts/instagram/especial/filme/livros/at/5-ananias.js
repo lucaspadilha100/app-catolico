@@ -82,7 +82,7 @@ const planos = [
     const c = zum(t, d, 1, 1.07);
     return rua4(c, t, "tarde", 0.4) + multiplica("#8a7ab0", 0.35) + cam(c, todos4(t, [["h1", -200, 1235, 1.95], ["m1", 60, 1240, 2], ["h4", 330, 1235, 2], ["m3", 720, 1240, 2], ["h5", 990, 1235, 2], ["m4", 1260, 1240, 1.95]], (q, i) => ({ dir: i % 2 ? -1 : 1, pose: ["cochicha", "tapa", "queixo", "tapa", "noPeito", "maos"][i], cara: i % 2 ? "surpresa" : "serio", olhar: 0.8 })));
   }, { tr: "funde" }),
-  A5(12, 6, "Então alguns jovens se levantaram, pegaram o corpo,", (t, d) => {
+  A5(12, 6, "Então alguns jovens se levantaram, envolveram o corpo num pano,", (t, d) => {
     const u = ease((t - 0.8) / 1.6), c = zum(t, d, 1.02, 1.07);
     return porta4(c, t, 1, { tipo: "noite", ceu: "tarde", luz: 0.4, dentro: at("mo1", lerp(432, 445, u), lerp(1140, 1100, u), lerp(1.7, 1.45, u), t, { pose: "maos", cara: "triste", olhar: 0.2, cima: -0.6 }) + at("mo2", lerp(650, 637, u), lerp(1140, 1100, u), lerp(1.7, 1.45, u), t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.2, cima: -0.6 }) }) + multiplica("#7a70a8", 0.35) + cam(c, pedroAt(120, 1250, 2.15, t, { pose: "ora", cara: "reza", olhar: 0.4 }) + at("joao", 960, 1250, 2.05, t, { dir: -1, pose: "ora", cara: "reza", olhar: 0.4 }));
   }, { tr: "funde", som: [[0.6, "passos"]] }),

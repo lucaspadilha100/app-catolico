@@ -106,7 +106,9 @@ tradição textual, vale a Vulgata (é a Bíblia que o Figueiredo traduziu).
   "o íntimo / o ventre" para "entranhas"; "Ave" e "Salve" para "Deus te salve";
   "perder a fé / levar a pecar" para "escandalizar"; "joio" para "cizânia";
   "a ti, a vós, o a..." para "to, vo-lo, lho"
-- **Ficam como estavam**: Mt 1,25, Lc 1,34 e Rm 9,22 (assunto da fé, só com um
+- **Mt 1,25** segue desde 29/12/2026 as duas réguas (Nova Vulgata e Ave-Maria):
+  "sem que ele a tivesse conhecido, ela deu à luz um filho", sem "primogênito" (que
+  está em Lc 2,7). **Ficam como estavam**: Lc 1,34 e Rm 9,22 (assunto da fé, só com um
   padre de acordo); "o mistério da iniquidade" e "esse iníquo" (2Ts 2,7-8);
   "anátema" em Gl 1,8-9; "estrado dos pés" em Mc 12,36, Atos e Hebreus
 - Sem referências cruzadas entre parênteses nos títulos.
