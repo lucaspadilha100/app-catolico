@@ -204,8 +204,12 @@ def main():
         return
     dia_json = os.path.join(pasta, "dia.json")
     dia = json.load(open(dia_json))
-    if any(i.get("video") == VIDEO for i in dia["itens"]):
+    feito = next((i for i in dia["itens"] if i.get("video") == VIDEO), None)
+    if feito and feito.get("filme"):
         print("O desenho do dia já está pronto.")
+        return
+    registro = os.path.join(pasta, "publicados.json")
+    if feito and os.path.exists(registro) and any(k.split("#")[0] == SLOT for k in json.load(open(registro))):
         return
     trabalho = os.path.join(pasta, ".desenho")
     os.makedirs(trabalho, exist_ok=True)
@@ -214,6 +218,9 @@ def main():
     except Exception as e:
         print(f"::warning::O filme do Evangelho falhou ({e}); sai o desenho simples.")
         pronto = None
+    if feito and not pronto:
+        shutil.rmtree(trabalho, ignore_errors=True)
+        return
     trecho = False
     if pronto:
         ref, titulo, trecho = pronto
@@ -245,7 +252,8 @@ def main():
             "O link está no perfil.",
             "#evangelhododia #evangelho #semanasanta #paixaodecristo #igrejacatolica",
         ])
-    dia["itens"].append({"slot": SLOT, "nome": "Evangelho em desenho", "feed": [], "stories": [], "video": VIDEO, "legenda": legenda})
+    item = {"slot": SLOT, "nome": "Evangelho em desenho", "feed": [], "stories": [], "video": VIDEO, "legenda": legenda, "filme": bool(pronto)}
+    dia["itens"] = [i for i in dia["itens"] if i is not feito] + [item]
     json.dump(dia, open(dia_json, "w"), ensure_ascii=False, indent=1)
     print(f"Desenho do dia: {VIDEO}")
 

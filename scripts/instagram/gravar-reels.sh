@@ -11,7 +11,7 @@ p=$(ls -d docs/marca/instagram/curiosidades/"$D"-* 2>/dev/null | head -1)
   command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
   if [ ! -x /tmp/voz/bin/python ]; then
     python3 -m venv /tmp/voz
-    /tmp/voz/bin/pip install --quiet edge-tts==7.3.1
+    /tmp/voz/bin/pip install --quiet edge-tts==7.3.1 numpy
   fi
   /tmp/voz/bin/python scripts/instagram/reels-do-dia.py "$D" ".ig/$D"
 ) || { echo "::warning::O Reels das 17h40 não foi gravado agora."; rm -rf ".ig/$D/.reels"; exit 0; }

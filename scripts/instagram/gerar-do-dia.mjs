@@ -55,6 +55,7 @@ try {
     const { misteriosDoDia } = await import("/src/liturgia/terco.ts");
     const { santosDaDataMMDD, lembradosDaDataMMDD, fotoDoSanto } = await import("/src/santos/santos.ts");
     const { santosDoDia } = await import("/src/divulgacao/santosDoDia.ts");
+    const { narracaoDoEvangelho, narracaoDoSanto } = await import("/src/divulgacao/narracao.ts");
     await document.fonts.ready;
 
     const arquivos = {};
@@ -83,7 +84,6 @@ try {
     const texto = canonica ? (await textoDaReferencia(canonica)).flatMap((t) => t.versiculos.map((v) => v.texto)).join(" ") : "";
     const ev = (formato) =>
       imagemDoEvangelho({ arte, data: dataLonga, referencia, frase: fraseDoEvangelho(texto ? [texto] : [], arte ? (formato === "post" ? 150 : 170) : 220), formato });
-    const LIVRO = { MAT: "Mateus", MRK: "Marcos", LUK: "Lucas", JHN: "João" };
     const reelDoEvangelho = async () => {
       const img = arte ? await carregarImagem(caminhoDaArte(arte)) : null;
       const W = 1080, H = 1920;
@@ -123,19 +123,7 @@ try {
         x.font = '600 34px "Inter Variable"';
         x.fillText("Minha Igrejinha", W / 2, H - 150);
       };
-      const frases = texto.replace(/\s+/g, " ").match(/[^.!?]+(?:[.!?]+["”’']*\s*|$)/g) ?? [texto];
-      const blocos = [];
-      let atual = "";
-      const MAXIMO = 60;
-      for (const f of frases) {
-        if ((atual + f).length > 170 && atual) {
-          blocos.push(atual.trim());
-          atual = f;
-        } else atual += f;
-        if (blocos.length >= MAXIMO) break;
-      }
-      if (atual && blocos.length < MAXIMO) blocos.push(atual.trim());
-      const completo = blocos.join(" ").length >= texto.replace(/\s+/g, " ").trim().length - 2;
+      const { blocos, completo, falas } = narracaoDoEvangelho(canonica, texto);
       const quadros = [];
       {
         const [c, x] = tela();
@@ -200,8 +188,6 @@ try {
         x.fillText("Link no perfil: @minhaigrejinhaapp", W / 2, 1330);
         quadros.push(await jpg(`reel-evangelho-${blocos.length + 1}.jpg`, await new Promise((ok) => c.toBlob(ok, "image/png"))));
       }
-      const livro = LIVRO[canonica.split(" ")[0]];
-      const falas = [livro ? `Evangelho de Jesus Cristo segundo São ${livro}.` : "Evangelho de Jesus Cristo.", ...blocos, completo ? "Palavra da Salvação." : "Continue a leitura no app Minha Igrejinha."];
       arquivos["reel-evangelho.json"] = btoa(unescape(encodeURIComponent(JSON.stringify({ quadros, falas }))));
       return "reel-evangelho";
     };
@@ -297,19 +283,7 @@ try {
         x.font = '600 34px "Inter Variable"';
         x.fillText("Minha Igrejinha", W / 2, H - 150);
       };
-      const historia = s.historia.join(" ").replace(/\s+/g, " ").trim();
-      const frases = historia.match(/[^.!?]+[.!?]+["”)]?\s*/g) ?? [historia];
-      const blocos = [];
-      let atual = "";
-      for (const f of frases) {
-        if ((atual + f).length > 170 && atual) {
-          blocos.push(atual.trim());
-          atual = f;
-          if (blocos.length >= 4) break;
-        } else atual += f;
-      }
-      if (atual && blocos.length < 4) blocos.push(atual.trim());
-      const completo = blocos.join(" ").length >= historia.length - 2;
+      const { blocos, falas } = narracaoDoSanto(s, diaEMes);
       const rotulo = s.calendario ? "SANTO DO DIA" : "HOJE LEMBRAMOS";
       const quadros = [];
       {
@@ -384,12 +358,6 @@ try {
         x.fillText("Link no perfil: @minhaigrejinhaapp", W / 2, 1330);
         quadros.push(await jpg(`reel-santo-${blocos.length + 1}.jpg`, await new Promise((ok) => c.toBlob(ok, "image/png"))));
       }
-      const pede = s.calendario || ["santo", "beato", "nossa-senhora"].includes(s.situacao ?? "");
-      const falas = [
-        `${s.calendario ? "Santo do dia" : "Hoje lembramos"}, ${diaEMes}: ${s.nome}.`,
-        ...blocos,
-        [completo ? "" : "A história continua no app Minha Igrejinha.", pede ? "Rogai por nós." : ""].filter(Boolean).join(" ") || "Minha Igrejinha.",
-      ];
       arquivos["reel-santo.json"] = btoa(unescape(encodeURIComponent(JSON.stringify({ quadros, falas }))));
       itens.push({
         slot: "conheca",
