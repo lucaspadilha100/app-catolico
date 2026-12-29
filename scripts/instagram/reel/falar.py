@@ -2,7 +2,7 @@ import asyncio, hashlib, os, re, subprocess, tempfile, time, urllib.error, urlli
 
 VOZ_NEURAL = os.environ.get("VOZ_NEURAL", "pt-BR-AntonioNeural")
 RITMO_NEURAL = "-6%"
-ESPERAS = [3, 8, 20, 45, 90]
+ESPERAS = [1, 2, 5, 15, 45, 90]
 
 
 GUARDADAS = os.environ.get("VOZES_GUARDADAS", "https://minha-igrejinha-imagens.pages.dev/vozes/antonio")
@@ -66,7 +66,7 @@ def gravar(texto, pasta):
     """Os mp3 que, em sequência, dizem o texto: inteiro ou, se o serviço o recusa assim, frase por frase."""
     inteiro, partes = os.path.join(pasta, "fala.mp3"), frases(texto)
     try:
-        tentar(texto, inteiro, ESPERAS[:1] if len(partes) > 1 else ESPERAS)
+        tentar(texto, inteiro, ESPERAS[:3] if len(partes) > 1 else ESPERAS)
         return [inteiro]
     except SemVoz:
         if len(partes) == 1:

@@ -35,7 +35,7 @@ def uma(fala):
     return True
 
 
-with ThreadPoolExecutor(3) as grupo:
+with ThreadPoolExecutor(6) as grupo:
     feitas = []
     for r in grupo.map(uma, falas):
         feitas.append(r)
