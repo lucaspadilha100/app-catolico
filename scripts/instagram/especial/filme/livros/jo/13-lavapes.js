@@ -36,7 +36,7 @@ const planos = [
     return salaPerto(t, { luz: 0.35 }) + clarao(540, 760, 1000, 0.85) + sombraDaCruz(720, 900, 1.9, 0.4 * ease((t - 0.2) / 1)) + J(470, 1450, lerp(3, 3.2, u), t, { pose: [[0, "maos"], [0.4, "peito"]], cara: "feliz", olhar: [[0, 0.5], [1, 0]] });
   }, { tr: "luz", som: [[0.3, "coro"]] }),
 
-  Q13(2, 2, "A ceia tinha acabado.", ve(6, { z: [1.1, 1.02], em: [540, 900] }), { tr: "funde", musica: "tenso" }),
+  Q13(2, 2, "Foi durante a ceia.", ve(6, { z: [1.1, 1.02], em: [540, 900] }), { tr: "funde", musica: "tenso" }),
   Q13(2, 2, "O diabo já tinha posto", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 880), u = ease(t / d);
     return cenaculo(c, t, { semLampada: 1, luz: 0.2 }) + multiplica("#3a3560", 0.3 + 0.3 * u) + cam(c, toalha(1050, [[60, () => copo()], [220, () => prato(0.9)], [700, () => meio(1, 0.6)], [880, () => copo()], [1080, () => chato()], [-120, () => chato()]].map(([x, f]) => g(x, 1046, 1, f())).join("")) + clarao(450, 960, 360 * (1 - 0.5 * u), 0.9) + g(450, 1030, 1.7, vela(t, 1, 1))) + `<g transform="translate(${n1(lerp(900, 120, u))} 0)">${vezes(9, (i) => `<ellipse cx="${n1(700 + (i % 3) * 260 + S(t * 1.4 + i) * 20)}" cy="${n1(520 + i * 80)}" rx="420" ry="230" fill="url(#treva)" opacity=".6"/>`)}</g>`;

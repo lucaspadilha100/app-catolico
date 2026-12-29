@@ -48,7 +48,7 @@ const planos = [
     const c = zum(t, d, 1, 1.08, 540, 700), u = ease(t / 0.9);
     return noiteAntiga(c, t) + clarao(540, 430, 1000 * u, 1) + raios(540, 430, 1500 * u, t, 34, 0.5) + ondaDeVoz(540, 430, t) + `<circle cx="540" cy="430" r="${n1(120 * u + S(t * 3) * 6)}" fill="#fffbe6"/>` + cam(c, autor("isaias", 540, 1190, 1.75, t, { pose: "ora", cara: "surpresa", cima: 0.9 }));
   }, { tr: "luz", som: [[0.1, "trovao"], [0.5, "coro"]] }),
-  I(6, "is6", "te tomei pela mão e te guardei.", isa((t, d) => {
+  I(6, "is6", "te tomei pela mão e te formei.", isa((t, d) => {
     const u = ease((t - 0.2) / 0.8);
     return [monte(960, 60, 1.1, "#cfc0a0") + `<path d="M-900 1100 Q300 1000 2000 1080 V1700 H-900Z" fill="#b8a27a"/>` + g(-120, 1080, 1.4, arvore(t)) + g(1230, 1080, 1.4, arvore(t, 2)), feixe(960, 150, 860, 900, 80, 200 * u, 0.95 * u) + clarao(860, 780, 330 * u, 1) + dele(500, 1200, 2.45, t, { anda: "anda", pose: [[0, "maos"], [0.4, "estica"]], cara: "feliz", olhar: 0.6, cima: 0.7 })];
   }), { tr: "funde" }),

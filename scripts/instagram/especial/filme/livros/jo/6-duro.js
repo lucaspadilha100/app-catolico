@@ -97,11 +97,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), l = [["tome", -330], ["filipe", -140], ["andre", 60], ["tiago", 280], ["pedro", 520], ["joao", 750], ["mateus", 960], ["bartolomeu", 1160], ["tadeu", 1370]];
     return margem(c, t, "ouro") + clarao(540, 760, 900, 0.5) + cam(c, l.map(([n, x], i) => ap(n, x, 1240 + (i % 2) * 22, n === "pedro" ? 2.4 : 2.05, t, { pose: [[0, "maos"], [0.2 + i * 0.07, "peito"]], cara: "riso", fala: n === "pedro" ? 1 : 0, olhar: 0.3, cima: 0.3 })).join(""));
   }, { tr: "funde" }),
-  V6("b", 69, "que tu és o Cristo,", (t, d) => {
+  V6("b", 69, "que tu és", (t, d) => {
     const u = ease(t / 0.8);
     return cam([540, 780, 1.02], ceu("ouro"), 0.08) + clarao(540, 700, 1200, 1) + raios(540, 700, 1500, t, 34, 0.6 * u) + J(540, 1500, lerp(3.2, 3.5, t / d), t, { pose: [[0, "peito"], [0.5, "acolhe"]], cara: "feliz", olhar: 0 }) + faiscas(540, 800, t, 0.3, 20, 620);
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  V6("b", 69, "o Filho de Deus.”", (t, d) => {
+  V6("b", 69, "o Santo de Deus.”", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return margem(c, t, "ouro") + ceuDoPai(t, 1) + cam(c, clarao(540, 860, 520, 0.8) + J(540, 1200, 2.3, t, { pose: "acolhe", cara: "feliz", olhar: 0, cima: 0.3 }) + [["pedro", 230, 1], ["andre", 40, 1], ["tiago", -170, 1], ["filipe", -350, 1], ["joao", 850, -1], ["tome", 1040, -1], ["mateus", 1240, -1], ["menor", 1420, -1]].map(([n, x, e], i) => ap(n, x, 1250 + (i % 2) * 18, 2, t, { dir: e, ajoelha: 1, pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.6 })).join(""));
   }, { tr: "funde", som: [[0.3, "coro"]] }),

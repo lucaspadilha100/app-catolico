@@ -254,3 +254,16 @@ Pedido do dono (28 e 29/12/2026): os 73 livros comparados com a Ave-Maria, vers�
   - Mq 7,11: "as tuas fronteiras irão mais longe" (Nova Vulgata: "dilatabuntur fines tui"). Pr 20,25: voto feito sem pensar (Nova Vulgata). Dn 9,23; 10,11; 10,19: "homem muito amado".
   - Jo 14,16 fica "Paráclito". Ez 14,9 e 20,25 ficam como estão: a Nova Vulgata diz o mesmo.
   - "Espírito" com maiúscula quando é o Espírito de Deus (Gn 1,2; Juízes; 1 Samuel; Joel; Romanos 8; Gálatas; Jo 3).
+
+## Conferência com a Nova Vulgata, versículo a versículo (29/12/2026)
+
+A comparação com a Ave-Maria do mesmo dia deixou passar diferenças de sentido: o texto de 1950 segue a Vulgata antiga, que em muitos lugares diz outra coisa que as Bíblias católicas de hoje. Cada versículo da Vulgata antiga foi comparado com o da Nova Vulgata do vatican.va; os que diferem foram lidos um a um, com o nosso texto e a Ave-Maria ao lado, e 1.841 versículos mudaram. Antes e depois em `docs/biblia/nova-vulgata-2026-12-29.json`.
+
+Critério do dono: seguir o Catecismo e o sentido comum das Bíblias católicas, nada fora do comum. O texto é sempre nosso; a Nova Vulgata decide o sentido.
+
+- Nomes e lugares como se conhecem hoje: "caverna de Macpela", "carvalhos de Mambré", "vale de Sidim", "Bersabeia", "Manaim", "Urim e Tumim", "Azazel" (Lv 16,8.10).
+- O tabernáculo: "ganchos" das colunas, "querubins no bordado", "peles de golfinho".
+- Êx 17,15: "O Senhor é o meu estandarte". Êx 34,29-35: o rosto de Moisés "resplandecia". Gn 49,10: "até que venha aquele a quem ele pertence". Is 49,6: "para que a minha salvação chegue até os confins da terra". At 24,14: "o Deus de nossos pais".
+- Ficaram de propósito com o texto da Vulgata antiga: 2Mac 12,43 e 12,46 (a oração pelos mortos na frase clássica) e Sb 5,14; 6,1; 6,23 (versículos que a Nova Vulgata não tem; sem eles o número ficaria vazio).
+- Ficaram com os números do Figueiredo os casos em que as Bíblias católicas não concordam entre si.
+- Ainda sem esta segunda conferência (vem a seguir): Salmos, Eclesiástico, Abdias, Filêmon, 2 e 3 João, Judas e trechos de Ester, Tobias, Judite e Daniel 3. Esses foram comparados com a Ave-Maria.

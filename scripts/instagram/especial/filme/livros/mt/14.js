@@ -26,7 +26,7 @@ const MUSICA = {
   "O povo soube para onde ele ia, saiu das cidades": "caminho",
   "Tomou os cinco pães e os dois peixes,": "gloria",
   "Depois de despedir o povo, subiu ao monte": "sereno",
-  "O barco, no meio do mar, era sacudido pelas ondas,": "tenso",
+  "O barco, já longe da terra, era sacudido pelas ondas,": "tenso",
   "Mas Jesus logo lhes falou:": "sereno",
   "No mesmo instante, Jesus estendeu a mão,": "gloria",
   "Depois de atravessarem,": "caminho",

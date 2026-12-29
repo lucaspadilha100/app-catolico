@@ -49,7 +49,7 @@ Ali lhe ofereceram uma ceia. Marta servia, e Lázaro era um dos que estavam à m
 
 Mas Jesus respondeu: “Deixai-a. Que ela guarde isto para o dia da minha sepultura. Porque os pobres, sempre os tendes convosco; mas a mim nem sempre me tendes.” (Jo 12,7-8)
 
-Eis o meu servo, eu o ampararei; o meu escolhido, em quem a minha alma pôs todo o seu agrado. Derramei sobre ele o meu espírito; ele promulgará a justiça às nações. Não clamará, nem fará acepção de pessoas, nem a sua voz se ouvirá fora. Não quebrará a cana rachada, nem apagará o pavio que ainda fumega. Fará justiça segundo a verdade. [...] Eu sou o Senhor, que te chamei na justiça, te tomei pela mão e te guardei. Eu te pus para ser a aliança do povo e a luz das nações, para abrires os olhos dos cegos, para tirares da prisão o preso, e do cárcere os que estão sentados nas trevas. (Is 42,1-3.6-7)
+Eis o meu servo, eu o ampararei; o meu escolhido, em quem a minha alma pôs todo o seu agrado. Derramei sobre ele o meu espírito; ele promulgará a justiça às nações. Não clamará, nem fará acepção de pessoas, nem a sua voz se ouvirá fora. Não quebrará a cana rachada, nem apagará o pavio que ainda fumega. Fará justiça segundo a verdade. [...] Eu sou o Senhor, que te chamei na justiça, te tomei pela mão e te formei. Eu te pus para ser a aliança do povo e a luz das nações, para abrires os olhos dos cegos, para tirares da prisão o preso, e do cárcere os que estão sentados nas trevas. (Is 42,1-3.6-7)
 
 Uma grande multidão de judeus soube que Jesus estava ali, e vieram, não só por causa dele, mas também para ver Lázaro, a quem ele havia ressuscitado dos mortos. Os chefes dos sacerdotes, porém, decidiram matar também Lázaro, (Jo 12,9-10)
 
@@ -66,7 +66,7 @@ Ouvi, ilhas, e atendei, povos distantes: o Senhor me chamou desde o ventre; desd
 
 Logo depois do bocado, Satanás entrou nele. Jesus então lhe disse: “O que fazes, faze-o depressa.” Mas nenhum dos que estavam à mesa entendeu por que ele lhe dizia isso. Alguns pensavam que, como Judas era quem guardava a bolsa, Jesus lhe tinha dito: “Compra o que precisamos para o dia da festa”, ou que desse alguma coisa aos pobres. Judas, então, recebeu o bocado e saiu imediatamente. E já era noite. Depois que ele saiu, Jesus disse: “Agora o Filho do Homem é glorificado, e Deus é glorificado nele. Se Deus é glorificado nele, também Deus o glorificará em si mesmo, e logo o glorificará.” (Jo 13,27-32)
 
-“Eis que eu te estabeleci como luz das nações, para que sejas a salvação que envio até os confins da terra.” (Is 49,6)
+“Eis que eu te fiz luz das nações, para que a minha salvação chegue até os confins da terra.” (Is 49,6)
 
 “Filhinhos, ainda estou convosco por pouco tempo.” [...] Simão Pedro lhe disse: “Senhor, para onde vais?” Jesus respondeu: “Para onde eu vou, tu não podes seguir-me agora; mas me seguirás depois.” Pedro lhe disse: “Por que não posso seguir-te agora? Eu darei a minha vida por ti.” Jesus respondeu: “Darás a tua vida por mim? Em verdade, em verdade te digo: o galo não cantará sem que me tenhas negado três vezes.” (Jo 13,33.36-38)
 
@@ -85,7 +85,7 @@ Se o meu inimigo tivesse falado mal de mim, eu certamente o teria suportado. Mas
 
 No primeiro dia dos pães ázimos, os discípulos foram até Jesus e perguntaram: “Onde queres que preparemos a ceia da Páscoa para ti?” Jesus respondeu: “Ide à cidade, à casa de um certo homem, e dizei: ‘O Mestre manda dizer: O meu tempo está próximo. Em tua casa quero celebrar a Páscoa com os meus discípulos.’” Os discípulos fizeram como Jesus lhes tinha ordenado e prepararam a Páscoa. (Mt 26,17-19)
 
-O Senhor me deu uma língua instruída, para que eu saiba sustentar com a palavra quem está cansado. Ele me desperta de manhã; de manhã desperta o meu ouvido, para que eu o ouça como a um mestre. O Senhor Deus abriu-me o ouvido, e eu não o contradigo; não recuei. [...] O Senhor Deus é o meu auxílio; por isso não fui confundido. Por isso pus o meu rosto como uma pedra duríssima, e sei que não serei envergonhado. (Is 50,4-5.7)
+O Senhor me deu uma língua instruída, para que eu saiba sustentar com a palavra quem está cansado. Ele me desperta de manhã; de manhã desperta o meu ouvido, para que eu o ouça como um discípulo. O Senhor Deus abriu-me o ouvido, e eu não o contradigo; não recuei. [...] O Senhor Deus é o meu auxílio; por isso não fui confundido. Por isso pus o meu rosto como uma pedra duríssima, e sei que não serei envergonhado. (Is 50,4-5.7)
 
 Ao cair da tarde, Jesus pôs-se à mesa com os doze discípulos. Enquanto comiam, Jesus disse: “Em verdade vos afirmo: um de vós vai me entregar.” Eles ficaram muito tristes, e cada um começou a perguntar: “Por acaso sou eu, Senhor?” Ele respondeu: “Quem põe comigo a mão no prato, esse vai me entregar. O Filho do Homem vai partir, conforme está escrito a seu respeito. Mas ai daquele por quem o Filho do Homem será entregue!” Judas, o traidor, perguntou: “Por acaso sou eu, Mestre?” Jesus lhe respondeu: “Tu o disseste.” (Mt 26,20-25)
 

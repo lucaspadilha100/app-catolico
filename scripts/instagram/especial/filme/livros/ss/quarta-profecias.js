@@ -74,7 +74,7 @@ const planos = [
     const c = zum(t, d, 1, 1.07);
     return olivais(c, t, "ouro", { sol: [540, 880, 560], cidade: 540 }) + cam(c, doAlto(t, 540, ease(t / 0.8)) + clarao(540, 900, 460, 0.8) + J(540, 1200, 2.3, t, { ajoelha: 1, pose: [[0, "maos"], [0.4, "ora"]], cara: "reza", cima: 0.6 }) + g(180, 1230, 1.1, pomba15(t)) + g(900, 1240, [-1.1, 1.1], pomba15(t, 2)));
   }, { tr: "funde", som: [[0.2, "passaros"]] }),
-  Q(39, "Is 50,4", "para que eu o ouça como a um mestre.", (t, d) => olivais([540, 700, 1.35], t, "ouro", { semArvore: 1, sol: [860, 640, 620], cidade: 300 }) + doAlto(t, 620) + clarao(560, 760, 700, 0.75) + J(500, 1500, lerp(3.35, 3.5, ease(t / d)), t, { pose: "peito", cara: [[0, "reza"], [0.7, "feliz"]], olhar: [[0, 0.4], [1, 0.6]], cima: 0.9 }) + poeira(t, 18, "#fff0c0")),
+  Q(39, "Is 50,4", "para que eu o ouça como um discípulo.", (t, d) => olivais([540, 700, 1.35], t, "ouro", { semArvore: 1, sol: [860, 640, 620], cidade: 300 }) + doAlto(t, 620) + clarao(560, 760, 700, 0.75) + J(500, 1500, lerp(3.35, 3.5, ease(t / d)), t, { pose: "peito", cara: [[0, "reza"], [0.7, "feliz"]], olhar: [[0, 0.4], [1, 0.6]], cima: 0.9 }) + poeira(t, 18, "#fff0c0")),
   Q(42, "Is 50,5", "O Senhor Deus abriu-me o ouvido,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = ease(t / (d * 0.6));
     return noiteAntiga(c, t, { estrela: [860, 330] }) + cam(c, clarao(480, 900, 560, 0.6) + autor("isaias", 480, 1390, 2.8, t, { pose: [[0, "maos"], [0.5, "ora"]], cara: [[0, "reza"], [d * 0.55, "feliz"]], olhar: 0.7, cima: 0.8 }) + fioDeLuz(860, 330, 664, 800, u, t, 60)) + op(ease((t - d * 0.55) / 0.5), clarao(664, 800, 260, 0.8));

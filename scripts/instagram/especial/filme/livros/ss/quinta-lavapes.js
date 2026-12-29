@@ -24,7 +24,7 @@ const planos = [
     const u = ease((t - 0.2) / 1.1), c = zum(t, d, 1, 1.07, 540, 800);
     return cenaculo(c, t, { semLampada: 1, luz: 0.2, cor: "#a8705a" }) + clarao(540, 760, 1000, 0.7) + cam(c, sombraDaCruz(540, 760, 1.55, 0.42 * u) + clarao(540, 1000, 520, 0.7) + J(540, 1240, 2.35, t, { pose: [[0, "peito"], [0.3, "abre"]], cara: "feliz", olhar: 0 }));
   }, { tr: "luz", silencio: 0.9, som: [[0.3, "coro"]] }),
-  L(4, "Jo 13,2", "A ceia tinha acabado.", (t, d) => {
+  L(4, "Jo 13,2", "Foi durante a ceia.", (t, d) => {
     const c = chaves(t, [[0, 420, 900, 1.35], [d, 640, 880, 1.3]]);
     return cenaculo(c, t, { semLampada: 1 }) + cam(c, clarao(560, 960, 460, 0.7) + toalha(1050, [[250, () => copo()], [390, () => prato(1, `<ellipse cx="-10" cy="0" rx="26" ry="7" fill="#b98a55"/>`)], [560, () => vela(t, 1, 0.85)], [690, () => meio(1, 0.6)], [820, () => copo(1)], [120, () => meio(-1, 0.6)], [980, () => prato(0.9)], [-60, () => copo()], [1130, () => copo()], [-230, () => chato()], [1290, () => chato()]].map(([x, f]) => g(x, 1046, 1, f())).join("") + vezes(9, (i) => `<circle cx="${640 + i * 26}" cy="${1062 + (i % 2) * 9}" r="${3 + (i % 3)}" fill="#c98a4a"/>`)) + maozona(lerp(1190, 900, ease(t / 0.9)), 1010, 178, 0.8, "#7a9b5f", PELE[1], { polegarBaixo: 1 }));
   }, { tr: "funde" }),

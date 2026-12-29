@@ -24,9 +24,9 @@ Object.assign(QUEM_G, {
   isaacGrisalho: { ...QUEM_G.isaac, roupa: { ...QUEM_G.isaac.roupa, cabelo: "#8f897f" }, cabeca: cachosIsG("#8f897f", "#a39d92") },
 });
 // os brincos e as pulseiras que o servo deu, e a flor de noiva
-const BRINCOS_24 = [-1, 1].map((l) => `<path d="M${l * 62} 26 v14" stroke="#c98f1e" stroke-width="4"/><circle cx="${l * 62}" cy="52" r="13" fill="none" stroke="#f3c44a" stroke-width="7"/><circle cx="${l * 62 - 4}" cy="44" r="3.500" fill="#fff6cf"/>`).join("");
+const ANEL_24 = `<circle cx="7" cy="38" r="6" fill="none" stroke="#c98f1e" stroke-width="4"/><circle cx="7" cy="38" r="6" fill="none" stroke="#f7d264" stroke-width="2.400"/>`;
 const pulseira24 = (s = 1) => g(0, 0, s, `<ellipse rx="19" ry="11" fill="none" stroke="#c98f1e" stroke-width="9"/><ellipse cy="-2" rx="19" ry="11" fill="none" stroke="#f7d264" stroke-width="6"/>`);
-QUEM_G.rebecaOuro = { ...QUEM_G.rebeca, cabeca: BRINCOS_24 };
+QUEM_G.rebecaOuro = { ...QUEM_G.rebeca, cabeca: ANEL_24 };
 QUEM_G.rebecaVeu = { ...QUEM_G.rebeca, roupa: { ...QUEM_G.rebeca.roupa, veu: "#dba632" }, cabeca: `<path d="M-70 96 Q-94 -78 0 -82 Q94 -78 70 96 Q0 122 -70 96Z" fill="#f7e0a8" opacity=".42"/><path d="M-70 96 Q-94 -78 0 -82 Q94 -78 70 96" stroke="#fff3cf" stroke-width="6" fill="none"/><path d="M-70 96 Q0 122 70 96" stroke="#e3a93a" stroke-width="9" fill="none"/>${vezes(9, (i) => `<circle cx="${-60 + i * 15}" cy="${n1(98 + S((i + 0.5) / 9 * PI) * 10)}" r="4.500" fill="#fff3cf"/>`)}` };
 Object.assign(POSES, {
   queixo24G: (t) => ({ d: [30, -166 + S(t * 2) * 2], e: [-30, -104], frente: 1 }),

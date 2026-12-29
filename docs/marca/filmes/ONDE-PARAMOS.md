@@ -1,6 +1,6 @@
 # Bíblia em desenho: onde paramos (29/12/2026)
 
-Retomado em 29/12/2026: Êxodo 8 a 34 gravados e enviados ao dono, do 35 ao 40 em gravação. O 9 em diante espera a aprovação dele.
+Retomado em 29/12/2026: Êxodo 8 a 34 gravados e enviados ao dono, do 35 ao 40 em gravação. Os roteiros e as vozes de Gênesis e Êxodo já trazem o texto conferido com a Nova Vulgata; os vídeos que o dono viu antes disso têm algumas falas antigas, e o robô monta com as novas. O 9 em diante espera a aprovação dele.
 
 - **Aprovados pelo dono:** Marcos, Mateus, Lucas, João, Atos, Gênesis (menos o 34 e o 38) e Êxodo 1 a 7. Já marcados em `fila.json`.
 - **Gênesis 34 e 38:** gravados e enviados ao dono; falta ele dizer se vão ao Instagram ou só ao YouTube. Enquanto não disser, ficam `aprovado: false` e não saem.
