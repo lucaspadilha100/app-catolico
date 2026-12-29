@@ -29,11 +29,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return oficina6(c, t, quem("idoso", 300, 1240, 2.35, t, { pose: "maos", cara: "riso", olhar: 0.6 }) + quem("rapaz", 830, 1255, 2.3, t, { dir: -1, pose: "ombrinhos", cara: "surpresa", olhar: 0.7, cima: -0.3 }) + g(540, 1130, 1.1, oleiro6(t) + barro6(t, 1)));
   }, { tr: "funde", som: [[0.4, "agua"]] }),
-  L6("a", 40, "mas todo discípulo será perfeito", (t, d) => {
+  L6("a", 40, "mas todo discípulo perfeito", (t, d) => {
     const c = zum(t, d, 1.03, 1.1), u = ease(t / d);
     return oficina6(c, t, quem("rapaz", 640, 1190, 2.5, t, { pose: "maos", cara: "riso", olhar: 0, cima: -0.6 }) + g(640, 1140, 1.15, oleiro6(t) + barro6(t, lerp(0.35, 0.95, u))) + quem("idoso", 240, 1240, 2.2, t, { pose: "peito", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.3, "agua"]] }),
-  L6("a", 40, "se for como o seu mestre.", (t, d) => {
+  L6("a", 40, "será como o seu mestre.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return planicie6(c, t, "ouro", clarao(400, 780, 560, 0.7) + J(330, 1250, 2.4, t, { pose: "bencao", cara: "riso", olhar: 0.6 }) + quem("rapaz", 760, 1262, 2.4, t, { pose: "bencao", cara: "riso", olhar: -0.6, cima: 0.3 }) + ap("joao", 1180, 1245, 2.15, t, { pose: "bencao", cara: "riso", olhar: -0.6 }) + ap("andre", -120, 1245, 2.15, t, { pose: "bencao", cara: "riso", olhar: 0.6 }));
   }, { tr: "luz", som: [[0.3, "risada"]] }),
@@ -153,7 +153,7 @@ const planos = [
     const c = zum(t, d, 1.08, 1.18);
     return salaZ(c, t, "noite") + cam(c, clarao(540, 960, 480, 0.9) + quem("ze", 320, 1240, 2.3, t, { pose: "abraco", cara: "riso", olhar: 0.6 }) + quem("rute", 740, 1240, 2.25, t, { dir: -1, pose: "abraco", cara: "riso", olhar: 0.6 }) + quem("menino", 530, 1262, 2.1, t, { pose: "peito", cara: "riso", olhar: 0 }) + g(930, 1235, 1.4, lamparina(t)) + g(110, 1240, 1.3, lamparina(t + 1)) + quem("eli", -130, 1240, 2.1, t, { pose: "ora", cara: "reza" }));
   }, { tr: "funde", som: [[0.4, "vento"]] }),
-  L6("b", 48, "porque ela estava fundada sobre a rocha.", (t, d) => {
+  L6("b", 48, "porque ela estava bem construída.", (t, d) => {
     const c = zum(t, d, 1.08, 1);
     return cenaCasa6(c, "ouro", t, `<path d="M-1200 1010 H2300 V2700 H-1200Z" fill="#a5c472"/>`, clarao(540, 700, 760, 0.8) + raios(540, 700, 1100, t, 24, 0.25) + g(540, 1030, 1.5, casaL6(t, { luz: 1, dentro: fam6(t) })) + rocha6(540, 1040, 470, 700) + `<path d="M-1200 1230 Q-200 1200 60 1260 L-40 1700 H-1200Z M2300 1230 Q1300 1200 1020 1260 L1120 1700 H2300Z" fill="#7fc4d9"/>` + g(1140, 1130, 1.1, ovelha(t)) + vezes(6, (i) => g([-300, -100, 90, 1000, 1210, 1390][i], 1180, 1.2, flor(t, i, ["#e8737a", "#fff", "#f6c95c"][i % 3])))) + bando(200 + 260 * t / d, 380, t, 5, "#8a5a34");
   }, { tr: "luz", musica: "gloria", som: [[0.2, "coro"], [0.9, "passaros"]] }),

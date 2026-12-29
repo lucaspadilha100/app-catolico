@@ -11,7 +11,7 @@ const planos = [
   M11(3, "“És tu aquele que há de vir,", ["7-joao", "Eles chegaram até Jesus e disseram:"], { tr: "funde", som: [[0, "passos"]] }),
   M11(3, "ou devemos esperar outro?”", ["7-joao", "ou é outro que esperamos?”"], { som: [[0.2, "vento"]] }),
   C11(4, "Jesus lhes respondeu:", vila7(), [600, 790, 1.12], [640, 780, 1.2], (t) => clarao(720, 800, 520, 0.85) + gente(t, ["jesus", 720, 1240, 2.5, "maos", "feliz", { fala: 1, olhar: 0.7 }], [disJ[0], 230, 1250, 2.2, "junto11m", "surpresa", { olhar: 0.8 }]), { tr: "funde", musica: "gloria" }),
-  M11(4, "“Ide contar a João", ["7-joao", "“Ide contar a João o que ouvistes e vistes:"], { tr: "desliza" }),
+  M11(4, "“Ide contar a João", ["7-joao", "“Ide contar a João o que vistes e ouvistes:"], { tr: "desliza" }),
   C11(4, "o que ouvistes e vistes:", vila7("ouro"), [540, 790, 1.04], [540, 780, 1.12], (t) => clarao(540, 700, 560, 0.7) + gente(t, [disJ[1], 300, 1240, 2.3, "ouve11m", "surpresa", { olhar: 0.7, cima: 0.2 }], [disJ[0], 780, 1240, 2.3, "olhos7", [[0, "surpresa"], [0.8, "riso"]], { olhar: 0.6, cima: 0.2 }]), { som: [[0.3, "passaros"]] }),
   M11(5, "os cegos veem,", ["7-joao", "os cegos veem,"], { tr: "luz", som: [[0.1, "passaros"]] }),
   M11(5, "os mancos andam,", ["7-joao", "os mancos andam,"], { som: [[0.1, "risada"], [0.5, "passos"]] }),

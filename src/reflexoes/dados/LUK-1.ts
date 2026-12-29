@@ -37,7 +37,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 1:1-4;LUK 4:14-21": {
       paragrafos: [
-        "Lucas abre o seu Evangelho explicando por que escreve: informou-se “com cuidado” junto aos que viram tudo desde o princípio, para que Teófilo conheça “a verdade daquilo em que foste instruído”. Depois a leitura passa ao começo da pregação de Jesus em Nazaré, quando ele lê Isaías na sinagoga e afirma que aquela Escritura se cumpre ali, diante de todos.",
+        "Lucas abre o seu Evangelho explicando por que escreve: informou-se “com cuidado” junto aos que viram tudo desde o princípio, para que Teófilo conheça “a solidez dos ensinamentos” que recebeu. Depois a leitura passa ao começo da pregação de Jesus em Nazaré, quando ele lê Isaías na sinagoga e afirma que aquela Escritura se cumpre ali, diante de todos.",
         "As duas partes se completam. A fé cristã não nasce de lendas, mas de testemunhas que viram e transmitiram, e a Igreja guarda esse testemunho. O centro dele é Jesus, o Ungido pelo Espírito, enviado “para anunciar o Evangelho aos pobres”, a curar e a libertar. Na sinagoga, todos “tinham os olhos fixos nele”. A Escritura inteira aponta para ele.",
         "Cada um de nós é um pouco Teófilo: recebemos a fé de pais, catequistas e padres, e somos chamados a conhecê-la melhor, para que ela fique firme. Ler o Evangelho com calma, um trecho por dia, é um bom caminho. E, como o povo de Nazaré, aprendemos a fixar os olhos em Jesus quando a Palavra é proclamada na missa.",
       ],
@@ -278,7 +278,7 @@ const parte: ParteDasReflexoes = {
     "LUK 1:67-79": {
       paragrafos: [
         "Cheio do Espírito Santo, Zacarias profetiza. Bendiz o Senhor que “visitou e redimiu o seu povo” e suscitou um salvador na casa de Davi, cumprindo o juramento feito a Abraão. Depois se volta para o filho recém-nascido: “E tu, menino, serás chamado profeta do Altíssimo.” João irá adiante do Senhor para dar ao povo o conhecimento da salvação e o perdão dos pecados.",
-        "O cântico termina com uma imagem de luz: pela misericórdia de Deus, “a luz do sol que nasce nos visitou lá do alto”, para iluminar os que vivem nas trevas e “guiar os nossos pés no caminho da paz”. O sol que nasce é Cristo. Zacarias olha para o filho, mas canta o Salvador que vem depois dele. A Igreja reza este cântico todas as manhãs, nas Laudes.",
+        "O cântico termina com uma imagem de luz: pela misericórdia de Deus, “a luz do sol que nasce nos visitará lá do alto”, para iluminar os que vivem nas trevas e “guiar os nossos pés no caminho da paz”. O sol que nasce é Cristo. Zacarias olha para o filho, mas canta o Salvador que vem depois dele. A Igreja reza este cântico todas as manhãs, nas Laudes.",
         "Na véspera do Natal, as palavras de Zacarias resumem a espera de todo o Advento. A salvação de Deus não é uma ideia: é uma visita. E a sua finalidade é que o sirvamos “sem medo, em santidade e justiça”. Podemos acolher essa luz confessando os nossos pecados e entrando em paz na noite santa.",
       ],
       pergunta: "Onde há trevas na minha vida que precisam da luz de Cristo que vem?",
@@ -301,7 +301,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 2:22-35": {
       paragrafos: [
-        "Maria e José levam Jesus ao templo para apresentá-lo ao Senhor. Simeão, homem justo e movido pelo Espírito, toma o menino nos braços e reza: “Agora, Senhor, deixas o teu servo partir em paz, segundo a tua palavra, porque os meus olhos já viram o Salvador que nos deste.” Depois diz a Maria que o menino será alvo de contradição e que uma espada lhe traspassará a alma.",
+        "Maria e José levam Jesus ao templo para apresentá-lo ao Senhor. Simeão, homem justo e movido pelo Espírito, toma o menino nos braços e reza: “Agora, Senhor, deixas o teu servo partir em paz, segundo a tua palavra, porque os meus olhos já viram a tua salvação.” Depois diz a Maria que o menino será alvo de contradição e que uma espada lhe traspassará a alma.",
         "Simeão tinha recebido a promessa de não morrer antes de ver o Cristo. Quando o vê, sente-se pronto para partir. Ele mostra que a vida encontra o seu sentido no encontro com Jesus, e que quem o encontrou pode olhar até a morte com paz. A Igreja reza esse cântico todas as noites, antes do descanso, na oração das Completas.",
         "No tempo do Natal, a palavra sobre a espada lembra que o menino veio para a cruz, e que Maria estaria junto dele no Calvário. A alegria cristã não ignora a dor, mas a atravessa com esperança. Também nós recebemos Jesus em cada comunhão e podemos dizer a Deus que os nossos olhos viram a salvação.",
       ],
@@ -343,7 +343,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Lucas situa com cuidado o começo da missão de João: o ano de Tibério César, o governo de Pilatos, os tetrarcas, os sumos sacerdotes Anás e Caifás. É nesse momento da história que “a palavra do Senhor veio a João, filho de Zacarias, no deserto”. Ele percorre a região do Jordão pregando um batismo de penitência, como anunciou Isaías: “Preparai o caminho do Senhor, endireitai as suas estradas.”",
         "A lista de nomes poderosos mostra que Deus age dentro da história real, com datas e lugares. Mas a palavra não vai ao palácio do imperador nem ao templo: vai ao deserto, a um homem pobre e livre. E a missão de João é preparar um caminho. Os vales aterrados e os montes aplainados são imagem do coração que se converte: baixar o orgulho, encher os vazios, endireitar o que está torto.",
-        "O Advento é tempo de abrir estrada para o Senhor. O que em nós precisa ser aplainado? Uma mágoa, uma soberba, um hábito torto. A promessa é grande: “E todos verão o Salvador enviado por Deus.” Uma boa Confissão antes do Natal é um modo concreto de preparar esse caminho.",
+        "O Advento é tempo de abrir estrada para o Senhor. O que em nós precisa ser aplainado? Uma mágoa, uma soberba, um hábito torto. A promessa é grande: “E todos verão a salvação de Deus.” Uma boa Confissão antes do Natal é um modo concreto de preparar esse caminho.",
       ],
       pergunta: "Que monte de orgulho ou que caminho torto preciso endireitar para receber o Senhor?",
     },

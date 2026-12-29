@@ -27,7 +27,7 @@ const planos = [
     const c = chaves(t, [[0, 860, 860, 1.2], [d * 0.5, 720, 820, 1.02], [d, 700, 820, 1.02]]);
     return noSepulcro(c, t, { semPanos: 1, luz: 0.8 }) + cam(c, feixe(860, 160, 900, 1000, 90, 300, 0.45) + dama(0, 640, 1270, 2.1, t, { pose: [[0, "peito"], [1, "estende"]], cara: "triste", olhar: 0.7, cima: -0.4 }) + dama(1, 360, 1250, 1.95, t, { pose: "jarro", mao: comJarro(1), cara: "surpresa", olhar: 0.8 }) + dama(2, 1180, 1270, 2, t, { dir: -1, pose: "cobre", cara: "surpresa", olhar: 0.7, cima: -0.3 }));
   }, { som: [[0.6, "vento"]] }),
-  Q(13, "Lc 24,4", "Elas estavam aflitas com isso,", (t, d) => {
+  Q(13, "Lc 24,4", "Elas não sabiam o que pensar disso,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return noSepulcro([760, 780, 1.25], t, { semPanos: 1, luz: 0.5 }) + multiplica("#7a6aa0", 0.25) + cam(c, dama(1, 190, 1350, 2.55, t, { pose: "abraca", cara: "triste", olhar: 0.6 }) + dama(2, 900, 1350, 2.5, t, { dir: -1, pose: "queixo", cara: "triste", olhar: 0.6 }) + dama(0, 545, 1400, 2.8, t, { pose: "noPeito", cara: "triste", lagrima: 1, olhar: S(t * 2) * 0.6, cima: -0.2 }));
   }),
@@ -39,7 +39,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1), q = S(t * 30) * 2.5;
     return noSepulcro([260, 780, 1.2], t, { luz: 0.8 }) + clarao(1150, 640, 900, 0.8) + cam(c, dama(1, 210 + q, 1330, 2.5, t, { pose: "abraca", cara: "surpresa", olhar: 0.8, cima: 0.2 }) + dama(2, 880 - q, 1330, 2.45, t, { pose: "tapa", cara: "surpresa", olhar: 0.8, cima: 0.2 }) + dama(0, 545, 1370, 2.65, t, { pose: "abraca", cara: "surpresa", olhar: 0.8, cima: 0.2 }));
   }, { som: [[0.3, "batida"]] }),
-  Q(15, "Lc 24,5", "elas baixaram os olhos para o chão.", (t, d) => {
+  Q(15, "Lc 24,5", "elas baixaram o rosto para o chão.", (t, d) => {
     const c = zum(t, d, 1, 1.06);
     return noSepulcro([640, 780, 1.05], t, { semPanos: 1, semLeito: 1, luz: 0.8 }) + cam(c, homemDeLuz(0, 250, 1180, 2, t, { pose: "acolhe", olhar: 0.5, cima: -0.4 }) + homemDeLuz(1, 830, 1180, 2, t, { dir: -1, pose: "acolhe", olhar: 0.5, cima: -0.4 }) + [[1, 30], [0, 540], [2, 1050]].map(([i, x]) => dama(i, x, 1290, 1.95, t, { ajoelha: 1, dir: x > 540 ? -1 : 1, pose: "ora", cara: "reza", inclina: 14, cima: -0.9 })).join(""));
   }, { tr: "funde" }),

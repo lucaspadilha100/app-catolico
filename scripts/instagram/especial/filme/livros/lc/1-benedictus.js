@@ -120,7 +120,7 @@ const planos = [
     const s = 1 + 0.05 * S(t * 4), u = pop(t, 0.1, 0.7);
     return ret("#b5463a") + clarao(540, 680, 1200, 1) + raios(540, 680, 1300, t, 34, 0.45) + g(540, 640, 5.2 * s * u, coracao(0, 0, 1, 0)) + clarao(540, 660, 320, 0.7) + vezes(14, (i) => { const v = (t * 0.45 + i / 14) % 1, a = i * 2.4; return estrelinha(540 + C(a) * (260 + 420 * v), 660 + S(a) * (260 + 420 * v), 1.6, t * 60 + i * 30, S(v * PI)); });
   }, { tr: "luz", som: [[0.3, "batida"], [1, "batida"]] }),
-  L1("a", 78, "a luz do sol que nasce nos visitou lá do alto,", (t, d) => {
+  L1("a", 78, "a luz do sol que nasce nos visitará lá do alto,", (t, d) => {
     const c = [540, 780, lerp(1.08, 1, ease(t / d))], y = lerp(980, 560, ease(t / d));
     return serra(c, t, "madrugada", { semVila: 1 }) + clarao(540, y, 1000, 1) + raios(540, y, 1300, t, 36, 0.5) + `<circle cx="540" cy="${n1(y)}" r="130" fill="#fff6d8"/>` + cam(c, `<path d="M-1200 1010 Q500 930 2300 1010 V2400 H-1200Z" fill="#a3967a"/>` + g(250, 1010, 0.9, cidadezinha(0, 0, 0.9, "madrugada", 0.3, 2)) + g(860, 1010, 0.9, cidadezinha(0, 0, 0.8, "madrugada", 0.3, 5)) + g(150, 1240, 1.3, galo(t, 0, t > 0.8 ? 1 : 0)) + g(900, 1245, 1.35, ovelha(t))) + bando(200 + 400 * t / d, 420, t, 6, "#fff");
   }, { tr: "luz", som: [[0.4, "coro"], [1, "passaros"]] }),

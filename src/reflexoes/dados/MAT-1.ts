@@ -422,7 +422,7 @@ const parte: ParteDasReflexoes = {
     "MAT 7:21.24-27": {
       paragrafos: [
         "Jesus diz que não basta chamá-lo “Senhor, Senhor”: entra no Reino quem faz a vontade do Pai. E conta a comparação de dois homens que construíram casas. Um, sábio, construiu sobre a rocha; o outro, insensato, sobre a areia. Chuva, rios e ventos vieram sobre as duas.",
-        "A casa da rocha não caiu, “porque ela estava fundada sobre a rocha”. A da areia caiu, e a sua queda foi grande. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
+        "A casa da rocha não caiu, “porque estava fundada sobre a rocha”. A da areia caiu, e a sua queda foi grande. Os dois ouviram as mesmas palavras; um as pôs em prática, o outro não. A rocha é Cristo e a sua Palavra vivida. Quem constrói sobre ele não fica livre das tempestades, mas fica de pé.",
         "Esperar o Senhor que vem é também examinar os alicerces. Sobre o que estou construindo a vida: sobre a opinião dos outros, o dinheiro, a saúde que um dia passa? Ou sobre a fidelidade a Deus nas pequenas coisas? Cada dia é uma nova chance de pôr uma pedra firme.",
       ],
       pergunta: "Que palavra de Jesus posso pôr em prática hoje para firmar a minha casa?",

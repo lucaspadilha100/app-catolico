@@ -53,11 +53,11 @@ const planos = [
     const u = t / d, l = 0.18 + u * 0.75, k = (l * 6) % 1, i = Math.min(5, Math.floor(l * 6));
     return ret("#6b4a30") + vezes(5, (j) => `<path d="M-600 ${260 + j * 230} H1700" stroke="#5a3c26" stroke-width="10"/>`) + clarao(880, 420, 620, 0.8) + g(540, 720, lerp(1.35, 1.5, u), pergaminho(1, 1, vezes(6, (j) => { const q = cl(l * 6 - j); return q > 0 ? `<path d="M-230 ${-130 + j * 52} H${n1(-230 + 440 * q)}" stroke="#6b4426" stroke-width="11" stroke-linecap="round"/>` : ""; }) + g(-230 + 440 * k, -130 + i * 52, 1, pena, S(t * 14) * 5)), -2) + g(960, 1030, 1.8, lamparina(t)) + (VISTA[0] ? g(-260, 1000, 1.7, rolinho(), 12) + g(-230, 900, 1.7, rolinho("#ead2a0"), -8) + g(1340, 760, 1.7, rolinho(), 60) : "");
   }, { som: [[0.2, "vento"]] }),
-  L1("a", 4, "para que conheças a verdade", (t, d) => {
+  L1("a", 4, "para que conheças a solidez", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 760), u = sai(t / 0.8);
     return palacioDavi(c, t) + cam(c, clarao(540, 1010, 560 * u, 0.95) + quem("teo", 540, 1480, 3.3, t, { pose: "maos", cara: [[0, "feliz"], [0.9, "surpresa"], [1.5, "riso"]], cima: -0.6, olhar: S(t * 3) * 0.5 }) + g(540, 1110, 1.6, rolo(t + 0.6, 1, 1, 5)) + raios(540, 1040, 620 * u, t, 18, 0.25));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  L1("a", 4, "daquilo em que foste instruído.", (t, d) => {
+  L1("a", 4, "dos ensinamentos que recebeste.", (t, d) => {
     const c = zum(t, d, 1.1, 1.01);
     return salaDaCeia(c, t, 0.3) + cam(c, clarao(540, 800, 520, 0.6) + quem("mestre", 540, 1200, 2.3, t, { pose: "prega", cara: "riso", fala: 1, olhar: S(t * 2) * 0.7 }) + quem("teo", 200, 1250, 2.3, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + quem("rute", 890, 1250, 2.2, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.7 }) + P("menina", 370, 1275, 2, t, { pose: "ouvido", cara: "riso", olhar: 0.6, cima: 0.4 }) + P("menino2", 720, 1275, 2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, cima: 0.4 }) + alas(t, ["dan", "mara", "eli", "viz0"], 1240, 2.1));
   }, { tr: "funde", som: [[0.6, "risada"]] }),

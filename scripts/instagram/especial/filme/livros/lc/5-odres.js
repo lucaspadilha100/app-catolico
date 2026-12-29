@@ -23,15 +23,11 @@ const planos = [
     const c = vai(t, d, 510, 570, 1.03);
     return sinag(c, t, "dia") + cam(c, doutores(t, [[0, 235]], 1235, 2.3, { pose: "aponta7", fala: 1 }) + quem("menino", 560, 1255, 2.2, t, { dir: -1, pose: "leva7", cara: "feliz", olhar: 0.6, mao: g(0, 26, 0.26, rolo(t + 3, 1, 0.6)) }) + quem("moco", 830, 1240, 2.05, t, { dir: -1, pose: "leva7", cara: "feliz", olhar: 0.6, mao: g(0, 26, 0.28, rolo(t + 3, 1, 0.6)) }) + quem("rapaz", 1150, 1255, 2.2, t, { dir: -1, pose: "queixo", cara: "feliz", olhar: 0.6 }) + doutores(t, [[2, -150]], 1235, 2.2, { pose: "maos" }));
   }, { tr: "desliza", som: [[0.3, "papel"]] }),
-  L5("b", 33, "e os discípulos dos fariseus também.", (t, d) => {
+  L5("b", 33, "e os discípulos dos fariseus também;", (t, d) => {
     const c = zum(t, d, 1.05, 1.14);
     return salaZ(c, t, "dia") + cam(c, quem("moco", 540, 1200, 2.7, t, { pose: "barriga", cara: "feliz", olhar: S(t * 1.6) * 0.5, cima: -0.4 }) + g(540, 1150, 1.7, mesa(330, g(-150, -34, 0.9, vaso(1, "#7fa8b8")) + g(110, -34, 1.25, prato5()))));
   }, { tr: "funde", som: [[0.4, "batida"]] }),
-  L5("b", 33, "Por que, então,", (t, d) => {
-    const c = zum(t, d, 1.05, 1.12);
-    return salaZ(c, t, "noite") + cam(c, clarao(780, 960, 420, 0.7) + g(800, 1180, 1.9, lamparina(t)) + quem("noe", 400, 1250, 2.6, t, { ajoelha: 1, pose: "ora", cara: "reza", tomba: S(t * 2.2) * 4 }));
-  }, { som: [[0.3, "coro"]] }),
-  L5("b", 33, "os teus comem e bebem?”", (t, d) => {
+  L5("b", 33, "mas os teus comem e bebem.”", (t, d) => {
     const c = zum(t, d, 1.04, 1.1), h = d * 0.62;
     return festa5(c, t, quem("pedro", 540, 1180, 2.5, t, { pose: [[0, "leva7"], [0.4, "boca"], [h, "maos"]], cara: [[0, "riso"], [h, "surpresa"]], olhar: [[0, 0], [h, 0.7]] }) + quem("andre", 215, 1180, 2.2, t, { pose: "ergue7", mao: taca5(1), cara: [[0, "riso"], [h, "surpresa"]], olhar: 0.5 }) + quem("joao", 865, 1180, 2.2, t, { dir: -1, pose: "leva7", mao: g(0, -10, 0.8, pao(1)), cara: [[0, "riso"], [h, "surpresa"]], olhar: 0.5 }) + quem("tiago", -150, 1180, 2.1, t, { pose: "boca", cara: "riso" }) + quem("filipe", 1230, 1180, 2.1, t, { dir: -1, pose: "ergue7", mao: taca5(1), cara: "riso" }) + mesa5(540, 1210, 520));
   }, { tr: "desliza", som: [[0.3, "risada"], [1.3, "sombra"]] }),

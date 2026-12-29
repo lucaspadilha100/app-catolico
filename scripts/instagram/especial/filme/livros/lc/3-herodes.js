@@ -9,8 +9,8 @@ const saco = (s = 1) => g(0, 0, s, `<path d="M-54 14 Q-74 -50 -24 -72 H24 Q74 -5
 const planos = [
   JA(1, 19, "João repreendia o tetrarca Herodes", ["mc-6-14-29", "João dizia a Herodes:"], { tr: "luz", som: [[0.2, "passos"]] }),
   JA(1, 19, "por causa de Herodíades,", ["mc-6-14-29", "por causa de Herodíades."]),
-  JA(1, 19, "mulher do irmão de Herodes,", ["mc-6-14-29", "Ela era mulher de Filipe, irmão de Herodes,"], { larga: [540, 840, 0.86] }),
-  H3(1, 19, "e por todos os males que Herodes tinha feito.", (t, d) => {
+  JA(1, 19, "mulher do irmão dele,", ["mc-6-14-29", "Ela era mulher de Filipe, irmão de Herodes,"], { larga: [540, 840, 0.86] }),
+  H3(1, 19, "e por todos os males que ele tinha feito.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return salaH(c, t) + cam(c, g(930, 1220, 1.9, saco()) + g(1060, 1240, 1.5, saco()) + P("homem", 300, 1270, 1.95, t, { ajoelha: 1, pose: "ora", cara: "triste", olhar: 0.6, cima: 0.6 }) + P("idosa", 130, 1230, 1.9, t, { pose: "noPeito", cara: "triste", olhar: 0.6, cima: 0.4 }) + rei6(660, 1230, 2.5, t, { pose: [[0, "peito"], [0.9, "nega"]], cara: "bravo", olhar: [[0, -0.6], [0.9, 0.5]], cima: 0.1 }));
   }, { tr: "funde", som: [[0.2, "sombra"]] }),

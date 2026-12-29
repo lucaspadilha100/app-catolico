@@ -32,7 +32,7 @@ const planos = [
     const u = ease((t - 0.2) / 1.2), c = zum(t, d, 1, 1.12, 540, 830), m = t < 1.4;
     return ceia(t, c, {}, (n, i) => ({ cara: n === "judas" ? "serio" : "feliz", olhar: n === "judas" ? -0.3 : 0.7, cima: [[0, 0.5], [1.4, 0.1]], pose: i % 2 ? "maos" : "peito" }), { semJesus: 1, antes: J(lerp(540, 540, u), lerp(1080, 1180, u), lerp(1.75, 2.05, u), t, { pose: m ? "maos" : "acolhe", anda: m && u < 0.97 ? "anda" : 0, cara: "feliz", olhar: [[0, 0], [1.5, -0.6], [2.2, 0.6]] }) });
   }, { tr: "luz", som: [[0.3, "passos"], [0.9, "coro"]] }),
-  L(4, "Lc 22,14", "com os doze apóstolos.", (t, d) => {
+  L(4, "Lc 22,14", "com os apóstolos.", (t, d) => {
     const x = lerp(100, 980, ease(t / d)), c = [x, 800, 1.22], k = [540 + (x - 540) * 1, 800, 1.22];
     return cenaculo(c, t) + cam(k, NOMES.map((n, i) => ap(n, -330 + i * 158, 1190 + (i % 2) * 22, 1.7, t, { cara: n === "judas" ? "serio" : i % 3 ? "feliz" : "riso", pose: ["maos", "peito", "ora"][i % 3], olhar: i < 6 ? 0.5 : -0.5, cima: 0.1 })).join("") + toalha(1080, servida(t, 1080)));
   }),

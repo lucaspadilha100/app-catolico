@@ -12,11 +12,7 @@ const planos = [
     const k = 0.55, u = sai((t - k) / 0.8), c = chaves(t, [[0, 540, 810, 1.12], [d, 540, 780, 1]]);
     return cenaculoNoite(c, t, { escuro: 0.55 * (1 - u) }) + clarao(540, 760, 1200 * u, 0.9) + cam(c, emVolta(t, () => ({ pose: [[0, "maos"], [k + 0.1, "cobre"]], cara: [[0, "feliz"], [k, "surpresa"]] })) + op(cl(u * 1.7), jesus(540, 1205, 2.35, t, { pose: [[0, "maos"], [k + 0.7, "acolhe"]], cara: "riso" })) + frente(t, () => ({ pose: [[0, "maos"], [k + 0.1, "tapa"]], cara: [[0, "feliz"], [k, "surpresa"]], cima: 0.4 })));
   }, { tr: "luz", som: [[0.5, "coro"]] }),
-  Q(103, "Lc 24,36", "“A paz esteja convosco.", (t, d) => cenaculoNoite([540, 700, 1.45], t) + clarao(540, 740, 1100, 0.7) + jesus(540, 1490, lerp(3.05, 3.25, ease(t / d)), t, { pose: "acolhe", cara: "riso", fala: [[0, 1], [d - 0.3, 0]], olhar: [[0, -0.4], [0.9, 0.3]], luz: 0.8 })),
-  Q(103, "Lc 24,36", "Sou eu, não tenhais medo.”", (t, d) => {
-    const c = zum(t, d, 1.02, 1.08);
-    return cenaculoNoite([540, 760, 1.12], t) + cam(c, jesus(540, 1250, 2.55, t, { pose: [[0, "noPeito"], [1, "acolhe"]], cara: "riso", fala: [[0, 1], [d - 0.4, 0]], olhar: S(t * 2) * 0.5, luz: 0.8 }) + emVolta(t, () => ({ pose: "abraca", cara: "surpresa" })) + frente(t, () => ({ pose: [[0, "abraca"], [1.1, "ora"]], cara: [[0, "surpresa"], [1.3, "feliz"]], cima: 0.5 })));
-  }),
+  Q(103, "Lc 24,36", "“A paz esteja convosco!”", (t, d) => cenaculoNoite([540, 700, 1.45], t) + clarao(540, 740, 1100, 0.7) + jesus(540, 1490, lerp(3.05, 3.25, ease(t / d)), t, { pose: "acolhe", cara: "riso", fala: [[0, 1], [d - 0.3, 0]], olhar: [[0, -0.4], [0.9, 0.3]], luz: 0.8 })),
   Q(104, "Lc 24,39", "“Olhai as minhas mãos", (t, d) => {
     const c = zum(t, d, 1, 1.06, 540, 800);
     return cenaculoNoite([540, 640, 1.7], t) + clarao(540, 700, 1000, 0.6) + cam(c, `<path d="M330 -300 H750 L960 2400 H120Z" fill="#fff"/><path d="M540 -300 H750 L960 2400 H560Z" fill="#fff6dc"/><path d="M226 1010 Q540 1060 854 1010 L860 1068 Q540 1120 220 1068Z" fill="#ffe28a"/><path d="M450 -300 L520 1020 M630 -300 L560 1020" stroke="#e6dcc8" stroke-width="12" fill="none"/>` + palma(250, 690, 1.9, -7, 1, t) + palma(830, 690, 1.9, 7, -1, t));

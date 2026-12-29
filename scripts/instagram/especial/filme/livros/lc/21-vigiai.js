@@ -33,7 +33,7 @@ const planos = [
     const c = [540, 790, lerp(1.02, 1.1, t / d)];
     return nuvemEscura(c, t) + cam(c, encosta("#4c4a66") + clarao(540, 860, 640, 1) + raios(540, 820, 620, t, 22, 0.3) + P("menino", 330, 1280, 2, t, { pose: "abraco", cara: "feliz", olhar: 0.7, cima: 0.6 }) + P("mulher", 150, 1230, 2.05, t, { pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.4 }) + P("jesus", 540, 1225, 2.6, t, { pose: "abraco", cara: "feliz", olhar: S(t * 1.3) * 0.5, cima: -0.3 }) + P("menina", 750, 1280, 2, t, { dir: -1, pose: "abraco", cara: "feliz", olhar: 0.7, cima: 0.6 }) + P("idoso", 940, 1230, 2.05, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.4 })) + chuva(t, 26, 0.3) + rajada(t, 5);
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  L21(3, 36, "e de vos apresentar com confiança", (t, d) => {
+  L21(3, 36, "e de vos apresentar de pé", (t, d) => {
     const u = t / d, c = [540, 790, 1.04];
     return campo(c, t, "ouro", { atras: clarao(900, 560, 1000, 1) + raios(900, 560, 1500, t, 32, 0.65) }) + cam(c, gente21(t, [["idosa", 0, 1210, 2, {}], ["homem2", 1, 1240, 2.1, {}], ["mulher", 2, 1215, 2.05, {}], ["menino", 3, 1275, 2.05, {}], ["homem", 4, 1230, 2.1, {}]].map(([n, i, y, s]) => [n, -20 + i * 200 + u * 130, y, s, { anda: "anda", pose: ["peito", "maos", "peito", "acena", "maos"][i], cara: "riso", olhar: 0.7, cima: 0.6, inclina: -5 }])));
   }, { tr: "luz", musica: "gloria", som: [[0.3, "passos"]] }),

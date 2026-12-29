@@ -33,7 +33,7 @@ const planos = [
     const c = chaves(t, [[0, 640, 820, 1.22], [d, 540, 800, 1]]);
     return muro(c, t, "tarde", rico(860, 1130, 1.4, t, { pose: "abre", cara: "riso", olhar: S(t * 4) * 0.6, tomba: S(t * 5) * 5 }) + g(860, 1130, 0.36, mesona(460, fartura()))) + cam(c, lazaro(410, 1235, 1.95, t, { ajoelha: 1, pose: "oferece", cara: [[0, "triste"], [2, "feliz"]], olhar: [[0, 0.8], [1.6, 0.8], [2.1, -0.5]], mao: g(-20, -10, 0.9, tigela()) }) + g(150, 1255, 1.25, cao(t, CAES[0])));
   }) },
-  V(1, "Lc 16,19", "“Havia um homem muito rico,", (t, d) => {
+  V(1, "Lc 16,19", "“Havia um homem rico,", (t, d) => {
     const c = chaves(t, [[0, 540, 560, 1.4], [d, 540, 790, 1.04]]);
     return palacio(c, t) + cam(c, clarao(540, 800, 620, 0.6) + rico(540, 1190, 2.4, t, { pose: [[0, "abre"], [0.8, "ergue"], [1.5, "abre"]], cara: "riso", olhar: S(t * 4) * 0.8, tomba: S(t * 5) * 5 }) + [150, 930].map((x, i) => g(x, 1200, 1.3, `<path d="M-120 10 V-90 H120 V10Z" fill="#8a5230"/><path d="M-120 -90 H120 V-66 H-120Z" fill="${OURO}"/>${vezes(9, (j) => `<circle cx="${-92 + j * 23}" cy="${n1(-100 - (j % 3) * 22 + S(t * 6 + j) * 3)}" r="22" fill="${OURO}" stroke="#b5822a" stroke-width="5"/>`)}`)).join(""));
   }, { tr: "desliza" }),
@@ -90,11 +90,11 @@ const planos = [
     const n = Math.floor((t / d) * 6), c = chaves(t, [[0, 540, 760, 1], [d, 540, 800, 1.25]]);
     return palacio(c, t) + multiplica("#1c1838", 0.25 + 0.5 * ease(t / d)) + cam(c, g(540, 1170, 1.5, trono) + `<path d="M410 830 Q540 780 670 840 L720 1170 Q600 1220 380 1190Z" fill="#8a3f9e"/><path d="M470 850 L450 1180 M610 840 L640 1180" stroke="#6d2f80" stroke-width="12"/><path d="M470 826 Q470 740 540 736 Q612 740 612 826 Q540 790 470 826Z" fill="#8a3f9e"/>` + [70, 250, 830, 1010].map((x, i) => `<rect x="${x - 16}" y="960" width="32" height="220" rx="8" fill="#fbf3df"/>` + (n <= i + 1 ? g(x, 960, 1, chama(t + i, 1.1)) : vezes(3, (j) => { const u = (t * 0.9 + j / 3) % 1; return `<circle cx="${n1(x + S(u * 6 + j) * 16)}" cy="${n1(940 - u * 150)}" r="${n1(8 + 16 * u)}" fill="#cfc6e0" opacity="${(0.6 * (1 - u)).toFixed(2)}"/>`; }))).join(""));
   }, { tr: "funde", som: [[0.4, "vento"], [1, "sombra"]] }),
-  V(5, "Lc 16,22", "e foi sepultado no inferno.", (t, d) => {
+  V(5, "Lc 16,22", "e foi sepultado.", (t, d) => {
     const u = ease((t - 0.2) / 0.7), v = ease((t - 0.9) / 0.6), c = chaves(t, [[0, 540, 760, 1.1], [d, 540, 900, 1.2]]);
     return cam(c, ceu("tempestade"), 0.08) + cam(c, monte(1060, 40, 1, "#4a4258"), 0.5) + cam(c, `<path d="M-900 1130 H2100 V2400 H-900Z" fill="#3a3246"/>` + `<path d="M200 1140 V560 L540 380 L880 560 V1140Z" fill="#b9a98f"/><path d="M150 570 L540 350 L930 570Z" fill="${OURO}"/><path d="M400 1140 V760 Q540 640 680 760 V1140Z" fill="#1a1024"/>` + clarao(540, 1100, 460 * v, 0.9) + `<rect x="${n1(lerp(1000, 390, u))}" y="690" width="300" height="456" rx="16" fill="#d9ccb4"/><path d="M${n1(lerp(1100, 490, u))} 800 h100 M${n1(lerp(1080, 470, u))} 850 h140" stroke="#a2927a" stroke-width="14" stroke-linecap="round"/>` + `<path d="M180 1180 l120 30 l-20 40 l160 -20 l60 50 l130 -40 l110 26 l140 -46" stroke="#ff9a4a" stroke-width="${n1(22 * v)}" fill="none" stroke-linejoin="round" opacity=".9"/>`) + multiplica("#4a3a60", 0.3);
   }, { som: [[0.7, "porta"], [1, "trovao"]] }),
-  V(6, "Lc 16,23", "No meio dos tormentos,", (t, d) => {
+  V(6, "Lc 16,23", "No inferno, no meio dos tormentos,", (t, d) => {
     const c = chaves(t, [[0, 540, 760, 0.98], [d, 540, 820, 1.22]]);
     return secura(c, t) + cam(c, foguinhos(t, [90, 250, 850, 1000], 1140, 1.3) + rico(540, 1210, 2.2, t, { pose: [[0, "maos"], [0.5, "cobre"], [1.2, "peito"]], cara: "triste", olhar: S(t * 5) * 0.7, cima: -0.4, tomba: S(t * 4) * 6, roupa: { manto: "#6d4a6a", tunica: "#d9c9ae", turbante: "#6d4a6a" } }) + suor(540, 740, t));
   }, { tr: "funde", som: [[0, "vento"]] }),

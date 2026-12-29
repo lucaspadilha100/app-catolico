@@ -6,7 +6,7 @@ const paredeCalma = (t) => ret("#4a4266") + clarao(540, 760, 900, 0.95) + feixe(
 const planos = [
   L22(70, 63, "Os homens que guardavam Jesus", CAS("Os homens que guardavam Jesus"), { tr: "funde" }),
   L22(70, 63, "zombavam dele e o espancavam.", CAS("zombavam dele e o espancavam."), { tr: "funde", som: [[0.3, "vento"]] }),
-  L22(71, 64, "Cobriam os olhos dele, batiam no seu rosto", CAS("Cobriam os olhos dele, batiam no seu rosto")),
+  L22(71, 64, "Cobriam os olhos dele", CAS("Cobriam os olhos dele")),
   L22(71, 64, "e perguntavam:", CAS("e perguntavam:")),
   L22(71, 64, "“Adivinha: quem foi que te bateu?”", CAS("“Adivinha: quem foi que te bateu?”")),
   L22(72, 65, "E, blasfemando,", (t, d) => {
@@ -35,13 +35,13 @@ const planos = [
     return conselho(c, t, { semLuz: 1 }) + cam(c, clarao(540, 840, 700, 0.45) + [1, 4, 2, 5, 3].map((k, i) => chefe(k, -70 + i * 300, 1230 + (i % 2) * 16, 2.25, t, { dir: i < 3 ? 1 : -1, pose: ["maos", "queixo", "peito", "maos", "queixo"][i], cara: i === 1 ? "triste" : i === 3 ? "surpresa" : "serio", olhar: [[0, 0.5], [1 + i * 0.2, -0.5]], cima: i === 1 ? -0.5 : 0 })).join(""));
   }, { tr: "funde" }),
   L22(75, 68, "não me respondereis.", (t, d) => perto22(t) + J22(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.2 })),
-  L22(76, 69, "Mas, depois disto, o Filho do Homem", SIN("E vereis o Filho do Homem"), { tr: "luz", som: [[0.2, "coro"]] }),
+  L22(76, 69, "Mas, de agora em diante, o Filho do Homem", SIN("E vereis o Filho do Homem"), { tr: "luz", som: [[0.2, "coro"]] }),
   L22(76, 69, "estará sentado à direita do poder de Deus.”", SIN("sentado à direita do poder de Deus e"), { tr: "funde", silencio: 0.5 }),
-  L22(77, 70, "Então todos perguntaram:", (t, d) => {
+  L22(77, 70, "Todos perguntaram:", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return manha(c, t) + cam(c, assembleia(t, (i) => ({ olhar: 0.4, pose: i % 2 ? "maos" : "peito", cara: i % 3 === 1 ? "triste" : "surpresa", fala: i % 3 === 1 ? 0 : [[0, 0], [0.5 + i * 0.1, 1]] })) + J22(540, 1240, 2.2, t));
   }, { tr: "funde" }),
-  L22(77, 70, "“Tu és, então, o Filho de Deus?”", (t, d) => perto22(t) + cam(zum(t, d, 1, 1.07), chefe(0, 260, 1430, 2.7, t, { pose: [[0, "oferece"], [1, "maos"]], fala: [[0, 1], [d - 0.4, 0]], cara: "surpresa", olhar: 0.7 }) + J22(810, 1430, 2.8, t, { dir: -1, olhar: 0.5, cima: 0.1 }))),
+  L22(77, 70, "“Então, tu és o Filho de Deus?”", (t, d) => perto22(t) + cam(zum(t, d, 1, 1.07), chefe(0, 260, 1430, 2.7, t, { pose: [[0, "oferece"], [1, "maos"]], fala: [[0, 1], [d - 0.4, 0]], cara: "surpresa", olhar: 0.7 }) + J22(810, 1430, 2.8, t, { dir: -1, olhar: 0.5, cima: 0.1 }))),
   L22(77, 70, "Ele respondeu: “Vós dizeis que eu o sou.”", (t, d) => { const u = ease((t - 0.6) / 0.9); return conselho([540, 740, 1.4], t, { semLuz: 1 }) + clarao(540, 740, 1000 * (0.7 + 0.5 * u), 1) + raios(540, 740, 1500 * u, t, 34, 0.55) + feixe(540, -200, 540, 1400, 130, 620, 0.5 * u) + preso(540, 1500, lerp(3.2, 3.4, ease(t / d)), t, { cara: "feliz", fala: [[0, 0], [0.8, 1], [d - 0.3, 0]], olhar: 0, cima: 0.2 }); }, { tr: "luz", musica: "gloria", silencio: 0.6, som: [[0.5, "coro"]] }),
   L22(78, 71, "Eles disseram:", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);

@@ -6,14 +6,14 @@ const planos = [
   L24(2, 2, "Viram que a pedra do sepulcro tinha sido removida.", MAN("Viram que a pedra do sepulcro tinha sido removida."), { tr: "funde", som: [[0.3, "vento"]] }),
   L24(3, 3, "Entraram,", MAN("Entraram,"), { tr: "funde", som: [[0.2, "passos"]] }),
   L24(3, 3, "mas não encontraram o corpo do Senhor Jesus.", MAN("mas não encontraram o corpo do Senhor Jesus."), { pausa: 0.5 }),
-  L24(4, 4, "Elas estavam aflitas com isso,", MAN("Elas estavam aflitas com isso,"), { tr: "funde", musica: "noite" }),
+  L24(4, 4, "Elas não sabiam o que pensar disso,", MAN("Elas não sabiam o que pensar disso,"), { tr: "funde", musica: "noite" }),
   L24(4, 4, "quando apareceram ao seu lado", (t, d) => {
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1.02, 1.07);
     return dentro([640, 760, 1.2], t, { semPanos: 1, semLeito: 1, luz: 0.5 + 0.5 * u }) + clarao(540, 420, 900 * (0.4 + 0.6 * u), 1) + raios(540, 420, 1500 * u, t, 30, 0.5 * u) + cam(c, dama(1, 205, 1370, 2.1, t, { pose: "maos", cara: "surpresa", olhar: 0.5, cima: 0.9 }) + dama(2, 875, 1370, 2.1, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.5, cima: 0.9 }) + dama(0, 540, 1430, 2.5, t, { pose: "peito", cara: "surpresa", olhar: 0, cima: 1 })) + poeira(t, 16, "#fff6d2");
   }, { tr: "luz", som: [[0.3, "coro"]] }),
   L24(4, 4, "dois homens com roupas brilhantes.", MAN("quando apareceram ao seu lado dois homens com roupas brilhantes."), { tr: "funde", pausa: 0.4 }),
   L24(5, 5, "Cheias de medo,", MAN("Cheias de medo,"), { tr: "funde" }),
-  L24(5, 5, "elas baixaram os olhos para o chão.", MAN("elas baixaram os olhos para o chão.")),
+  L24(5, 5, "elas baixaram o rosto para o chão.", MAN("elas baixaram o rosto para o chão.")),
   L24(5, 5, "Mas eles disseram: “Por que procurais entre os mortos", MAN("Mas eles disseram: “Por que procurais entre os mortos"), { tr: "luz" }),
   L24(5, 5, "aquele que está vivo?", MAN("aquele que está vivo?"), { pausa: 0.5 }),
   L24(6, 6, "Ele não está aqui. Ressuscitou!", MAN("Ele não está aqui. Ressuscitou!”"), { tr: "luz", musica: "gloria", pausa: 0.6, som: [[0.2, "coro"], [0.6, "passaros"]] }),
@@ -75,7 +75,7 @@ const planos = [
     return horto(c, t, "ouro", { tumulo: [1130, 1150, 1.15, 1, 0.6], semCruz: 1 }) + cam(c, D("pedro", x, 1255, 2.3, t, { anda: "corre", cara: "surpresa", olhar: 0.8 }) + vezes(5, (i) => { const v = (t * 2.2 + i / 5) % 1; return `<circle cx="${n1(x - 70 - v * 150)}" cy="${n1(1246 - v * 44)}" r="${n1(16 + v * 26)}" fill="#fff3da" opacity="${(0.7 * (1 - v)).toFixed(2)}"/>`; }) + florido(t, 1360, 14, 1.4));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"], [1.1, "passos"]] }),
   L24(14, 12, "Inclinou-se e viu só os lençóis ali deixados.", COR("Viu os lençóis no chão"), { tr: "funde", som: [[0.3, "vento"]] }),
-  L24(14, 12, "Depois foi embora, admirado com o que tinha acontecido.", (t, d) => {
+  L24(14, 12, "Depois voltou para casa, admirado com o que tinha acontecido.", (t, d) => {
     const x = lerp(620, 420, t / d), c = [lerp(600, 500, t / d), 780, 1.05];
     return horto(c, t, "ouro", { tumulo: [980, 1130, 1, 1, 0.8], semCruz: 1 }) + cam(c, D("pedro", x, 1280, 2.45, t, { dir: -1, anda: "anda", pose: "noPeito", cara: [[0, "surpresa"], [1.6, "feliz"]], olhar: [[0, -0.7], [1.6, 0.3]], cima: [[0, 0], [1.6, 0.7]] }) + florido(t, 1370, 14, 1.4)) + bando(700 - t * 90, 420, t, 4, "#fff");
   }, { tr: "funde", pausa: 0.6, som: [[0.2, "passos"], [1, "passaros"]] }),

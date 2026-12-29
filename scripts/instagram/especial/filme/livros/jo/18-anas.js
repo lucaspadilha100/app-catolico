@@ -128,7 +128,7 @@ const planos = [
   J18(13, 20, "Não disse nada em segredo.", (t, d) => conselho([540, 720, 1.4], t, { semLuz: 1 }) + contra(0.15) + clarao(540, 760, 900, 0.95) + PR(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], olhar: 0.4, cima: 0 }), { tr: "funde" }),
 
   J18(14, 21, "Por que perguntas a mim?", (t, d) => conselho([540, 740, 1.3], t) + contra(0.15) + clarao(330, 780, 700, 0.75) + PR(320, 1400, 2.75, t, { fala: [[0, 1], [d - 0.3, 0]], olhar: 0.7 }) + anas18(830, 1400, 2.55, t, { dir: -1, pose: "queixo", olhar: 0.7 }), { tr: "funde" }),
-  JA18(14, 21, "Pergunta aos que me ouviram.", CASA18, { usa: [CASA18, "Pergunta aos que me ouviram.”"], tr: "luz", som: [[0.3, "coro"]] }),
+  JA18(14, 21, "Pergunta aos que ouviram o que eu lhes disse.", CASA18, { usa: [CASA18, "Pergunta aos que me ouviram.”"], tr: "luz", som: [[0.3, "coro"]] }),
   J18(15, 21, "Eles sabem o que eu ensinei.”", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return colinas(c, t, "ouro") + cam(c, clarao(540, 860, 760, 0.7) + P("idosa", 330, 1290, 2.2, t, { pose: "noPeito18", cara: "feliz", fala: 1, olhar: 0.7 }) + P("menino", 560, 1300, 2.2, t, { pose: "maos", cara: "feliz", olhar: -0.4, cima: 0.7 }) + P("menina", 760, 1300, 2.1, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, cima: 0.6 }) + P("homem2", 60, 1260, 2.1, t, { pose: "maos", cara: "feliz", olhar: 0.7 }) + P("mulher", 1000, 1260, 2.1, t, { dir: -1, pose: "noPeito18", cara: "feliz", olhar: 0.7 }));

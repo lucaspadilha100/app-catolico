@@ -67,7 +67,7 @@ const planos = [
   JA(9, 38, "Jesus saiu da sinagoga", [S2, "Assim que saíram da sinagoga,"], { tr: "desliza", musica: "caminho", som: [[0, "porta"], [0.4, "passos"]] }),
   JA(9, 38, "e entrou na casa de Simão.", [S2, "foram à casa de Simão e André,"], { som: [[0, "passos"]] }),
   JA(9, 38, "A sogra de Simão estava com muita febre,", [S2, "A sogra de Simão estava de cama, com febre,"], { tr: "funde", som: [[0.3, "sombra"]] }),
-  JA(9, 38, "e pediram a Jesus que tivesse compaixão dela.", [S2, "e logo falaram dela a Jesus."], { som: [[0.2, "estouro"], [0.7, "estouro"]] }),
+  JA(9, 38, "e pediram a Jesus por ela.", [S2, "e logo falaram dela a Jesus."], { som: [[0.2, "estouro"], [0.7, "estouro"]] }),
   JA(10, 39, "De pé, ele se inclinou sobre ela", [S2, "Ele se aproximou,"], { tr: "desliza", som: [[0.1, "passos"]] }),
   K4(10, 39, "e deu ordem à febre,", (t, d) => {
     const c = vem(t, d, 1.05, 1.16, 540, 820);
@@ -94,7 +94,7 @@ const planos = [
     return aldeia(c, t, "noite", 1) + cam(c, clarao(330, 820, 720, 1) + raios(330, 800, 900, t, 22, 0.4) + fumaca(800 + 60 * u, 1080, 1.5, t * 1.5, 1, 0.8) + fumaca(1010 + 60 * u, 900, 1.2, t * 1.5 + 3, 0.9, 0.8) + fumaca(1190 + 60 * u, 1080, 1.4, t * 1.5 + 6, 0.9, 0.8) + P("jesus", 330, 1215, 2.5, t, { pose: "noPeito", cara: "serio", olhar: 0.7 })) + rajada(t, 8);
   }, { som: [[0.1, "trovao"], [0.6, "vento"]] }),
   JA(14, 41, "Mas Jesus os repreendia", [S2, "E não deixava que os demônios"], { tr: "desliza", som: [[0.3, "sombra"]] }),
-  JA(14, 41, "e não os deixava dizer isso,", [S2, "falassem, porque sabiam quem ele era."], { som: [[0.3, "batida"]] }),
+  JA(14, 41, "e não os deixava falar,", [S2, "falassem, porque sabiam quem ele era."], { som: [[0.3, "batida"]] }),
   K4(14, 41, "porque eles sabiam que ele era o Cristo.", (t, d) => {
     const u = ease((t - 0.2) / 1), c = vem(t, d, 1.02, 1.16, 540, 740);
     return aldeia(c, t, "noite", 1) + cam(c, clarao(540, 780, 500 + 500 * u, 1) + raios(540, 760, 1100 * u, t, 28, 0.5) + fumaca(lerp(200, -200, u), 1050, 1.1, t, 0.8 - 0.4 * u, -1) + fumaca(lerp(880, 1280, u), 1050, 1.1, t + 4, 0.8 - 0.4 * u, 1) + P("jesus", 540, 1240, 2.8, t, { pose: [[0, "peito"], [0.6, "maos"]], cara: "sereno", olhar: 0, cima: 0.2 }));

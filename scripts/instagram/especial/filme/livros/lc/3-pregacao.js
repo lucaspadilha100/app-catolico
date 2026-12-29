@@ -88,7 +88,7 @@ const planos = [
     const c = zum(t, d, 1.08, 1), h = 0.5, l = ease((t - 0.3) / 0.9);
     return colinas(c, t, "ouro") + clarao(980, 420, 900 * l, 0.95 * l) + raios(1000, 400, 1400 * l, t, 24, 0.4 * l) + cam(c, [["idosa", -230], ["homem2", -20], ["mulher2", 190], ["menino", 380], ["idoso", 580], ["mulher", 790], ["soldado", 1000], ["menina", 1190], ["homem", 1380]].map(([p, x], i) => P(p, x, 1215 + (i % 2) * 54, 2, t, { k: i * 1.7, pose: [[0, "parado"], [h + i * 0.05, ["procura", "peito", "maos", "alegria"][i % 4]]], cara: [[0, "feliz"], [h + i * 0.05, i % 2 ? "riso" : "surpresa"]], olhar: [[h, 0], [h + 0.4, 0.8]], cima: [[h, 0], [h + 0.4, 0.6]] })).join(""));
   }, { tr: "luz", som: [[0.4, "coro"]] }),
-  L3(7, 6, "o Salvador enviado por Deus.”", (t, d) => {
+  L3(7, 6, "a salvação de Deus.”", (t, d) => {
     const u = ease(t / d), s = lerp(1.5, 2.7, u), c = [540, 760, 1.02];
     return ceu("ouro") + clarao(540, 620, 1100, 1) + raios(540, 620, 1400, t, 28, 0.55) + monte(980, 24, 1, "#a9cf80") + `<path d="M430 975 H650 L1080 1960 H0Z" fill="#fff3cf"/>` + vezes(10, (i) => { const e = i % 2 ? 1 : -1, y = 1010 + Math.floor(i / 2) * 70; return g(540 + e * (190 + Math.floor(i / 2) * 78), y, 0.9 + Math.floor(i / 2) * 0.16, flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3])); }) + cam(c, P("jesus", 540, lerp(1060, 1260, u), s, t, { anda: "anda", pose: t < d * 0.6 ? undefined : "abre", cara: "feliz", olhar: 0 }));
   }, { tr: "funde", som: [[0.2, "coro"]] }),
@@ -239,15 +239,15 @@ const planos = [
     return margemPerto(c, t, "tarde", legio(0, 470, 1240, 2.5, t, { pose: [[0, "carrega"], [0.9, "peito"]], cara: [[0, "serio"], [0.9, "riso"]], olhar: [[0, 0.2], [0.9, 0.7]], cima: [[0, -0.7], [0.9, 0]], mao: g(20, -16, 0.95, `<path d="M-32 10 Q-44 -30 -14 -42 H14 Q44 -30 32 10 Q0 18 -32 10Z" fill="#8a5a34"/><path d="M-16 -42 H16" stroke="${OURO}" stroke-width="8"/><circle cx="0" cy="-10" r="11" fill="${OURO}"/>`) }) + g(850, 1250, 1.5, vira(ovelha(t * 2))) + P("menino", 160, 1255, 1.95, t, { pose: "alegria", cara: "riso", olhar: 0.6, k: 2 }));
   }, { som: [[0.9, "risada"]] }),
 
-  L3(20, 15, "O povo pensava,", (t, d) => {
+  L3(20, 15, "O povo estava na expectativa,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return margemPerto(c, t, "ouro", batista(540, 1110, 1.9, t, { pose: "ora", cara: "reza", cima: 0.4 }) + povoB(t, 1260, 2.05, [["homem", -260], ["mulher", -20], ["idoso", 200], ["mulher2", 860], ["homem2", 1080], ["idosa", 1320]], (i) => ({ pose: i % 2 ? "maos" : "queixo", cara: i % 2 ? "surpresa" : "serio", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.2, "vento"]] }),
-  L3(20, 15, "e todos supunham no coração,", (t, d) => {
+  L3(20, 15, "e todos se perguntavam no coração", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return margem([560, 740, 1.6], t, "ouro") + cam(c, [["mulher", 230], ["homem2", 800]].map(([p, x], i) => P(p, x, 1430, 2.8, t, { dir: i ? -1 : 1, pose: "noPeito", cara: ["feliz", "surpresa"][i], olhar: 0.4, cima: 0.5, k: i * 4 }) + coracao(x + (i ? 30 : -30), 1080, 0.95 * pop(t, 0.5 + i * 0.35, 0.4), t)).join(""));
   }),
-  L3(20, 15, "que talvez João fosse o Cristo.", (t, d) => {
+  L3(20, 15, "se João não seria o Cristo.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = pop(t, 0.35, 0.5);
     return margemPerto(c, t, "ouro", batista(540, 1240, 2.4, t, { pose: [[0, "peito"], [1.1, "nega"]], cara: [[0, "surpresa"], [1.1, "serio"]], olhar: [[0, -0.5], [1, 0.5]] }) + P("mulher2", 130, 1250, 2, t, { pose: "leva", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + P("homem", 960, 1250, 2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.2, k: 3 })) + letreiro("?", 215, 500, 170 * cl(u), t, 0.35, OURO) + letreiro("?", 870, 500, 170, t, 0.7, OURO);
   }, { som: [[0.4, "estouro"]] }),
@@ -288,11 +288,11 @@ const planos = [
     return ret("#170f2a") + cam(c, `<path d="M-1200 1180 Q540 1130 2300 1190 V2400 H-1200Z" fill="#2c2038"/>` + fogueira(640, 1210, 2.3, t) + g(990, 1280, 1.1, vira(ovelha(t))) + batistaS(200, 1290, 1.95, t, { pose: "peito", olhar: 0.6 })) + multiplica("#ff9a5a", 0.1);
   }, { som: [[0.2, "vento"]] }),
 
-  L3(25, 18, "E assim, nas suas exortações,", (t, d) => {
+  L3(25, 18, "E assim, com muitas outras exortações,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return margemPerto(c, t, "tarde", clarao(540, 700, 520, 0.6) + batista(540, 1130, 2.4, t, { pose: [[0, "prega"], [1, "abre"]], fala: 1, cara: "feliz", olhar: S(t * 1.6) * 0.7 }) + povoB(t, 1270, 1.9, [["idosa", -280], ["homem", -70], ["menina", 130], ["idoso", 300], ["mulher2", 790], ["menino", 960], ["homem2", 1140], ["mulher", 1350]], (i) => ({ ajoelha: i % 3 === 0 ? 1 : 0, pose: "maos", cara: i % 2 ? "feliz" : "riso" })));
   }, { tr: "luz", som: [[0.2, "passaros"]] }),
-  L3(25, 18, "João anunciava ao povo muitas outras coisas.", (t, d) => {
+  L3(25, 18, "João anunciava o Evangelho ao povo.", (t, d) => {
     const x = 240 + t * 190, c = [x + 180, 790, 1.03];
     return margem(c, t, "ouro") + cam(c, `<path d="M-1200 1060 Q300 1020 1100 1070 T3400 1050 V2400 H-1200Z" fill="#c9a062"/>` + batista(x + 330, 1220, 2.35, t, { anda: "anda", pose: "prega", fala: 1, cara: "feliz", olhar: -0.4 }) + ["menino", "mulher", "homem2", "idoso", "menina2", "mulher2"].map((p, i) => P(p, x + 60 - i * 190, 1240 + (i % 2) * 30, 1.9, t, { anda: "anda", cara: i % 2 ? "feliz" : "riso", olhar: 0.7, k: i * 1.7 })).join("") + g(x - 1080, 1270, 1.2, ovelha(t * 3))) + bando(520 + t * 150, 360, t, 6, "#fff");
   }, { tr: "funde", som: [[0.1, "passos"], [0.9, "passos"]] }),

@@ -6,8 +6,7 @@ const mesa24 = (t, x, y, l, meio) => g(x, y, 1, mesaDePao(l, g(-l * 0.86, -24, 1
 const planos = [
   L24(60, 36, "Ainda estavam falando disso,", CEN("Ainda estavam falando disso,"), { tr: "funde", som: [[0.2, "vento"]] }),
   L24(60, 36, "quando o próprio Jesus apareceu no meio deles e lhes disse:", CEN("quando o próprio Jesus apareceu no meio deles e lhes disse:"), { tr: "luz", som: [[0.5, "coro"]] }),
-  L24(60, 36, "“A paz esteja convosco.", CEN("“A paz esteja convosco."), { musica: "gloria" }),
-  L24(60, 36, "Sou eu, não tenhais medo.”", CEN("Sou eu, não tenhais medo.”"), { pausa: 0.6 }),
+  L24(60, 36, "“A paz esteja convosco!”", CEN("“A paz esteja convosco!”"), { musica: "gloria" }),
   L24(61, 37, "Eles ficaram assustados e cheios de medo,", (t, d) => {
     const c = zum(t, d, 1.02, 1.09), tr = S(t * 16) * 2.5;
     return cenaculoNoite([640, 720, 1.3], t, { escuro: 0.35 }) + clarao(540, 700, 900, 0.5) + cam(c, D("mateus", -190, 1290, 2.2, t, { pose: "cobre", cara: "surpresa", olhar: 0.7, cima: 0.4 }) + D("simao", 1290, 1290, 2.2, t, { dir: -1, pose: "abraca", cara: "surpresa", olhar: 0.7, cima: 0.4 }) + D("andre", 190 + tr, 1330, 2.35, t, { pose: "abraca", cara: "surpresa", olhar: 0.6, cima: 0.5 }) + D("natanael", 890 - tr, 1330, 2.35, t, { dir: -1, pose: "tapa", cara: "surpresa", olhar: 0.6, cima: 0.5 }) + D("tiago", 540, 1370 + tr, 2.5, t, { pose: "cobre", cara: "surpresa", olhar: 0, cima: 0.8 }));
@@ -62,14 +61,10 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12, 540, 900);
     return cenaculoNoite([540, 760, 1.2], t) + cam(c, clarao(540, 900, 640, 0.7) + D("tome", 190, 1230, 2.1, t, { pose: "queixo", cara: "surpresa", olhar: 0.4, cima: -0.7 }) + D("natanael", 890, 1230, 2.1, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.4, cima: -0.7 }) + mesa24(t, 540, 1190, 640, g(-150, -50, 1.1, pao(1)) + g(150, -20, 1.2, copo)));
   }, { pausa: 0.5 }),
-  L24(66, 42, "Eles lhe ofereceram um pedaço de peixe assado", (t, d) => {
+  L24(66, 42, "Eles lhe ofereceram um pedaço de peixe assado.", (t, d) => {
     const u = ease(t / 1), c = zum(t, d, 1.02, 1.08, 540, 840);
     return cenaculoNoite([640, 740, 1.25], t) + clarao(540, 860, 760, 0.8) + cam(c, D("andre", 150, 1300, 2.4, t, { pose: "estende", cara: "riso", olhar: 0.6, cima: -0.4 }) + jesus(850, 1300, 2.6, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6, cima: -0.4, luz: 0.7 }) + g(lerp(330, 480, u), 1050, 1, peixeAssado(1.25)) + fumacinha(t, lerp(330, 480, u), 960, 1.1));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
-  L24(66, 42, "e um favo de mel.", (t, d) => {
-    const c = zum(t, d, 1.04, 1.14, 540, 900);
-    return casaDentro([540, 760, 1.4], t, { noite: 1 }) + clarao(540, 900, 760, 0.9) + cam(c, mesa24(t, 540, 1080, 660, g(-250, -84, 1.05, peixeAssado(1)) + g(190, -96, 1.35, favo(1)))) + poeira(t, 14, "#ffe9ae");
-  }, { pausa: 0.4 }),
   L24(67, 43, "Jesus pegou o peixe", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return cenaculoNoite(c, t) + cam(c, jesus(540, 1190, 2.45, t, { pose: "come24", cara: "feliz", fala: S(t * 9) > 0.2 ? 1 : 0, olhar: S(t * 1.6) * 0.5, luz: 0.8 }) + [["pedro", 150, 1], ["joao", 930, -1], ["filipe", -170, 1], ["tiago", 1250, -1]].map(([n, x, l], i) => D(n, x, 1210, 2, t, { dir: l, pose: i % 2 ? "maos" : "peito", cara: i % 2 ? "riso" : "surpresa", olhar: 0.7 })).join("") + mesa24(t, 540, 1190, 900, g(-190, -60, 1, peixeAssado(0.85)) + g(210, -64, 1, favo(0.95))));
@@ -82,11 +77,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.07);
     return cenaculoNoite([540, 740, 1.2], t) + cam(c, jesus(540, 1250, 2.55, t, { pose: [[0, "maos"], [1, "mostraMaos"]], cara: "feliz", fala: [[0, 0], [1, 1]], olhar: S(t * 1.8) * 0.5, luz: 0.8 }) + op((t - 1.1) / 0.4, chagas(540, 1250, 2.55, t)) + D("mateus", 140, 1300, 2.1, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + D("andre", 940, 1300, 2.1, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde", musica: "sereno" }),
-  L24(68, 44, "“Era isto que eu queria dizer,", (t, d) => {
+  L24(68, 44, "“Foi isto que eu vos disse", (t, d) => {
     const c = vai(t, d, 480, 600, 1.03);
     return lembra24(colinas(c, t, "dia") + cam(c, trilha + mestre(540, 1245, 2.35, t, { anda: "anda", pose: "prega", fala: 1, olhar: S(t * 2) * 0.7 }) + D("pedro", 200, 1265, 2.1, t, { anda: "anda", cara: "feliz", olhar: 0.7 }) + D("tiago", 880, 1265, 2.1, t, { anda: "anda", cara: "sereno", olhar: -0.7 }) + D("joao", 1220, 1250, 2, t, { anda: "anda", cara: "feliz", olhar: -0.7 }) + D("andre", -150, 1250, 2, t, { anda: "anda", cara: "feliz", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.2, "passos"], [1.1, "passos"]] }),
-  L24(68, 44, "quando ainda estava convosco e vos falava:", (t, d) => {
+  L24(68, 44, "quando ainda estava convosco:", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return lembra24(cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 70, 800), 0.1) + cam(c, monte(1020, 60, 1.3, "#3a3f6a"), 0.4) + cam(c, `<path d="M-1200 1160 Q540 1110 2300 1160 V2400 H-1200Z" fill="#4a5a52"/>` + clarao(540, 1130, 560, 1) + mestre(540, 1160, 2, t, { pose: "abre", cara: "feliz", fala: 1, olhar: S(t * 2) * 0.6 }) + D("mateus", 190, 1200, 1.85, t, { pose: "maos", olhar: 0.7 }) + D("filipe", 890, 1200, 1.85, t, { dir: -1, pose: "peito", olhar: 0.7 }) + D("natanael", -120, 1240, 1.9, t, { pose: "joelhos", olhar: 0.7 }) + D("simao", 1200, 1240, 1.9, t, { dir: -1, pose: "joelhos", olhar: 0.7 }) + g(540, 1290, 1.3, `<path d="M-90 14 L90 -10 M-90 -10 L90 14" stroke="#6b4426" stroke-width="24" stroke-linecap="round"/>` + g(0, -14, 1.5, chama(t)) + g(-26, -6, 1, chama(t + 1)) + g(26, -6, 1, chama(t + 2)))), 0.45);
   }, { tr: "funde" }),

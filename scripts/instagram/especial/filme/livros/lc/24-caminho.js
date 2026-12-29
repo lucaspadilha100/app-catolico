@@ -103,7 +103,7 @@ const planos = [
   }, { tr: "funde", pausa: 0.5 }),
   L24(32, 24, "Alguns dos nossos foram ao sepulcro", COR("Os dois corriam juntos,"), { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
   L24(32, 24, "e encontraram tudo como as mulheres tinham dito,", COR("que tinha chegado primeiro ao sepulcro."), { tr: "funde" }),
-  L24(32, 24, "mas não encontraram Jesus.”", (t, d) => {
+  L24(32, 24, "mas não viram Jesus.”", (t, d) => {
     const c = zum(t, d, 1.06, 1);
     return estrada(c, t, "tarde") + cam(c, clarao(540, 800, 520, 0.95) + peregrino(540, 1130, 1.75, t, { pose: "acolhe", cara: "feliz", olhar: S(t * 1.8) * 0.6 }) + viajante(0, 215, 1400, 2.65, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.4, cima: -0.6 }) + viajante(1, 865, 1400, 2.65, t, { pose: "noPeito", cara: "triste", olhar: 0.4, cima: -0.6 }) + "");
   }, { tr: "funde", pausa: 0.7 }),

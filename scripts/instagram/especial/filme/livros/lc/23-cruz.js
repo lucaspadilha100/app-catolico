@@ -36,8 +36,7 @@ const planos = [
     return TEMPO([600, 760, 1.3], t, { luz: [800, 420, 800], semCidade: 1 }) + cam(c, cruz2(800, 1010, 1, t, { cabeca: -5 }) + sold(1, 290, 1290, 2.35, t, { pose: [[0, "cruzados"], [0.7, "apontaAlto"]], fala: 1, olhar: 0.7, cima: 0.7 }) + sold(3, 20, 1270, 2.15, t, { pose: "cruzados", olhar: 0.7, cima: 0.6 }));
   }, { tr: "funde" }),
   L23(56, 37, "salva-te a ti mesmo!”", CRU("Se és Filho de Deus, desce da cruz!”"), { tr: "funde", pausa: 0.9, som: [[0.3, "vento"]] }),
-  L23(57, 38, "Acima dele havia uma inscrição", CRU("Nela estava escrito:"), { tr: "funde" }),
-  L23(57, 38, "em letras gregas, latinas e hebraicas:", JO19("Ela estava escrita em hebraico,", 2), { tr: "funde", som: [[0.2, "coro"]] }),
+  L23(57, 38, "Acima dele havia uma inscrição:", CRU("Nela estava escrito:"), { tr: "funde" }),
   L23(57, 38, "“ESTE É O REI DOS JUDEUS.”", (t, d) => {
     const c = [540, 740, lerp(1, 1.08, t / d)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 640, 1000, 1) + raios(540, 640, 1200, t, 28, 0.4) + `<rect x="478" y="-200" width="124" height="2300" fill="#4a3040"/><rect x="-900" y="1010" width="2900" height="118" fill="#4a3040"/>` + g(540, 640, 1.3, placa23(1, (t + 0.25) / (d * 0.55))));

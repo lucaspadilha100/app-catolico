@@ -31,7 +31,6 @@ O teste garante que todo Evangelho que o app mostra de 2025 a 2036 tem a sua.
   para o v. 24, como nas Bíblias de hoje.
 - Lc 24,44: segue o Figueiredo ("Isto que estais vendo é o que queriam
   dizer…"), mais solto que o latim.
-- Lc 16,22: "foi sepultado no inferno", fiel ao Figueiredo e à Vulgata.
 
 ## Lucas 1 a 6 (LUK-1)
 - Toques de um dia só (conferido: cada trecho cai só nesse dia): Mãe de Deus

@@ -16,11 +16,11 @@ const balanca5 = (a, e, d) => { const q = (l) => { const x = l * 300 * C(a), y =
 const peso5 = (t, u) => vezes(9, (i) => { const v = cl(u * 1.6 - i * 0.07); return `<circle cx="${n1(S(i * 2.1) * 90 + S(t * 2 + i) * 16 * v)}" cy="${n1(-30 - (i % 3) * 34 - 430 * v)}" r="${n1((46 + (i % 3) * 12) * (1 - 0.7 * v))}" fill="#4a4a66" opacity="${(0.8 * (1 - v)).toFixed(2)}"/>`; });
 
 const planos = [
-  L5("a", 17, "Certo dia, Jesus estava sentado, ensinando.", (t, d) => {
+  L5("a", 17, "Certo dia, Jesus estava ensinando.", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return sala5(c, t) + cam(c, sentado5(540, 1240, 1.6) + J(540, 1200, 2.3, t, { ajoelha: 1, pose: "prega", fala: 1, cara: "riso", olhar: S(t * 2.2) * 0.6 }) + quem("menina", 215, 1265, 2.2, t, { ajoelha: 1, pose: "maos", cara: "riso", olhar: 0.7, cima: 0.5 }) + quem("rapaz", 870, 1265, 2.2, t, { dir: -1, ajoelha: 1, pose: "queixo", cara: "riso", olhar: 0.7, cima: 0.5 }) + quem("mara", -200, 1240, 2, t, { pose: "peito", cara: "feliz", olhar: 0.6 }) + quem("dan", 1290, 1240, 2, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }));
   }, { tr: "luz", musica: "sereno", som: [[0.4, "coro"]] }),
-  L5("b", 17, "Também estavam sentados ali", (t, d) => {
+  L5("b", 17, "Estavam sentados ali", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return sala5([360, 760, 1.15], t) + cam(c, quem("dan", 230, 1240, 2.2, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: [[0, -0.4], [0.8, 0.8]] }) + quem("idosa", 540, 1240, 2.15, t, { ajoelha: 1, pose: "peito", cara: "feliz", olhar: [[0, -0.4], [0.8, 0.8]] }) + quem("rapaz", 830, 1255, 2.3, t, { ajoelha: 1, pose: "ombrinhos", cara: "surpresa", olhar: 0.8 }) + quem("rute", -90, 1240, 2.1, t, { ajoelha: 1, pose: "maos", cara: "feliz", olhar: 0.7 }) + doutores(t, [[3, 1210], [0, 1450]], 1230, 2.1, { ajoelha: 1, pose: "maos", olhar: 0.3 }));
   }, { tr: "desliza", som: [[0.3, "passos"]] }),

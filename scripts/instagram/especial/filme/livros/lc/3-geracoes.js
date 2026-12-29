@@ -170,5 +170,5 @@ const planos = [
   lista(38, 5, ["Enós"], cenaTronco),
   so(38, "Set", cSet, { tr: "funde", som: [[0.3, "risada"]], pausa: 0.7 }),
   so(38, "Adão", cAdao, { tr: "luz", musica: "gloria", som: [[0.2, "passaros"]], pausa: 0.9 }),
-  { f: 38, ref: "Lc 3,38", t: "que foi criado por Deus.", d: cDeus, tr: "luz", som: [[0.1, "vento"], [0.7, "coro"]], pausa: 1.2 },
+  { f: 38, ref: "Lc 3,38", t: "filho de Deus.", d: cDeus, tr: "luz", som: [[0.1, "vento"], [0.7, "coro"]], pausa: 1.2 },
 ];

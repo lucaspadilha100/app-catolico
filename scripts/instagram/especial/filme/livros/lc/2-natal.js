@@ -11,7 +11,7 @@ const planos = [
     return palacio(c, t) + cam(c, P("soldado", 120, 1235, 2.1, t, { pose: "parado", cara: "serio", olhar: 0.4 }) + P("soldado", 960, 1235, 2.1, t, { dir: -1, pose: "parado", cara: "serio", olhar: 0.4, k: 4 }) + augusto(540, 1245, 2.3, t, { pose: [[0, "peito"], [0.6, "ergue7"]], mao: t > 0.6 ? g(0, -10, 1, rolinho("#7a2f86"), 20) : "", fala: 1, olhar: 0.2 })) + nomeL("Augusto", 540, 420, 150, t, 0.6);
   }, { musica: "caminho", tr: "luz", som: [[0.3, "vento"], [0.7, "estouro"]] }),
   L2("a", 1, "que mandava fazer um censo em todo o mundo.", (t, d) => ret("#4f7fae") + clarao(540, 780, 900, 0.7) + g(0, 0, 1, mundo2(540, 860, 320, t, { giro: 14, pose: "peito", cara: "feliz" })) + vezes(5, (i) => { const u = cl((t - 0.2 - i * 0.12) / 0.7), a = -2.6 + i * 0.52; return u > 0 ? g(540 + C(a) * 430 * u, 760 + S(a) * 330 * u, 0.9 * u, rolinho("#7a2f86"), i * 30 - 60) : ""; }), { som: [[0.2, "vento"], [0.6, "passos"]] }),
-  L2("a", 2, "Este primeiro censo foi feito por Cirino,", (t, d) => {
+  L2("a", 2, "Este primeiro censo foi feito quando Quirino era", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return palacioDavi(c, t) + cam(c, mesaLista(t, 540, 1230, 1.6, cirino(540, 1230, 2.3, t, { pose: "escreve", cima: -0.5, olhar: 0.2 })) + P("homem", 180, 1240, 2.05, t, { pose: "leva7", mao: g(-20, 10, 0.8, rolinho()), cara: "feliz", olhar: 0.6 }) + P("soldado", 930, 1240, 2.05, t, { dir: -1, pose: "parado", olhar: 0.5 })) + nomeL("Cirino", 540, 420, 160, t, 0.7);
   }, { tr: "funde", som: [[0.4, "vento"]] }),

@@ -118,7 +118,7 @@ const parte: ParteDasReflexoes = {
     "LUK 13:22-30": {
       paragrafos: [
         "A caminho de Jerusalém, alguém pergunta a Jesus: “Senhor, são poucos os que se salvam?” Jesus não dá números. Responde com um convite urgente: “Esforçai-vos para entrar pela porta estreita.” E fala de pessoas que ficam do lado de fora, batendo, alegando que comeram e beberam na presença do dono da casa e o ouviram ensinar nas praças. A resposta é dura: “Não sei de onde sois.”",
-        "Estar perto de Jesus, sentar à mesma mesa, ouvir a sua palavra, não basta se a vida não muda. A porta é estreita porque exige conversão, renúncia ao pecado, perseverança. Mas a mesa do Reino é larga: virão muitos do oriente e do ocidente, do norte e do sul, e se sentarão à mesa no Reino de Deus. E haverá surpresas: últimos que serão primeiros, primeiros que serão últimos.",
+        "Estar perto de Jesus, sentar à mesma mesa, ouvir a sua palavra, não basta se a vida não muda. A porta é estreita porque exige conversão, renúncia ao pecado, perseverança. Mas a mesa do Reino é larga: virão pessoas do oriente e do ocidente, do norte e do sul, e se sentarão à mesa no Reino de Deus. E haverá surpresas: últimos que serão primeiros, primeiros que serão últimos.",
         "É uma palavra para nós que frequentamos a igreja. Missa, novenas e devoções são caminho, não garantia automática. O que o Senhor pergunta é se as nossas obras se parecem com ele. A porta estreita se atravessa um dia de cada vez, com a ajuda da graça, na confissão, no perdão, na fidelidade às pequenas coisas.",
       ],
       pergunta: "O que em mim ainda é largo demais para passar pela porta estreita?",
@@ -309,7 +309,7 @@ const parte: ParteDasReflexoes = {
     },
     "LUK 11:42-46": {
       paragrafos: [
-        "Jesus dirige palavras duras aos fariseus e aos doutores da lei. Os fariseus pagam o dízimo de cada erva da horta, a hortelã, a arruda, e desprezam a justiça e o amor de Deus. Gostam dos primeiros lugares e das saudações em público. E os doutores carregam os outros de obrigações que eles mesmos não aliviam nem com um dedo.",
+        "Jesus dirige palavras duras aos fariseus e aos doutores da lei. Os fariseus pagam o dízimo de cada erva da horta, a hortelã, a arruda, e desprezam a justiça e o amor de Deus. Gostam dos primeiros lugares e das saudações em público. E os doutores carregam os outros com fardos em que eles mesmos não tocam nem com um dedo.",
         "Jesus não diz que o dízimo é inútil: “Era isto que devíeis praticar, sem deixar de fazer o resto.” O problema é a inversão. O detalhe ganha mais importância que o essencial, e a religião vira vitrine ou peso sobre os outros. Ele compara essa atitude a sepulcros que não aparecem, sobre os quais se caminha sem saber.",
         "Essas palavras não são só para os fariseus daquele tempo. Todo cristão pode cair nisso: ser rigoroso com os outros e indulgente consigo, cuidar das regras e esquecer a misericórdia. A pergunta é se a nossa fé alivia ou pesa na vida dos que estão perto de nós.",
       ],
@@ -463,7 +463,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Depois que os mensageiros de João partem, Jesus fala dele às multidões. O que foram ver no deserto? Não uma cana agitada pelo vento, nem um homem de roupas finas. Foram ver um profeta, e mais do que profeta: o mensageiro enviado à frente para preparar o caminho do Senhor.",
         "Jesus diz que entre os nascidos de mulher não há profeta maior do que João. E logo acrescenta: “o menor no Reino de Deus é maior do que ele.” Em João termina o ciclo dos profetas (CIC 719); nós, pelo Batismo, entramos no Reino que ele anunciou. É uma graça imensa e uma responsabilidade.",
-        "O povo e os publicanos que receberam o batismo de João deram glória a Deus; os fariseus e os doutores da lei desprezaram o desígnio de Deus. João preparou corações humildes. Também nós preparamos a vinda do Senhor quando deixamos de ser cana que o vento leva e assumimos com firmeza a conversão.",
+        "O povo e os publicanos que receberam o batismo de João reconheceram que Deus é justo; os fariseus e os doutores da lei desprezaram o desígnio de Deus. João preparou corações humildes. Também nós preparamos a vinda do Senhor quando deixamos de ser cana que o vento leva e assumimos com firmeza a conversão.",
       ],
       pergunta: "O que em mim ainda é como cana agitada pelo vento e precisa de firmeza?",
     },

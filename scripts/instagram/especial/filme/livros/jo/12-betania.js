@@ -58,7 +58,7 @@ const planos = [
   }, { tr: "luz", som: [[0.2, "agua"], [1, "coro"]] }),
   Q12(3, 3, "e os enxugou com os cabelos.", outra(CEIA[6].d, { z: [1.06, 1.14], em: [600, 900] }), { som: [[0.3, "vento"]] }),
   Q12(3, 3, "E a casa inteira", outra(CEIA[7].d, { z: [1.35, 1.12], em: [560, 860], vai: [540, 830] }), { tr: "funde", som: [[0.4, "vento"]] }),
-  Q12(3, 3, "ficou cheia do cheiro do perfume.", (t, d) => {
+  Q12(3, 3, "se encheu com o aroma do perfume.", (t, d) => {
     const c = zum(t, d, 1.12, 1.02);
     return porta12(c, t, "tarde", clarao(540, 960, 380, 0.95)) + cam(c, op(0.95, aroma(540, 1000, t, 6, 320) + aroma(540, 760, t + 0.7, 7, 700) + aroma(560, 520, t + 0.3, 6, 900)) + [["menina2", 250, 1], ["menino2", 420, 1], ["menino", 850, -1]].map(([n, x, e], i) => P(n, x, 1260 + (i % 2) * 20, 2.35, t, { dir: e, pose: "maos", cara: t > 0.5 + i * 0.25 ? "reza" : "surpresa", cima: [[0, 0], [0.6 + i * 0.25, 0.6]], olhar: 0.5, k: i * 2 })).join("") + P("idosa", 1040, 1240, 1.95, t, { dir: -1, pose: "peito", cara: t > 1 ? "reza" : "surpresa", cima: 0.4, olhar: 0.6 }) + g(80, 1270, 1.2, ovelha(t))) + petalas(t, 18, "#ffe0a0");
   }, { som: [[0.2, "vento"], [0.9, "coro"]] }),

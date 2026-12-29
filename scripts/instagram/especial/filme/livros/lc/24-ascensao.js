@@ -82,8 +82,4 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return templo24([540, 720, 1.2], t, "ouro") + cam(c, doAlto(t, 540, 1, 1.2) + P("maria", 540, 1245, 2.2, t, { pose: "ora", cara: "feliz", cima: 0.8 }) + [["pedro", 230, 1300, 2.1, "ergue"], ["joao", 855, 1300, 2.1, "ergue"], ["andre", -110, 1255, 1.95, "bencao"], ["tiago", 1190, 1255, 1.95, "bencao"]].map(([n, x, y, s, p]) => D(n, x, y, s, t, { dir: x < 540 ? 1 : -1, pose: p, cara: "riso", fala: S(t * 4 + x) > 0 ? 1 : 0, olhar: 0.3, cima: 0.8 })).join(""));
   }, { tr: "funde", som: [[0.2, "coro"]] }),
-  L24(87, 53, "Amém.", (t, d) => {
-    const c = zum(t, d, 1, 1.05);
-    return cam(c, ceu("ouro"), 0.08) + clarao(540, 700, 1200, 1) + raios(540, 700, 1700, t, 36, 0.5) + cam(c, [[-120, 1130, 2.4], [330, 1220, 2.6], [780, 1220, 2.6], [1230, 1130, 2.4]].map(([x, y, s], i) => nuvem(x + S(t * 0.6 + i) * 20, y, s, 1, "#fffaf0")).join("") + jesus(540, 1160, 2.5, t, { pose: "bencao", cara: "riso", luz: 1.1 }) + chagasNoAlto(540, 1160, 2.5, t) + [[120, 1190, 1.9], [960, 1190, 1.9]].map(([x, y, s], i) => nuvem(x + S(t + i) * 14, y, s, 1, "#ffffff")).join(""));
-  }, { tr: "luz", pausa: 1.4, som: [[0.1, "coro"]] }),
 ];

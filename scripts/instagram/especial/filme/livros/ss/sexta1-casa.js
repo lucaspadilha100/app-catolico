@@ -27,7 +27,7 @@ const planos = [
   S1(7, 6, "Jo 18,19", "sobre os seus discípulos e sobre o que ele ensinava.", (t, d) => conselho([540, 740, 1.35], t) + clarao(430, 900, 560, 0.35) + chefe(0, 330, 1470, 2.75, t, { pose: "queixo", fala: 1, olhar: 0.8, cima: 0.5 }) + sonho(690, 470, 1.12 * pop(t, 0.15, 0.5), "s1a", `<rect x="-300" y="-220" width="600" height="440" fill="#bfe6f5"/><path d="M-300 90 Q-60 40 300 100 V230 H-300Z" fill="#b9d08a"/>` + ap("pedro", -205, 196, 0.86, t, { olhar: 0.7 }) + ap("joao", -110, 206, 0.84, t, { olhar: 0.7 }) + J(18, 200, 1.02, t, { pose: "prega", fala: 1 }) + ap("tiago", 138, 206, 0.84, t, { dir: -1, olhar: 0.7 }) + ap("andre", 228, 196, 0.86, t, { dir: -1, olhar: 0.7 }), -1)),
   S1(8, 8, "Jo 18,20", "Jesus respondeu: “Eu falei ao mundo diante de todos.”", emDois(0.4, (t, d) => conselho([540, 720, 1.4], t, { semLuz: 1 }) + contra(0.2) + clarao(540, 760, 860, 0.85) + PR(540, 1480, lerp(3.2, 3.3, t / d), t, { fala: [[0, 0], [0.9, 1]], olhar: [[0, 0.4], [0.9, 0.5]], cima: 0 }), (t, d) => pregacao([540, 790, lerp(1, 1.08, t / d)], t)), { tr: "funde", som: [[1.8, "passaros"]] }),
   S1(9, 9, "Jo 18,21", "“Por que perguntas a mim?", (t, d) => conselho([540, 740, 1.3], t) + contra(0.15) + clarao(690, 780, 700, 0.75) + PR(700, 1400, 2.8, t, { dir: -1, fala: [[0, 1], [d - 0.3, 0]], olhar: 0.7 }) + chefe(0, 190, 1400, 2.6, t, { pose: "queixo", olhar: 0.7 }), { tr: "funde" }),
-  S1(10, 10, "Jo 18,21", "Pergunta aos que me ouviram.”", (t, d) => {
+  S1(10, 10, "Jo 18,21", "Pergunta aos que ouviram o que eu lhes disse.”", (t, d) => {
     const c = [lerp(420, 660, ease(t / d)), 800, 1.1];
     return colinas([540, 740, 1.15], t, "ouro") + cam(c, clarao(540, 800, 700, 0.5) + [2, 0, 5, 3, 1, 6, 4, 0].map((k, i) => ouvinte(k, -260 + i * 230, 1235 + (i % 2) * 34, [2.1, 2, 2.1][i % 3], t, { dir: i % 2 ? -1 : 1, olhar: 0, cima: 0, pose: ["noPeito1", "ora", "maos", "noPeito1"][i % 4], cara: i % 3 ? "feliz" : "sereno" })).join(""));
   }, { tr: "luz", pausa: 0.5, som: [[0.3, "coro"]] }),
@@ -134,7 +134,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return paredeDeSombra(t) + cam(c, sombras(t, [[-160, 1, "maos"], [90, 1, "abraca"], [990, -1, "abraca"], [1240, -1, "maos"]], 1200, lerp(2.2, 2.45, t / d), 0.62) + luzDele(540, 1235, 2.1, t, { inclina: 5 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  S1(39, 39, "Lc 22,64", "Cobriam os olhos dele, batiam no seu rosto", (t, d) => {
+  S1(39, 39, "Lc 22,64", "Cobriam os olhos dele", (t, d) => {
     const u = ease((t - 0.1) / 1.1);
     return paredeDeSombra(t) + clarao(540, 700, 800, 0.8) + luzDele(540, 1400, 2.9, t) + g(540, lerp(140, 740, u), 1, `<path d="M-262 40 Q-280 -290 0 -300 Q280 -290 262 40 Q${n1(290 + S(t * 4) * 10)} 170 ${n1(300 + S(t * 4) * 10)} 250 Q150 210 0 262 Q-150 210 ${n1(-300 + S(t * 4) * 10)} 250 Q-290 170 -262 40Z" fill="#8371ab"/><path d="M-150 -210 Q-190 0 -170 200 M-20 -260 Q-40 0 0 220 M140 -220 Q190 0 180 200" stroke="#66578f" stroke-width="14" fill="none" stroke-linecap="round"/>`) + clarao(540, 760, 420, 0.35 * u);
   }, { som: [[0.4, "sombra"]] }),

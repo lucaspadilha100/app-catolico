@@ -281,7 +281,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return salaZ([540, 760, 1.5], t, "ouro") + ceuDoPai(t, 0.5) + cam(c, quem("isa", 540, 1490, 3.3, t, { pose: "ora", cara: [[0, "reza"], [0.8, "riso"]], fala: [[0, 1], [2, 0]], cima: 0.6, olhar: 0.1 }));
   }, { tr: "luz", som: [[0.2, "vento"]] }),
-  L1("a", 25, "quando quis tirar de mim a humilhação que eu sofria", (t, d) => {
+  L1("a", 25, "quando olhou para mim, para tirar a humilhação que eu sofria", (t, d) => {
     const c = zum(t, d, 1.08, 1), u = ease((t - 0.5) / 1.3);
     return salaZ(c, t, "dia") + `<rect width="1080" height="1920" fill="#2a2448" opacity="${(0.62 * (1 - u)).toFixed(2)}"/>` + cam(c, clarao(540, 860, 700 * u, 0.9) + raios(540, 860, 760 * u, t, 24, 0.35) + op(1 - u, g(0, -260 * u, 1, `<path d="M330 1000 Q300 480 540 470 Q780 480 750 1000 Q640 1040 540 1000 Q420 1040 330 1000Z" fill="#6d6a86" opacity=".85"/>`)) + quem("isa", 540, 1250, 2.5, t, { pose: [[0, "peito"], [1, "abre"]], cara: [[0, "triste"], [1, "riso"]], cima: [[0, -0.7], [1.2, 0.5]] }));
   }, { som: [[0.6, "vento"]] }),

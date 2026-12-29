@@ -20,7 +20,7 @@ const planos = [
     const c = [540, 780, lerp(1.08, 1, ease(t / d))], u = sai(t / 0.9);
     return campoL(c, t) + clarao(540, 560, 800 * u, 1) + raios(540, 560, 900 * u, t, 26, 0.5) + cam(c, anjo2(540, lerp(420, 860, u), 2 * pop(t, 0.05, 0.7), t, { pose: "abre" }) + grupo(t, 1245, 1.9, { pose: [[0, "leva7"], [0.4, "abre"]], cara: "surpresa" }, { pose: [[0, "maos"], [0.5, "alegria"]], cara: "surpresa" }, { pose: [[0, "maos"], [0.4, "bocaL"]], cara: "surpresa" }) + g(-40, 1240, 1.3, ovelha(t * 3)) + g(1130, 1240, 1.3, ovelha(t * 3, 2)));
   }, { musica: "gloria", tr: "luz", som: [[0.1, "coro"], [0.3, "estouro"]] }),
-  L2("a", 9, "e a luz de Deus brilhou ao redor deles.", (t, d) => {
+  L2("a", 9, "e a glória do Senhor brilhou ao redor deles.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = ease(t / 1.2);
     return campoL(c, t, u > 0.4 ? "luz" : "noite") + ceuDoPai(t, u) + clarao(540, 760, 1100 * u, 1) + cam(c, grupo(t, 1245, 2.15, { pose: "abre", cara: "surpresa" }, { pose: "cobre", cara: "surpresa" }, { pose: "alegria", cara: "surpresa" }) + g(-60, 1240, 1.35, ovelha(t)) + g(1150, 1240, 1.35, ovelha(t, 2))) + ret("#fff6d8", 0.5 * S(cl(t / 0.8) * PI));
   }, { som: [[0.2, "coro"]] }),

@@ -246,7 +246,7 @@ const parte: ParteDasReflexoes = {
     "LUK 21:34-36": {
       paragrafos: [
         "As últimas palavras do discurso de Jesus sobre o fim são um conselho prático: “Tomai cuidado!”. O perigo apontado não é nada de espetacular; é o coração ficar pesado com os excessos da comida e da bebida e com as preocupações desta vida. Não é preciso um pecado grave para nos afastar de Deus: basta viver distraído.",
-        "Por isso Jesus pede: “Vigiai, pois, e orai em todo tempo.” A vigilância cristã não é medo nem ansiedade; é manter o coração acordado pela oração, para que aquele dia não nos apanhe de surpresa. O objetivo é poder “vos apresentar com confiança diante do Filho do Homem”.",
+        "Por isso Jesus pede: “Vigiai, pois, e orai em todo tempo.” A vigilância cristã não é medo nem ansiedade; é manter o coração acordado pela oração, para que aquele dia não nos apanhe de surpresa. O objetivo é poder “vos apresentar de pé diante do Filho do Homem”.",
         "Um coração pesado não reza. Um pouco mais de sobriedade na mesa, no uso do celular e da televisão, nas preocupações que alimentamos, abre espaço para Deus. Um momento de oração ao acordar e outro antes de dormir já mudam o rumo do dia.",
       ],
       pergunta: "O que está deixando o meu coração pesado e me impede de rezar?",
