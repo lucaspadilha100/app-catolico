@@ -98,7 +98,7 @@ const planos = [
     const h = d * 0.4, c = chaves(t, [[0, 700, 790, 1.2], [d, 560, 780, 1.04]]);
     return noMar(c, t, "tarde", aBordo(t, [["andre", -205, { pose: "boca", cara: [[0, "serio"], [h, "surpresa"]], olhar: [[0, 0.3], [h, 0.8]] }], ["tiago", -115, { pose: [[0, "boca"], [h, "peito"]], cara: [[0, "serio"], [h, "surpresa"]], olhar: [[0, -0.8], [h, 0.8]] }], ["pedro", -10, { pose: [[0, "boca"], [h, "maos"]], cara: [[0, "serio"], [h, "riso"]], olhar: [[0, -0.8], [h, 0.8]] }], ["jesus", 170, { dir: t < h * 0.8 ? 1 : -1, pose: [[0, "parado"], [h, "oferece"]], fala: [[0, 0], [h + 0.3, 1]], cara: [[0, "feliz"], [h, "serio"]], olhar: 0.7 }]]));
   }, { tr: "funde", musica: "sereno", som: [[0.3, "agua"]] }),
-  V8(7, 17, "“Por que estais pensando que é por não terdes pão?", (t, d) => {
+  V8(7, 17, "“Por que discutis por não terdes pão?", (t, d) => {
     const c = [540, 760, 1], l = [["andre", -205], ["tiago", -105], ["pedro", 0]];
     return noMar(c, t, "tarde", aBordo(t, [...l.map(([n, x], i) => [n, x, { pose: "maos", cara: "surpresa", olhar: [[0, -0.4], [0.5 + i * 0.2, 0.7]], cima: 0.6 }]), ["jesus", 172, { dir: -1, pose: [[0, "maos"], [d * 0.55, "peito"]], fala: 1, cara: "serio", olhar: 0.7, cima: 0.3 }]])) + cam(c, l.map(([n, x], i) => pensa(140 + i * 215, 470 - (i % 2) * 110, 0.85 * pop(t, 0.2 + i * 0.3, 0.3), g(0, 4, 1.7, pao(), S(t * 4 + i) * 12))).join(""));
   }, { som: [[0.4, "batida"], [0.8, "batida"]] }),
@@ -143,7 +143,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 940, 2.2], [d * 0.8, 540, 760, 0.95]]);
     return ermo(c, t, "ouro") + cam(c, `<path d="M-1200 640 Q540 520 2300 640 V2400 H-1200Z" fill="#eebf78"/>` + povo(t, 660, 1230, 12, 0.35, 1.1, { de: () => -900, ate: 2000, senta: 1, bracos: 1 }) + clarao(540, 1090, 300, 0.7) + P("jesus", 540, 1220, 1.6, t, { pose: "abre", cara: "riso" })) + letreiro("4.000", 540, 340, 200, t, 0.35, "#fff", 0.06, 0.52);
   }, { som: [[0.2, "vento"], [0.5, "estouro"]] }),
-  V8(10, 20, "quantos cestos de pedaços recolhestes?”", (t, d) => {
+  V8(10, 20, "quantos cestos cheios de pedaços recolhestes?”", (t, d) => {
     return mar([560, 760, 1.25], t, { ceu: "tarde" }) + clarao(730, 760, 620, 0.5) + ap("pedro", 215, 1460, 2.8, t, { pose: "conta", cara: "surpresa", olhar: 0.5, cima: 0.8 }) + P("jesus", 710, 1500, 3.3, t, { dir: -1, pose: [[0, "maos"], [0.8, "peito"]], fala: 1, cara: "feliz", olhar: 0.7 }) + vezes(3, (i) => g(130 + i * 170, 600 - (i % 2) * 70 + S(t * 4 + i) * 12, 0.55 * pop(t, 0.3 + i * 0.3, 0.3), cestao("")));
   }, { tr: "funde", som: [[0.5, "batida"], [1.1, "batida"]] }),
   V8(10, 20, "Eles responderam: “Sete.”", (t, d) => {

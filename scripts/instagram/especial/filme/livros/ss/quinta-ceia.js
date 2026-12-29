@@ -55,7 +55,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12), u = ease((t - 0.15) / 0.8);
     return cenaculo(c, t, { luz: 0.5 }) + cam(c, ap("tadeu", 1240, 1180, 1.8, t, { dir: -1, ...adoram("", 1) }) + ap("tome", 1070, 1190, 1.85, t, { dir: -1, ...adoram("", 0) }) + ap("andre", -100, 1185, 1.8, t, adoram("", 0)) + ap("filipe", 90, 1190, 1.85, t, adoram("", 1)) + ap("tiago", 940, 1230, 1.95, t, { dir: -1, pose: "ora", cara: "feliz", olhar: 0.7 }) + J(370, 1225, 2.4, t, { pose: [[0, "maos"], [0.15, "oferece"]], fala: [[0, 0], [0.9, 1]], cara: "feliz", olhar: 0.7 }) + ap("joao", 780, 1215, 2.05, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7, cima: 0.1 }) + toalha(1100, servida(t, 1100)) + clarao(lerp(600, 640, u), 930, 230, 0.8) + g(lerp(610, 650, u), 925, 0.85, meio(1)));
   }, { tr: "funde" }),
-  L(8, "Lc 22,19", "“Este é o meu corpo,", (t, d) => {
+  L(8, "Lc 22,19", "“Isto é o meu corpo,", (t, d) => {
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1, 1.1, 540, 820);
     return penumbra(t, c, 0.55) + cam(c, clarao(540, 560, 1100 * (0.7 + 0.3 * u), 1) + raios(540, 540, 1500 * u, t, 36, 0.6) + doze(t, (n, i) => ({ ...adoram(n, i), cara: n === "judas" ? "triste" : adoram(n, i).cara, cima: n === "judas" ? -0.6 : 0.6 })) + santo(t, 540, 470, 320, 1) + J(540, 1200, 2.15, t, { pose: "eleva", cara: "feliz", fala: 1, olhar: 0 }) + toalha(1050, servida(t, 1050)) + g(540, 474, 1.3, azimo()));
   }, { tr: "luz", som: [[0, "coro"]] }),

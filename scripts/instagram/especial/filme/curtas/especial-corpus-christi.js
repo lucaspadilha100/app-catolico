@@ -18,7 +18,7 @@ const planos = [
   K(1, "É para Alguém passar. Quem?", ruaDaFesta("dia", { y0: 1080, y1: 1900 }), (t) => povo(t, [["menino", 200, 2.8], ["menina2", 880, 2.8]], () => ({ cara: "surpresa", olhar: 0.6, cima: 0.2, pose: "peito" }), 1270), { z: [1, 1.12, 540, 860], tr: "funde" }),
   K(2, "É Jesus!", ceuLuz("tarde", 700, 900), (t) => custodiaDeLuz(t, 540, 1200, 2.5), { z: [1, 1.12, 540, 760], tr: "luz", som: [[0.05, "coro"]] }),
   K(2, "Na última ceia, ele tomou o pão e disse:", casaDe(1), (t) => ceiaDoSenhor(t, P("jesus", 540, 1130, 1.9, t, { k: 1, cara: "reza", cima: 0.4, pose: "ergue" }) + g(540, 575, 0.95, pao())), { z: [1, 1.08, 540, 860], tr: "funde" }),
-  K(2, "“Este é o meu corpo, que é dado por vós.”", casaDe(1), (t) => clarao(540, 760, 620, 0.8) + P("jesus", 540, 1290, 3, t, { k: 1, cara: "feliz", fala: 1, pose: "maos" }) + g(540, 900, 1.6, pao()), { z: [1, 1.1, 540, 800], tr: "luz", som: [[0.1, "coro"]] }),
+  K(2, "“Isto é o meu corpo, que é dado por vós.”", casaDe(1), (t) => clarao(540, 760, 620, 0.8) + P("jesus", 540, 1290, 3, t, { k: 1, cara: "feliz", fala: 1, pose: "maos" }) + g(540, 900, 1.6, pao()), { z: [1, 1.1, 540, 800], tr: "luz", som: [[0.1, "coro"]] }),
   K(2, "“Fazei isto em memória de mim.”", casaDe(1), (t) => ceiaDoSenhor(t, P("jesus", 540, 1130, 1.9, t, { k: 1, cara: "feliz", fala: 1, pose: "maos" })), { z: [1, 1.1, 540, 820], tr: "funde" }),
   K(3, "Por isso, em toda missa, na consagração,", altarDaMissa, (t) => clarao(540, 700, 480, 0.8) + noAltar(t, { cara: "reza", pose: "maos" }) + g(610, 992, 0.8, calice) + velasDoAltar(t), { tr: "desliza" }),
   K(3, "o pão se torna o próprio Jesus,", altarDaMissa, (t) => velasDoAltar(t) + eleva(t), { tr: "luz", som: [[0.1, "coro"]] }),

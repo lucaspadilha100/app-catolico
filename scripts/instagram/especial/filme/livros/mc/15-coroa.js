@@ -10,7 +10,7 @@ const planos = [
     const u = ease(t / d), c = [lerp(480, 560, u), 790, 1.08], x = lerp(180, 520, u);
     return pretorio(c, t, "tarde", { semCortina: 1, porta: "#5f3c44" }) + cam(c, clarao(540, 850, 420, 0.6) + sold(1, x + 270, 1130, 1.9, t, { anda: "anda", olhar: 0.4 }) + clarao(x, 780, 440, 0.6) + preso(x, 1140, 2.1, t, { anda: "anda", olhar: 0.5 }) + sold(3, x - 260, 1150, 1.95, t, { anda: "anda", olhar: 0.5 }));
   }, { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"]] }),
-  V15("16a", "do pátio do Pretório", (t, d) => {
+  V15("16a", "do pátio, isto é, do Pretório,", (t, d) => {
     const c = chaves(t, [[0, 540, 560, 1.12], [d, 540, 790, 1]]);
     return patio(c, t, "tarde") + cam(c, clarao(540, 900, 420, 0.7) + preso(540, 1160, 1.7, t, { olhar: 0 }) + sold(0, 250, 1150, 1.55, t, { olhar: 0.5 }) + sold(2, 830, 1150, 1.55, t, { dir: -1, olhar: 0.5 }));
   }, { som: [[0.6, "porta"]] }),
@@ -42,7 +42,7 @@ const planos = [
     const u = cl((t - 0.3) / 0.6), c = [540, 800, lerp(1, 1.1, t / d)];
     return patio(c, t, "tarde") + multiplica("#6a5a80", 0.5) + cam(c, clarao(340, 960, 460, 0.6) + g(lerp(560, 470, u), lerp(860, 1075, u * u) - 40 * Math.abs(S(u * 9)) * (1 - u), 1.5, cana(1, lerp(-20, -92, u))) + sold(1, 800, 1200, 2.35, t, { pose: [[0, "maos"], [0.7, "nosOlhos"]], cara: "triste", olhar: [[0, -0.5], [0.8, 0.7]], cima: -0.4, inclina: 7 }));
   }, { tr: "funde", som: [[0.7, "sombra"]] }),
-  V15(19, "cuspiam no seu rosto", (t, d) => {
+  V15(19, "cuspiam nele", (t, d) => {
     const c = [540, 780, lerp(1, 1.07, t / d)];
     return parede(t) + vulto(P("soldado", lerp(-80, 20, t / d), 1500, 3.4, t, { pose: "cruzados", olhar: 0.7 }) + P("soldado", lerp(1180, 1070, t / d), 1500, 3.4, t, { dir: -1, pose: "cruzados", olhar: 0.7 }), "#8a5f58") + clarao(540, 760, 760, 0.95) + rei15(540, 1530, 3.4, t, { cara: "reza", inclina: [[0, 0], [d, 5]], cima: -0.2 });
   }, { som: [[0.2, "vento"]] }),

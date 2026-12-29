@@ -36,7 +36,7 @@ const planos = [
   }, { tr: "desliza", som: [[0, "trovao"]] }),
   JA(4, 34, "Que queres conosco, Jesus Nazareno?", [S1, "“Que queres conosco, Jesus Nazareno?"], { som: [[0.1, "sombra"]] }),
   JA(4, 34, "Vieste para nos destruir?", [S1], { som: [[0, "vento"], [1, "coro"]] }),
-  JA(4, 34, "Eu sei quem tu és: és o Santo Deus.”", [S1, "Eu sei quem tu és: és o Santo Deus.”"], { tr: "luz", som: [[0.7, "coro"]] }),
+  JA(4, 34, "Eu sei quem tu és: és o Santo de Deus.”", [S1, "Eu sei quem tu és: és o Santo de Deus.”"], { tr: "luz", som: [[0.7, "coro"]] }),
   JA(5, 35, "Jesus o repreendeu:", [S1, "Jesus o repreendeu:"], { tr: "desliza", som: [[0, "vento"], [0.4, "passos"]] }),
   JA(5, 35, "“Cala-te e sai desse homem!”", [S1], { som: [[0.45, "explosao"]] }),
   K4(6, 35, "O demônio jogou o homem no chão,", (t, d) => {
@@ -59,7 +59,7 @@ const planos = [
     const c = vem(t, d, 1.02, 1.12), q = 0.9;
     return aldeia(c, t) + cam(c, P("menino", 540, 1210 - salto(t, q, 50, 0.5), 2.7, t, { pose: [[0, "peito"], [0.4, "apontaAlto"], [q, "estende"]], fala: 1, cara: "bravo", olhar: 0.6 }) + g(800, 1235, 1.15, ovelha(t)) + P("homem2", 190, 1200, 2.05, t, { pose: "maos", cara: "riso", olhar: 0.7, k: 2 }) + P("mulher2", 985, 1190, 1.95, t, { dir: -1, pose: "cobre", cara: "surpresa", olhar: 0.7, k: 4 }));
   }, { som: [[0.9, "batida"], [1.3, "risada"]] }),
-  JA(7, 36, "aos espíritos impuros,", [S1, "Ele dá ordens com autoridade até aos espíritos impuros,"], { tr: "desliza", som: [[0.5, "vento"]] }),
+  JA(7, 36, "aos espíritos impuros,", [S1, "Ele dá ordens até aos espíritos impuros,"], { tr: "desliza", som: [[0.5, "vento"]] }),
   JA(7, 36, "e eles saem!”", [S1, "e eles lhe obedecem!”"], { tr: "luz", som: [[0, "vento"], [0.5, "coro"]] }),
   JA(8, 37, "E a fama de Jesus corria", [S1, "E a sua fama logo se espalhou"], { tr: "desliza", som: [[0, "passos"], [0.5, "estouro"]] }),
   JA(8, 37, "por todos os lugares da região.", [S1, "por toda a região da Galileia."], { tr: "funde", som: [[0.3, "estouro"], [0.7, "estouro"], [1.1, "estouro"]] }),

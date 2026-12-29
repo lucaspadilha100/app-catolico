@@ -67,7 +67,7 @@ const planos = [
     return pretorio(c, t, "tempestade") + cam(c, clarao(780, 760, 440, 0.8) + preso(780, 1062, 2.1, t, { dir: -1, olhar: 0.3 }) + pilatos(lerp(360, 420, u), 1062, 2.15, t, { anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? "maos" : [[0, "maos"], [2.2, "leva"]], fala: [[0, 0], [1.2, 1]], olhar: [[0, -0.4], [2.4, 0.7]] }) + plateia(t, FILAS, { k: 9 }));
   }, { tr: "funde", som: [[0.2, "passos"]] }),
   S1(125, 124, "Mt 27,22", "que é chamado Cristo?”", (t, d) => pretorio([540, 700, 1.6], t, "tempestade") + clarao(540, 740, 760, 0.95) + feixe(540, 0, 540, 1400, 90, 330, 0.4) + preso(540, 1480, lerp(3.05, 3.2, ease(t / d)), t, { olhar: [[0, -0.3], [0.9, 0]], cima: -0.1 }), { pausa: 0.4 }),
-  S1(126, 126, "Mt 27,23", "Todos responderam: “Seja crucificado!”", (t, d) => {
+  S1(126, 126, "Mt 27,22", "Todos responderam: “Seja crucificado!”", (t, d) => {
     const c = [540, 790, lerp(1.02, 1.1, t / d)];
     return pretorio([540, 740, 1.25], t, "tempestade") + multiplica("#5a5a88", 0.3) + cam(c, vulto(vezes(11, (i) => gente15(-560 + i * 225, 1180 + (i % 2) * 30, 2.5, i + 3, t, { bracos: t > 1.3 ? 0.7 : 0.1 })), "#3a3759") + chefe(1, 60, 1240, 2.15, t, { pose: [[0, "cochicha"], [1.3, "grita"]], fala: [[0, 0], [1.3, 1]], cara: "bravo", olhar: 0.6 }) + chefe(0, 330, 1265, 2.3, t, { pose: [[0, "maos"], [1.3, "grita"]], fala: [[0, 0], [1.3, 1]], cara: "bravo", olhar: 0.6 }) + chefe(2, 1060, 1250, 2.2, t, { dir: -1, pose: [[0, "maos"], [1.3, "grita"]], fala: [[0, 0], [1.3, 1]], cara: "bravo", olhar: 0.6 }) + clarao(720, 940, 300, 0.7) + chora(1, 740, 1290, 2.2, t, { dir: -1, olhar: -0.3 }));
   }, { tr: "funde", pausa: 0.4, som: [[1.3, "trovao"]] }),

@@ -17,11 +17,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1], [d, 580, 780, 1.12]]), h = (i) => 260 * sai((t - 0.7 - i * 0.45) / 0.35);
     return trigal(c, t, clarao(560, 860, 520, 0.6) + P("jesus", 560, 1200, 2.15, t, { pose: [[0, "abre"], [2.4, "peito"]], cara: [[0, "feliz"], [2.2, "riso"]], olhar: [[0, 0], [1.2, -0.7], [2, 0.7], [3, 0]] }) + P("pedro", 190, 1500 - h(0), 2.1, t, { cara: "riso", pose: "ergue", olhar: 0.4, k: 9, mao: espiga(t, 0, 60) }) + moco(930, 1500 - h(1), 2.05, t, { dir: -1, cara: [[0, "surpresa"], [2, "riso"]], pose: "ergue", olhar: 0.4, mao: espiga(t, 2, 60) }), { ceu: "ouro" });
   }) },
-  { f: 1, ref: "Mc 2,23", t: "Aconteceu outra vez que o Senhor passava", som: [[0, "passos"], [1, "passaros"]], d: (t, d) => {
+  { f: 1, ref: "Mc 2,23", t: "Num dia de sábado, o Senhor passava", som: [[0, "passos"], [1, "passaros"]], d: (t, d) => {
     const x = 180 + t * 190, c = [x + 200 - t * 40, 800, 1.1];
     return trigal(c, t, clarao(x, 900, 460, 0.65) + P("jesus", x, 1200, 2.15, t, { anda: "anda", pose: "estende", cara: "feliz", olhar: [[0, 0.3], [1.1, 0.8]], cima: -0.3 }) + g(x + 380 + S(t * 3) * 40, 760 + S(t * 5) * 40, 1.1, borboleta(t, "#6c8cff")), { x0: -500 }) + bando(100 + t * 200, 360, t, 4, "#fff");
   } },
-  { f: 1, ref: "Mc 2,23", t: "pelas plantações de trigo num dia de sábado,", tr: "funde", som: [[0.2, "vento"], [1.4, "vento"]], d: (t, d) => {
+  { f: 1, ref: "Mc 2,23", t: "pelas plantações de trigo,", tr: "funde", som: [[0.2, "vento"], [1.4, "vento"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 700, 1.5], [d, 540, 760, 1]]), x = (i) => 640 - i * 105 + t * 45, y = 905;
     return cam(c, ceu("dia"), 0.1) + clarao(820, 330, 460, 0.9) + `<circle cx="820" cy="330" r="60" fill="#fff6d0"/>` + cam(c, nuvem(80 + t * 30, 300, 1), 0.2) + cam(c, monte(860, 50, 1, "#a9c96a"), 0.5) + cam(c, `<path d="M-900 930 Q540 830 2000 950 V2400 H-900Z" fill="#edc256"/>${vezes(9, (i) => `<path d="M-900 ${n1(960 + i * 46)} Q${n1(100 + S(t * 2 + i) * 90)} ${n1(860 + i * 52)} 2000 ${n1(980 + i * 48)}" stroke="${i % 2 ? "#d9a63c" : "#f8d983"}" stroke-width="${10 + i * 2}" fill="none"/>`)}` + ["jesus", "pedro", "andre", "tiago", "homem2"].map((n, i) => P(n, x(i), y + i * 2, 0.62, t, { anda: "anda", cara: "feliz", olhar: 0.3, k: i * 2 })).join("") + fila(t, 985, 70, 0.55, 44, 36, -300) + fila(t, 1130, 130, 0.85, 34, 54) + fila(t, 1330, 220, 1.25, 26, 80));
   } },

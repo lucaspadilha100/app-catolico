@@ -28,7 +28,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1], [d, 560, 830, 1.2]]), u = sai(t / 1.5), l = ease((t - 1.6) / 1);
     return rua(c, t, "tarde", 0.6) + multiplica("#7a6a9a", 0.3) + cam(c, clarao(730, 940, 620 * l, 0.95) + raios(730, 940, 640 * l, t, 18, 0.5) + pobre(730, 1190, 2.3, t, { dir: -1, ajoelha: 1, pose: [[0, "peito"], [1.6, "maos"]], cara: [[0, "triste"], [1.6, "riso"]], olhar: 0.6, cima: [[1, -0.4], [1.8, 0.2]], roupa: { aureola: l > 0.4 ? 1 : 0 } }) + P("menino", lerp(-160, 370, u), 1215, 2.6, t, { anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? "maos" : "oferece", cara: "feliz", olhar: 0.7, mao: g(18, -12, 1, pao(1.1)) }) + g(120, 1290, 1.2, ovelha(t)));
   }) },
-  { f: 1, ref: "Mt 25,31", t: "“Quando o Filho do Homem vier na sua majestade,", tr: "luz", som: [[0.1, "vento"], [0.7, "coro"]], d: (t, d) => {
+  { f: 1, ref: "Mt 25,31", t: "“Quando o Filho do Homem vier na sua glória,", tr: "luz", som: [[0.1, "vento"], [0.7, "coro"]], d: (t, d) => {
     const u = ease(t / 2.1), c = chaves(t, [[0, 540, 780, 1.12], [d, 540, 740, 1]]);
     return cam(c, ceu("ouro"), 0.08) + clarao(540, 560, 500 + 700 * u, 1) + raios(540, 560, 400 + 900 * u, t, 26, 0.6) + rei(540, lerp(640, 900, u), lerp(0.9, 2, u), t, { voa: 1, pose: [[0, "peito"], [1, "abre"]], cara: "feliz" }) + nuvem(lerp(230, -330, u), 760, 2.6, 0.97, "#fff3d8") + nuvem(lerp(300, 860, u), 800, 2.6, 0.97, "#fff3d8") + monte(1130, 24, 1, "#c9b05a") + multidao(t, [90, 310, 770, 990], 1400, 1.95, ["homem2", "mulher", "idoso", "menina2"], (i) => ({ dir: i < 2 ? 1 : -1, pose: ["grita", "apontaAlto", "abre", "alegria"][i], cara: i === 1 ? "riso" : "surpresa", olhar: 0.6, cima: 1 }));
   } },
@@ -36,7 +36,7 @@ const planos = [
     const u = sai(t / 0.9), a = [[180, 620, 1.35], [900, 620, 1.35], [150, 950, 1.5], [930, 950, 1.5], [330, 400, 1.05], [750, 400, 1.05]], z = sai((t - 0.45) / 0.6);
     return gloria([540, 700, 1.15], t) + rei(540, 1080, 2.1, t, { voa: 1, pose: "abre", cara: "riso", olhar: [[0, 0], [0.8, 0], [1.1, -0.7]] }) + a.map(([x, y, s], i) => P("anjo", lerp(540 + (x - 540) * 3.2, x, u), lerp(y - 500, y, u), s, t, { voa: 1, dir: x < 540 ? 1 : -1, pose: ["ora", "alegria", "abre"][i % 3], cara: i % 2 ? "riso" : "feliz", olhar: 0.6, k: i * 2 + 1 })).join("") + P("anjo", lerp(-260, 330, z), lerp(1500, 1190, z) + S(t * 9) * 16, 1.5, t, { voa: 1, tomba: 20 * (1 - z) + S(t * 9) * 7, pose: "acena", cara: "surpresa", roupa: { crianca: 1, longo: 0, cabelo: "#6b3f22", pele: 3 }, olhar: 0.7, cima: 0.4, k: 20 });
   } },
-  { f: 1, ref: "Mt 25,31", t: "então se sentará no trono da sua majestade.", som: [[1, "coro"]], d: (t, d) => {
+  { f: 1, ref: "Mt 25,31", t: "então se sentará no trono da sua glória.", som: [[1, "coro"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.25], [d, 540, 760, 1.02]]), s = ease((t - 0.7) / 0.5), y = lerp(1190, 1090, s);
     return gloria(c, t) + cam(c, clarao(540, 700, 800, s) + g(540, 1130, 1.75, trono) + rei(lerp(420, 540, ease(t / 0.7)), y, 2.15, t, { anda: t < 0.7 ? "anda" : 0, pose: t < 0.7 ? undefined : [[0, "abre"], [1.3, "peito"]], ajoelha: [[0, 0], [0.7, 0], [1.2, 0.75]], cara: [[0, "feliz"], [1.3, "riso"]] }) + P("anjo", 60, 1150, 1.5, t, { pose: [[0, "maos"], [1.2, "ora"]], ajoelha: [[1, 0], [1.5, 1]], cara: "feliz", olhar: 0.7, cima: 0.4 }) + P("anjo", 1020, 1150, 1.5, t, { dir: -1, pose: [[0, "maos"], [1.2, "ora"]], ajoelha: [[1.1, 0], [1.6, 1]], cara: "feliz", olhar: 0.7, cima: 0.4, k: 4 }));
   } },

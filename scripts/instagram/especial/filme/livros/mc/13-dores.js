@@ -78,11 +78,11 @@ const planos = [
     const c = [540, 790, lerp(1.06, 1.16, t / d)];
     return morro(c, t, "tarde", { s: 1.1, x: 860 }) + cam(c, clarao(560, 860, 560, 0.85) + ap("andre", 950, 1200, 1.9, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.6 }) + P("jesus", 600, 1225, 2.45, t, { dir: -1, pose: "abraco", fala: 1, cara: "feliz", olhar: 0.5, cima: -0.1 }) + ap("joao", 270, 1245, 2.1, t, { pose: "peito", cara: [[0, "triste"], [d * 0.7, "feliz"]], olhar: 0.7, cima: 0.4 }));
   }, { musica: "sereno" }),
-  V13(9, 9, "Tomai cuidado.", (t, d) => {
+  V13(9, 9, "Cuidai de vós mesmos,", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return morro(c, t, "noite", { s: 1.1, luz: 0.8 }) + cam(c, clarao(540, 860, 560, 0.8) + P("jesus", 540, 1215, 2.35, t, { pose: [[0, "peito"], [0.5, "oferece"]], fala: 1, cara: "feliz", olhar: S(t * 2) * 0.5 }) + [["tiago", 60, 1200, 1], ["pedro", 255, 1260, 1], ["joao", 830, 1260, -1], ["andre", 1020, 1200, -1]].map(([n, x, y, e], i) => ap(n, x, y, 1.9, t, { dir: e, pose: "lampada", cara: i % 2 ? "serio" : "feliz", olhar: 0.6, mao: g(0, 6, 0.75, lanterna(t + i, 1)) })).join(""));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  V13(9, 9, "Pois vos entregarão aos tribunais", (t, d) => {
+  V13(9, 9, "pois vos entregarão aos tribunais", (t, d) => {
     const c = chaves(t, [[0, 540, 640, 1.02], [d, 540, 820, 1.12]]);
     return sala(c, t) + cam(c, silh("#3a2048", [[190, 0], [890, 2]].map(([x, i]) => g(x, 900, 1, P("fariseu", 0, 0, 1.9, t, { pose: "cruzados", k: i }))).join(""), 4) + `<path d="M-900 900 H2000 V1010 H-900Z" fill="#5a3470"/><path d="M-900 1000 H2000 V1110 H-900Z" fill="#6d4284"/><path d="M-900 1100 H2000 V2400 H-900Z" fill="#7a4d92"/>` + feixe(540, -300, 540, 1300, 30, 230, 0.6) + clarao(540, 1130, 420, 0.7) + pedro(540, 1240, 1.6, t, { pose: "ora", cara: [[0, "surpresa"], [d * 0.6, "feliz"]], cima: 0.6 }));
   }, { tr: "funde", musica: "tenso", som: [[0.2, "porta"], [0.8, "sombra"]] }),

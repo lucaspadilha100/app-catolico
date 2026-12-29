@@ -25,7 +25,7 @@ const planos = [
   L21(2, 26, "porque os poderes dos céus serão abalados.", GLO("e os poderes que estão nos céus serão abalados."), { som: [[0.3, "sombra"]] }),
   L21(3, 27, "Então verão o Filho do Homem", GLO("Então verão o Filho do Homem"), { tr: "luz", musica: "gloria", som: [[0.3, "coro"]] }),
   L21(3, 27, "vindo numa nuvem", GLO("vindo sobre as nuvens,")),
-  L21(3, 27, "com grande poder e majestade.", GLO("com grande poder e majestade.")),
+  L21(3, 27, "com grande poder e glória.", GLO("com grande poder e glória.")),
   L21(4, 28, "Quando essas coisas começarem a acontecer,", (t, d) => {
     const u = ease(t / d), c = [540, 800, lerp(1.12, 1.06, u)];
     return nuvemEscura(c, t) + feixe(540, -400, 540, 1300, 50 + 90 * u, 260 + 260 * u, 0.45 * u) + cam(c, encosta("#565272") + clarao(540, 900, 560, 0.5 + 0.4 * u) + gente21(t, [["idosa", 90, 1215, 2, { pose: "maos" }], ["homem", 310, 1235, 2.15, { pose: "abraco" }], ["mulher", 770, 1235, 2.15, { dir: -1, pose: "ora" }], ["idoso", 990, 1215, 2, { dir: -1, pose: "maos" }], ["menina", 545, 1285, 2.1, { pose: "peito" }]].map(([n, x, y, s, o]) => [n, x, y, s, { cara: "triste", olhar: 0.2, cima: -0.9, inclina: 9, ...o }])));

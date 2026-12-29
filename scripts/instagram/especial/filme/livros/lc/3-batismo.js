@@ -9,7 +9,7 @@ const planos = [
     return jordao(c, t, "ouro") + clarao(540, 460, 900, 0.5 + 0.4 * u) + raios(540, 260, 1300, t, 24, 0.35 * u) + cam(c, clarao(540, 820, 560, 0.7) + P("jesus", 540, 1290, 2.7, t, { pose: "ora", cara: "reza", cima: 0.5, balanca: 0.6 }) + `<path d="M-1200 1110 ${vezes(30, (i) => `Q${-1140 + i * 120} ${n1(1098 + S(t * 2 + i) * 8)} ${-1080 + i * 120} 1110`)} V2400 H-1200Z" fill="#3a97c8" opacity=".93"/>${vezes(3, (i) => { const v = (t * 0.5 + i / 3) % 1; return `<ellipse cx="540" cy="1130" rx="${n1(150 + 330 * v)}" ry="${n1(18 + 40 * v)}" fill="none" stroke="#dff3fd" stroke-width="7" opacity="${(0.7 * (1 - v)).toFixed(2)}"/>`; })}`);
   }, { tr: "luz", som: [[0.3, "vento"]] }),
   JA(1, 21, "o céu se abriu,", ["mc-1-7-11", "Jesus viu os céus abertos"], { tr: "luz", som: [[0.1, "coro"]] }),
-  JA(2, 22, "e o Espírito Santo desceu sobre ele", ["mc-1-7-11", "e o Espírito Santo descendo sobre ele"], { som: [[0.2, "vento"]] }),
+  JA(2, 22, "e o Espírito Santo desceu sobre ele", ["mc-1-7-11", "e o Espírito descendo sobre ele"], { som: [[0.2, "vento"]] }),
   JA(2, 22, "em forma corporal, como uma pomba.", ["mc-1-7-11", "em forma de pomba."]),
   JA(3, 22, "E do céu veio uma voz:", ["mc-1-7-11", "E dos céus veio uma voz:"], { tr: "luz", som: [[0.3, "trovao"]] }),
   JA(4, 22, "“Tu és o meu Filho muito amado;", ["mc-1-7-11", "“Tu és o meu Filho muito amado;"], { som: [[0.2, "coro"]] }),

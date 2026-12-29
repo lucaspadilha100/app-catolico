@@ -5,9 +5,13 @@ Tom aprovado pelo dono em 10/11/2026 (amostra: Marcos 1 e Salmo 22).
 ## A regra que não muda
 - **A base é só o Figueiredo** (`fontes/biblia/figueiredo-1950/<LIVRO>.json`).
   Cada versículo revisado nasce do versículo do Figueiredo, um a um.
-- **Nunca usar outra tradução como modelo**, nem de memória: Ave-Maria, CNBB,
-  Jerusalém, Pastoral, Almeida, NVI. Vale o estilo de uma Bíblia moderna, nunca
-  as frases dela.
+- **Nunca copiar outra tradução em bloco**, nem escrever de memória: Ave-Maria, CNBB,
+  Jerusalém, Pastoral, Almeida, NVI. O texto nasce do nosso versículo e do latim.
+- **A frase certa vem antes da frase diferente** (dono, 29/12/2026): "não tem como
+  dizer que estou indo à esquina de várias formas". A frase natural e fiel fica, mesmo
+  que saia igual à da Ave-Maria. Nunca entortar, trocar palavra ou inverter a ordem só
+  para não ficar igual: foi daí que vieram os erros. O que continua proibido é copiar
+  outra tradução em bloco ou guardar o texto dela aqui.
 - **A palavra natural não se evita** (dono, 28/12/2026): "carpinteiro", "salva-me",
   "pedra angular" ficam assim mesmo quando outra Bíblia também diz assim. Trocar por
   uma palavra estranha só para ficar diferente deixa o texto esquisito.
@@ -56,8 +60,11 @@ tradição textual, vale a Vulgata (é a Bíblia que o Figueiredo traduziu).
   diga o nome (Jesus, os discípulos, o dono). Depois de escrever, leia em voz alta.
 - **A Ave-Maria é só régua de leitura** (dono, 28/12/2026): compara-se versículo a
   versículo para ACHAR onde o nosso trava ou confunde; a frase nova nasce do
-  Figueiredo e da Vulgata. Nunca copiar a frase dela, nem guardar o texto dela aqui.
-  Se o SENTIDO dela difere, valem o Figueiredo e a Vulgata.
+  nosso texto e do latim; se sair igual, tudo bem. Quando a Ave-Maria e a Nova Vulgata
+  concordam contra o nosso, corrige-se o nosso; quando discordam, vale a Nova Vulgata.
+- **Conferência** (dono, 29/12/2026): um livro por vez, vários leitores no MESMO texto,
+  versículo a versículo, com erros plantados para medir a leitura; o livro só fecha
+  quando uma rodada inteira não acha mais nada.
 - **"Por amor de mim"** (Mc 10,29) fica; é preferido a "por causa de mim".
 
 ## Termos fixos

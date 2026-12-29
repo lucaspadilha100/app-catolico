@@ -15,8 +15,8 @@ const planos = [
     return galeria(c, t, "ouro") + cam(c, `<path d="M-500 470 Q-120 560 200 470 T900 470 T1600 470" stroke="#c9953a" stroke-width="20" fill="none"/>${vezes(9, (i) => g(-400 + i * 220, 500 + (i % 2) * 24, 1.15, cachoOuro(t, i)))}` + [[60, 1.5], [300, 1.9], [560, 1.6], [820, 1.9], [1060, 1.5]].map(([x, s], i) => g(x, 1150, s, `<path d="M-60 0 H60 L50 56 H-50Z" fill="#b9a27a"/>${i % 2 ? vasoOuro(1) : g(0, -50, 1, `<circle r="52" fill="none" stroke="${OURO}" stroke-width="18"/>${vezes(9, (j) => `<ellipse cx="${n1(C(j * 0.7) * 52)}" cy="${n1(S(j * 0.7) * 52)}" rx="13" ry="7" fill="#e6b23c" transform="rotate(${n1(j * 40 + 60)} ${n1(C(j * 0.7) * 52)} ${n1(S(j * 0.7) * 52)})"/>`)}`)}`)).join("") + estrelinha(300, 880, 1.6 + S(t * 4) * 0.5, t * 40) + estrelinha(840, 900, 1.4 + S(t * 4 + 2) * 0.5, -t * 40)) + cam(c, P("menino2", 200, 1330, 2, t, { pose: "maos", cara: "surpresa", olhar: 0.6, cima: 0.7 }) + P("idosa", 935, 1320, 2, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.5, cima: 0.6 }));
   }),
   L21(2, 5, "Jesus lhes disse:", TEM("Jesus lhe respondeu:"), { tr: "desliza" }),
-  L21(2, 6, "“Vedes tudo isso?", TEM("“Vês todos esses grandes edifícios?")),
-  L21(2, 6, "Virão dias em que não ficará pedra sobre pedra:", TEM("Não ficará pedra sobre pedra:"), { tr: "funde" }),
+  L21(2, 6, "“Vedes tudo isso?", TEM("“Vês estes grandes edifícios?")),
+  L21(2, 6, "Virão dias em que não ficará pedra sobre pedra:", TEM("Não ficará aqui pedra sobre pedra:"), { tr: "funde" }),
   L21(2, 6, "tudo será derrubado.”", TEM("tudo será derrubado.”")),
   L21(3, 7, "Então lhe perguntaram:", (t, d) => ensina21(chaves(t, [[0, 700, 790, 1.1], [d, 500, 790, 1.06]]), t, "ouro", { fala: 0, olhar: [[0, 0.5], [1.1, -0.5]] }, { cara: "surpresa" }), { tr: "funde" }),
   L21(3, 7, "“Mestre, quando vai acontecer isso?", (t, d) => {
@@ -62,7 +62,7 @@ const planos = [
     return atrio(c, t, "tarde") + cam(c, clarao(540, 850, 620, 0.9) + ap("pedro", 235, 1225, 2.15, t, { pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + ap("joao", 850, 1225, 2.15, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + P("jesus", 540, 1225, 2.45, t, { pose: "maos", fala: 1, cara: "feliz", olhar: [[0, -0.6], [1, 0.6]] }));
   }, { tr: "funde" }),
   L21(11, 12, "sereis presos e perseguidos.", DOR("Por minha causa,"), { musica: "tenso", som: [[0.3, "passos"]] }),
-  L21(11, 12, "Vão entregar-vos às sinagogas", DOR("Pois vos entregarão aos tribunais"), { som: [] }),
+  L21(11, 12, "Vão entregar-vos às sinagogas", DOR("pois vos entregarão aos tribunais"), { som: [] }),
   L21(11, 12, "e às prisões e levar-vos", DOR("e sereis açoitados nas sinagogas."), { som: [[0.3, "porta"]] }),
   L21(11, 12, "diante de reis e governadores", DOR("sereis levados diante de governadores e reis,"), { som: [] }),
   L21(11, 12, "por causa do meu nome.", (t, d) => {

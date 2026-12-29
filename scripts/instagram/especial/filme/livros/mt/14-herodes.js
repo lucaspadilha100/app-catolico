@@ -27,7 +27,7 @@ const planos = [
   M14("a", 9, "O rei ficou triste,", [HD, "O rei ficou triste,"], { tr: "funde", som: [[0.3, "vento"]] }),
   M14("a", 9, "mas, por causa do juramento", [HD, "mas, por causa do juramento"], {}),
   M14("a", 9, "e dos convidados,", [HD, "e dos convidados,"], {}),
-  M14("a", 9, "mandou que a cabeça fosse dada à moça", [HD, "Mandou um dos seus guardas"], { som: [[0.4, "batida"]] }),
+  M14("a", 9, "mandou que a cabeça fosse dada à moça", [HD, "Mandou logo um dos seus guardas"], { som: [[0.4, "batida"]] }),
   M14("a", 10, "e mandou cortar a cabeça de João na prisão.", C13(cela14(1), [1.02, 1.14, 540, 820], (t) => { const u = ease(t / 1.6); return clarao(540, 800, 520 + 260 * u, 0.9) + raios(540, 760, 700 + 400 * u, t, 24, 0.25 + 0.25 * u) + batista14(540, 1290, 2.4, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.4, roupa: { aureola: 1 } }) + g(810, 1200, 1.1, palma(1, 18)); }), { tr: "luz", pausa: 0.7, som: [[0.4, "coro"]] }),
   M14("a", 11, "A cabeça dele foi trazida num prato", [HD, "trouxe a cabeça num prato"], { tr: "funde", som: [[0.3, "porta"]] }),
   M14("a", 11, "e entregue à moça,", [HD, "e a entregou à moça,"], { som: [[0.3, "vento"]] }),

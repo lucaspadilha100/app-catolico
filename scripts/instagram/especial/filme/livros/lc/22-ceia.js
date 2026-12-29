@@ -31,7 +31,7 @@ const planos = [
     return cenaculo(c, t, { luz: 0.5 }) + cam(c, ap("andre", 1090, 1195, 1.85, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + ap("tome", 1290, 1185, 1.8, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7 }) + ap("joao", 60, 1195, 1.85, t, { pose: "ora", cara: "feliz", olhar: 0.7 }) + ap("filipe", -160, 1185, 1.8, t, { pose: "maos", cara: "feliz", olhar: 0.7 }) + J(350, 1225, 2.4, t, { pose: "oferece", fala: 1, olhar: 0.7 }) + ap("pedro", 800, 1220, 2.15, t, { dir: -1, pose: [[0, "maos"], [0.4, "oferece"]], cara: "feliz", olhar: 0.7, cima: 0.1 }) + toalha(1100, posta(t, 1100).replace(/$/, "")) + g(lerp(555, 610, u), 985, 1.1, calice()));
   }, { tr: "funde" }),
   L22(18, 18, "Pois eu vos digo:", (t, d) => fala22(t, d, { pose: [[0, "maos"], [0.8, "peito"]], olhar: [[0, 0.5], [1.2, -0.5]] })),
-  L22(18, 18, "não beberei mais do fruto da videira,", CEI("deste fruto da videira")),
+  L22(18, 18, "não beberei mais do fruto da videira,", CEI("do fruto da videira")),
   L22(18, 18, "até que chegue o Reino de Deus.”", CEI("até aquele dia em que o beberei de novo"), { tr: "luz", som: [[0.6, "coro"]] }),
   L22(19, 19, "Depois tomou o pão,", (t, d) => {
     const u = ease((t - 0.25) / 0.7), c = zum(t, d, 1.06, 1.24, 540, 860);
@@ -43,7 +43,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12), u = ease((t - 0.15) / 0.8);
     return cenaculo(c, t, { luz: 0.5 }) + cam(c, ap("tadeu", 1240, 1180, 1.8, t, { dir: -1, ...adoram("", 1) }) + ap("tome", 1070, 1190, 1.85, t, { dir: -1, ...adoram("", 0) }) + ap("andre", -100, 1185, 1.8, t, adoram("", 0)) + ap("filipe", 90, 1190, 1.85, t, adoram("", 1)) + J(370, 1225, 2.4, t, { pose: [[0, "maos"], [0.15, "oferece"]], fala: [[0, 0], [0.9, 1]], olhar: 0.7 }) + ap("joao", 780, 1215, 2.05, t, { dir: -1, pose: "oferece", cara: "feliz", olhar: 0.7, cima: 0.1 }) + toalha(1100, luzes(t, 1100, [-190, 250, 1060, 1330])) + clarao(lerp(600, 640, u), 930, 230, 0.8) + g(lerp(610, 650, u), 925, 0.85, meio(1)));
   }, { tr: "funde" }),
-  L22(20, 19, "“Este é o meu corpo,", (t, d) => {
+  L22(20, 19, "“Isto é o meu corpo,", (t, d) => {
     const u = ease(t / (d * 0.8)), c = zum(t, d, 1, 1.1, 540, 820);
     return penumbra(t, c, 0.55) + cam(c, clarao(540, 560, 1100 * (0.7 + 0.3 * u), 1) + raios(540, 540, 1500 * u, t, 36, 0.6) + doze(t, adoram) + santo(t, 540, 470, 320, 1) + J(540, 1200, 2.15, t, { pose: "eleva", fala: 1, olhar: 0 }) + toalha(1050, luzes(t, 1050)) + g(540, 474, 1.3, azimo()));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

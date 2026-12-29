@@ -42,11 +42,11 @@ const planos = [
     const u = ease((t - 0.25) / 1.1), l = ease((t - 0.9) / 0.8);
     return ceu("ouro") + clarao(540, 700, 500 + 500 * l, 0.6 + 0.4 * l) + raios(540, 720, 400 + 800 * l, t, 24, 0.3 + 0.4 * l) + monte(800, 26, 1, "#d9b06a") + monte(850, 14, 3, "#cf9f58") + estrada(u) + op(l, P("jesus", 540, lerp(870, 905, t / d), 0.55 + 0.12 * l, t, { anda: "anda", cara: "riso" })) + vezes(6, (i) => { const e = i % 2 ? 1 : -1; return g(540 + e * (250 + i * 95), 900 + i * 78, (0.8 + i * 0.2) * pop(t, 0.6 + i * 0.12, 0.5), i < 2 ? arvore(t, i) : flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3], 1.5)); }) + P("menina", 170, 1330, 2.4, t, { pose: [[0, "maos"], [1, "alegria"]], cara: [[0, "surpresa"], [1, "riso"]], olhar: 0.6, cima: 0.6 });
   }, { tr: "sobe", musica: "caminho", som: [[0.2, "vento"], [1.1, "coro"]] }),
-  Q(4, 4, "João batizava no deserto", (t, d) => {
+  Q(4, 4, "João Batista apareceu no deserto,", (t, d) => {
     const c = chaves(t, [[0, 540, 700, 1], [d, 540, 800, 1.16]]);
     return rio(c, t, 1130, batista(400, 1200, 2.2, t, { pose: "batizar", cara: "riso", olhar: 0.7, cima: -0.2, mao: concha }) + P("homem2", 690, 1250, 2, t, { dir: -1, pose: "ora", cara: [[0, "reza"], [d * 0.7, "riso"]], cima: 0.4 }) + pingos(655, 640, 760, t), P("mulher2", 1000, 1120, 1.7, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, k: 4 }) + P("menino", 90, 1130, 1.8, t, { pose: "procura", cara: "riso", olhar: 0.7, k: 2 }));
   }, { tr: "funde", som: [[0.2, "agua"]] }),
-  Q(4, 4, "e pregava o batismo de penitência", (t, d) => {
+  Q(4, 4, "pregando o batismo de penitência", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.14, t / d)], h = d * 0.5;
     return margem(c, t, "tarde") + cam(c, `<path d="M-900 1040 Q400 1010 2400 1050 V2400 H-900Z" fill="#cf9f62"/>` + batista(330, 1180, 2.35, t, { pose: [[0, "prega"], [h, "estende"]], fala: 1, cara: [[0, "serio"], [h, "feliz"]], olhar: 0.6, balanca: 0.8 }) + [["homem", 700, 1215, 0], ["mulher", 930, 1180, 1]].map(([p, x, y, i]) => P(p, x, y, 2.1, t, { dir: -1, pose: [[0, "peito"], [h + i * 0.2, "cobre"], [h + 0.9 + i * 0.2, "ora"]], ajoelha: [[h + i * 0.2, 0], [h + 0.5 + i * 0.2, 1]], cara: [[0, "surpresa"], [h, "triste"], [h + 0.8, "reza"]], olhar: 0.6, cima: [[0, 0.3], [h, -0.6]], k: i * 3 })).join("") + g(90, 1300, 1.2, ovelha(t)));
   }, { tr: "desliza", som: [[0.3, "vento"]] }),

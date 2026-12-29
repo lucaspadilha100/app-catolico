@@ -48,8 +48,8 @@ const planos = [
     return campo(c, t) + cam(c, cego(330, 1210, 2.4, t, { pose: [[0, "maos"], [d * 0.5, "estende"]], cara: "reza", cima: 0.4 }) + P("jesus", 800, 1200, 2.5, t, { dir: -1, pose: "oferece", fala: 1, cara: "feliz", olhar: 0.7, inclina: 5 }) + `<g transform="${b} scale(1.5)">${borboleta(t, "#ff9d4a")}</g>`);
   }, { tr: "funde", som: [[0.4, "passaros"]] }),
   V8(4, 24, "Ele levantou os olhos e disse:", (t, d) => campo([540, 740, 1.4], t) + clarao(540, 700, 760, 0.6) + cego(540, 1540, 3.8, t, { k: 4.4, pose: [[0, "maos"], [d * 0.6, "cobre"]], cara: [[0, "reza"], [d * 0.42, "surpresa"]], cima: [[0, -0.4], [d * 0.45, 0.8]], olhar: [[0, 0], [d * 0.7, -0.6], [d * 0.85, 0.6]], inclina: [[0, 6], [d * 0.45, -4]] })),
-  V8(4, 24, "“Vejo os homens;", (t, d) => borrao("m8va", 26, colinas([540, 780, 1.05], t, "dia") + ["pedro", "andre", "tiago", "filipe"].map((n, i) => ap(n, lerp(-200, 260, t / d) + i * 290, 1200 - (i % 2) * 50, 2, t, { anda: "anda", cara: "feliz", dir: i % 2 ? 1 : 1 })).join("")) + palpebras(ease(t / 0.6)), { tr: "luz", som: [[0.1, "vento"]] }),
-  V8(4, 24, "andam e parecem árvores.”", (t, d) => borrao("m8vb", lerp(16, 5, ease(t / (d * 0.6))), colinas([540, 780, 1.05], t, "dia") + vezes(5, (i) => g(lerp(-330, 60, t / d) + i * 280, 1210 - (i % 2) * 60, 1.5 + (i % 2) * 0.18, homemArvore(t, i * 1.7, ["#7cbf5e", "#8fcf6a", "#6db55a"][i % 3])))) + palpebras(0.97 + 0.03 * S(t * 3)), { som: [[0.2, "passos"], [1, "passos"]] }),
+  V8(4, 24, "“Vejo os homens:", (t, d) => borrao("m8va", 26, colinas([540, 780, 1.05], t, "dia") + ["pedro", "andre", "tiago", "filipe"].map((n, i) => ap(n, lerp(-200, 260, t / d) + i * 290, 1200 - (i % 2) * 50, 2, t, { anda: "anda", cara: "feliz", dir: i % 2 ? 1 : 1 })).join("")) + palpebras(ease(t / 0.6)), { tr: "luz", som: [[0.1, "vento"]] }),
+  V8(4, 24, "parecem árvores que andam.”", (t, d) => borrao("m8vb", lerp(16, 5, ease(t / (d * 0.6))), colinas([540, 780, 1.05], t, "dia") + vezes(5, (i) => g(lerp(-330, 60, t / d) + i * 280, 1210 - (i % 2) * 60, 1.5 + (i % 2) * 0.18, homemArvore(t, i * 1.7, ["#7cbf5e", "#8fcf6a", "#6db55a"][i % 3])))) + palpebras(0.97 + 0.03 * S(t * 3)), { som: [[0.2, "passos"], [1, "passos"]] }),
   V8(5, 25, "Jesus pôs outra vez as mãos sobre os olhos dele,", (t, d) => {
     const u = ease((t - 0.3) / 0.7);
     return campo([540, 740, 1.4], t, "ouro") + clarao(420, 880, 640 * u, 1) + raios(420, 880, 900 * u, t, 24, 0.55) + cego(350, 1520, 3.5, t, { cara: "reza", cima: 0.2, balanca: 0.3 }) + P("jesus", 900, 1500, 3.4, t, { dir: -1, pose: [[0, "maos"], [0.3, "nosOlhos"]], cara: "feliz", olhar: 0.7, inclina: 5 }) + faiscas(420, 880, t, 0.8, 18, 380);
@@ -67,11 +67,7 @@ const planos = [
     const c = chaves(t, [[0, 480, 790, 1.1], [d, 600, 780, 1.02]]);
     return campo(c, t, "ouro") + cam(c, `<path d="M-1200 1210 Q500 1190 860 1090 T1080 960 L1110 962 Q1080 1080 960 1180 T-1200 1330Z" fill="#f0d9a4"/>` + g(1090, 965, 0.55, casa(200, 190, "#f1dcb8", { luz: 1 })) + P("jesus", 230, 1200, 2.35, t, { pose: [[0, "peito"], [0.4, "apontaAlto"]], fala: 1, cara: "feliz", olhar: 0.7 }) + cego(660, 1220, 2.25, t, { dir: t < d * 0.5 ? -1 : 1, pose: [[0, "maos"], [d * 0.5, "peito"]], cara: "riso", olhar: 0.7, cima: 0.3 }));
   }, { tr: "funde", som: [[0.3, "passaros"]] }),
-  V8(6, 26, "“Vai para a tua casa", (t, d) => {
-    const x = lerp(-60, 380, t / d), c = [540, 790, 1.02], a = ease((t - d * 0.35) / 0.4);
-    return campo(c, t, "ouro") + cam(c, `<path d="M-1200 1170 Q400 1150 2300 1170 V1290 Q800 1270 -1200 1300Z" fill="#f0d9a4"/>` + g(860, 1160, 2, casa(230, 250, "#f1dcb8", { luz: 1 })) + clarao(860, 1050, 320 * a, 0.9) + cego(x, 1220, 2.2, t, { anda: "corre", pose: "abre", cara: "riso", olhar: 0.7 }) + P("mulher", lerp(860, 760, a), 1200, 2 * Math.max(0.01, Math.min(1, a * 3)), t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }) + P("menina2", lerp(860, 590, a), 1240, 2.1 * Math.max(0.01, Math.min(1, a * 3)), t, { dir: -1, anda: "corre", pose: "alegria", cara: "riso", olhar: 0.7 }));
-  }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "risada"]] }),
-  V8(6, 26, "e não entres sequer", (t, d) => {
+  V8(6, 26, "“Não entres nem mesmo", (t, d) => {
     const x = lerp(200, 620, t / d), c = [540, 790, 1.02];
     return aldeia(c, t, "tarde", 1) + cam(c, P("idosa", 130, 1160, 1.9, t, { pose: "boca", cara: "surpresa", olhar: 0.7 }) + P("homem2", 960, 1170, 1.95, t, { dir: -1, pose: "coca", cara: "surpresa", olhar: 0.7 }) + cego(x, 1225, 2.2, t, { anda: "anda", cara: "feliz", olhar: S(t * 4) * 0.8, cima: 0.3 }) + vezes(3, (i) => g(x - 190 - i * 110, 1285 + (i % 2) * 14, 1 - i * 0.1, galinha(t, i, { corre: 1 }))));
   }, { som: [[0.2, "passos"], [1, "risada"]] }),

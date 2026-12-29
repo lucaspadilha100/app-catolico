@@ -41,7 +41,7 @@ const conteudo: ConteudoDoDesafio = {
         { leitura: "MAT 26:26-29" },
         {
           texto:
-            "Na última ceia, Jesus tomou o pão e disse: este é o meu corpo. Depois tomou o cálice e disse: este é o meu sangue da nova aliança (Mt 26,26-28). Mateus, Marcos, Lucas e São Paulo transmitem a mesma narrativa (CIC 1338). E São Paulo ensina que quem come o pão ou bebe o cálice do Senhor indignamente se torna réu do corpo e do sangue do Senhor (1Cor 11,27).",
+            "Na última ceia, Jesus tomou o pão e disse: isto é o meu corpo. Depois tomou o cálice e disse: este é o meu sangue da nova aliança (Mt 26,26-28). Mateus, Marcos, Lucas e São Paulo transmitem a mesma narrativa (CIC 1338). E São Paulo ensina que quem come o pão ou bebe o cálice do Senhor indignamente se torna réu do corpo e do sangue do Senhor (1Cor 11,27).",
         },
         {
           texto:

@@ -11,7 +11,7 @@ const planos = [
   M13("b", 3, "“O semeador saiu a semear.", [SM13, "O semeador saiu a semear."], { tr: "funde", som: [[0.3, "passaros"]] }),
   M13("a", 4, "Enquanto semeava,", [SM13, "Enquanto semeava,"], { tr: "funde" }),
   M13("a", 4, "uma parte da semente caiu à beira do caminho;", [SM13, "uma parte caiu à beira do caminho;"], { som: [[0.3, "batida"]] }),
-  M13("a", 4, "vieram as aves do céu", [SM13, "vieram as aves do céu"], { som: [[0.1, "passaros"]] }),
+  M13("a", 4, "vieram as aves", [SM13, "vieram as aves"], { som: [[0.1, "passaros"]] }),
   M13("a", 4, "e a comeram.", [SM13, "e a comeram."], {}),
   M13("a", 5, "Outra parte caiu em terreno pedregoso,", [SM13, "Outra parte caiu em terreno pedregoso,"], { tr: "desliza", som: [[0.4, "batida"]] }),
   M13("a", 5, "onde não havia muita terra,", [SM13, "onde não havia muita terra,"], {}),

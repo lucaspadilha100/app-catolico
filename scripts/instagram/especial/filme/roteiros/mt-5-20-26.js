@@ -27,7 +27,7 @@ const planos = [
     const r = 15 * S(t * 4), c = chaves(t, [[0, 540, 780, 1], [d, 540, 800, 1.12]]), L = 370, a = (r * PI) / 180, p = (l) => [540 + l * L * C(a), 460 + l * L * S(a)], prato = ([x, y], q) => g(x, y, 1, `<path d="M0 0 L-110 230 M0 0 L110 230" stroke="#b5822a" stroke-width="8"/>${q}<path d="M-140 226 H140 Q110 296 0 296 Q-110 296 -140 226Z" fill="${OURO}"/>`);
     return colinas(c, t, "tarde") + cam(c, caim(540, 1210, 2.2, t, { pose: "ergue", cara: [[0, "serio"], [1, "surpresa"]], olhar: S(t * 4) * 0.9, cima: 0.5, tomba: S(t * 4) * 5 }) + g(540, 460, 1, `<rect x="${-L}" y="-13" width="${L * 2}" height="26" rx="12" fill="#d9a03a"/><circle r="30" fill="${OURO}" stroke="#b5822a" stroke-width="7"/>`, r) + prato(p(-1), coracao(0, 150, 1.1, t)) + prato(p(1), g(0, 226, 1.1, pedra())));
   } },
-  { f: 1, ref: "Mt 5,20", t: "e mais perfeita que a dos escribas e dos fariseus,", tr: "desliza", som: [[0.3, "sombra"]], d: (t, d) => {
+  { f: 1, ref: "Mt 5,20", t: "que a dos escribas e dos fariseus,", tr: "desliza", som: [[0.3, "sombra"]], d: (t, d) => {
     const c = chaves(t, [[0, 540, 780, 1], [d, 540, 820, 1.14]]);
     return templo(c, t) + cam(c, P("fariseu", 250, 1200, 2.4, t, { pose: "escreve", cara: "serio", olhar: 0.3, cima: -0.5, mao: g(0, 0, 0.55, rolo(t, 0.5, cl(t / 1.2), 5)) }) + P("simeao", 850, 1200, 2.4, t, { dir: -1, pose: [[0, "peito"], [1.2, "maos"]], cara: [[0, "feliz"], [1.4, "riso"]], olhar: 0.6, cima: -0.4, k: 7 }) + P("menina2", 550, 1290, 2.3, t, { pose: [[0, "maos"], [1.4, "alegria"]], cara: [[0, "surpresa"], [1.4, "riso"]], olhar: S(t * 3) * 0.8, cima: 0.6 })) + coracao(550, 700, 1.3 * pop(t, 1.5), t);
   } },

@@ -5,7 +5,7 @@ const parte: ParteDasReflexoes = {
   reflexoes: {
     "MRK 6:34-44": {
       paragrafos: [
-        "Ao descer do barco, Jesus vê a multidão e tem compaixão dela, “porque eram como ovelhas sem pastor”. Antes de dar o pão, ele ensina. Quando fica tarde, os discípulos pensam como gente prática: o lugar é deserto, é melhor despedir o povo para que cada um compre o que comer. Jesus responde de outro modo: “Dai-lhes vós mesmos de comer.”",
+        "Ao descer do barco, Jesus vê a multidão e tem compaixão deles, “porque eram como ovelhas sem pastor”. Antes de dar o pão, ele ensina. Quando fica tarde, os discípulos pensam como gente prática: o lugar é deserto, é melhor despedir o povo para que cada um compre o que comer. Jesus responde de outro modo: “Dai-lhes vós mesmos de comer.”",
         "Ele não despreza o pouco que existe. Manda contar os pães, recebe cinco pães e dois peixes, ergue os olhos para o céu, abençoa, parte e entrega aos discípulos para que sirvam. São os mesmos gestos da Última Ceia, e a Igreja sempre viu neste milagre um anúncio da Eucaristia, o pão que sacia de verdade (CIC 1335). Todos comem, e ainda sobram doze cestos.",
         "Muitas vezes nos sentimos como os discípulos diante de uma necessidade grande demais: na família, na comunidade, dentro de nós. Jesus não pede que tenhamos muito. Pede que coloquemos nas mãos dele o pouco que temos. É ele quem multiplica; a nós cabe repartir.",
       ],
@@ -142,7 +142,7 @@ const parte: ParteDasReflexoes = {
     "MRK 4:21-25": {
       paragrafos: [
         "Jesus pergunta se alguém acende uma lâmpada para colocá-la debaixo de uma vasilha ou da cama. Claro que não: a lâmpada vai no candelabro, para iluminar a casa. E acrescenta que nada fica escondido para sempre.",
-        "A luz é a palavra que os discípulos receberam. Ela não foi dada para ficar guardada, mas para ser vivida e mostrada. Jesus diz também: “Prestai atenção ao que ides ouvir.” E fala da medida: com a medida com que medimos os outros, seremos medidos, e ainda receberemos mais. Quem acolhe a palavra com generosidade recebe sempre mais luz; quem a despreza perde até o pouco que tinha.",
+        "A luz é a palavra que os discípulos receberam. Ela não foi dada para ficar guardada, mas para ser vivida e mostrada. Jesus diz também: “Prestai atenção ao que ouvis.” E fala da medida: com a medida com que medimos os outros, seremos medidos, e ainda receberemos mais. Quem acolhe a palavra com generosidade recebe sempre mais luz; quem a despreza perde até o pouco que tinha.",
         "Há uma fé que se esconde por vergonha ou comodidade e, com o tempo, se apaga. A fé cresce quando é partilhada: numa palavra de esperança, numa oração em família, num gesto de caridade. E a generosidade com que tratamos os outros é a mesma com que Deus nos tratará.",
       ],
       pergunta: "Onde a minha fé está escondida debaixo da vasilha?",
@@ -277,7 +277,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 8:22-26": {
       paragrafos: [
-        "Em Betsaida, trazem um cego a Jesus. Ele o toma pela mão e o leva para fora da aldeia. Põe saliva nos seus olhos, impõe as mãos e pergunta se vê alguma coisa. O homem responde: “Vejo os homens; andam e parecem árvores.” Já vê, mas ainda confuso.",
+        "Em Betsaida, trazem um cego a Jesus. Ele o toma pela mão e o leva para fora da aldeia. Põe saliva nos seus olhos, impõe as mãos e pergunta se vê alguma coisa. O homem responde: “Vejo os homens: parecem árvores que andam.” Já vê, mas ainda confuso.",
         "Jesus impõe as mãos outra vez, e então ele vê tudo com clareza. É uma cura feita em duas etapas, coisa rara nos Evangelhos. Jesus não deixa a obra pela metade: toca de novo, até que o homem veja tudo perfeitamente. Depois o manda para casa.",
         "A fé costuma crescer assim: primeiro vemos alguma coisa, mas meio embaçada; depois, com paciência, Jesus completa a obra. Não precisamos desanimar se ainda não entendemos tudo. O importante é deixar que ele nos tome pela mão e continue a nos tocar, quantas vezes for preciso.",
       ],
@@ -302,7 +302,7 @@ const parte: ParteDasReflexoes = {
     "MRK 9:14-29": {
       paragrafos: [
         "Ao descer do monte, Jesus encontra os discípulos discutindo com os escribas, cercados de gente. Um pai trouxe o filho atormentado por um espírito mudo, e os discípulos não conseguiram expulsá-lo. O pai, cansado de anos de sofrimento, pede a Jesus: “se podes alguma coisa, ajuda-nos, tem compaixão de nós.”",
-        "Jesus devolve a dúvida: “‘Se podes’? Tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios só sai “pela oração e pelo jejum”.",
+        "Jesus devolve a dúvida: “‘Se podes’? Tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios “só pode ser expulsa pela oração”.",
         "A oração daquele pai pode ser a nossa. Muitas vezes cremos e duvidamos ao mesmo tempo, e não precisamos esconder isso de Deus. Basta entregar a fé pequena que temos e pedir que ele a complete. E há males que só se vencem com perseverança na oração e com sacrifício, e não com as nossas próprias forças.",
       ],
       pergunta: "Posso repetir de coração: “Eu creio! Ajuda a minha incredulidade”?",
@@ -422,7 +422,7 @@ const parte: ParteDasReflexoes = {
     "MRK 10:46-52": {
       paragrafos: [
         "Saindo de Jericó, Jesus passa por um cego que pede esmola à beira do caminho, Bartimeu. Ao saber que é Jesus, ele começa a gritar: “Jesus, Filho de Davi, tem misericórdia de mim!” Muitos mandam que se cale, mas ele grita ainda mais.",
-        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu faça por ti?” A resposta é simples: “Mestre, que eu possa ver.” E Jesus diz: “Vai, a tua fé te salvou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
+        "Jesus para e manda chamá-lo. Bartimeu larga a capa, dá um salto e vai até ele. Jesus pergunta: “Que queres que eu faça por ti?” A resposta é simples: “Rabôni, que eu possa ver!” E Jesus diz: “Vai, a tua fé te salvou.” Ele passa a ver e segue Jesus pelo caminho. O cego que estava sentado à beira do caminho agora anda no caminho, com Jesus.",
         "O grito de Bartimeu tornou-se oração da Igreja, repetida por muitos cristãos ao longo dos séculos: Senhor Jesus, tem misericórdia de mim (CIC 2616, 2667). Ele nos ensina a insistir mesmo quando os outros mandam calar, a largar a capa que nos prende e a pedir com clareza o que precisamos. E a cura verdadeira se mostra quando passamos a seguir Jesus.",
       ],
       pergunta: "Se Jesus me perguntar agora “Que queres que eu faça por ti?”, o que vou responder?",
@@ -477,7 +477,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 12:38-44": {
       paragrafos: [
-        "Jesus adverte contra os escribas que gostam de roupas compridas, de cumprimentos nas praças e dos primeiros lugares, e que “devoram os bens das viúvas com o pretexto de longas orações”. A religião usada para aparecer e para explorar os fracos merece um julgamento severo.",
+        "Jesus adverte contra os escribas que gostam de roupas compridas, de cumprimentos nas praças e dos primeiros lugares, e que “devoram os bens das viúvas e fazem longas orações para se mostrar”. A religião usada para aparecer e para explorar os fracos merece um julgamento severo.",
         "Depois Jesus se senta diante do cofre das ofertas e observa. Muitos ricos depositam muito. Chega uma viúva pobre e lança duas pequenas moedas. Jesus chama os discípulos e diz que ela deu mais do que todos, porque os outros deram do que lhes sobrava, e ela deu tudo o que tinha para o seu sustento. Deus não olha a quantia, mas o coração e a entrega.",
         "As duas cenas se iluminam: de um lado, quem parece religioso e explora; de outro, uma mulher esquecida que se entrega inteira. Jesus vê o que ninguém vê. Os pequenos gestos dos pobres e dos idosos, a oferta, a oração, o serviço escondido, têm grande valor aos olhos dele. A pergunta não é quanto damos, mas quanto de nós vai junto.",
       ],
@@ -542,7 +542,7 @@ const parte: ParteDasReflexoes = {
     "MRK 14:12-16.22-26": {
       paragrafos: [
         "No primeiro dia dos pães sem fermento, quando se imolava o cordeiro pascal, Jesus manda dois discípulos à cidade. Encontram tudo como ele disse e preparam a Páscoa numa sala no andar de cima. O próprio Jesus cuida dos detalhes da Ceia que vai celebrar com os seus.",
-        "Durante a refeição, ele toma o pão, abençoa, parte e diz: “Tomai, este é o meu Corpo.” Depois toma o cálice, dá graças, e todos bebem: “Este é o meu sangue da nova aliança, que será derramado por muitos.” Na Eucaristia, Cristo está presente de modo verdadeiro, real e substancial (CIC 1374), e o sacrifício da cruz se torna presente no altar (CIC 1366).",
+        "Durante a refeição, ele toma o pão, abençoa, parte e diz: “Tomai, isto é o meu corpo.” Depois toma o cálice, dá graças, e todos bebem: “Este é o meu sangue da nova aliança, que será derramado por muitos.” Na Eucaristia, Cristo está presente de modo verdadeiro, real e substancial (CIC 1374), e o sacrifício da cruz se torna presente no altar (CIC 1366).",
         "Este sacramento é fonte e ápice de toda a vida cristã (CIC 1324). Por isso a Igreja adora o Santíssimo e o leva em procissão pelas ruas. Como os discípulos prepararam a sala, preparemos o coração para receber o Senhor: com a Confissão quando for preciso, com fé e reverência, e com o desejo de também nos darmos aos outros.",
       ],
       pergunta: "Como posso me preparar melhor para receber Jesus na comunhão?",
@@ -613,7 +613,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 13:24-32": {
       paragrafos: [
-        "Jesus fala do fim dos tempos com imagens dos profetas: o sol escurece, a lua perde o brilho, as estrelas caem. Então verão o Filho do Homem vindo sobre as nuvens, com grande poder e majestade, e ele reunirá os seus eleitos de todos os cantos da terra.",
+        "Jesus fala do fim dos tempos com imagens dos profetas: o sol escurece, a lua perde o brilho, as estrelas caem. Então verão o Filho do Homem vindo sobre as nuvens, com grande poder e glória, e ele reunirá os seus eleitos de todos os cantos da terra.",
         "Essas palavras não querem assustar, mas sustentar a esperança. Tudo o que parece firme passa; só Cristo permanece: “O céu e a terra passarão, mas as minhas palavras não passarão.” Jesus usa a imagem da figueira que brota e anuncia o verão: os sinais lembram que ele está perto. Sobre o dia e a hora, ninguém sabe, “mas somente o Pai”. Por isso não nos cabe fazer contas sobre datas (CIC 673).",
         "O cristão vive entre duas certezas: Cristo voltará na glória, e o dia não nos foi revelado. Isso nos chama a viver cada dia como tempo de graça, sem medo e sem descuido. As modas, os poderes e as preocupações passam. A palavra de Jesus fica. Construir a vida sobre ela é construir sobre o que não acaba.",
       ],

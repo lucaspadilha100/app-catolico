@@ -24,7 +24,7 @@ Exulta de imensa alegria, filha de Sião, enche-te de júbilo, filha de Jerusal�
 
 Quando se aproximavam de Jerusalém e de Betânia, perto do monte das Oliveiras, Jesus enviou dois dos seus discípulos e lhes disse: “Ide à aldeia que está à vossa frente. Logo que entrardes nela, encontrareis amarrado um jumentinho, que ninguém ainda montou. Soltai-o e trazei-o. Se alguém vos perguntar: ‘Que estais fazendo?’, dizei que o Senhor precisa dele, e logo o deixará vir para cá.” Eles foram e encontraram o jumentinho amarrado do lado de fora de uma porta, no cruzamento, e o soltaram. Alguns dos que estavam ali lhes perguntaram: “Que estais fazendo, soltando o jumentinho?” Eles responderam como Jesus lhes tinha mandado, e os homens os deixaram levá-lo. Levaram o jumentinho a Jesus, cobriram-no com as suas capas, e Jesus montou nele. (Mc 11,1-7)
 
-Muitos estenderam as suas capas pelo caminho, e outros cortavam ramos das árvores e os espalhavam pelo caminho. (Mc 11,8)
+Muitos estendiam as suas capas no caminho, e outros cortavam ramos das árvores e os espalhavam pelo chão. (Mc 11,8)
 
 uma grande multidão, que tinha vindo para a festa, ouviu dizer que Jesus estava chegando a Jerusalém. Tomaram ramos de palmeira e saíram ao seu encontro, clamando: “Hosana! Bendito seja o Rei de Israel, que vem em nome do Senhor!” (Jo 12,12-13)
 
@@ -98,7 +98,7 @@ O Senhor disse também a Moisés e a Aarão, na terra do Egito: [...] cada um to
 
 Chegou o dia dos pães ázimos, em que se devia imolar a Páscoa. Jesus enviou Pedro e João, dizendo: “Ide preparar a Páscoa para nós, para que a comamos.” (Lc 22,7-8)
 
-Quando chegou a hora, Jesus se pôs à mesa, e com ele os doze apóstolos. E lhes disse: “Desejei ansiosamente comer convosco esta Páscoa, antes da minha Paixão.” [...] Depois tomou o pão, deu graças, partiu-o e lhes deu, dizendo: “Este é o meu corpo, que é dado por vós. Fazei isto em memória de mim.” Do mesmo modo, depois de cear, tomou também o cálice, dizendo: “Este cálice é a nova aliança no meu sangue, que será derramado por vós.” (Lc 22,14-15.19-20)
+Quando chegou a hora, Jesus se pôs à mesa, e com ele os doze apóstolos. E lhes disse: “Desejei ansiosamente comer convosco esta Páscoa, antes da minha Paixão.” [...] Depois tomou o pão, deu graças, partiu-o e lhes deu, dizendo: “Isto é o meu corpo, que é dado por vós. Fazei isto em memória de mim.” Do mesmo modo, depois de cear, tomou também o cálice, dizendo: “Este cálice é a nova aliança no meu sangue, que será derramado por vós.” (Lc 22,14-15.19-20)
 
 Pois todas as vezes que comerdes este pão e beberdes este cálice, anunciareis a morte do Senhor, até que ele venha. (1Cor 11,26)
 
@@ -157,7 +157,7 @@ Enquanto isso, o sumo sacerdote interrogou Jesus a respeito dos seus discípulos
 
 Os chefes dos sacerdotes e todo o conselho procuravam algum testemunho contra Jesus para condená-lo à morte, mas não encontravam. (Mc 14,55)
 
-Então o sumo sacerdote se levantou no meio do conselho e perguntou a Jesus: “Não respondes nada ao que estes testemunham contra ti?” Mas ele ficou em silêncio e nada respondeu. O sumo sacerdote o interrogou de novo: “És tu o Cristo, o Filho de Deus bendito?” Jesus disse: “Eu o sou. E vereis o Filho do Homem sentado à direita do poder de Deus, vindo sobre as nuvens do céu.” (Mc 14,60-62)
+Então o sumo sacerdote se levantou no meio do conselho e perguntou a Jesus: “Não respondes nada ao que estes testemunham contra ti?” Mas ele ficou em silêncio e nada respondeu. O sumo sacerdote o interrogou de novo: “És tu o Cristo, o Filho de Deus bendito?” Jesus disse: “Eu sou. E vereis o Filho do Homem sentado à direita do poder de Deus e vindo sobre as nuvens do céu.” (Mc 14,60-62)
 
 Então o sumo sacerdote rasgou as suas vestes e disse: “Blasfemou! Que necessidade temos ainda de testemunhas? Acabais de ouvir a blasfêmia. Que vos parece?” Eles responderam: “Merece a morte.” (Mt 26,65-66)
 
@@ -211,7 +211,7 @@ Pilatos escreveu também um letreiro e o pôs sobre a cruz. Nele estava escrito:
 
 Repartiram entre si as minhas vestes e lançaram sorte sobre a minha túnica. (Sl 21(22),19)
 
-Os que passavam blasfemavam contra ele, balançando a cabeça e dizendo: “Ah! Tu que destróis o templo de Deus e o reconstróis em três dias, salva-te a ti mesmo! Se és Filho de Deus, desce da cruz!” (Mt 27,39-40)
+Os que passavam o insultavam, balançando a cabeça e dizendo: “Tu que destróis o templo e o reconstróis em três dias, salva-te a ti mesmo! Se és Filho de Deus, desce da cruz!” (Mt 27,39-40)
 
 Porque, se é verdadeiro Filho de Deus, ele o amparará e o livrará das mãos dos seus adversários. (Sb 2,18)
 

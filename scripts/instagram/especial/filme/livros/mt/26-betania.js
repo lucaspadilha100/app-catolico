@@ -20,7 +20,7 @@ const planos = [
     return casa26(c, t) + cam(c, ap("mateus", 290, 1310, 2.45, t, { dir: 1, pose: [[0, "maos"], [0.5, "oferece"]], cara: "firme", fala: 1, olhar: 0.7 }) + ap("simao", 800, 1310, 2.45, t, { dir: -1, pose: [[0, "queixo"], [1.2, "peito"]], cara: "firme", olhar: 0.7, cima: 0.1 }));
   }, {}),
   M26("b", 9, "Esse perfume podia ser vendido por um bom preço,", 0, { usa: [B, "Ele podia ser vendido por mais de trezentos denários,"], tr: "funde", som: [[0.4, "batida"]] }),
-  M26("b", 9, "e o dinheiro podia ser dado aos pobres.”", 0, { usa: [B, "e o dinheiro ser dado aos pobres.”"], tr: "funde" }),
+  M26("b", 9, "e o dinheiro podia ser dado aos pobres.”", 0, { usa: [B, "e o dinheiro podia ser dado aos pobres.”"], tr: "funde" }),
   M26("c", 10, "Percebendo isso, Jesus lhes disse:", (t, d) => {
     const c = zum(t, d, 1.03, 1.11);
     return casa26(c, t) + cam(c, clarao(440, 800, 620, 0.85) + ela(150, 1255, 1.95, t, { dir: 1, pose: "peito", cara: [[0, "triste"], [1.2, "feliz"]], olhar: 0.6, cima: 0.3 }) + ap("tome", 1010, 1240, 2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }) + ap("mateus", 820, 1262, 2.05, t, { dir: -1, pose: "queixo", cara: [[0, "firme"], [1, "triste"]], olhar: 0.7 }) + J(465, 1262, 2.4, t, { dir: 1, pose: [[0, "peito"], [0.5, "guarda26"]], cara: "sereno", fala: [[0, 0], [0.7, 1]], olhar: [[0, -0.6], [0.6, 0.7]] }));

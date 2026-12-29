@@ -28,7 +28,7 @@ const planos = [
     const u = sai(t / 1), c = zum(t, d, 1.08, 1);
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + cam(c, monte(1000, 50, 1, "#c9a68c"), 0.35) + cam(c, `<path d="M-900 1130 Q540 1090 2300 1130 V2400 H-900Z" fill="#84b862"/>` + sepulcro(540, 1150, 1.35, u, t, u) + vezes(9, (i) => g(-330 + i * 220, 1260 + (i % 2) * 60, 1.4 * pop(t, 0.3 + i * 0.1, 0.5), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0", "#b9a2ff"][i % 4])))) + bando(160 + t * 220, 330, t, 5, "#fff");
   }, { tr: "luz", som: [[0.2, "coro"], [1.2, "passaros"]] }),
-  V(2, 28, "irei esperar-vos na Galileia.”", (t, d) => {
+  V(2, 28, "irei adiante de vós para a Galileia.”", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 820, 800, 1), 0.2) + cam(c, monte(860, 60, 1, "#d9b28a"), 0.35) + cam(c, `<rect x="-900" y="880" width="2900" height="300" fill="#4a9cc4"/>${vezes(18, (i) => `<path d="M${n1(((sem(i) * 2400 + t * 50) % 2400) - 700)} ${n1(905 + sem(i + 8) * 200)} q34 -9 68 0" stroke="#fff6d2" stroke-opacity=".7" stroke-width="6" fill="none" stroke-linecap="round"/>`)}` + g(160 + t * 14, 1000, 0.55, barco(t)) + g(960 - t * 10, 960, 0.38, barco(t + 1)), 0.6) + cam(c, `<path d="M-900 1130 Q540 1080 2300 1130 V2400 H-900Z" fill="#efd6a0"/>` + halo(540, 1215, 2.2, 0.9) + J(540, 1215, 2.2, t, { pose: [[0, "maos"], [0.6, "acena"]], cara: "riso", roupa: { tunica: "#ffffff", manto: "#fffbea", faixa: "#ffe28a" } })) + nome("Galileia", 540, 360, t, 0.3);
   }, { tr: "luz", som: [[0.3, "agua"]] }),

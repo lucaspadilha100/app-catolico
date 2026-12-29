@@ -12,11 +12,11 @@ const mesaDeSimao = (t, c, j = {}, o = {}) => casaDentro(c, t) + cam(c, (o.atras
 POSES.verte = (t) => ({ d: [130, -290 + S(t * 3) * 2], e: [-56, -80] });
 
 const planos = [
-  V(1, 1, "Faltavam dois dias para a Páscoa,", (t, d) => {
+  V(1, 1, "Faltavam dois dias para a Páscoa", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 760), x = t * 60;
     return jerusalem(c, t, "tarde") + cam(c, [["idoso", 640, 1190, 1.15], ["mulher", 500, 1215, 1.2], ["menino", 400, 1240, 1.35], ["homem", 250, 1235, 1.3]].map(([p, px, y, s], i) => P(p, px + x, y, s, t, { anda: "anda", cara: i % 2 ? "riso" : "feliz", olhar: 0.5, k: i * 1.7 })).join("") + g(100 + x, 1245, 0.75, ovelha(t * 2)) + g(0 + x, 1255, 0.7, ovelha(t * 2, 2))) + bando(200 + t * 120, 330, t, 5, "#7a4a3a");
   }, { tr: "luz", som: [[0.3, "passaros"], [1, "passos"]] }),
-  V(1, 1, "quando se começava a comer os pães sem fermento.", (t, d) => {
+  V(1, 1, "e a festa dos pães sem fermento.", (t, d) => {
     const c = zum(t, d, 1.1, 1.02);
     return casaDentro(c, t) + cam(c, clarao(540, 900, 560, 0.5) + P("mulher", 540, 1180, 2.25, t, { pose: "amassa", cara: "riso", olhar: [[0, 0], [1.2, -0.7]], cima: -0.3 }) + P("menina", 200, 1195, 2.35, t, { pose: [[0, "maos"], [0.9, "leva"]], cara: "riso", olhar: 0.7, cima: 0.3 }) + P("menino2", 890, 1195, 2.35, t, { dir: -1, pose: [[0, "maos"], [1.3, "boca"]], cara: "riso", olhar: 0.7, k: 4, mao: t > 1.3 ? g(0, -4, 0.4, azimo()) : "" }) + tabua(1080, [180, 320, 760, 900, 1040, 60].map((x, i) => g(x, 1048, 1.15 * pop(t, 0.15 + i * 0.18, 0.35), chato())).join("") + g(540, 1044, 1.2, `<ellipse rx="70" ry="${n1(24 + S(t * 6) * 4)}" fill="#fbeecb"/>`)));
   }, { som: [[0.3, "batida"], [1.6, "risada"]] }),
@@ -67,7 +67,7 @@ const planos = [
     return casaDentro([540, 740, 1.25], t) + cam(c, clarao(540, 860, 900 * (0.6 + 0.4 * u), 0.95) + raios(540, 800, 1000, t, 24, 0.35 * u) + ela(215, 1330, 2.75, t, { pose: "verte", cara: "feliz", olhar: 0.7, cima: 0.3 }) + J(650, 1390, 2.7, t, { pose: "peito", cara: [[0, "feliz"], [0.6, "reza"]], olhar: -0.1, inclina: -4 }) + perfume(610, 520, 652, 640, u, t) + g(560, 540, 1.35, `<g transform="rotate(112 0 -48)">${frasco(1, 1)}</g>`) + (u > 0.5 ? vezes(9, (i) => { const v = (t * 0.55 + i / 9) % 1, a = (i / 8 - 0.5) * 2.3; return `<ellipse cx="${n1(650 + S(a) * 158)}" cy="${n1(790 - C(a) * 150 + 120 * v)}" rx="6" ry="10" fill="#f6cf6a" opacity="${(1 - v).toFixed(2)}"/>`; }) : "") + aroma(620, 480, t, 5, 620));
   }, { tr: "luz", som: [[0.4, "agua"], [1, "coro"]] }),
   V(4, 4, "Alguns dos que estavam ali", (t, d) => mesaDeSimao(t, chaves(t, [[0, 640, 800, 1.1], [d, 400, 800, 1.16]]), { pose: "peito", cara: "reza", inclina: -4 }, { gente: ap("pedro", 330, 1165, 1.8, t, { pose: "maos", cara: "feliz", olhar: 0.7 }) + [["homem", 140, { tunica: "#7a6a9a", manto: "#c9a062", turbante: "#e9dcc0" }], ["homem2", -60, { tunica: "#a8653f", manto: "#5f7f8f" }]].map(([p, x, r], i) => P(p, x, 1170, 1.8, t, { pose: "maos", cara: [[0, "feliz"], [0.6 + i * 0.3, "serio"]], olhar: [[0, -0.4], [0.7 + i * 0.3, 0.8]], k: i * 2.4, roupa: r })).join("") + ela(790, 1180, 1.95, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + ap("joao", 1050, 1160, 1.75, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6 }) }), { tr: "funde" }),
-  V(4, 4, "ficaram indignados com o que viam", (t, d) => {
+  V(4, 4, "ficaram indignados", (t, d) => {
     const c = chaves(t, [[0, 440, 790, 1.12], [d, 640, 790, 1.1]]), l = [["homem", 150, { tunica: "#7a6a9a", manto: "#c9a062", turbante: "#e9dcc0" }], ["homem2", 540, { tunica: "#a8653f", manto: "#5f7f8f" }], ["idoso", 930, { tunica: "#9aa88a", manto: "#6a5a4a" }]];
     return casaDentro(c, t) + cam(c, l.map(([p, x, r], i) => P(p, x, lerp(1290, 1210, pop(t, 0.15 + i * 0.4, 0.4)), 2.25, t, { dir: i === 2 ? -1 : 1, pose: [[0, "maos"], [0.2 + i * 0.4, ["queixo", "peito", "abraca"][i]]], cara: [[0, "surpresa"], [0.35 + i * 0.4, "bravo"]], olhar: 0.7, k: i * 2.4, roupa: r })).join("") + tabua(1080, comida(t, 1080)));
   }, { som: [[0.4, "batida"], [1.6, "batida"]] }),
@@ -80,7 +80,7 @@ const planos = [
     const c = zum(t, d, 1, 1.08), n = Math.floor(cl(t / (d * 0.85)) * 46);
     return mercado(c, t) + cam(c, clarao(540, 940, 520, 0.6) + P("homem", 180, 1235, 2.2, t, { pose: "leva", cara: "surpresa", fala: 1, olhar: 0.7, roupa: { tunica: "#7a6a9a", manto: "#c9a062", turbante: "#e9dcc0" }, mao: g(0, 14, 0.7, frasco()) }) + P("mulher2", 940, 1235, 2.1, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.3 }) + g(600, 1190, 1, mesa(210)) + vezes(n, (i) => { const col = i % 6, lin = Math.floor(i / 6); return `<g transform="translate(${465 + col * 54} ${1156 - lin * 20})"><ellipse rx="26" ry="11" fill="#8f98a4"/><ellipse cy="-6" rx="26" ry="11" fill="#dfe3e8"/></g>`; }));
   }, { tr: "funde", som: [[0.4, "batida"], [1.4, "batida"], [2.4, "batida"]] }),
-  V(5, 5, "e o dinheiro ser dado aos pobres.”", (t, d) => {
+  V(5, 5, "e o dinheiro podia ser dado aos pobres.”", (t, d) => {
     const c = zum(t, d, 1.04, 1.12), u = ease((t - 0.3) / 0.8);
     return praca(c, t, "tarde") + cam(c, P("homem2", 250, 1220, 2.2, t, { pose: [[0, "maos"], [0.3, "oferece"]], cara: "feliz", olhar: 0.7, cima: -0.2, roupa: { tunica: "#a8653f", manto: "#5f7f8f" } }) + P("idosa", 760, 1240, 2.05, t, { dir: -1, pose: "oferece", cara: [[0, "triste"], [1, "riso"]], olhar: 0.7, roupa: { tunica: "#a99a86", manto: "#8d8679", veu: "#c9bda6" } }) + P("menino", 960, 1255, 2.1, t, { dir: -1, pose: "maos", cara: [[0, "triste"], [1.2, "riso"]], olhar: 0.7, roupa: { tunica: "#b59a7a", manto: "#b59a7a" } }) + vezes(4, (i) => { const v = cl(u * 1.4 - i * 0.12); return v > 0 && v < 1 ? moeda(lerp(400, 570, v), lerp(940, 970, v) - 60 * S(v * PI), 0.8, v * 200) : ""; }));
   }, { tr: "funde", som: [[0.7, "batida"]] }),

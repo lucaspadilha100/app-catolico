@@ -25,7 +25,7 @@ const planos = [
     const u = sai(t / 0.9), c = [540, 760, lerp(1.02, 1.15, t / d)], px = lerp(1050, 720, u) + S(t * 3) * 14, py = lerp(330, 660, u) + S(t * 4) * 14;
     return jordao(c, t, "madrugada") + clarao(px, py, 420, 0.9) + raios(px, py, 620, t, 16, 0.35) + cam(c, P("jesus", 400, 1200, 2.35, t, { molhado: t < 0.8 ? 1 : 0, pose: [[0, "ora"], [0.8, "maos"], [1.2, "abre"]], cara: [[0, "reza"], [0.7, "feliz"]], olhar: 0.7, cima: [[0, 0], [0.7, 0.8]] })) + pomba(px, py, 1.15, t, -1) + respingo(400, 1220, t, 0.1, 10, 160);
   }, { tr: "luz", som: [[0.1, "agua"], [0.6, "coro"]] }),
-  D(1, 12, "o levou para o deserto.", (t, d) => {
+  D(1, 12, "o impeliu para o deserto.", (t, d) => {
     const x = 330 + t * 170, c = [x + 180, 780, 1.04];
     return duna(c, t, "dia", soprar(x, 900, t) + passadas(x, 1212) + g(x + 640 - t * 40, 1190, [-1.1, 1.1], camelo(t)) + P("jesus", x, 1205, 2.3, t, { anda: "anda", pose: "peito", cara: "feliz", olhar: 0.6, cima: 0.6 }) + pomba(x + 330, 640 + S(t * 4) * 26, 1, t)) + (t < 1.4 ? rajada(t, 5) : "");
   }, { tr: "desliza", som: [[0, "vento"], [0.4, "passos"]] }),

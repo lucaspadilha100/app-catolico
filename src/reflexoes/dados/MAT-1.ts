@@ -39,7 +39,7 @@ const parte: ParteDasReflexoes = {
       paragrafos: [
         "Jesus ensina a rezar sem muitas palavras, como quem fala com um Pai que já sabe do que precisamos. E então dá a oração que a Igreja reza há dois mil anos: o Pai-Nosso. Primeiro vêm os pedidos pelas coisas de Deus: o seu nome, o seu reino, a sua vontade. Depois os nossos: o pão de cada dia, o perdão, a força na tentação, a libertação do mal.",
         "Ao terminar, Jesus volta a um só pedido e o explica: o perdão. “Se perdoardes aos homens as ofensas que vos fizeram, também o vosso Pai celeste vos perdoará.” O Catecismo lembra que a misericórdia de Deus não consegue entrar num coração fechado ao perdão (CIC 2840). Não é que Deus negocie conosco; quem recusa perdoar fecha a porta por dentro.",
-        "Rezamos o Pai-Nosso tantas vezes que corremos o risco de dizê-lo sem pensar. Vale rezá-lo devagar, palavra por palavra, deixando que cada pedido nos ensine. E, ao dizer “assim como nós também perdoamos”, lembrar de um rosto concreto a quem ainda devemos perdão.",
+        "Rezamos o Pai-Nosso tantas vezes que corremos o risco de dizê-lo sem pensar. Vale rezá-lo devagar, palavra por palavra, deixando que cada pedido nos ensine. E, ao dizer “assim como nós perdoamos”, lembrar de um rosto concreto a quem ainda devemos perdão.",
       ],
       pergunta: "A quem preciso perdoar para rezar o Pai-Nosso de coração inteiro?",
     },
@@ -53,7 +53,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 5:20-26": {
       paragrafos: [
-        "Jesus pede uma justiça “maior e mais perfeita que a dos escribas e dos fariseus”. E dá um exemplo. A lei mandava não matar, mas ele vai até a raiz do homicídio, que é a raiva guardada e a palavra que humilha. Chamar o irmão de tolo já é coisa séria diante de Deus.",
+        "Jesus pede uma justiça “maior que a dos escribas e dos fariseus”. E dá um exemplo. A lei mandava não matar, mas ele vai até a raiz do homicídio, que é a raiva guardada e a palavra que humilha. Chamar o irmão de tolo já é coisa séria diante de Deus.",
         "Depois vem uma cena forte: alguém está diante do altar com a sua oferta e se lembra de que o irmão tem alguma coisa contra ele. Jesus manda deixar a oferta ali e ir primeiro reconciliar-se. Deus não quer um culto separado da vida. O altar e a reconciliação andam juntos.",
         "Muitas vezes vamos à Missa carregando uma briga antiga, uma mágoa com alguém da família ou da vizinhança. Nem sempre a reconciliação depende só de nós, mas podemos dar o primeiro passo: um telefonema, uma palavra, uma oração sincera pela pessoa. E, quando o pecado foi grave, o sacramento da Reconciliação nos espera.",
       ],
@@ -173,7 +173,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:5-17": {
       paragrafos: [
-        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado ficará curado.” Jesus se admira: não encontrou tamanha fé em Israel.",
+        "Um centurião romano, homem de fora do povo de Israel, pede a Jesus pela cura do seu criado. Jesus se dispõe a ir, mas o centurião responde: “Senhor, eu não sou digno de que entres na minha casa. Mas dize uma só palavra, e o meu criado ficará curado.” Jesus se admira: não encontrou tamanha fé em Israel.",
         "Depois Jesus entra na casa de Pedro e toca a mão da sogra dele, que está com febre. Ela se levanta e começa a servi-los. Ao entardecer, cura muitos doentes e expulsa os demônios com a sua palavra. Mateus vê ali cumprida a profecia de Isaías: “Ele mesmo tomou sobre si as nossas enfermidades e carregou as nossas doenças.”",
         "As palavras do centurião passaram para a Missa: nós as repetimos, de modo parecido, antes de comungar (CIC 1386). É a humildade de quem sabe que não merece e a confiança de quem sabe que a palavra de Jesus basta. A sogra de Pedro mostra o que vem depois da cura: levantar-se para servir.",
       ],
@@ -413,7 +413,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 8:5-11": {
       paragrafos: [
-        "Um centurião romano vem pedir a Jesus pelo seu criado, paralítico e sofrendo muito. Jesus se oferece para ir, mas o centurião diz: “Senhor, eu não sou digno de que entres na minha casa. Mas dá a ordem só com a tua palavra, e o meu criado ficará curado.” Ele sabe o que é mandar e ser obedecido, e reconhece em Jesus uma autoridade maior.",
+        "Um centurião romano vem pedir a Jesus pelo seu criado, paralítico e sofrendo muito. Jesus se oferece para ir, mas o centurião diz: “Senhor, eu não sou digno de que entres na minha casa. Mas dize uma só palavra, e o meu criado ficará curado.” Ele sabe o que é mandar e ser obedecido, e reconhece em Jesus uma autoridade maior.",
         "Jesus se admira e anuncia que muitos virão do Oriente e do Ocidente e se sentarão à mesa com Abraão, Isaac e Jacó no Reino dos Céus. O homem de fora tem mais fé do que muitos de dentro. A mesa do Reino está aberta a todos os povos.",
         "Repetimos palavras parecidas com as do centurião em cada Missa, antes da Comunhão (CIC 1386). São palavras de humildade e de confiança. Elas nos preparam para receber Jesus que vem: não porque sejamos dignos, mas porque a sua palavra nos cura.",
       ],

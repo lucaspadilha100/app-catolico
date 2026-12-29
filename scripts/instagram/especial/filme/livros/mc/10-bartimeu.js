@@ -10,7 +10,7 @@ const planos = [
     const x = lerp(120, 420, t / d), c = [540, 780, 1.02];
     return jerico(c, t, "dia", { porta: 900 }) + cam(c, juntos(t, x, 1195, 1.7, [["tiago", -380, 0], ["andre", -240, 24], ["pedro", -90, 0], ["jesus", 150, 10]]) + P("menino", x + 420, 1245, 1.9, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.7 })) + letreiro("Jericó", 540, 400, 170, t, 0.35);
   }, { tr: "luz", musica: "caminho", som: [[0.2, "passos"], [1, "risada"]] }),
-  V10(2, 46, "Quando Jesus saía de Jericó,", (t, d) => {
+  V10(2, 46, "Quando Jesus saía da cidade,", (t, d) => {
     const x = lerp(330, 640, t / d), c = [540, 790, 1.06];
     return jerico(c, t, "dia", { porta: 210 }) + cam(c, P("jesus", x, 1205, 2.35, t, { anda: "anda", cara: "feliz", olhar: [[0, 0.6], [0.9, -0.5]] }) + P("menina", x + 250, 1255, 2, t, { anda: "corre", cara: "riso", olhar: -0.6 }) + g(x - 260, 1255, 1.1, cabra(t, 1, { anda: 1 })));
   }, { tr: "funde", som: [[0.1, "passos"], [0.9, "passos"]] }),
@@ -18,7 +18,7 @@ const planos = [
     const x = 140 + 90 * t, c = chaves(t, [[0, 560, 800, 1.18], [d, 560, 780, 0.98]]);
     return jerico(c, t, "dia", { porta: -40 }) + cam(c, povo(t, 1040, 1110, 3, 0.95, 1.2, { de: () => -700, ate: 1800, bracos: 1, pula: 12, olhar: 0.7, boca: "a" }) + passando(t, x - 620, 1165, 1.6, [2, 3, 5, 1, 4, 0, 7, 6]) + juntos(t, x + 90, 1225, 1.8, [["filipe", -300, 0], ["joao", -140, 16], ["pedro", 40, 0], ["jesus", 300, 0]]) + P("menino2", x + 610, 1265, 2, t, { anda: "corre", pose: "alegria", cara: "riso", olhar: -0.5 }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.8, "passos"], [1.5, "risada"]] }),
-  V10(2, 46, "Bartimeu, um cego, filho de Timeu,", (t, d) => jerico([540, 730, 1.4], t) + clarao(540, 720, 700, 0.45) + sentado(540, 1420, lerp(3.4, 3.65, t / d), t, { pose: "maos", cara: "reza", inclina: S(t * 1.6) * 5, cima: 0.2 }) + g(lerp(150, 330, t / d), 520 + S(t * 4) * 24, 1.2, borboleta(t, "#fff6d0")), { tr: "funde", som: [[0.3, "vento"]] }),
+  V10(2, 46, "o cego Bartimeu, filho de Timeu,", (t, d) => jerico([540, 730, 1.4], t) + clarao(540, 720, 700, 0.45) + sentado(540, 1420, lerp(3.4, 3.65, t / d), t, { pose: "maos", cara: "reza", inclina: S(t * 1.6) * 5, cima: 0.2 }) + g(lerp(150, 330, t / d), 520 + S(t * 4) * 24, 1.2, borboleta(t, "#fff6d0")), { tr: "funde", som: [[0.3, "vento"]] }),
   V10(3, 46, "estava sentado à beira do caminho,", (t, d) => {
     const c = chaves(t, [[0, 330, 800, 1.3], [d, 540, 780, 1]]);
     return jerico(c, t) + cam(c, g(60, 1130, 1.9, arvore(t, 2)) + pedraDele(330, 1235) + sentado(330, 1215, 2.15, t, { pose: "maos", inclina: S(t * 1.8) * 5 }) + g(500, 1250, 1.1, cuia()) + g(700, 1260, 1.15, galinha(t, 1, { bica: 1 })) + g(1180, 1215, 1.3, vira(jumento(t)))) + folhasAoVento(t, 4);
@@ -79,8 +79,8 @@ const planos = [
     return jerico(c, t, "ouro") + cam(c, clarao(850, 820, 560, 0.85) + P("jesus", 860, 1200, 2.4, t, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.7 }) + ap("andre", x - 190, 1200, 1.95, t, { anda: u < 0.97 ? "anda" : 0, pose: "daMao", cara: "riso", olhar: 0.7 }) + bart(x, 1225, 2.25, t, { semCapa: 1, anda: u < 0.97 ? "corre" : 0, pose: "estende", cara: "reza", cima: 0.3 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.7, "passos"]] }),
   V10(12, 51, "Jesus lhe perguntou: “Que queres que eu te faça?”", (t, d) => jerico([540, 740, lerp(1.35, 1.48, t / d)], t, "ouro") + clarao(600, 730, 860, 0.8) + bart(140, 1560, 2.7, t, { semCapa: 1, pose: "ora", cara: "reza", cima: 0.6 }) + P("jesus", 640, 1500, 3.4, t, { dir: -1, pose: [[0, "maos"], [1.3, "peito"]], fala: [[0, 0], [1.1, 1]], cara: "feliz", olhar: 0.65, cima: -0.3, inclina: [[0, 0], [1.2, 6]] }), { tr: "funde" }),
-  V10(13, 51, "O cego respondeu: “Mestre,", (t, d) => jerico([540, 730, 1.5], t, "ouro") + clarao(760, 720, 760, 0.7) + bart(500, 1470, lerp(3.4, 3.7, t / d), t, { semCapa: 1, pose: [[0, "maos"], [0.8, "peito"]], fala: [[0, 0], [0.9, 1]], cara: "reza", cima: 0.5, inclina: S(t * 2) * 4 })),
-  V10(13, 51, "que eu possa ver.”", (t, d) => {
+  V10(13, 51, "O cego respondeu: “Rabôni,", (t, d) => jerico([540, 730, 1.5], t, "ouro") + clarao(760, 720, 760, 0.7) + bart(500, 1470, lerp(3.4, 3.7, t / d), t, { semCapa: 1, pose: [[0, "maos"], [0.8, "peito"]], fala: [[0, 0], [0.9, 1]], cara: "reza", cima: 0.5, inclina: S(t * 2) * 4 })),
+  V10(13, 51, "que eu possa ver!”", (t, d) => {
     const c = [540, 790, 1.12];
     return jerico(c, t, "ouro") + cam(c, clarao(760, 820, 640, 0.9) + P("jesus", 790, 1200, 2.5, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7, cima: -0.2 }) + bart(370, 1225, 2.45, t, { semCapa: 1, pose: [[0, "peito"], [0.3, "nosOlhos2"], [1.2, "ora"]], fala: 1, cara: "reza", cima: 0.6 }));
   }, { som: [[0.5, "coro"]] }),

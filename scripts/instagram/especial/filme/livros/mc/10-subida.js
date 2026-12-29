@@ -54,7 +54,7 @@ const planos = [
     const c = [540, 790, lerp(1.06, 1.2, t / d)];
     return penhasco(c, t) + cam(c, clarao(540, 960, 520, 0.7) + [-250, -80, 1160, 1330].map((x, i) => vulto(x, 1190, 1.7 + (i % 2) * 0.15, 0.55)).join("") + g(540, 1240, 2.3, pedra(1.1)) + `<path d="M360 1040 Q540 970 720 1042 L770 1240 Q540 1180 320 1240Z" fill="#8f2f38"/><path d="M440 1010 Q470 1120 430 1210 M620 1010 Q610 1110 660 1210" stroke="#6f2029" stroke-width="12" fill="none" stroke-linecap="round"/>` + g(540, 975 + S(t * 2) * 4, 1.5, coroaDeEspinhos()));
   }, { tr: "funde", som: [[0, "vento"], [0.6, "sombra"]] }),
-  V10(5, 34, "cuspir no seu rosto,", (t, d) => {
+  V10(5, 34, "cuspir nele,", (t, d) => {
     const c = [540, 780, lerp(1, 1.12, t / d)];
     return penhasco(c, t) + cam(c, clarao(540, 780, 660, 0.9) + `<circle cx="544" cy="640" r="250" fill="none" stroke="${OURO}" stroke-width="13" opacity=".9"/><g style="filter:brightness(0)" opacity=".92">${P("jesus", 540, 1230, 2.7, t, { pose: "peito", cara: "reza", cima: -0.6, inclina: 7, roupa: { aureola: 0 } })}</g>` + [-300, -130, 1210, 1380].map((x, i) => vulto(x, 1250, 2 + (i % 2) * 0.2, 0.5)).join("")) + rajada(t, 5);
   }, { som: [[0.1, "sombra"], [0.6, "vento"]] }),
@@ -147,15 +147,15 @@ const planos = [
     const u = sai((t - 0.2) / 0.8), c = [540, 790, 1.05];
     return estrada(c, t, "ouro") + cam(c, clarao(540, 820, 560, 0.6) + P("jesus", 540, 1140, 2.3, t, { pose: [[0, "abre"], [1, "maos"]], cara: "feliz", fala: [[0, 0], [1.1, 1]], olhar: S(t * 2.4) * 0.6 }) + [["mateus", -130, 1], ["pedro", 70, 1], ["tiago", 280, 1], ["joao", 800, -1], ["andre", 1010, -1], ["simao", 1210, -1]].map(([n, x, e], i) => ap(n, x - e * 240 * (1 - u), 1230 + (i % 2) * 24, 1.95, t, { dir: e, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "maos", cara: "triste", olhar: 0.5, cima: [[0, -0.7], [1.3, 0.5]] })).join(""));
   }, { tr: "funde", som: [[0.3, "passos"]] }),
-  V10(17, 42, "“Sabeis que os que têm autoridade sobre os povos", (t, d) => {
+  V10(17, 42, "“Sabeis que os que são considerados chefes das nações", (t, d) => {
     const c = chaves(t, [[0, 540, 700, 1.3], [d, 540, 790, 1.02]]), b = 20 * S(cl((t - 0.7) / 0.5) * PI / 2);
     return palacio(c, t) + cam(c, g(540, 1130, 1.5, trono) + P("rei", 540, 1100, 1.8, t, { pose: [[0, "parado"], [0.7, "apontaAlto"]], cara: "serio", cima: 0.6, olhar: 0.2 }) + [100, 980, -130, 1210].map((x, i) => servo(i, x, 1225, 1.75, t, { dir: x > 540 ? -1 : 1, pose: "peito", cara: "serio", olhar: 0.4, cima: -0.8, tomba: b })).join(""));
   }, { tr: "sobe", som: [[0.6, "batida"]] }),
-  V10(17, 42, "dominam esses povos,", (t, d) => {
+  V10(17, 42, "dominam sobre elas,", (t, d) => {
     const x = 60 + t * 130, c = [540 + x, 790, 1.04], b = Math.abs(S(t * 8.5)) * 12;
     return ermo(c, t, "ouro") + cam(c, [-1, 1].map((l) => servo(l, x + 540 + l * 200, 1200, 1.95, t, { anda: "anda", pose: "ergue", cara: "serio", olhar: 0.5, tomba: 3 })).join("") + `<rect x="${n1(x + 190)}" y="${n1(690 - b)}" width="700" height="34" rx="12" fill="#8a5a34"/><rect x="${n1(x + 360)}" y="${n1(650 - b)}" width="360" height="46" rx="12" fill="#a8323f"/>` + P("rei", x + 540, 662 - b, 1.25, t, { ajoelha: 0.6, pose: "aponta", cara: "serio", olhar: 0.6, cima: 0.3 }) + g(x + 930, 1250, 1.1, galinha(t, 0, { corre: 1, susto: 1 })));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.7, "passos"]] }),
-  V10(17, 42, "e que os seus chefes têm poder sobre eles.", (t, d) => {
+  V10(17, 42, "e que os seus grandes exercem o seu poder sobre elas.", (t, d) => {
     const h = d * 0.55, c = [540, 780, 1.04], n = Math.min(9, 3 + Math.floor((t / d) * 8));
     return palacio(c, t) + cam(c, P("mago3", 880, 1195, 2.2, t, { dir: -1, pose: [[0, "peito"], [0.6, "aponta"]], cara: "serio", olhar: 0.6, cima: -0.1, roupa: { coroa: 1 } }) + servo(0, 330 + S(t * 9) * 8, 1215, 2.05, t, { pose: "ergue", cara: t < h ? "serio" : "surpresa", olhar: S(t * 7) * 0.8, cima: 0.8, tomba: S(t * 7) * 4 }) + g(330 + S(t * 9) * 14, 652, 0.95, pilhaPratos(t, n)) + servo(1, 60, 1230, 1.9, t, { pose: "carrega", cara: "triste", olhar: 0.6 }) + g(60, 1060, 0.9, saco2()));
   }, { tr: "desliza", som: [[0.7, "batida"], [1.6, "batida"]] }),

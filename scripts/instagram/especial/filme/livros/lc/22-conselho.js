@@ -19,7 +19,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12), u = sai(t / 1.4);
     return manha(c, t) + cam(c, chefe(1, lerp(-60, 210, u), 1235, 2.2, t, { anda: u < 0.95 ? "anda" : 0, olhar: 0.5 }) + chefe(0, 540, 1225, 2.3, t, { pose: "maos", olhar: -0.3 }) + chefe(2, lerp(1140, 870, u), 1235, 2.2, t, { dir: -1, anda: u < 0.95 ? "anda" : 0, olhar: 0.5 }));
   }, { som: [[0.2, "passos"]] }),
-  L22(73, 66, "os chefes dos sacerdotes e os escribas.", SIN("os escribas e os anciãos.")),
+  L22(73, 66, "os chefes dos sacerdotes e os escribas.", SIN("os anciãos e os escribas.")),
   L22(73, 66, "Levaram Jesus ao conselho e lhe disseram:", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = ease(t / 1.5);
     return manha(c, t) + cam(c, assembleia(t, (i) => ({ olhar: 0.5, cara: i % 3 === 1 ? "triste" : "serio" })) + halo(lerp(150, 540, u), 1240, 2.25, 0.9) + guarda(1, lerp(-160, 230, u), 1225, 1.9, t, { anda: u < 0.97 ? "anda" : 0, olhar: 0.6 }) + guarda(3, lerp(460, 850, u), 1225, 1.9, t, { anda: u < 0.97 ? "anda" : 0, olhar: 0.2 }) + preso(lerp(150, 540, u), 1240, 2.25, t, { cara: "sereno", olhar: 0, anda: u < 0.97 ? "anda" : 0 }));
@@ -36,7 +36,7 @@ const planos = [
   }, { tr: "funde" }),
   L22(75, 68, "não me respondereis.", (t, d) => perto22(t) + J22(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.2 })),
   L22(76, 69, "Mas, depois disto, o Filho do Homem", SIN("E vereis o Filho do Homem"), { tr: "luz", som: [[0.2, "coro"]] }),
-  L22(76, 69, "estará sentado à direita do poder de Deus.”", SIN("sentado à direita do poder de Deus,"), { tr: "funde", silencio: 0.5 }),
+  L22(76, 69, "estará sentado à direita do poder de Deus.”", SIN("sentado à direita do poder de Deus e"), { tr: "funde", silencio: 0.5 }),
   L22(77, 70, "Então todos perguntaram:", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return manha(c, t) + cam(c, assembleia(t, (i) => ({ olhar: 0.4, pose: i % 2 ? "maos" : "peito", cara: i % 3 === 1 ? "triste" : "surpresa", fala: i % 3 === 1 ? 0 : [[0, 0], [0.5 + i * 0.1, 1]] })) + J22(540, 1240, 2.2, t));

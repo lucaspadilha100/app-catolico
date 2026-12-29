@@ -1,7 +1,7 @@
 # Fontes: Vídeo de Corpus Christi (27/05/2027)
 
 - Calendário (`src/liturgia`): quinta-feira, 27/05/2027, Santíssimo Sacramento do Corpo e Sangue de Cristo, solenidade, ano B, branco. Leituras: Ex 24,3-8; Hb 9,11-15; Mc 14,12-16.22-26.
-- Lc 22,19, letra da nossa Bíblia (`public/biblia/f1`): “Este é o meu corpo, que é dado por vós. Fazei isto em memória de mim.” O vídeo usa Lucas porque traz o mandato inteiro.
+- Lc 22,19, letra da nossa Bíblia (`public/biblia/f1`): “Isto é o meu corpo, que é dado por vós. Fazei isto em memória de mim.” O vídeo usa Lucas porque traz o mandato inteiro.
 - Catecismo da Igreja Católica, 1374 (Cristo inteiro, presente de verdade, real e substancialmente), 1376 e 1377 (a mudança na consagração, e enquanto duram as espécies), 1378 (ajoelhar-se, adorar, levar em procissão), 1379 e 1381 (os sentidos não alcançam, só a fé). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 26/12/2026.
 - 1264, Urbano IV: Bento XVI, audiência de 17/11/2010. https://www.vatican.va/content/benedict-xvi/pt/audiences/2010/documents/hf_ben-xvi_aud_20101117.html. Conferido em 26/12/2026.
 - A procissão pelas ruas, perto das casas, dos doentes e dos idosos: Bento XVI, homilia de 26/05/2005. https://www.vatican.va/content/benedict-xvi/pt/homilies/2005/documents/hf_ben-xvi_hom_20050526_corpus-domini.html. Reunir-se, caminhar, ajoelhar-se: homilia de 22/05/2008. https://www.vatican.va/content/benedict-xvi/pt/homilies/2008/documents/hf_ben-xvi_hom_20080522_corpus-domini.html. Conferido em 26/12/2026.

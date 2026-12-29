@@ -81,7 +81,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 800, 1.16], [d, 540, 780, 1]]);
     return atrio(c, t, "tarde") + cam(c, povo(t, 980, 1130, 4, 0.9, 1.35, { ...LADOS, boca: "t" }) + [[1, 400, 1250], [4, 690, 1250], [0, 545, 1290]].map(([i, x, y], j) => chefe(i, x + S(t * 34 + j) * 2.5, y, 1.95, t, { pose: j === 2 ? "cobre8" : "carrega", cara: "surpresa", olhar: S(t * 6 + j) * 0.9, tomba: (545 - x) * -0.03 })).join("") + gota(620, 700, t) + gota(330, 720, t, 1));
   }, { som: [[0.3, "sombra"], [1, "risada"]] }),
-  V11(32, 32, "É que todos consideravam João um profeta.", (t, d) => {
+  V11(32, 32, "É que todos consideravam João um verdadeiro profeta.", (t, d) => {
     const c = chaves(t, [[0, 540, 830, 1.15], [d, 540, 770, 1]]);
     return rio11(c, t, "ouro") + clarao(540, 640, 800, 0.9) + raios(540, 640, 1200, t, 26, 0.45) + cam(c, `<path d="M330 1160 Q360 1030 540 1020 Q720 1030 760 1160Z" fill="#9a8f86"/>` + joaoB(540, 1045, 2.2, t, { pose: [[0, "apontaAlto"], [1.2, "abre"]], fala: 1, cara: "riso", olhar: S(t * 2.4) * 0.6, balanca: 0.6 }) + povo(t, 1180, 1240, 2, 1, 1.15, { ...LADOS, cada: (j) => ({ bracos: j % 3 === 0, pula: 8 }) }) + [["mulher", 110, 1], ["homem2", 300, 1], ["idosa", 790, -1], ["menino", 960, -1]].map(([n, x, e], i) => P(n, x, 1310, TIPOS[n].crianca ? 2.2 : 1.9, t, { dir: e, pose: ["ora", "maos", "peito", "maos"][i], cara: "riso", olhar: 0.7, cima: 0.7, k: i * 2 })).join(""));
   }, { tr: "luz", musica: "sereno", som: [[0.2, "agua"], [0.7, "coro"]] }),

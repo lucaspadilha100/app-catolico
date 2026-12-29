@@ -78,7 +78,7 @@ const planos = comPausas([
     clarao(550, 700, 560, 0.95) + g(550, 420, 0.88, tunica2(t)),
   ]), { pausa: 1, som: [[0.8, "batida"]] }),
 
-  V2("Mt 27,39", "Os que passavam blasfemavam contra ele,", (t, d) => {
+  V2("Mt 27,39", "Os que passavam o insultavam,", (t, d) => {
     const c = [lerp(500, 580, t / d), 790, 1.03], x = t * 105;
     return calvario(c, t, "tempestade", { luz: [540, 520, 760] }) + cam(c, tres2(540, 960, 0.75, t) + `<path d="M-1200 1170 Q540 1140 2300 1170 V1330 H-1200Z" fill="#5a5872"/>` + passante2(0, 40 + x, 1220, 1.75, t, { anda: "anda", olhar: 0.2, cima: 0.6, fala: 1 }) + passante2(3, 330 + x, 1235, 1.75, t, { anda: "anda", olhar: -0.3, cima: 0.6 }) + passante2(2, -230 + x, 1215, 1.65, t, { anda: "anda", olhar: 0.3, cima: 0.5 }) + passante2(1, 1130 - x * 0.7, 1240, 1.75, t, { dir: -1, anda: "anda", olhar: 0.4, cima: 0.5, fala: 1 }));
   }, { musica: "tenso", tr: "funde", som: [[0.1, "passos"], [1.2, "sombra"]] }),
@@ -86,7 +86,7 @@ const planos = comPausas([
     const b = (k) => S(t * 5 + k), c = [540, 790, 1.05];
     return calvario(c, t, "tempestade", { luz: [540, 460, 800], semCidade: 1 }) + cam(c, cruz2(540, 880, 0.6, t, {}) + passante2(3, 215, 1290, 2.55, t, { pose: "cruzados", olhar: b(0) * 0.7, inclina: b(0) * 8 }) + passante2(1, 865, 1290, 2.55, t, { dir: -1, pose: "cruzados", olhar: b(1.3) * 0.7, inclina: b(1.3) * 8 }));
   }, { pausa: 0.2 }),
-  V2("Mt 27,40", "e dizendo: “Ah! Tu que destróis o templo de Deus", (t, d) => {
+  V2("Mt 27,40", "e dizendo: “Tu que destróis o templo", (t, d) => {
     const u = ease((t - 0.9) / (d * 0.5)), c = [540, 780, lerp(1.04, 1, t / d)];
     return cam(c, ceu("tempestade"), 0.08) + cam(c, nuvens15(t, "#4a5368", 0.9), 0.2) + cam(c, clarao(540, 700, 760, 0.5) + templo2(u) + `<path d="M-1200 1110 H2300 V2400 H-1200Z" fill="#6b6a80"/>`) + pó2(540, 1090, t, 1, 12, 2.2);
   }, { tr: "funde", som: [[1, "trovao"]] }),

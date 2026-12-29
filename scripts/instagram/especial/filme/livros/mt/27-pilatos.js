@@ -71,7 +71,7 @@ const planos = [
   }, { pausa: 0.7, som: [[0.6, "batida"]] }),
   M27(22, 22, "Pilatos lhes disse: “Então, que farei de Jesus,", 0, { usa: ["sexta1-povo", "Pilatos lhes disse: “Então, que farei de Jesus,", { v: 1, z: 1.05 }], tr: "funde" }),
   M27(22, 22, "que é chamado Cristo?”", (t, d) => pretorio([660, 740, 1.5], t, "dia") + clarao(540, 700, 1000, 0.95) + op(0.6 * ease(t / 1.2), raios(540, 660, 1200, t, 30, 0.7)) + preso(540, 1480, lerp(3.15, 3.35, ease(t / d)), t, { olhar: [[0, -0.4], [1, 0]], cima: 0.1 }), { pausa: 0.8, som: [[0.2, "coro"]] }),
-  M27("23a", 23, "Todos responderam: “Seja crucificado!”", 0, { usa: ["sexta1-povo", "Todos responderam: “Seja crucificado!”", { v: 1, z: 1.04 }] }),
+  M27("23a", 22, "Todos responderam: “Seja crucificado!”", 0, { usa: ["sexta1-povo", "Todos responderam: “Seja crucificado!”", { v: 1, z: 1.04 }] }),
   M27("23b", 23, "O governador disse: “Mas que mal ele fez?”", 0, { usa: ["sexta1-povo", "O governador disse: “Mas que mal ele fez?”", { v: 1, z: 1.05 }], pausa: 0.5 }),
   M27("23c", 23, "Eles, porém, gritavam ainda mais:", 0, { usa: ["sexta1-povo", "Eles, porém, gritavam ainda mais:", { v: 1, z: 1.05 }] }),
   M27("23c", 23, "“Seja crucificado!”", 0, { usa: ["sexta1-povo", "“Seja crucificado!”", { v: 1, z: 1.04 }], pausa: 0.8 }),

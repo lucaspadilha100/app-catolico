@@ -222,14 +222,14 @@ const parte: ParteDasReflexoes = {
     "LUK 21:20-28": {
       paragrafos: [
         "Jesus anuncia o cerco e a destruição de Jerusalém: exércitos ao redor da cidade, fuga para os montes, angústia, espada e exílio. Os primeiros cristãos viram isso se cumprir quando os romanos destruíram a cidade e o templo. Depois, as palavras de Jesus se abrem para o fim de toda a história: sinais no sol, na lua e nas estrelas, nações angustiadas, homens desmaiando de medo.",
-        "Mas no meio desse quadro escuro aparece a luz: “verão o Filho do Homem vindo numa nuvem com grande poder e majestade”. E Jesus pede uma atitude surpreendente: quando essas coisas começarem, “levantai os olhos e erguei a cabeça, porque a vossa redenção está perto”. Para o discípulo, a vinda do Senhor não é ameaça, é libertação.",
+        "Mas no meio desse quadro escuro aparece a luz: “verão o Filho do Homem vindo numa nuvem com grande poder e glória”. E Jesus pede uma atitude surpreendente: quando essas coisas começarem, “levantai os olhos e erguei a cabeça, porque a vossa redenção está perto”. Para o discípulo, a vinda do Senhor não é ameaça, é libertação.",
         "Diante das crises do mundo e das nossas próprias crises, a tentação é baixar a cabeça e perder a esperança. O cristão olha para o alto. Não porque ignore o sofrimento, mas porque sabe quem vem ao seu encontro.",
       ],
       pergunta: "Diante do que me assusta, consigo levantar a cabeça e esperar o Senhor?",
     },
     "LUK 21:25-28.34-36": {
       paragrafos: [
-        "Jesus fala de sinais no sol, na lua e nas estrelas, de nações angustiadas e de homens que desmaiam de medo. Então se verá o Filho do Homem vindo numa nuvem com grande poder e majestade. São imagens fortes, que falam da segunda vinda de Cristo no fim dos tempos.",
+        "Jesus fala de sinais no sol, na lua e nas estrelas, de nações angustiadas e de homens que desmaiam de medo. Então se verá o Filho do Homem vindo numa nuvem com grande poder e glória. São imagens fortes, que falam da segunda vinda de Cristo no fim dos tempos.",
         "A Igreja começa o Advento olhando para essa vinda final, antes de preparar o Natal. Esperamos o Senhor que veio na humildade de Belém e virá na glória. Para quem o ama, essa vinda não é motivo de terror: “erguei a cabeça, porque a vossa redenção está perto”. Mas a esperança pede vigilância, para que o coração não fique pesado “com os excessos da comida e da bebida e com as preocupações desta vida”.",
         "Por isso Jesus conclui: “Vigiai, pois, e orai em todo tempo.” O tempo de espera é tempo de oração, de sobriedade e de conversão. Podemos aproveitar estas semanas para uma boa confissão, uma oração mais fiel em família, uma caridade concreta. Quem vigia assim não tem medo da vinda do Senhor: deseja-a.",
       ],

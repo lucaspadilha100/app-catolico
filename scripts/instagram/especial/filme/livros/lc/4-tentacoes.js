@@ -38,7 +38,7 @@ const planos = [
     const x = 330 + t * 150, c = [x + 170, 790, 1.04];
     return jordao(c, t, "dia") + cam(c, passadas(x, 1220, 8) + P("jesus", x, 1210, 2.35, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + g(x + 420, 1240, 1.1, `<g transform="scale(-1 1)">${ovelha(t)}</g>`));
   }, { tr: "desliza", som: [[0, "passos"], [0.3, "agua"]] }),
-  JA(1, 1, "e foi levado pelo Espírito ao deserto,", ["mc-1-12-15", "o levou para o deserto."]),
+  JA(1, 1, "e foi levado pelo Espírito ao deserto,", ["mc-1-12-15", "o impeliu para o deserto."]),
   JA(2, 2, "onde ficou quarenta dias", ["mc-1-12-15", "Ali ficou quarenta dias,"], { tr: "funde", som: [[0.2, "batida"], [0.7, "batida"], [1.2, "batida"]] }),
   JA(2, 2, "e foi tentado pelo diabo.", ["mc-1-12-15", "e foi tentado por Satanás."], { tr: "funde", som: [[0, "sombra"], [0.4, "vento"]] }),
   T4(3, 2, "Não comeu nada naqueles dias", (t, d) => {

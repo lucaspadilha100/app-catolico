@@ -15,7 +15,7 @@ const planos = [
     return LADEIRA([540, 790, 1.15], t, "tarde") + cam(c, clarao(660, 820, 760, 1) + raios(660, 780, 900, t, 26, 0.3) + juntos2(730, 1240, 1.8, t, { anda: 0, olhar: -0.6, simao: { olhar: 0.7, cima: 0.2, cara: "triste" } }));
   }, { tr: "funde", pausa: 0.9, som: [[0.3, "coro"]] }),
   M27(33, 33, "Chegaram a um lugar chamado Gólgota,", 0, { usa: ["15-caminho", "chamado Gólgota,", { z: 1.08 }], tr: "funde", som: [[0.3, "vento"]] }),
-  M27(33, 33, "que quer dizer “lugar do Calvário”.", (t, d) => {
+  M27(33, 33, "que quer dizer “lugar do Crânio”.", (t, d) => {
     const c = [540, lerp(860, 780, ease(t / d)), 1.02];
     return calvario(c, t, "tarde", { luz: [540, 640, 1000] }) + cam(c, [-1, 1].map((l) => crucificado(540 + l * 210, 1010, 0.48, 0, { vazia: 1, santo: 0, mad: "#4a3040" })).join("") + `<ellipse cx="540" cy="1000" rx="58" ry="16" fill="#3a2438"/>` + clarao(330, 1090, 260, 0.7) + jesusVulto(330, 1150, 0.95, t, { pose: "maos", cor: "#3a2438" }) + vulto(sold(1, 190, 1190, 0.95, t) + sold(2, 470, 1140, 0.92, t, { dir: -1 }) + simao(30, 1230, 0.98, t, {}), "#3a2438"));
   }, { pausa: 0.7 }),
@@ -73,12 +73,12 @@ const planos = [
     return calvario([540, 880, 1.2], t, "tempestade", { semCidade: 1, luz: [540, 420, 760] }) + cam(c, clarao(540, 620, 420, 0.8) + cruz2(540, 960, 0.6, t, {}) + ladrao2(0, 185, 1190, 1.25, t, { olhar: 0.4 }) + ladrao2(1, 895, 1190, 1.25, t, { dir: -1, olhar: 0.4 }));
   }),
   M27(38, 38, "um à direita e outro à esquerda.", 0, { usa: ["sexta2-caminho", "um à direita e outro à esquerda.", { v: 1, z: 1.05 }], pausa: 0.7 }),
-  M27(39, 39, "Os que passavam blasfemavam contra ele,", 0, { usa: ["sexta2-cruz", "Os que passavam blasfemavam contra ele,", { v: 1, z: 1.05 }], tr: "funde", musica: "tenso", som: [[0.1, "passos"]] }),
+  M27(39, 39, "Os que passavam o insultavam,", 0, { usa: ["sexta2-cruz", "Os que passavam o insultavam,", { v: 1, z: 1.05 }], tr: "funde", musica: "tenso", som: [[0.1, "passos"]] }),
   M27(39, 39, "balançando a cabeça", (t, d) => {
     const b = (k) => S(t * 5 + k), c = z27(t, d, 1.02, 1.08);
     return calvario([360, 800, 1.2], t, "tempestade", { luz: [860, 440, 700], semCidade: 1 }) + cam(c, cruz2(860, 900, 0.6, t, {}) + um27(3, 380, 1300, 2.6, t, { pose: "cruzados", cara: "serio", olhar: b(0) * 0.7, inclina: b(0) * 8 }) + um27(2, 90, 1240, 2, t, { pose: "queixo", olhar: 0.4 + b(1.3) * 0.4, inclina: b(1.3) * 7 }));
   }),
-  M27("40a", 40, "e dizendo: “Ah! Tu que destróis o templo de Deus", 0, { usa: ["sexta2-cruz", "e dizendo: “Ah! Tu que destróis o templo de Deus", { v: 1, z: 1.05 }] }),
+  M27("40a", 40, "e dizendo: “Tu que destróis o templo", 0, { usa: ["sexta2-cruz", "e dizendo: “Tu que destróis o templo", { v: 1, z: 1.05 }] }),
   M27("40a", 40, "e o reconstróis em três dias,", 0, { usa: ["sexta2-cruz", "e o reconstróis em três dias,", { v: 1, z: 1.05 }] }),
   M27("40a", 40, "salva-te a ti mesmo!", 0, { usa: ["sexta2-cruz", "salva-te a ti mesmo!", { v: 1, z: 1.04 }] }),
   M27("40b", 40, "Se és Filho de Deus, desce da cruz!”", (t, d) => {

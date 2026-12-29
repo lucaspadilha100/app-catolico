@@ -59,7 +59,7 @@ const planos = [
     const x = 270 + t * 60, c = [540, 780, 1.04];
     return colinas([540 + t * 60, 780, 1.04], t, "tarde") + cam(c, `<path d="M-900 1150 Q200 1110 1000 1150 T2400 1130 V1290 Q1500 1260 700 1292 T-900 1300Z" fill="#efd9a0"/>` + clarao(x + 210, 850, 520, 0.7) + viajante(0, x - 120, 1225, 2.2, t, { anda: "anda", pose: "peito", cara: [[0, "surpresa"], [1, "feliz"]], olhar: 0.8 }) + P("jesus", x + 210, 1205, 2.3, t, { roupa: PEREGRINO, anda: "anda", pose: "maos", cara: "riso", fala: 1, olhar: S(t * 3) * 0.7 }) + viajante(1, x + 530, 1230, 2.2, t, { anda: "anda", pose: "peito", cara: [[0, "surpresa"], [1.2, "feliz"]], olhar: -0.8 }));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.9, "passos"]] }),
-  N(12, 12, "para uma aldeia.", (t, d) => {
+  N(12, 12, "para o campo.", (t, d) => {
     const u = t / d, c = [540, 800, lerp(1, 1.1, u)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(780, 760, 700, 0.9) + `<circle cx="780" cy="800" r="110" fill="#ffe9ae"/>`, 0.2) + cam(c, monte(980, 70, 1, "#b9826a"), 0.35) + cam(c, vezes(7, (i) => g(360 + (i % 4) * 190 + (i > 3 ? 90 : 0), 1010 + (i > 3 ? 70 : 0), 0.62, casa(230, 250 + (i % 3) * 50, ["#f0dcb4", "#e6cfa0"][i % 2]).replaceAll("#2b3560", "#ffd27a"))) + g(230, 1040, 0.9, palmeira(t)), 0.75) + cam(c, `<path d="M-900 1120 Q540 1080 2300 1120 V2400 H-900Z" fill="#b8a05c"/><path d="M60 2400 Q200 1400 520 1200 T760 1095 L800 1095 Q720 1200 640 1260 T640 2400Z" fill="#efd9a0"/>` + g(lerp(420, 500, u), lerp(1270, 1215, u), 1, viajante(0, -130, 0, 1.25, t, { anda: "anda", cara: "feliz", olhar: 0.6 }) + P("jesus", 20, -6, 1.35, t, { roupa: PEREGRINO, anda: "anda", cara: "feliz", olhar: 0.6 }) + viajante(1, 175, 0, 1.25, t, { anda: "anda", cara: "feliz", olhar: -0.6 }))) + bando(200 + 300 * u, 420, t, 5, "#7a4a3a");
   }, { tr: "funde", som: [[0.3, "passaros"]] }),
@@ -91,7 +91,7 @@ const planos = [
     const c = [540, 780, lerp(1.04, 1.14, t / d)];
     return sala(c, t, { escuro: 0.25 }) + cam(c, clarao(540, 700, 760, 0.6) + grupo(t, [[4, -190, 1220, 2.05], [2, 130, 1250, 2.2], [1, 940, 1250, 2.2], [6, 1270, 1220, 2.05]], (i) => ({ dir: i === 1 || i === 6 ? -1 : 1, pose: "peito", cara: "triste", olhar: 0.3, cima: [[0, -0.8], [1.2, 0.1]] })) + apostolo(0, 535, 1290, 2.6, t, { pose: [[0, "tapa"], [1, "peito"]], cara: [[0, "triste"], [1.4, "feliz"]], lagrima: 1, olhar: [[0, 0], [1.3, 0.5]], cima: [[0, -0.7], [1.4, 0.7]] }));
   }, {}),
-  N(14, 14, "em quem o viu ressuscitado.", (t, d) => {
+  N(14, 14, "nos que o tinham visto ressuscitado.", (t, d) => {
     const c = [540, 780, lerp(1, 1.08, t / d)];
     return jardim(c, t, "ouro", { semCruz: 1, flor: 1.2 }) + cam(c, jesus(540, 1190, 2.4, t, { pose: [[0, "maos"], [0.7, "abre"]], cara: "riso", olhar: S(t * 2) * 0.6 }) + dama(0, 190, 1255, 2.2, t, { pose: "ora", cara: "riso", olhar: 0.7, cima: 0.3 }) + viajante(1, 890, 1255, 2.15, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7, cima: 0.3 }) + viajante(0, 1200, 1235, 2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
@@ -119,7 +119,7 @@ const planos = [
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return aldeia(c, t, "dia", 0) + feixe(540, -100, 540, 1300, 120, 380, 0.65 * ease(t / 0.6)) + cam(c, clarao(540, 740, 620, 0.8) + apostolo(0, 540, 1240, 2.45, t, { pose: "ergue", cara: "riso", fala: 1, cima: 0.7 }) + P("mulher", 160, 1255, 2.05, t, { pose: "ora", cara: "riso", olhar: 0.8, cima: 0.3 }) + P("homem2", 920, 1255, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.8, cima: 0.3 }) + P("idosa", -160, 1230, 1.95, t, { pose: "peito", cara: "riso", olhar: 0.8 }) + P("menino", 1230, 1250, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.8 }));
   }, { tr: "desliza" }),
-  N(16, 20, "com milagres.", (t, d) => {
+  N(16, 20, "com os milagres que a acompanhavam.", (t, d) => {
     const h = salto((t * 1.5) % 1, 0, 90, 0.9), c = [540, 780, lerp(1.04, 0.98, t / d)];
     return jardim(c, t, "ouro", { semCruz: 1, flor: 1.3, sol: [540, 640] }) + cam(c, clarao(540, 760, 900, 0.8) + raios(540, 740, 1200, t, 28, 0.4) + P("homem", 540, 1230 + h, 2.3, t, { pose: "alegria", cara: "riso", k: 4 }) + `<path d="M300 1306 l210 26 M590 1330 l190 -30" stroke="#8a5a34" stroke-width="16" stroke-linecap="round"/>` + apostolo(3, 230, 1235, 2.1, t, { pose: "leva", cara: "riso", olhar: 0.8 }) + apostolo(0, 850, 1240, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }) + P("menina2", 1120, 1260, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7, k: 5 }) + P("mulher2", -80, 1220, 2, t, { pose: "ora", cara: "riso", olhar: 0.8, k: 6 })) + bando(140 + t * 260, 380, t, 6, "#fff");
   }, { tr: "luz", som: [[0.2, "coro"], [0.7, "risada"]] }),

@@ -11,8 +11,8 @@ const planos = [
   M22("a", 16, "Não te deixas levar pela opinião dos outros,", [CE22, "e não te deixas levar pela opinião dos outros,"], { som: [[0.3, "passos"]] }),
   M22("a", 16, "pois não olhas a aparência das pessoas.", [MO22, "Não fazes diferença entre as pessoas,"], { som: [[0.3, "risada"]] }),
   M22("a", 17, "Dize-nos o que pensas:", C22(templo21("dia"), [1.04, 1.13], (t) => J(800, 1290, 2.4, t, { dir: -1, pose: "maos", cara: "serio", olhar: 0.6 }) + herod22(340, 1290, 2.3, t, { pose: "ombros", fala: 1, cara: "riso", olhar: 0.7 }) + largo20(chefe(1, 60, 1290, 2.1, t, { pose: "queixo", cara: "serio", olhar: 0.6 }))), { tr: "funde" }),
-  M22("a", 17, "é permitido pagar o tributo a César,", [CE22, "É permitido pagar o tributo a César,"], { som: [[0.4, "batida"]] }),
-  M22("a", 17, "ou não?”", [CE22, "ou não devemos pagar?”"], {}),
+  M22("a", 17, "é permitido pagar o tributo a César,", [CE22, "É permitido ou não pagar o tributo a César?"], { som: [[0.4, "batida"]] }),
+  M22("a", 17, "ou não?”", [CE22, "Devemos pagar ou não?”"], {}),
   M22("a", 18, "Mas Jesus, conhecendo a maldade deles,", [CE22, "Jesus, conhecendo a hipocrisia deles,"], { tr: "funde", som: [[0.4, "vento"]] }),
   M22("a", 18, "disse: “Por que me pondes à prova, hipócritas?", [CE22, "respondeu: “Por que me pondes à prova?"], {}),
   M22("a", 19, "Mostrai-me a moeda do tributo.”", [CE22, "Trazei-me um denário para que eu o veja.”"], { tr: "funde" }),
@@ -24,6 +24,6 @@ const planos = [
   M22("a", 21, "Então Jesus lhes disse:", C22(gal21("ouro"), [1.05, 1.15], (t) => clarao(540, 740, 600, 0.8) + J(540, 1350, 2.85, t, { pose: "fala7", fala: 1, cara: "feliz", olhar: S(t * 1.6) * 0.5 })), { tr: "luz" }),
   M22("a", 21, "“Pois dai a César o que é de César,", [CE22, "“Dai, pois, a César o que é de César,"], { som: [[0.4, "batida"]] }),
   M22("a", 21, "e a Deus o que é de Deus.”", [MO22, "e a Deus o que é de Deus.”"], { tr: "luz", som: [[0.3, "coro"]] }),
-  M22("a", 22, "Ouvindo isso, ficaram admirados.", [CE22, "E ficaram admirados com essa resposta."], { tr: "funde" }),
+  M22("a", 22, "Ouvindo isso, ficaram admirados.", [CE22, "E ficaram admirados com ele."], { tr: "funde" }),
   M22("a", 22, "Então deixaram Jesus e foram embora.", (t, d) => { const c = vai(t, d, 600, 470, 1.03), x = 60 * t; return templo21("tarde")(c, t) + cam(c, J(850, 1230, 1.75, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.6 }) + herod22(560 - x, 1262, 2.1, t, { dir: -1, anda: "anda", pose: "queixo", cara: "surpresa", olhar: 0.6 }) + chefe(1, 310 - x, 1255, 2.15, t, { dir: -1, anda: "anda", cara: "surpresa", olhar: 0.6 })); }, { som: [[0.2, "passos"], [0.7, "passos"]] }),
 ];

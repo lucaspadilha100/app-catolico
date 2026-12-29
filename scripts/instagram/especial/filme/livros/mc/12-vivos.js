@@ -52,7 +52,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 800, 1.1], [d, 540, 790, 0.98]]);
     return aldeia(c, t) + cam(c, IR.map((_, i) => { const q = pop(t, 0.06 + i * 0.13, 0.4), x = -30 + i * 190; return q <= 0 ? "" : g(x, 1200 + (i % 2) * 26, [q, q], irmao(i)(0, 0, ALT[i], t, { pose: i === 6 ? "alegria" : ["quadril", "acena", "peito", "maos"][i % 4], cara: "riso", olhar: (3 - i) * 0.2, k: i * 1.9 }), 0) ; }).join("")).replace(/$/, "") + cam(c, "");
   }, { tr: "luz", som: [[0.2, "estouro"], [0.6, "estouro"], [1, "risada"]] }),
-  V(4, 20, "O mais velho casou-se", (t, d) => {
+  V(4, 20, "O primeiro casou-se", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.14, t / d)];
     return aldeia(c, t, "ouro") + cam(c, `<path d="M230 1180 V560 M850 1180 V560" stroke="#7d5230" stroke-width="18"/><path d="M200 560 Q540 ${n1(470 + S(t * 2) * 8)} 880 560 L860 640 Q540 540 220 640Z" fill="#fff4dc"/><path d="M220 640 Q540 540 860 640" stroke="${OURO}" stroke-width="12" fill="none"/>${vezes(7, (i) => g(260 + i * 93, 585 - S(i / 6 * PI) * 48, 0.7, ramo(t, 0.7)))}` + G(t, [[irmao(6), 60, 1230, 1.7, { pose: "alegria", cara: "riso" }], [irmao(3), 1030, 1225, 1.95, { pose: "aplaude", cara: "riso" }], [irmao(1), -140, 1200, 2, { pose: "aplaude", cara: "riso" }], ["idosa", 1220, 1200, 1.9, { pose: "ora", cara: "riso" }]]) + irmao(0)(415, 1215, 2.3, t, { pose: "oferece", cara: "riso", olhar: 0.7 }) + noiva(670, 1218, 2.2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 })) + petalas(t, 30, 1150);
   }, { tr: "funde", som: [[0.3, "risada"], [0.9, "passaros"]] }),

@@ -14,11 +14,11 @@ const planos = [
     const x = lerp(-60, 330, t / d), c = zum(t, d, 1, 1.06);
     return casarao(c, t, { lua: [130, 300, 70] }) + cam(c, tropa(t, [[x - 330, ""], [x - 170, "t"]], 1200, 1.4, () => ({ anda: "anda", olhar: 0.5 })) + halo(x + 40, 1215, 1.6, 0.8) + preso(x + 40, 1215, 1.6, t, { anda: "anda", pose: "presas", olhar: 0.4 }) + tropa(t + 1, [[x + 250, "t"], [x + 410, ""]], 1200, 1.4, () => ({ anda: "anda", olhar: 0.5 })));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passos"], [1.6, "passos"]] }),
-  V(1, 53, "e reuniram-se todos os sacerdotes,", (t, d) => {
+  V(1, 53, "e reuniram-se todos os chefes dos sacerdotes,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return conselho(c, t) + cam(c, [1, 2, 3, 4, 5, 6].map((k, i) => { const l = i % 2 ? 1 : -1, x = 540 + l * (220 + (i >> 1) * 230), u = ease((t - i * 0.12) / 0.8); return chefe(k, lerp(x + l * 420, x, u), 1210 + (i >> 1) * 10, 1.9, t, { dir: -l, anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? undefined : "maos", olhar: 0.6 }); }).reverse().join("") + chefe(0, 540, 1225, 2.2, t, { pose: "acolhe", olhar: S(t * 2) * 0.6 }));
   }, { som: [[0.1, "passos"], [0.7, "passos"]] }),
-  V(1, 53, "os escribas e os anciãos.", (t, d) => {
+  V(1, 53, "os anciãos e os escribas.", (t, d) => {
     const c = chaves(t, [[0, 660, 800, 1.1], [d, 440, 800, 1.1]]);
     return sessao(t, c, (i) => ({ pose: ["maos", "queixo", "escreve", "peito"][i % 4], olhar: i % 2 ? 0.7 : -0.5, fala: i % 3 === 0 ? 1 : 0 }));
   }),
@@ -60,7 +60,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08), u = (i) => ease((t - 0.2 - i * 0.25) / 0.5);
     return sessao(t, c, (i) => ({ olhar: i < 4 ? 0.7 : 0.4 })) + cam(c, [230, 540, 850].map((x, i) => teste([2, 0, 3][i], x, lerp(1420, 1240, u(i)), 2.15, t, { pose: u(i) > 0.9 ? "peito" : "maos", cara: i % 2 ? "serio" : "firme", olhar: [0.6, 0, -0.6][i] })).join(""));
   }, { tr: "funde", som: [[0.3, "batida"], [0.7, "passos"]] }),
-  V(6, 57, "e davam falso testemunho contra ele, dizendo:", (t, d) => {
+  V(6, 57, "e deram falso testemunho contra ele, dizendo:", (t, d) => {
     const c = zum(t, d, 1.04, 1.1);
     return conselho([540, 740, 1.15], t) + cam(c, halo(830, 1300, 2.4, 0.9) + preso(830, 1300, 2.4, t, { dir: -1, olhar: 0.5 }) + teste(2, 100, 1290, 2.1, t, { pose: "peito", fala: [[0, 0], [0.9, 1]], cara: "firme", olhar: 0.7 }) + teste(0, 370, 1310, 2.25, t, { pose: [[0, "maos"], [0.4, "acolhe"]], fala: 1, cara: "serio", olhar: 0.7 }));
   }),
@@ -120,7 +120,7 @@ const planos = [
     const u = ease(t / (d * 0.8)), c = [540, lerp(860, 760, u), 1.03];
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, 560, 1200, 1) + raios(540, 560, 1700 * u, t, 36, 0.6) + cam(c, nuvens(t, lerp(900, 1060, u), 9, "#ffe3b0"), 0.7) + cam(c, J(540, lerp(1130, 1180, u), lerp(1.2, 1.9, u), t, { pose: "abre", cara: "feliz", roupa: { tunica: "#ffffff", manto: "#fffbea", faixa: "#ffe28a" } }) + nuvens(t, 1230));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  V(12, 62, "sentado à direita do poder de Deus,", (t, d) => {
+  V(12, 62, "sentado à direita do poder de Deus e", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(900, 560, 1000, 1) + raios(900, 560, 1900, t, 40, 0.75) + clarao(900, 560, 360, 1), 0.7) + cam(c, clarao(380, 880, 560, 0.9) + g(380, 1160, 1.75, trono.replace(/<circle[^>]*>/, "")) + J(380, 1180, 2.2, t, { ajoelha: 0.35, pose: "abre", cara: "feliz", roupa: { tunica: "#ffffff", manto: "#fffbea", faixa: "#ffe28a" } }) + nuvens(t, 1220));
   }, { tr: "funde", som: [[0.2, "coro"]] }),

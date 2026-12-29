@@ -3,8 +3,8 @@ const S14 = "14-sinedrio", CASA = "sexta1-casa";
 const planos = [
   M26("a", 57, "Os que tinham prendido Jesus", 0, { usa: [CASA, "Então prenderam Jesus"], tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),
   M26("a", 57, "levaram-no à casa de Caifás, o sumo sacerdote,", 0, { usa: [S14, "Levaram Jesus à casa do sumo sacerdote,"], tr: "funde", som: [[0.3, "passos"]] }),
-  M26("a", 57, "onde se tinham reunido", 0, { usa: [S14, "e reuniram-se todos os sacerdotes,"], tr: "funde" }),
-  M26("a", 57, "os escribas e os anciãos.", 0, { usa: [S14, "os escribas e os anciãos."] }),
+  M26("a", 57, "onde se tinham reunido", 0, { usa: [S14, "e reuniram-se todos os chefes dos sacerdotes,"], tr: "funde" }),
+  M26("a", 57, "os escribas e os anciãos.", 0, { usa: [S14, "os anciãos e os escribas."] }),
   M26("b", 58, "Pedro o seguiu de longe", 0, { usa: [S14, "Pedro o seguiu de longe"], tr: "funde", som: [[0.2, "passos"]] }),
   M26("b", 58, "até o pátio do sumo sacerdote.", 0, { usa: [S14, "até dentro do pátio do sumo sacerdote."] }),
   M26("b", 58, "Entrou e se sentou com os guardas,", 0, { usa: [S14, "Estava sentado junto ao fogo com os guardas,"] }),
@@ -24,7 +24,7 @@ const planos = [
     return conselho(c, t) + cam(c, assembleia(t, (i) => ({ cara: i % 2 ? "surpresa" : "serio", olhar: 0.6 })) + P("homem2", lerp(-120, 400, u), 1250, 2.05, t, { k: 3, dir: 1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "maos", cara: "firme", olhar: [[0, 0.6], [1.6, -0.5]], roupa: { tunica: "#7f6a9a", manto: "#5f7a5a" } }) + P("homem", lerp(-420, 150, u), 1262, 2.05, t, { k: 6, dir: 1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "queixo", cara: "firme", olhar: 0.7, roupa: { tunica: "#b08a5a", manto: "#4f6f7a" } }) + halo(830, 1250, 2.2, 0.8) + preso(830, 1250, 2.2, t, { dir: -1, cara: "sereno", olhar: 0.6 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.7, "passos"]] }),
   M26("e", 61, "e declararam:", 0, { usa: [S14, "“Nós o ouvimos dizer:"] }),
-  M26("e", 61, "“Este homem disse:", 0, { usa: [S14, "e davam falso testemunho contra ele, dizendo:"] }),
+  M26("e", 61, "“Este homem disse:", 0, { usa: [S14, "e deram falso testemunho contra ele, dizendo:"] }),
   M26("e", 61, "‘Posso destruir o templo de Deus", 0, { usa: [S14, "‘Eu destruirei este templo,"], tr: "funde", som: [[0.4, "batida"]] }),
   M26("e", 61, "e reconstruí-lo em três dias.’”", 0, { usa: [S14, "e em três dias construirei outro,"], tr: "funde" }),
   M26("f", 62, "Então o sumo sacerdote se levantou", 0, { usa: [S14, "Então o sumo sacerdote se levantou"], tr: "funde", som: [[0.4, "batida"]] }),
@@ -44,7 +44,7 @@ const planos = [
     return conselho(c, t) + cam(c, assembleia(t, (i) => ({ cara: "surpresa", olhar: 0.5 }))) + op(0.75 * u, feixe(540, -300, 540, 1280, 130, 560, 0.6)) + clarao(540, 760, 700, 0.6 + 0.3 * u) + cam(c, preso(540, 1290, 2.6, t, { cara: "sereno", fala: 1, olhar: S(t * 1.5) * 0.4, cima: [[0, 0], [0.8, 0.5]] }));
   }, { tr: "funde" }),
   M26("h", 64, "vereis o Filho do Homem", 0, { usa: [S14, "E vereis o Filho do Homem"], tr: "luz", som: [[0.2, "coro"]] }),
-  M26("h", 64, "sentado à direita do poder de Deus", 0, { usa: [S14, "sentado à direita do poder de Deus,"], tr: "funde" }),
+  M26("h", 64, "sentado à direita do poder de Deus", 0, { usa: [S14, "sentado à direita do poder de Deus e"], tr: "funde" }),
   M26("h", 64, "e vindo sobre as nuvens do céu.”", 0, { usa: [S14, "vindo sobre as nuvens do céu.”"], tr: "funde", silencio: 0.8 }),
   M26("i", 67, "Então uns lhe cuspiram no rosto", 0, { usa: [S14, "Alguns começaram a cuspir nele,"], tr: "funde", musica: "noite", som: [[0.4, "sombra"]] }),
   M26("i", 67, "e lhe deram socos,", 0, { usa: [S14, "E os guardas lhe davam bofetadas."], tr: "funde" }),

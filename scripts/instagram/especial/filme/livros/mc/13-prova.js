@@ -110,7 +110,7 @@ const planos = [
     const c = [540, 800, lerp(1.06, 1.16, t / d)], h = d * 0.5;
     return vila(c, t, "noite", { luz: 0.6 }) + cam(c, clarao(450, 860, 460, 0.6) + g(300, 1130, 2, `<path d="M0 0 Q${n1(-110 + S(t * 6) * 14)} -30 -130 30 Q-70 44 -10 24Z" fill="#8a7d86"/>`) + P("homem", 430, 1235, 2.35, t, { pose: [[0, "boca"], [h, "lampada"]], cara: "serio", olhar: [[0, 0.3], [h + 0.2, 0.7]], roupa: VAIDOSO[2], mao: g(t < h ? -10 : 0, t < h ? -20 : -40, 1, `<path d="M0 60 V120" stroke="#8a5a2e" stroke-width="12"/><ellipse rx="58" ry="62" fill="#fff6dc" stroke="#d9a94a" stroke-width="8"/><path d="M-32 -12 q10 -14 22 0 M10 -12 q10 -14 22 0 M-26 18 Q0 46 26 18" stroke="#38210f" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-34" cy="12" r="9" fill="#f0706a" opacity=".5"/><circle cx="34" cy="12" r="9" fill="#f0706a" opacity=".5"/>`) }) + g(900, 1245, 1.9, vira(ovelha(t))) + (t > h ? pergunta(900, 960, 160, t, h) : ""));
   }, { som: [[1, "sombra"]] }),
-  V13(22, 22, "até os próprios eleitos, se fosse possível.", (t, d) => {
+  V13(22, 22, "até os próprios eleitos.", (t, d) => {
     const c = [540, 800, lerp(1.06, 1.16, t / d)];
     return vila(c, t, "noite", { luz: 0.6 }) + cam(c, clarao(540, 900, 640, 1) + ap("joao", 280, 1235, 2.25, t, { pose: "vela13", cara: "feliz", olhar: [[0, -0.6], [d * 0.5, 0.6]], mao: g(-10, 0, 1.1, lamparina(t)) }) + P("mulher", 740, 1235, 2.2, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: [[0, -0.6], [d * 0.6, 0.6]] }) + g(748, 1040, 0.6, rolo(6, 1, 0.35), 78) + P("menino2", 545, 1285, 1.8, t, { pose: "maos", cara: "feliz", cima: 0.5 }));
   }, { som: [[0.4, "coro"]] }),

@@ -33,7 +33,7 @@ const planos = [
     const c = chaves(t, [[0, 700, 860, 1.3], [d, 540, 780, 1]]);
     return calvario(c, t, "tarde", { luz: [540, 760, 620] }) + rajada(t, 3) + letras("Gólgota", 540, 440, 140, t, 0.15, "#fff0d0");
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  V15("22", "que quer dizer “lugar do Calvário”.", (t, d) => {
+  V15("22", "que quer dizer “lugar do Crânio”.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1.04, 1.14, u)], x = lerp(330, 480, u), y = lerp(1085, 1020, u);
     return calvario(c, t, "tarde", { luz: [540, 700, 760] }) + cam(c, halo(x, y - 226 * 0.95, 82 * 0.95) + vulto(simao(x - 290, y + 44, 0.92, t, { anda: "anda", pose: "levanta" }) + g(0, 0, 1, comMadeiro(x, y, 0.95, -6)) + P("jesus", x, y, 0.95, t, { anda: "anda", pose: "segura", tomba: 4, roupa: { aureola: 0 } }) + P("soldado", x + 190, y - 14, 0.9, t, { anda: "anda", k: 4 }), "#3a2438")) + rajada(t, 3);
   }, { tr: "funde", som: [[0.3, "vento"], [0.8, "passos"]] }),

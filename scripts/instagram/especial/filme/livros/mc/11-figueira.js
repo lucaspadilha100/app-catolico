@@ -131,7 +131,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 760, 1.12], [d, 540, 790, 1]]), h = 0.3;
     return vila(c, t, "ouro") + cam(c, clarao(540, 860, 620, 0.8) + P("mulher", 380, 1220, 2.3, t, { pose: "abraco", cara: "riso", olhar: 0.7 }) + P("menino", lerp(1000, 610, sai(t / 0.55)), 1250, 2.4, t, { dir: -1, anda: t < h + 0.2 ? "corre" : 0, pose: t < h + 0.2 ? undefined : "abraco", cara: "riso", olhar: 0.7 }) + P("idosa", 100, 1200, 1.95, t, { pose: "alegria", cara: "riso", olhar: 0.6, k: 4 }) + P("idoso", 980, 1200, 1.95, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, k: 7 }));
   }, { tr: "luz", som: [[0.1, "passos"], [0.6, "risada"]] }),
-  V11(25, 25, "E, quando estiverdes em oração,", (t, d) => {
+  V11(25, 25, "E, quando estiverdes de pé para orar,", (t, d) => {
     const c = [540, 800, lerp(1.02, 1.14, t / d)];
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(480, 900, 480, 0.8) + irmao(480, 1260, 2.65, t, { ajoelha: [[0, 0], [0.5, 1]], pose: [[0, "maos"], [0.4, "ora"]], cara: [[0, "feliz"], [0.6, "reza"]], cima: 0.3 }) + g(850, 1290, 1.4, lamparina(t))) + preces(t, [480, 520], 700);
   }, { tr: "funde", musica: "noite", som: [[0.4, "coro"]] }),

@@ -43,14 +43,14 @@ const planos = [
     const u = pop(t, 0.1, 0.6), c = [540, 760, lerp(1, 1.12, t / d)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, monte(1020, 70, 1, "#a8644a") + monte(1140, 30, 3, "#8c523c"), 0.6) + clarao(540, 740, 900 * u, 1) + raios(540, 740, 1100 * u, t, 24, 0.55) + cam(c, g(540, 800 + S(t * 2) * 8, 4.6 * u, tabuas(1), S(t * 1.6) * 2)) + faiscas(540, 740, t, 0.5, 20, 560);
   }, { tr: "luz", som: [[0.2, "trovao"]] }),
-  V10(5, 19, "não cometas adultério,", (t, d) => {
-    const c = [540, 790, lerp(1.02, 1.12, t / d)];
-    return colinas(c, t, "ouro") + cam(c, g(160, 1140, 2, arvore(t, 1)) + clarao(540, 800, 520, 0.7) + g(540, 480 + S(t * 3) * 8, pop(t, 0.3, 0.5), aliancas(0, 0, 0.75, 1)) + ele(405, 1205, 2.2, t, { pose: "daMao", cara: "riso", olhar: 0.7 }) + ela(810, 1210, 2.05, t, { dir: -1, pose: "daMao", cara: "riso", olhar: 0.7 }));
-  }, { tr: "desliza", som: [[0.4, "coro"]] }),
   V10(5, 19, "não mates,", (t, d) => {
     const h = 0.4, u = ease((t - h) / 0.3), c = [540, 790, 1.06];
     return colinas(c, t) + cam(c, P("homem", lerp(330, 400, u), 1210, 2.3, t, { pose: [[0, "ergue"], [h, "abraca"]], cara: [[0, "bravo"], [h, "feliz"]], olhar: 0.7, mao: "" }) + P("homem2", lerp(840, 720, u), 1215, 2.2, t, { dir: -1, pose: [[0, "nega"], [h + 0.1, "abraca"]], cara: [[0, "surpresa"], [h + 0.2, "riso"]], olhar: 0.7 }) + g(330 - 150 * u, 420 + 810 * u * u, 0.62, pedra(), -80 * u)) + poeirao(180, 1230, t, h + 0.3, 7, 0.9);
   }, { tr: "desliza", som: [[0.7, "batida"]] }),
+  V10(5, 19, "não cometas adultério,", (t, d) => {
+    const c = [540, 790, lerp(1.02, 1.12, t / d)];
+    return colinas(c, t, "ouro") + cam(c, g(160, 1140, 2, arvore(t, 1)) + clarao(540, 800, 520, 0.7) + g(540, 480 + S(t * 3) * 8, pop(t, 0.3, 0.5), aliancas(0, 0, 0.75, 1)) + ele(405, 1205, 2.2, t, { pose: "daMao", cara: "riso", olhar: 0.7 }) + ela(810, 1210, 2.05, t, { dir: -1, pose: "daMao", cara: "riso", olhar: 0.7 }));
+  }, { tr: "desliza", som: [[0.4, "coro"]] }),
   V10(5, 19, "não roubes,", (t, d) => {
     const h = 0.35, u = ease((t - h) / 0.4), c = [540, 800, 1.1], maca = `<circle r="26" fill="#e2453a"/><path d="M0 -22 q4 -18 16 -22" stroke="#6b4426" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="18" cy="-34" rx="13" ry="7" fill="#5a9448"/>`;
     return aldeia(c, t) + cam(c, mercador(800, 1180, 2.1, t, { dir: -1, pose: [[0, "peito"], [h + 0.2, "abre"]], cara: [[0, "surpresa"], [h + 0.2, "riso"]], olhar: 0.7, cima: -0.2 }) + `<rect x="560" y="1110" width="460" height="150" rx="14" fill="#a56d3f"/>` + vezes(9, (i) => g(610 + i * 45, 1096 - (i % 2) * 18, 0.92, maca)) + P("menino", 300, 1255, 2.7, t, { pose: [[0, "carrega"], [h, "estende"]], cara: [[0, "triste"], [h + 0.3, "riso"]], olhar: 0.7, cima: 0.3 }) + g(lerp(300, 540, u), lerp(1060, 1040, u), 1.15, maca));

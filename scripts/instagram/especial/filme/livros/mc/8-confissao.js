@@ -42,7 +42,7 @@ const planos = [
     const u = sai(t / 0.7);
     return deserto([540 + t * 90, 780, 1.2 + t * 0.2], t, "tarde") + elias(400, 1260, 2.7, t, { pose: [[0, "abre"], [0.6, "ergue"]], cara: [[0, "surpresa"], [0.5, "riso"]], olhar: 0.6, cima: 0.8 }) + g(lerp(1300, 850, u), lerp(260, 600, u) + S(t * 6) * 16, [-2.6, 2.6], ave(t, "#2a2438") + g(66, 14, 0.7, pao())) + letreiro("Elias", 540, 380, 160, t, 0.25, "#fff", 0.03);
   }, { tr: "sobe", som: [[0.2, "passaros"]] }),
-  V8(2, 28, "e outros, que és como um dos profetas.”", (t, d) => {
+  V8(2, 28, "e outros, que és um dos profetas.”", (t, d) => {
     const prof = [["idoso", 170, { tunica: "#7a9b5f", manto: "#d9b257" }], ["homem", 910, { tunica: "#5d86b5", manto: "#e8d9b8" }]];
     return sinagoga([540, 780, 1.1], t) + feixe(540, -100, 540, 1300, 130, 420, 0.5) + prof.map(([n, x, r], i) => P(n, x + (i ? 500 : -500) * (1 - sai((t - 0.2 - i * 0.25) / 0.45)), 1240, 2.15, t, { dir: i ? -1 : 1, roupa: r, pose: "apontaAlto", cara: "feliz", olhar: 0.6, k: i * 3 })).join("") + P("simeao", 540, 1215, 2.5, t, { roupa: { tunica: "#c9a27a", manto: "#8f4a3f", cabelo: "#b9b0a4", faixa: "#5a2e26", aureola: 0 }, pose: "oferece", cara: "serio", fala: 1, olhar: 0.3 }) + g(560, 1050, 1, rolo(t, 0.95, lerp(0.25, 1, sai((t - 0.1) / 0.5)), 5));
   }, { tr: "sobe", som: [[0.3, "sombra"]] }),

@@ -59,7 +59,7 @@ const planos = [
     const c = [540, 780, lerp(1, 1.06, t / d)], u = ease(t / 0.8);
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1000), 0.12) + cam(c, monte(1080, 40, 1.2, "#26315e") + `<path d="M-1200 1170 Q540 1110 2300 1170 V2400 H-1200Z" fill="#1d2447"/>`) + op(u, cam(c, clarao(640, 560, 780, 1) + g(640, 830, 0.62, tresCruzes(0, 0, 1.05, t, {})) + nuvem(300, 880, 1.3, 0.9, "#6a6fa8") + nuvem(610, 900, 1.5, 0.9, "#6a6fa8") + nuvem(860, 880, 1.1, 0.9, "#6a6fa8"))) + cam(c, P("idoso", 190, 1235, 1.9, t, { ajoelha: 1, pose: "ora", cara: "triste", olhar: 0.7, cima: 0.9, roupa: { tunica: "#d9c49a", manto: "#4f5f8a", faixa: "#8a6a3a", calvo: 0, longo: 1, cabelo: "#efeae0", pele: 1 } }));
   }, { tr: "luz", som: [[0.3, "coro"]] }),
-  V15("29a", "Os que passavam blasfemavam contra ele,", emDois(0.5, (t, d) => {
+  V15("29a", "Os que passavam o insultavam,", emDois(0.5, (t, d) => {
     const c = [540, 780, 1.02], x = t * 130;
     return calvario(c, t, "tarde", { luz: [540, 560, 800] }) + cam(c, LONGE(540, 960, 0.72, t) + `<path d="M-1200 1170 Q540 1140 2300 1170 V1330 H-1200Z" fill="#c08a68"/>` + pass(0, 60 + x, 1220, 1.7, t, { anda: "anda", olhar: 0.2, cima: 0.6 }) + pass(1, 300 + x, 1235, 1.7, t, { anda: "anda", olhar: -0.3, cima: 0.6 }) + pass(2, -190 + x, 1215, 1.6, t, { anda: "anda", olhar: 0.3, cima: 0.5 }) + pass(3, 1100 - x * 0.6, 1240, 1.7, t, { dir: -1, anda: "anda", olhar: 0.4, cima: 0.5 }));
   }, (t, d) => {
@@ -70,7 +70,7 @@ const planos = [
     const b = (k) => S(t * 5 + k), c = [540, 790, 1.04];
     return calvario(c, t, "tarde", { luz: [540, 520, 900] }) + multiplica("#8a7a9a", 0.3) + cam(c, crucificado(540, 900, 0.6, t, {}) + pass(0, 250, 1290, 2.6, t, { pose: "cruzados", olhar: b(0) * 0.7, inclina: b(0) * 8, fala: [[0, 0], [1.2, 1]] }) + pass(3, 830, 1290, 2.6, t, { dir: -1, pose: "cruzados", olhar: b(1.3) * 0.7, inclina: b(1.3) * 8 }));
   }, { tr: "funde" }),
-  V15("29b", "“Ah! Tu que destróis o templo de Deus", (t, d) => {
+  V15("29b", "“Ah! Tu que destróis o templo", (t, d) => {
     const u = ease((t - 0.6) / (d * 0.55)), c = [540, 780, lerp(1.04, 1, t / d)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, nuvens15(t, "#c98a7a", 0.8), 0.2) + cam(c, clarao(540, 700, 760, 0.6) + templo15(u, t) + `<path d="M-1200 1110 H2300 V2400 H-1200Z" fill="#b98a5f"/>`) + poeirao15(540, 1090, t, 0.7, 12, 2.2);
   }, { tr: "funde", som: [[0.7, "trovao"]] }),

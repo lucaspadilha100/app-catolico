@@ -291,5 +291,5 @@ O dono pediu para conferir tudo de novo. Os 73 livros foram lidos mais duas veze
 - Mt 27,24: "Eu sou inocente deste sangue". Lc 23,42: "Jesus, lembra-te de mim".
 - Zc 9,9: "montado num jumento". Is 12,3: "fontes da salvação". Is 11,2: "ciência e temor do Senhor".
 - Dn 3,58-59 e 3,77-78 na ordem da Nova Vulgata. Nm 15,5-6 com a divisão dos versículos de hoje.
-- Ficou de propósito: Mc 1,24 "Santo Deus" (decisão do dono) e a lista de casos em que as Bíblias católicas não concordam entre si.
+- Mc 1,24 e Lc 4,34 passaram a "o Santo de Deus" em 29/12/2026 (Nova Vulgata e Ave-Maria). Ficou de propósito a lista de casos em que as Bíblias católicas não concordam entre si.
 - Falas dos 207 capítulos em desenho, dos Evangelhos do dia, da Semana Santa e do Evangelho narrado regravadas onde o texto mudou.

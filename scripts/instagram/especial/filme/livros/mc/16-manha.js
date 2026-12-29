@@ -16,7 +16,7 @@ const planos = [
     const c = [510, 780, lerp(1, 1.08, t / d)];
     return cidade(c, t, "noite") + multiplica("#4a5aa8", 0.2) + cam(c, clarao(640, 860, 760, 0.95) + `<path d="M330 1140 V560 M1130 1140 V560" stroke="#6b4426" stroke-width="22"/>` + P("idoso", 820, 1160, 2.1, t, { dir: -1, pose: "oferece", cara: "riso", fala: 1, olhar: 0.7, mao: g(0, -20, 1, jarro("#b06a94", 0.8)) }) + g(730, 1130, 1, `<rect x="-400" y="-120" width="800" height="150" rx="14" fill="#a56d3f"/><rect x="-420" y="-140" width="840" height="36" rx="12" fill="#c98a4f"/>${[-330, -210, 230, 340].map((x, i) => g(x, -186, 1, jarro(["#5f9fb0", "#d98a4a", "#7a9b5f", "#c94f5c"][i], 0.95))).join("")}${vezes(6, (i) => { const u = (t * 0.5 + i / 6) % 1; return `<path d="M${n1(-330 + (i % 4) * 190)} ${n1(-270 - u * 150)} q26 -30 0 -60 t0 -60" stroke="${["#ffe28a", "#f6b7d0", "#b9e3c0"][i % 3]}" stroke-width="12" fill="none" stroke-linecap="round" opacity="${(0.8 * S(u * PI)).toFixed(2)}"/>`; })}`) + `<path d="M280 570 L390 410 H1070 L1180 570Z" fill="#c2384a"/><path d="M390 410 L280 570 H400 L470 410Z M570 410 L535 570 H690 L690 410Z M810 410 L845 570 H980 L920 410Z" fill="#fff3da"/>` + dama(0, 170, 1230, 2.3, t, { pose: [[0, "peito"], [0.9, "leva"]], cara: "feliz", olhar: 0.7 }) + dama(1, -120, 1210, 2.1, t, { pose: "peito", cara: "feliz", olhar: 0.7 }) + g(1290, 1230, [-1.35, 1.35], jumento(t)));
   }, { tr: "desliza", som: [[0.4, "batida"]] }),
-  N(1, 1, "para ir embalsamar Jesus.", (t, d) => {
+  N(1, 1, "para ir ungir o corpo de Jesus.", (t, d) => {
     const c = [540, 780, lerp(1, 1.06, t / d)];
     return cidade(c, t, "noite") + multiplica("#4a5aa8", 0.25) + cam(c, clarao(540, 960, 700, 0.8) + trio(t, [180, 540, 900], 1250, 2, () => ({ cara: "triste", cima: -0.3 }))) + sonho(540, 385, 0.72 * pop(t, 0.2, 0.5), "s16a", `<rect x="-300" y="-220" width="600" height="440" fill="#8f86c0"/><path d="M-300 90 Q0 50 300 90 V240 H-300Z" fill="#6f9a72"/>${sepulcro(0, 130, 0.62, 0, t)}`);
   }, { tr: "funde" }),
@@ -101,7 +101,7 @@ const planos = [
     const x = 330 + t * 170, c = [lerp(520, 640, t / d), 780, 1.02];
     return colinas(c, t, "ouro") + cam(c, `<path d="M-900 1150 Q200 1110 1000 1150 T2400 1130 V1290 Q1500 1260 700 1292 T-900 1300Z" fill="#efd9a0"/>` + jesus(x, 1215, 2.3, t, { anda: "anda", pose: [[0, "parado"], [0.8, "acena"]], cara: "riso", olhar: [[0, 0.6], [0.8, -0.6]] }) + vezes(4, (i) => g(x - 330 - i * 190, 1240 - Math.abs(S(t * 6 + i)) * 20, 1.1, ovelha(t * 3, i))) + vezes(8, (i) => g(-200 + i * 190, 1330, 1.1 * cl((x - (-200 + i * 190)) / 200 + 0.4), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3]))));
   }, { tr: "funde", som: [[0.1, "passos"], [0.8, "passaros"]] }),
-  N(7, 7, "e vos espera na Galileia.", (t, d) => {
+  N(7, 7, "para a Galileia.", (t, d) => {
     const c = [540, 760, lerp(1.08, 1, t / d)];
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(540, 820, 800, 1), 0.2) + cam(c, monte(860, 60, 1, "#d9b28a"), 0.35) + cam(c, `<rect x="-900" y="880" width="2900" height="300" fill="#4a9cc4"/>${vezes(18, (i) => `<path d="M${n1(((sem(i) * 2400 + t * 50) % 2400) - 700)} ${n1(905 + sem(i + 8) * 200)} q34 -9 68 0" stroke="#fff6d2" stroke-opacity=".7" stroke-width="6" fill="none" stroke-linecap="round"/>`)}` + g(120 + t * 14, 1000, 0.5, barco(t)) + g(1000 - t * 10, 960, 0.36, barco(t + 1)), 0.6) + cam(c, `<path d="M-900 1130 Q540 1080 2300 1130 V2400 H-900Z" fill="#efd6a0"/>` + jesus(540, 1215, 2.3, t, { pose: [[0, "parado"], [0.6, "abre"]], cara: "riso" })) + letras("Galileia", 540, 400, 130, t, 0.3, OURO);
   }, { tr: "luz", som: [[0.2, "agua"]] }),
@@ -109,7 +109,7 @@ const planos = [
     const c = [600, 780, lerp(1.02, 1.12, t / d)];
     return dentro(c, t, { panos: 1190 }) + cam(c, anjo(850, 1012, 2.1, t, { dir: -1, pose: [[0, "maos"], [0.5, "apontaAlto"]], cara: "riso", fala: 1, olhar: 0.7 }) + dama(1, 60, 1245, 2, t, { pose: "ora", cara: "riso", olhar: 0.8, lagrima: 1 }) + dama(0, 340, 1255, 2.15, t, { pose: "peito", cara: "riso", olhar: 0.8, lagrima: 1 }) + dama(2, -180, 1245, 2, t, { pose: "peito", cara: "surpresa", olhar: 0.8 }));
   }, { tr: "funde" }),
-  N(8, 8, "Elas saíram e fugiram logo do sepulcro,", (t, d) => {
+  N(8, 8, "Elas saíram do sepulcro e fugiram,", (t, d) => {
     const c = [lerp(600, 420, t / d), 780, 1.03], x = 600 - t * 290;
     return jardim(c, t, "ouro", { tumulo: [820, 1150, 1.4, 1, 0.7], cruz: -200 }) + cam(c, [2, 1, 0].map((i) => dama(i, x + i * 230 - 60, 1240 + (i % 2) * 24, 1.95, t, { dir: -1, anda: "corre", cara: "surpresa", olhar: 0.7, tomba: 8 })).join("") + vezes(8, (i) => { const u = (t * 1.4 + i / 8) % 1; return op((1 - u) * 0.6, `<circle cx="${n1(x + 120 + i * 80 + u * 60)}" cy="${n1(1250 - u * 40)}" r="${n1(16 + u * 20)}" fill="#fff3d0"/>`); }));
   }, { tr: "desliza", musica: "caminho", som: [[0, "passos"], [0.5, "passos"], [1, "passos"]] }),

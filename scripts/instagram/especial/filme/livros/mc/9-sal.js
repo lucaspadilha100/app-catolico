@@ -122,14 +122,10 @@ const planos = [
     return ret("#1a1530") + cam(c, `<rect x="-900" y="-400" width="3000" height="1560" fill="#3a3054"/>${vezes(24, (i) => `<rect x="${-860 + (i % 6) * 480 + (Math.floor(i / 6) % 2) * 200}" y="${140 + Math.floor(i / 6) * 260}" width="330" height="120" rx="16" fill="#fff" opacity=".04"/>`)}<rect x="500" y="420" width="440" height="740" fill="#0b0818"/>` + brasa(720, 1000, 300, t, 1 - u) + `<rect x="${n1(940 - w)}" y="420" width="${n1(w)}" height="740" fill="#6b4426"/>${vezes(4, (i) => `<rect x="${n1(940 - w + 14)}" y="${500 + i * 180}" width="${n1(Math.max(0, w - 28))}" height="26" rx="8" fill="#2a2030"/>`)}<path d="M500 1160 V420 H940 V1160" fill="none" stroke="#8a7a9a" stroke-width="30"/><path d="M-900 1155 H2100 V2400 H-900Z" fill="#2a2140"/>` + clarao(230, 860, 860 * v, 1) + op(v, P("jesus", 210, 1210, 2.5, t, { pose: "abre", cara: "feliz", olhar: 0.3 }) + P("menina", 440, 1235, 2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6, cima: 0.5 })));
   }, { som: [[0.7, "porta"], [1, "batida"]], pausa: 0.8 }),
 
-  Q(12, 49, "Pois todos serão salgados com fogo,", (t, d) => {
+  Q(12, 49, "Pois todos serão salgados com fogo.", (t, d) => {
     const u = ease(t / (d * 0.85)), c = [540, 790, lerp(1.04, 1.16, t / d)], ouro = (k) => `rgb(${[150, 118, 78].map((v, i) => Math.round(lerp(v, [255, 214, 96][i], k))).join(",")})`;
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(660, 900, 640, 1) + P("homem", 210, 1215, 2.4, t, { pose: "alcanca", cara: "feliz", olhar: 0.8, cima: -0.2, k: 5, roupa: { tunica: "#8a5a3c", manto: "#c9a05a", pele: 1, barba: 1 } }) + `<path d="M480 1240 V1080 Q480 1050 520 1050 H820 Q860 1050 860 1080 V1240Z" fill="#6a5a66"/><path d="M560 1240 V1160 Q670 1090 780 1160 V1240Z" fill="#1d1420"/>` + [-90, -30, 30, 90].map((x, i) => g(670 + x, 1052, 1.5 + (i % 2) * 0.3, chama(t + i))).join("") + `<path d="M540 900 H800 Q790 1030 670 1034 Q550 1030 540 900Z" fill="#8a4a34"/><ellipse cx="670" cy="900" rx="130" ry="30" fill="${ouro(u)}"/><ellipse cx="640" cy="893" rx="50" ry="9" fill="#fff" opacity="${(0.7 * u).toFixed(2)}"/>` + vezes(5, (i) => { const q = (t * 0.8 + i / 5) % 1; return `<circle cx="${n1(610 + i * 32)}" cy="${n1(880 - q * 170)}" r="${n1(8 + q * 16)}" fill="#3a3040" opacity="${(0.6 * (1 - q) * (1 - u)).toFixed(2)}"/>`; })) + faiscas(670, 830, t, d * 0.55, 20, 360);
-  }, { tr: "luz", som: [[0.2, "vento"]] }),
-  Q(12, 49, "e toda oferta será salgada com sal.", (t, d) => {
-    const c = [540, 790, lerp(1.02, 1.12, t / d)];
-    return templo(c, t) + cam(c, clarao(690, 900, 620, 0.8) + `<rect x="520" y="1010" width="420" height="230" rx="12" fill="#b8ab9c"/><rect x="496" y="986" width="468" height="46" rx="12" fill="#cdbfae"/><path d="M520 1100 H940 M660 1032 V1100 M800 1100 V1240" stroke="#8f8478" stroke-width="7"/>` + g(730, 962, 1.6, pao(1)) + g(650, 968, 1.4, pao(1)) + g(815, 968, 1.4, pao(1)) + P("idoso", 380, 1225, 2.5, t, { pose: "salpica", cara: "reza", olhar: 0.7, roupa: { tunica: "#fdfaf0", manto: "#f1e6c8", faixa: "#4f7fa8", turbante: "#fff" } }) + cristais(650, 850, t, 16, 130, 100) + g(900, 966, 0.85, saleiro()));
-  }, { tr: "desliza", pausa: 0.7 }),
+  }, { tr: "luz", som: [[0.2, "vento"]], pausa: 0.6 }),
 
   Q(13, 50, "O sal é bom;", (t, d) => {
     const c = [540, 790, lerp(1.04, 1.12, t / d)];

@@ -93,7 +93,7 @@ const planos = [
     const u = ease(t / d), c = [540, lerp(860, 760, u), 1.03];
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, 560, 1200, 1) + raios(540, 560, 1700 * u, t, 36, 0.6) + cam(c, nuvens(t, lerp(900, 1060, u), 9, "#ffe3b0"), 0.7) + cam(c, J(540, lerp(1130, 1180, u), lerp(1.2, 1.9, u), t, { pose: "abre", cara: "feliz", roupa: GLORIA }) + nuvens(t, 1230));
   }, { tr: "luz" }),
-  S1(30, 29, "Mc 14,62", "sentado à direita do poder de Deus,", (t, d) => {
+  S1(30, 29, "Mc 14,62", "sentado à direita do poder de Deus e", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return cam(c, ceu("ouro"), 0.08) + cam(c, clarao(900, 560, 1000, 1) + raios(900, 560, 1900, t, 40, 0.75) + clarao(900, 560, 360, 1), 0.7) + cam(c, clarao(380, 880, 560, 0.9) + g(380, 1160, 1.75, trono.replace(/<circle[^>]*>/, "")) + J(380, 1180, 2.2, t, { ajoelha: 0.35, pose: "abre", cara: "feliz", roupa: GLORIA }) + nuvens(t, 1220));
   }, { tr: "funde", som: [[0.2, "coro"]] }),

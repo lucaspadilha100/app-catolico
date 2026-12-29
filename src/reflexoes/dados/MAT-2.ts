@@ -381,7 +381,7 @@ const parte: ParteDasReflexoes = {
     },
     "MAT 26:14-27:66": {
       paragrafos: [
-        "A Paixão segundo Mateus começa com a traição por trinta moedas e passa pela Última Ceia, onde Jesus entrega o pão e o cálice dizendo: “este é o meu corpo” e “este é o meu sangue da nova aliança”. Segue com o Getsêmani, a prisão, os julgamentos, as negações de Pedro e a cruz. Ao vê-lo morrer, o centurião confessa: “Verdadeiramente este homem era Filho de Deus.”",
+        "A Paixão segundo Mateus começa com a traição por trinta moedas e passa pela Última Ceia, onde Jesus entrega o pão e o cálice dizendo: “isto é o meu corpo” e “este é o meu sangue da nova aliança”. Segue com o Getsêmani, a prisão, os julgamentos, as negações de Pedro e a cruz. Ao vê-lo morrer, o centurião confessa: “Verdadeiramente este homem era Filho de Deus.”",
         "Em toda a narrativa, é Jesus quem se entrega. No horto, reza: “não se faça o que eu quero, mas o que tu queres.” Na cruz, reza o salmo do justo que sofre: “Meu Deus, meu Deus, por que me abandonaste?” Não é desespero: Jesus reza em nosso nome, tomando sobre si o afastamento do pecador em relação a Deus, e confia até o fim (CIC 603).",
         "A Igreja ensina que os autores da Paixão de Cristo foram todos os pecadores, e não um povo ou um grupo (CIC 597-598). Por isso não lemos este Evangelho como espectadores. Estamos nele: no sono dos discípulos, na negação de Pedro, na multidão que grita. Mas também podemos estar com as mulheres que ficaram perto e com Simão de Cirene, que carregou a cruz. O sangue de Cristo foi derramado por muitos, para a remissão dos pecados.",
       ],

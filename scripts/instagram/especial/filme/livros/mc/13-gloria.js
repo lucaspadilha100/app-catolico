@@ -35,7 +35,7 @@ const planos = [
     const u = sai(t / d), c = [540, 780, 1.02];
     return cam(c, ceu("ouro"), 0.08) + naGloria(540, lerp(640, 930, u), lerp(0.7, 1.75, u), t) + cam(c, vezes(9, (i) => nuvem(-660 + i * 270, 1130 + (i % 2) * 46, 1.7, 1, i % 3 ? "#fff6dc" : "#ffeab8")) + povo(t, 1290, 1320, 1, 1.1, 1.2, { ...LADOS, bracos: 1, pula: 10 }));
   }, { tr: "luz", som: [[0.1, "coro"]] }),
-  V13(26, 26, "com grande poder e majestade.", (t, d) => {
+  V13(26, 26, "com grande poder e glória.", (t, d) => {
     const c = [540, 760, lerp(1, 1.08, t / d)];
     return cam(c, ceu("ouro"), 0.08) + raios(540, 600, 1800, t, 40, 0.6) + cam(c, naGloria(540, 1080, 2.5, t) + [[-260, 700, 1.2, 1], [-60, 560, 1.05, 1], [70, 1130, 1.3, 1], [1340, 700, 1.2, -1], [1140, 560, 1.05, -1], [1010, 1130, 1.3, -1]].map(([x, y, s, e], i) => anjo(x, y, s, t, { dir: e, k: i * 1.4, olhar: 0.6, pose: i % 2 ? "ora" : "ergue", cara: i % 2 ? "reza" : "riso", cima: 0.2 })).join("") + nuvensChao(t, 1230));
   }, { som: [[0.1, "coro"], [1.2, "coro"]] }),

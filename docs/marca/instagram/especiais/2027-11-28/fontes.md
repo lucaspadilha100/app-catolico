@@ -14,7 +14,7 @@
 Roteiro: `scripts/instagram/especial/filme/curtas/especial-advento.js`. Conferido em 27/12/2026.
 
 - As três vindas do Senhor, com a do meio, "intermédia" e "oculta", na alma de quem crê, segundo São Bernardo (Sermão 5 sobre o Advento, 1): Bento XVI, homilia nas Vésperas do 1º Domingo do Advento, 2/12/2006, https://www.vatican.va/content/benedict-xvi/pt/homilies/2006/documents/hf_ben-xvi_hom_20061202_i-vespri-avvento.html
-- “com grande poder e majestade”: Lc 21,27. “Eis que estou à porta e bato”: Ap 3,20. “Vem, Senhor Jesus!”: Ap 22,20. A manjedoura: Lc 2,7. Jesus em quem precisa: Mt 25,40. Texto da Bíblia do app.
+- “com grande poder e glória”: Lc 21,27. “Eis que estou à porta e bato”: Ap 3,20. “Vem, Senhor Jesus!”: Ap 22,20. A manjedoura: Lc 2,7. Jesus em quem precisa: Mt 25,40. Texto da Bíblia do app.
 - Cristo presente na Missa, na Eucaristia e na sua Palavra: Catecismo, n. 1373 e 1374, com a Sacrosanctum Concilium, n. 7.
 - A volta do Senhor sem data e sem ameaça: Catecismo, n. 673.
 

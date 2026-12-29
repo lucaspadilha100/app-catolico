@@ -4,7 +4,7 @@ const planos = [
     const u = ease(t / d), c = [540, 790, 1.05], x = lerp(760, 480, u);
     return pretorio([640, 780, 1.1], t, "tarde", { semCortina: 1 }) + cam(c, clarao(x, 850, 480, 0.75) + sold(1, x - 270, 1200, 2, t, { dir: -1, anda: "anda", olhar: 0.4 }) + preso(x, 1215, 2.2, t, { dir: -1, anda: "anda" }) + sold(3, x + 280, 1200, 2, t, { dir: -1, anda: "anda", olhar: 0.4 }));
   }, { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"]] }),
-  M27("27a", 27, "para dentro do Pretório", 0, { usa: ["15-coroa", "do pátio do Pretório", { v: 1, z: 1.05 }] }),
+  M27("27a", 27, "para dentro do Pretório", 0, { usa: ["15-coroa", "do pátio, isto é, do Pretório,", { v: 1, z: 1.05 }] }),
   M27("27b", 27, "e reuniram em volta dele toda a tropa.", (t, d) => {
     const c = z27(t, d, 1.12, 1), u = sai(t / (d * 0.8));
     return patio(c, t, "tarde") + multiplica("#7a6a90", 0.2) + cam(c, vezes(8, (i) => sold(i, -300 + i * 240, 1080, 1.4, t, { dir: i < 4 ? 1 : -1, pose: "guarda27", mao: g(0, 6, 1, lanca27) })) + clarao(540, 880, 460, 0.95) + preso(540, 1180, 2, t, { olhar: 0, cima: 0 }) + vezes(4, (i) => { const l = i % 2 ? 1 : -1, k = Math.floor(i / 2), x = 540 + l * lerp(1100, 330 + k * 270, u); return sold(i + 1, x, 1255 + k * 14, 2.05, t, { dir: -l, anda: u < 0.95 ? "anda" : 0, pose: u < 0.95 ? undefined : "cruzados" }); }));

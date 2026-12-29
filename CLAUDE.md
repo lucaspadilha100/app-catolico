@@ -391,11 +391,14 @@ Nada de licença paga por ora. Então:
 - A Ave-Maria só entra no app pela API da YouVersion, DENTRO do app (nunca mandar a pessoa para fora), quando a editora a liberar lá: `scripts/biblia/ave-maria-na-plataforma.cjs` confere toda semana.
 - Leitura da liturgia que começa no meio de uma fala ganha as aspas que faltam
   (`equilibrarAspas`).
-- ⚠️ **Nunca usar outra tradução como modelo de frase** (Ave-Maria, CNBB,
-  Jerusalém, Pastoral). O dono mostrou a Ave-Maria como exemplo de leitura: vale
-  o ESTILO, nunca o texto. Reescrever a partir do Figueiredo, versículo a versículo.
-- Quando o Figueiredo se afasta do latim (ex.: Mc 1,24 "o Santo Deus"), **segue o
-  Figueiredo** (decisão do dono, 10/11/2026) e o caso vai para uma lista.
+- ⚠️ **A frase certa e natural vem primeiro** (dono, 29/12/2026): se ela sair igual à da
+  Ave-Maria, fica igual; nunca entortar o texto só para ficar diferente (foi daí que
+  vieram os erros). Continua proibido copiar outra tradução em bloco ou guardar o texto
+  dela no repositório. Conferência: um livro por vez, vários leitores no MESMO texto, até
+  uma rodada inteira não achar mais nada (`docs/biblia/guia-de-revisao.md`).
+- Quando a Nova Vulgata e a Ave-Maria concordam contra o nosso texto, **corrige-se o
+  nosso** (dono, 29/12/2026: "nada fora do comum"; ex.: Mc 1,24 "o Santo de Deus", que
+  antes seguia o Figueiredo). Quando as duas discordam, vale a Nova Vulgata.
 - ⚠️ Os Salmos seguem a edição de 1950: 113 (1-8) + "113 bis" guardado como
   113,9-26; o 115 começa no versículo 10 e o 147 no 12. A tabela
   hebraico → Vulgata (`src/biblia/dados/mapa-hebraico.json`) já é essa.

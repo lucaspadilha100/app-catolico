@@ -42,8 +42,7 @@ O teste garante que todo Evangelho que o app mostra de 2025 a 2036 tem a sua.
   João; a barca de Pedro como imagem da Igreja; a manjedoura e o altar.
 - CIC citados: 430, 490-491, 495, 523, 525, 533, 536, 538-540, 545, 966, 971,
   1286, 1438, 1441, 1656, 1716-1717, 1861, 2173, 2600, 2619, 2844, 2851.
-- Bíblia (não citadas na reflexão): Lc 4,34 "és o Santo Deus" (Figueiredo,
-  como Mc 1,24); Lc 6,1 "sábado segundo-primeiro" (Vulgata); Lc 4,19 "e o dia
+- Bíblia (não citadas na reflexão): Lc 4,34 "o Santo de Deus"; Lc 6,1 "sábado segundo-primeiro" (Vulgata); Lc 4,19 "e o dia
   da retribuição" (acréscimo da Vulgata); Lc 2,49 "do serviço de meu Pai".
 
 ## João 1 a 10 (JHN-1)
