@@ -17,4 +17,4 @@ const planos = [
   fimDoCapitulo((t, d) => R5[5].d(t + 3, d + 3), "Continua no capítulo 6"),
 ];
 planos.forEach((p) => { if (p.t === "e morreu.") p.pausa = 0.9; });
-planos.find((p) => p.t === "porque o Senhor o levou.").pausa = 1;
+planos.find((p) => p.t === "porque Deus o levou.").pausa = 1;

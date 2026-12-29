@@ -16,4 +16,4 @@ const planos = [
 ];
 const mudo6 = (t, p) => { const x = planos.find((q) => q.t === t); if (x) x.pausa = p; };
 mudo6("porque me pesa tê-los criado.”", 0.9);
-mudo6("diante do Senhor.", 0.8);
+mudo6("diante de Deus.", 0.8);
