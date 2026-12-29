@@ -86,7 +86,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "LUK 23:39-43" },
         {
           texto:
-            "Ao lado de Jesus, um dos ladrões reconhece a própria culpa e pede: Senhor, lembra-te de mim quando entrares no teu reino. Jesus lhe responde: hoje estarás comigo no paraíso. Da cruz brota a misericórdia para todos os que se voltam para Cristo, mesmo na última hora. Rezemos pelos pecadores e pelos que estão morrendo hoje.",
+            "Ao lado de Jesus, um dos ladrões reconhece a própria culpa e pede: Jesus, lembra-te de mim quando entrares no teu Reino. Jesus lhe responde: hoje estarás comigo no paraíso. Da cruz brota a misericórdia para todos os que se voltam para Cristo, mesmo na última hora. Rezemos pelos pecadores e pelos que estão morrendo hoje.",
         },
         { linhas: ["Senhor Jesus, lembrai-vos de nós no vosso reino, e dai aos que morrem hoje a graça do arrependimento e da vossa paz. Amém."] },
       ],

@@ -28,7 +28,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 740, 1], [d, 540, 640, 1.18]]);
     return calvario(c, t, "breu", TREVA) + cam(c, clarao(540, 520, 700 * ease(t / d), 0.6) + espiral(540, 520, 640, ((t * 0.7) % 1)) + crucificado(540, 1000, 1.15, t, { mad: "#1c1a33" }) + vulto(sold(0, 200, 1175, 0.95, t) + P("homem", 60, 1190, 0.95, t) + P("homem2", 880, 1185, 0.95, t, { dir: -1 }), "#0b0d20"));
   }, { som: [[0.2, "trovao"]] }),
-  V15("34a", "“Eli, Eli, lamma sabacthani?”,", (t, d) => {
+  V15("34a", "“Eloí, Eloí, lamma sabacthani?”,", (t, d) => {
     const u = ease(t / d), c = [540, lerp(620, 560, u), 1.75];
     return calvario(c, t, "breu", { ...TREVA, semCidade: 1 }) + cam(c, feixe(540, -120, 540, 1050, 60, 220, 0.25 + 0.35 * u) + crucificado(540, 1000, 1.05, t, { cabeca: lerp(9, -7, u), mad: "#1c1a33" }));
   }, { musica: "sereno", tr: "funde", som: [[0.4, "coro"]] }),

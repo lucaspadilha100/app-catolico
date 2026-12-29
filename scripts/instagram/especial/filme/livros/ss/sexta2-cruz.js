@@ -139,7 +139,7 @@ const planos = comPausas([
     return memoria(colinas(c, t) + cam(c, clarao(560, 820, 640, 0.8) + J(560, 1215, 2.3, t, { cara: "feliz", pose: "acolhe2", olhar: S(t * 1.8) * 0.6, cima: -0.3 }) + P("menina", lerp(120, 270, u), 1245, 2.5, t, { anda: u < 0.95 ? "corre" : 0, pose: u < 0.95 ? undefined : "abraca", cara: "riso", olhar: 0.7, cima: 0.5 }) + P("menino2", lerp(990, 845, u), 1245, 2.5, t, { dir: -1, anda: u < 0.95 ? "corre" : 0, pose: u < 0.95 ? undefined : "abraca", cara: "riso", olhar: 0.7, cima: 0.5 }) + P("idosa", -130, 1215, 2, t, { pose: "ora", olhar: 0.7, k: 5 }) + P("leproso", 1210, 1215, 2, t, { dir: -1, pose: "noPeito", olhar: 0.7, k: 6 })));
   }, { tr: "luz", pausa: 1, som: [[0.2, "coro"]] }),
 
-  V2("Lc 23,42", "E dizia a Jesus: “Senhor, lembra-te de mim", (t, d) => {
+  V2("Lc 23,42", "E dizia: “Jesus, lembra-te de mim", (t, d) => {
     const u = ease(t / d);
     return calvario([400, 720, 1.45], t, "tarde", { luz: [900, 420, 900], semCidade: 1 }) + clarao(900, 520, 620 + 200 * u, 0.7) + cruz2(925, 950, 0.75, t, { cabeca: 0 }) + ladrao2(1, 430, 1520, lerp(3.05, 3.3, u), t, { fala: [[0, 0], [1.1, 1]], lagrima: 1, olhar: [[0, 0.2], [0.9, 0.8]], cima: [[0, -0.5], [0.9, 0.35]] });
   }, { musica: "sereno", tr: "funde" }),

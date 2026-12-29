@@ -76,11 +76,11 @@ const planos = [
     return patio(c, t, "tarde") + cam(c, plateia(t, 1040, 1070, { boca: "a" }) + clarao(760, 820, 460, 0.6) + J(790, 1200, 2.3, t, { dir: -1, pose: "maos", olhar: 0.6 }) + ch(1, lerp(230, 330, u), 1210, 2.3, t, { pose: "oferece", fala: 1, cara: "serio", olhar: 0.7, tomba: 5 }) + ch(3, 60, 1190, 2.1, t, { olhar: 0.7, pose: "queixo" }) + G(t, [[4, -170, 1210, 2.1, {}], ["levita", 1130, 1190, 2, { cara: "surpresa" }], ["avozinha", 1340, 1210, 2]]));
   }, { tr: "funde", musica: "sereno", som: [[0.4, "sombra"]], pausa: 0.6 }),
   V(7, 25, "Jesus respondeu:", (t, d) => patio([540, 750, 1.4], t, "tarde") + clarao(540, 740, 760, 0.8) + J(540, 1500, lerp(3.4, 3.6, t / d), t, { pose: "maos", cara: "feliz", olhar: [[0, -0.5], [0.6, 0]], fala: [[0, 0], [0.7, 1]] })),
-  V(7, 25, "“Eu sou o princípio,", (t, d) => {
+  V(7, 25, "“Eu sou, desde o princípio,", (t, d) => {
     const u = ease((t - 0.25) / (d * 0.6));
     return ret("#0b0d26") + estrelas(t, 130, 1900) + clarao(540, 700, 1500 * u, 1) + raios(540, 700, 1800 * u, t, 34, 0.6) + vezes(20, (i) => { const a = i * 2.4 + t * 0.25, r = (160 + i * 46) * u; return `<circle cx="${n1(540 + C(a) * r * 1.25)}" cy="${n1(700 + S(a) * r * 0.85)}" r="${n1(7 + (i % 4) * 5)}" fill="${["#ffe08a", "#bcd6ff", "#ffc3a0", "#fff"][i % 4]}" opacity="${n1(u)}"/>`; }) + op(u, `<circle cx="540" cy="700" r="${n1(110 * u)}" fill="#fffbe8"/>` + g(250, 1080, 1, mundo(105, t)) + `<circle cx="880" cy="1000" r="62" fill="#e9e4f2"/><circle cx="862" cy="986" r="11" fill="#cfc8de"/><circle cx="900" cy="1018" r="8" fill="#cfc8de"/>`);
   }, { tr: "luz", musica: "gloria", som: [[0.3, "explosao"], [0.6, "coro"]] }),
-  V(7, 25, "eu que vos falo.", (t, d) => {
+  V(7, 25, "aquilo mesmo que vos digo.", (t, d) => {
     const c = zum(t, d, 1.04, 1.12);
     return patio(c, t, "ouro") + clarao(540, 700, 1000, 0.9) + cam(c, plateia(t, 1040, 1070) + J(540, 1200, 2.6, t, { pose: "peito", fala: 1, olhar: 0 }) + G(t, [["avozinha", 140, 1200, 2, { cara: [[0, "surpresa"], [0.9, "riso"]], cima: 0.2, pose: "maos" }], ["levita", 940, 1200, 2, { cara: "surpresa", pose: "peito" }], [4, -100, 1210, 2, { cara: "surpresa" }], [1, 1190, 1210, 2, { pose: "queixo" }]]));
   }, { tr: "luz", pausa: 0.7 }),
@@ -100,11 +100,11 @@ const planos = [
     const c = [540, lerp(800, 740, ease(t / d)), 1.1];
     return campo(c, t, "madrugada") + doAlto(t, 540, 0.8, 330, 340) + cam(c, g(140, 1160, 1.5, oliveira(t, 0, OLIVA.madrugada)) + baixo("jesus", 540, 1220, 2.3, t, { pose: "ora", cara: [[0, "reza"], [0.9, "feliz"]], cima: 0.7 }) + g(850, 1240, 1.2, vira(ovelha(t * 0.4))) + g(1230, 1160, 1.4, oliveira(t, 2, OLIVA.madrugada)));
   }, { tr: "luz", som: [[0.3, "vento"]], pausa: 0.6 }),
-  V(9, 27, "Os judeus não entenderam que Jesus dizia", (t, d) => {
+  V(9, 27, "Os judeus não entenderam que Jesus lhes falava", (t, d) => {
     const c = chaves(t, [[0, 420, 790, 1.08], [d, 640, 790, 1.08]]);
     return portico(c, t, "ouro") + cam(c, [[4, -110, "queixo"], [0, 150, "coca"], [1, 420, "ombros"], [3, 700, "queixo"], [2, 970, "coca"]].map(([q, x, p], i) => ch(q, x, 1195 + (i % 2) * 18, 2.15, t, { dir: S(t * 2.4 + i * 2) > 0 ? 1 : -1, pose: p, cara: i % 2 ? "surpresa" : "serio", olhar: 0.7, tomba: S(t * 2 + i) * 4 })).join("") + P("menino2", 1220, 1230, 2, t, { dir: -1, pose: "coca", cara: "surpresa" }) + pergunta(290, 430, 120, t, 0.3) + pergunta(560, 400, 120, t, 0.8) + pergunta(830, 430, 120, t, 1.3));
   }, { tr: "funde", musica: "caminho", som: [[0.4, "sombra"]] }),
-  V(9, 27, "que Deus era seu Pai.", (t, d) => {
+  V(9, 27, "do Pai.", (t, d) => {
     const u = ease(t / 0.8), c = zum(t, d, 1.05, 1.12);
     return patio(c, t, "ouro") + doAlto(t, 560, u, 330, 320) + cam(c, J(470, 1200, 2.3, t, { pose: "abraco", olhar: 0.6, cara: "feliz", cima: 0.4 }) + P("menina", 740, 1250, 2.1, t, { dir: -1, pose: "apontaAlto", cara: "riso", cima: 0.8 }) + G(t, [["avozinha", 1000, 1195, 2, { pose: "peito", cara: "riso", cima: 0.6 }], [3, 120, 1200, 2, { pose: "procura", cara: "serio", cima: 0.6 }], [0, -130, 1210, 2, { pose: "queixo" }], ["levita", 1260, 1200, 2, { cima: 0.6 }]]));
   }, { tr: "luz", som: [[0.3, "coro"]] }),

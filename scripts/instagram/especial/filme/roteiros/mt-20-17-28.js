@@ -148,7 +148,7 @@ const planos = [
     const h = d * 0.45, u = ease((t - h) / 0.3);
     return colinas([540, 760, 1.3], t) + ap("tiago", 330, 1450, 2.8, t, { pose: [[0, "abre"], [h, "cobre"]], cara: [[0, "feliz"], [h, "surpresa"], [h + 0.4, "riso"]], cima: [[0, 0.8], [h, 0.8], [h + 0.2, 0.2]], olhar: [[0, 0.2], [h, 0.8]] }) + g(lerp(335, 640, u), lerp(690, 900, u) - 160 * S(u * PI), [0.95, -0.85], cesto("", 1), 150 * u) + P("jesus", 790, 1450, 2.9, t, { dir: -1, pose: [[0, "nega"], [h - 0.1, "oferece"]], fala: 1, cara: [[0, "feliz"], [h, "riso"]], olhar: 0.7 });
   }, { tr: "luz", som: [[0.8, "risada"]] }),
-  V(13, "Mt 20,26", "Ao contrário, quem quiser ser o maior entre vós", (t, d) => {
+  V(13, "Mt 20,26", "Ao contrário, quem quiser ser grande entre vós", (t, d) => {
     const h = d * 0.4, l = [["andre", 130, 1230], ["pedro", 340, 1260], ["joao", 560, 1240], ["filipe", 770, 1260], ["mateus", 960, 1230]];
     return colinas([540, 780, 1.1], t) + l.map(([n, x, y], i) => ap(n, x, y + (t > h ? salto((t - h) % 0.55, 0.05 + i * 0.07, 130, 0.42) : 0), 2, t, { pose: [[0, i % 2 ? "maos" : "peito"], [h + i * 0.06, "acena"]], cara: [[0, "surpresa"], [h, "riso"]], cima: t > h ? 0.5 : 0, olhar: [[0, S(i) * 0.5], [h, 0]] })).join("");
   }, { som: [[1.3, "risada"]] }),

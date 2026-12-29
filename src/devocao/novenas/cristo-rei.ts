@@ -74,7 +74,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "LUK 23:35-43" },
         {
           texto:
-            "Os chefes e os soldados zombam de Jesus: se és o rei, salva-te a ti mesmo. Mas o ladrão arrependido reconhece nele um rei e pede: Senhor, lembra-te de mim quando entrares no teu reino. Jesus lhe promete o paraíso no mesmo dia. O Reino de Cristo se abre a quem se reconhece pecador e confia na sua misericórdia. Peçamos a graça de confiar em Jesus até a última hora.",
+            "Os chefes e os soldados zombam de Jesus: se és o rei, salva-te a ti mesmo. Mas o ladrão arrependido reconhece nele um rei e pede: Jesus, lembra-te de mim quando entrares no teu Reino. Jesus lhe promete o paraíso no mesmo dia. O Reino de Cristo se abre a quem se reconhece pecador e confia na sua misericórdia. Peçamos a graça de confiar em Jesus até a última hora.",
         },
         { linhas: ["Senhor Jesus, lembrai-vos de nós no vosso reino e dai-nos a graça do arrependimento sincero. Amém."] },
       ],

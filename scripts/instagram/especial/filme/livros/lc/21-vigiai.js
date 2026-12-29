@@ -24,7 +24,7 @@ const planos = [
     const c = [540, lerp(800, 760, t / d), lerp(1.1, 1, t / d)];
     return terra(c, t, "madrugada", t / d) + cam(c, clarao(540, 1100, 520, 0.6) + [3, 6, 2, 1, 4, 0].map((k, i) => nacao(k, [30, 235, 440, 640, 850, 1060][i], 1240 + (i % 2) * 26, 1.85, t, { dir: i < 3 ? 1 : -1, pose: "maos", cara: "feliz", olhar: 0.3, cima: 0.3 })).join(""));
   }),
-  L21(3, 36, "Vigiai, pois, e orai em todo tempo,", POR("Ficai atentos, vigiai e orai,"), { tr: "luz", som: [] }),
+  L21(3, 36, "Vigiai, pois, e orai em todo tempo,", POR("Ficai atentos e vigiai,"), { tr: "luz", som: [] }),
   L21(3, 36, "para que sejais dignos de escapar", (t, d) => {
     const c = [540, 800, lerp(1.04, 1.14, t / d)];
     return casaDentro(c, t, { noite: 1 }) + cam(c, clarao(540, 980, 660, 0.95) + gente21(t, [["idoso", 90, 1225, 2, { pose: "ora" }], ["mulher", 300, 1250, 2.1, { pose: "ora" }], ["homem", 790, 1250, 2.1, { dir: -1, pose: "ora" }], ["idosa", 1000, 1225, 2, { dir: -1, pose: "ora" }], ["menina2", 545, 1290, 2, { pose: "ora" }]].map(([n, x, y, s, o]) => [n, x, y, s, { cara: "reza", cima: 0.4, ...o }])) + g(540, 1140, 0.1, pedra()) + g(545, 760, 1.5, lamparina(t)));

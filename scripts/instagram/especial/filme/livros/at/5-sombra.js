@@ -44,14 +44,10 @@ const planos = [
     const x = lerp(120, 470, t / d), c = zum(t, d, 1.02, 1.06);
     return rua4(c, t, "ouro") + cam(c, clarao(100, 620, 520, 0.7) + sombra5(x, 1190, 2.1, 0.8) + pedroAt(x, 1190, 2.2, t, { anda: "anda", cara: "riso", olhar: [[0, 0.6], [1, -0.2]], cima: -0.2 }) + at("joao", x - 300, 1180, 2, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + at("m2", 930, 1180, 1.95, t, { dir: -1, pose: "ora", cara: [[0, "surpresa"], [0.8, "riso"]], olhar: 0.7 }) + at("h5", 1190, 1180, 1.95, t, { dir: -1, pose: "apontaAlto", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  A5(27, 15, "ao menos a sombra dele cobrisse algum deles,", (t, d) => {
+  A5(27, 15, "ao menos a sombra dele cobrisse algum deles.", (t, d) => {
     const u = ease(t / (d * 0.9)), c = zum(t, d, 1.05, 1.15, 560, 960), x = lerp(230, 640, u);
     return rua4([540, 740, 1.35], t, "ouro") + cam(c, `<rect x="-900" y="965" width="2900" height="1000" fill="#e8c890"/>` + pedroAt(x + 60, 1060, 1.8, t, { anda: "anda", cara: "feliz", olhar: 0.4, cima: -0.5 }) + leito4("idoso", 560, 1240, 1.05, t, { cara: [[0, "triste"], [d * 0.55, "surpresa"]], manta: "#8fae9a" }) + sombra5(x + 60, 1060, 2.9, 1) + clarao(330, 1130, 300 * ease((t - d * 0.5) / 0.6), 0.55));
   }, { som: [[0.1, "passos"], [1.4, "coro"]] }),
-  A5(27, 15, "e ficassem livres das suas doenças.", (t, d) => {
-    const c = zum(t, d, 1.02, 1.06), k = 0.8;
-    return rua4(c, t, "ouro") + cam(c, g(560, 1240, 1.3, `<path d="M-300 -14 H300 L320 26 H-320Z" fill="#c98f52"/><path d="M-300 -14 H300 L304 -4 H-304Z" fill="#e6b478"/>`) + at("h4", 440, 1235 + salto(t, 1.1, 110, 0.55) + salto(t, 1.8, 130, 0.55), 2.15, t, { ajoelha: [[0.1, 1], [k, 0]], pose: [[0, "maos"], [k, "alegria"]], cara: [[0, "surpresa"], [0.6, "riso"]], cima: [[0, 0], [k, 0.4]] }) + at("m1", 780, 1245, 2.05, t, { dir: -1, pose: [[0, "tapa"], [1, "abraca"]], cara: [[0, "surpresa"], [0.9, "riso"]], olhar: 0.7, lagrima: t < 1.4 ? 1 : 0 }) + at("c4", 130, 1270, 1.95, t, { pose: "alegria", cara: "riso", olhar: 0.6 }) + g(1010, 1215, 0.62, pedroAt(0, 0, 1.9, t, { anda: "anda", cara: "riso", olhar: -0.6 })));
-  }, { tr: "luz", som: [[0.7, "risada"], [1.4, "risada"]] }),
   A5(28, 16, "Das cidades vizinhas também vinha muita gente a Jerusalém,", (t, d) => {
     const c = zum(t, d, 1.08, 1), F = [[1050, 0.5, -80], [1110, 0.7, -160], [1190, 0.95, -60], [1290, 1.25, -140]];
     return cam(c, ceu("dia"), 0.07) + cam(c, nuvem(-160 + t * 14, 330, 1) + nuvem(760 + t * 10, 270, 0.9), 0.2) + cam(c, monte(860, 60, 0.7, "#c3d6a4"), 0.35) + cam(c, g(880, 900, 0.72, cidade15("#f3dfb4", "#dcc08c")), 0.5) + cam(c, `<path d="M-1200 900 Q540 840 2300 900 V2400 H-1200Z" fill="#a9c27a"/><path d="M860 890 Q560 990 300 1100 Q0 1230 -500 1420 V1700 H900 Q500 1420 720 1180 Q880 1020 960 890Z" fill="#ead6a0"/>` + F.map(([y, s, x0], r) => vezes(6, (i) => at(["h2", "m4", "h5", "v2", "h1", "m3", "mo1", "m1"][(i + r * 3) % 8], x0 + 700 - r * 150 + i * -190 * s * 1.1 + t * 40 * s, y + i * 13 * s, s * 1.45, t, { anda: "anda", cara: "riso", olhar: 0.5 }))).join(""));

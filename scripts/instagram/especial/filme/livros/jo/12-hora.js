@@ -10,7 +10,7 @@ const pessoasDaLuz = (t, y, s) => turma(t, [["idoso", 170, y, s], ["mulher", 900
 const planos = [
   de(20, 20, "Entre os que tinham vindo adorar a Deus", "ramos-templo", 10, { z: [1.02, 1.12], em: [540, 860] }, { tr: "luz", musica: "sereno", som: [[0.1, "passos"], [0.7, "passaros"]] }),
   de(20, 20, "no dia da festa,", "ramos-templo", 11, { z: [1.14, 1.04], em: [540, 850] }, { som: [[0.4, "coro"]] }),
-  Q12(20, 20, "havia alguns gentios.", (t, d) => {
+  Q12(20, 20, "havia alguns gregos.", (t, d) => {
     const c = chaves(t, [[0, 700, 790, 1.12], [d, 440, 790, 1.02]]);
     return vila(c, t, "ouro") + cam(c, plateia(t, 1040, 1110, 3, 0.85, 1.1, { bracos: 1, pula: 14 }) + turma(t, [["mulher2", 140, 1250, 2.05, { pose: "alegria", cara: "riso" }], ["menino", 380, 1290 + salto(t % 0.6, 0, 50, 0.6), 2.2, { pose: "ora", cara: "riso" }], ["idosa", 900, 1250, 2.05, { cara: "riso" }], ["homem", 1130, 1250, 2.05, { cara: "riso" }]]) + g(640, 1260, 1.7, ovelha(t * 2)));
   }, { som: [[0.1, "risada"], [0.6, "passos"]] }),

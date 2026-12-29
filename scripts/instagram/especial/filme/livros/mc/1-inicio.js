@@ -70,7 +70,7 @@ const planos = [
     const h = d * 0.5, c = [540, 780, lerp(1.02, 1.18, t / d)], u = ease((t - h) / 0.6);
     return margem(c, t, "tarde") + cam(c, `<path d="M-900 1040 Q400 1010 2400 1050 V2400 H-900Z" fill="#c9985e"/>` + clarao(540, 860, 620 * u, 0.8) + batista(730, 1200, 2.4, t, { dir: -1, pose: [[0, "peito"], [h, "estende"]], cara: [[0, "serio"], [h, "feliz"]], olhar: 0.6, cima: -0.4 }) + P("mulher", 400, 1230, 2.3, t, { ajoelha: 1, pose: "ora", fala: t < h ? 1 : 0, cara: [[0, "triste"], [h, "surpresa"], [h + 0.4, "riso"]], olhar: 0.6, cima: [[0, -0.6], [h, 0.6]] }) + (t < h ? g(330, 800 + t * 60, 1, `<path d="M0 0 q14 24 0 34 q-14 -10 0 -34Z" fill="#9fdcf7"/>`) : "") + P("homem2", 90, 1180, 1.8, t, { ajoelha: 1, pose: "ora", cara: "reza", k: 3 }) + P("idoso", 1010, 1180, 1.75, t, { dir: -1, pose: "peito", cara: "reza", k: 6 }));
   }, { tr: "funde", som: [[0.9, "coro"]] }),
-  Q(6, 6, "João se vestia com peles de camelo,", (t, d) => {
+  Q(6, 6, "João se vestia com pelos de camelo,", (t, d) => {
     const c = chaves(t, [[0, 520, 800, 1.2], [d, 560, 780, 1.03]]), h = d * 0.5, puxa = t > h ? S(t * 16) * 8 : 0;
     return areal(c, t) + cam(c, g(820, 1200, [-1.75, 1.75], camelo(t, 1), t > h ? S(t * 9) * 1.5 : 0) + batista(350, 1220, 2.4, t, { pose: [[0, "abre"], [h, "maos"]], cara: [[0, "riso"], [h, "surpresa"], [h + 0.6, "riso"]], olhar: [[0, 0], [h, 0.8]], tomba: puxa * 0.4, balanca: 0.8 }) + g(160, 1310, 1.1, ovelha(t)));
   }, { tr: "desliza", som: [[0.9, "risada"]] }),

@@ -79,7 +79,7 @@ const planos = [
   }, { pausa: 0.2 }),
   S1(64, 64, "Lc 22,61", "Então Pedro se lembrou", (t, d) => perto1(t, { x: 380, claro: 0.8 }) + clarao(860, 420, 900, 0.9) + feixe(1100, -100, 480, 1500, 120, 640, 0.42) + pedro(500, 1560, lerp(3.7, 3.85, ease(t / d)), t, { pose: "peito", lagrima: 1, olhar: [[0, 0.6], [0.8, 0]], cima: [[0, 0.6], [0.8, -0.6]] }), { tr: "funde" }),
   S1(65, 64, "Lc 22,61", "do que o Senhor lhe tinha dito:", (t, d) => cenaLembrada(t) + J(540, 1460, 3, t, { pose: "acolhe", fala: [[0, 0], [0.7, 1]], cara: "sereno", olhar: -0.4 }) + LEMBRANCA(t), { tr: "luz" }),
-  S1(66, 64, "Lc 22,61", "“Antes que o galo cante, tu me negarás três vezes.”", emDois(0.62, (t, d) => {
+  S1(66, 64, "Lc 22,61", "“Hoje, antes que o galo cante, tu me negarás três vezes.”", emDois(0.62, (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return cenaLembrada(t) + cam(c, halo(730, 1330, 2.6, 0.9) + pedro(300, 1340, 2.4, t, { pose: "peito", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + J(740, 1335, 2.65, t, { dir: -1, pose: "ombro", fala: 1, cara: "sereno", olhar: 0.7 })) + LEMBRANCA(t);
   }, (t, d) => perto1(t, { claro: 0.85 }) + clarao(760, 480, 680, 0.6) + pedro(540, 1490, lerp(3.4, 3.55, ease(t / d)), t, { pose: "cobre", lagrima: 1, olhar: 0, cima: -0.6, inclina: 5 })), { tr: "funde", som: [[2.6, "vento"]] }),

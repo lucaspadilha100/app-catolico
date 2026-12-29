@@ -10,7 +10,7 @@ const planos = [
     const c = [540, lerp(860, 750, ease(t / d)), 1.05], u = ease((t - 0.3) / 1.2);
     return patio3("ouro", { x: 700 })(c, t) + cam(c, doAlto(t, 540, u) + vezes(6, (i) => { const q = (t * 0.45 + i / 6) % 1; return `<ellipse cx="${n1(330 + (i % 2) * 430 + S(q * 6 + i) * 50)}" cy="${n1(900 - q * 640)}" rx="${n1(16 + q * 26)}" ry="${n1(10 + q * 15)}" fill="#6b5f78" opacity="${(0.32 * (1 - q)).toFixed(2)}"/>`; }) + turmaA(t, [["homemB", 330, 1300, 2.4, { cara: u > 0.5 ? "riso" : "reza", pose: u > 0.5 ? "ergue" : "noPeito", cima: 0.7 * u }], ["moca2", 760, 1300, 2.4, { cara: u > 0.5 ? "riso" : "reza", pose: u > 0.5 ? "maos" : "ora", cima: 0.7 * u }], ["menina2", -150, 1300, 2.1, { cara: "riso", olhar: 0.7, dir: 1 }], ["parente1", 1200, 1290, 2.2, { cara: "riso", pose: "ora", cima: 0.6 }]]));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  A3("20a", "quando vierem,", (t, d) => {
+  A3("20a", "e assim venham,", (t, d) => {
     const c = [lerp(460, 620, ease(t / d)), 790, 1.05];
     return jardim3("dia")(c, t) + cam(c, g(560, 1140, 1, `<path d="M-90 0 Q-30 -40 40 -30 Q150 -20 200 20 L420 1200 H-300Z" fill="#6cc3ea"/>${vezes(6, (i) => `<path d="M${n1(-60 + i * 34)} ${n1(40 + ((t * 80 + i * 60) % 200))} q24 -12 50 0" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>`)}`) + turmaA(t, [["avoh", 215, 1275, 2.1, { dir: 1, cara: "riso", pose: "noPeito", cima: 0.3 }], ["menina", 420, 1305, 1.95, { dir: 1, ajoelha: 1, cara: "riso", pose: "concha", cima: -0.4 }], ["moca1", 930, 1280, 2.15, { dir: -1, cara: "riso", pose: "maos", cima: 0.4 }], ["homemA", -90, 1270, 2.1, { dir: 1, cara: "feliz" }], ["menino2", 1170, 1290, 2, { dir: -1, cara: "riso", pose: "alegria" }]]) + folhasA(t, 8) + g(720, 1300, 1, pomba15(t)));
   }, { tr: "luz", musica: "caminho", som: [[0.2, "agua"], [0.9, "passaros"]] }),
@@ -18,7 +18,7 @@ const planos = [
     const c = [540, lerp(860, 720, ease(t / d)), 1.05];
     return jardim3("ouro")(c, t) + cam(c, clarao(540, 440, 760, 1) + raios(540, 440, 1200, t, 28, 0.45) + [[210, 1220, 1.7, 1], [400, 1240, 1.8, 4], [600, 1235, 1.8, 7], [800, 1220, 1.7, 12], [-60, 1230, 1.7, 15], [1080, 1230, 1.7, 18]].map(([x, y, s, i]) => gentA(x, y, s, i, t, { bracos: i % 3 === 1 })).join("") + g(500, 1290, 1.1, ovelha(t)));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  A3("20a", "os tempos de alívio, e ele enviar Jesus,", (t, d) => {
+  A3("20a", "os tempos de alívio, e ele envie Jesus,", (t, d) => {
     const c = [540, lerp(720, 790, ease(t / d)), 1.05], y = lerp(1020, 1190, ease(t / d));
     return ceuA("ouro", 540, 520, 1300)(c, t) + cam(c, [[80, 900, 0], [1000, 900, 1], [-200, 1020, 2], [1290, 1020, 3]].map(([x, yy, i]) => P("anjo", x, yy + S(t * 2 + i) * 12, 1.45, t, { voa: 1, dir: x > 540 ? -1 : 1, pose: "ora", cara: "feliz", k: i })).join("") + turmaA(t, [["jesus", 540, y, 2.5, { voa: 1, pose: "acolhe", cara: "feliz" }]]) + nuvem(540, y + 60, 2.3, 1, "#fff8e6") + nuvem(-60, 1290, 2.2, 1, "#fff8e6") + nuvem(1140, 1290, 2.2, 1, "#fff8e6"));
   }, { tr: "funde", musica: "gloria", som: [[0.2, "coro"]] }),

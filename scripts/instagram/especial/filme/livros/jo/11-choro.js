@@ -36,7 +36,7 @@ const planos = [
     const x = lerp(720, 1120, ease(t / d)), c = zum(t, d, 1.02, 1.08, 560, LARGO ? 830 : 840);
     return luto(c, t) + cam(c, visitas(t, [[0, 90, 1220, 1.95, { pose: "maos", cara: "surpresa" }], [5, 310, 1250, 2, { pose: "aponta", cara: "surpresa" }], [4, -130, 1230, 1.95, { cara: "surpresa" }]].map(([i, a, b, s, q]) => [i, a, b, s, { ...q, dir: 1 }])) + ela(x, 1255, 2.15, t, { anda: "corre", cara: "triste", lagrima: 1, olhar: 0.7 }));
   }, { som: [[0.1, "passos"], [0.7, "passos"]] }),
-  Q11(4, "31", "foram atrás dela, dizendo:", (t, d) => {
+  Q11(4, "31", "foram atrás dela, pensando:", (t, d) => {
     const x = lerp(40, 170, t / d), c = [540, LARGO ? 830 : 800, 1.03];
     return aldeia(c, t, "tarde") + cam(c, ela(x + 800, 1225, 1.95, t, { anda: "corre", cara: "triste", olhar: 0.7 }) + [[0, 460, 1.95], [5, 250, 1.95], [2, 40, 1.95], [3, -170, 1.9], [4, -370, 1.9]].map(([i, a, s]) => vis(i, x + a, 1240 + (i % 2) * 18, s, t, { anda: "anda", dir: 1, olhar: 0.7 })).join(""));
   }, { som: [[0.1, "passos"], [0.8, "passos"]] }),

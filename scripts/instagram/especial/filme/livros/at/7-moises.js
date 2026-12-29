@@ -7,7 +7,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 500, 880), u = ease(t / 0.8);
     return casaHeb(c, t, "noite") + cam(c, clarao(500, 960, 560 * u, 0.9) + comBebe("joquebede", 440, 1250, 2.35, t, { acordado: 1, manta: "#f3e2b8", cabelo: "#3a2413" }) + E(t, [["amram", 760, 1250, 2.25, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6, cima: -0.3 }], ["miriam", 170, 1260, 2.2, { pose: "maos", cara: "riso", olhar: 0.7, cima: 0.2 }], ["hebF", 1220, 1240, 2, { dir: -1, pose: "maos", cara: "riso" }]]));
   }, { tr: "luz", musica: "sereno", som: [[0.3, "coro"]] }),
-  A7("20a2", "e ele agradou a Deus.", (t, d) => {
+  A7("20a2", "e ele era belo diante de Deus.", (t, d) => {
     const c = zum(t, d, 1, 1.12, 540, 900);
     return casaHeb(c, t, "noite") + cam(c, feixe(540, -200, 540, 1290, 80, 360, 0.7) + clarao(540, 960, 460, 0.9) + g(540, 1130, 1.9, cestinho(t)) + g(250, 1240, 0.9, ovelha(t)));
   }, { tr: "luz", som: [[0.6, "risada"]] }),
@@ -258,14 +258,10 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1, 540, 820);
     return sinai(c, t) + quem("moises", 540, 1470, 3.5, t, { pose: "ergue7", cara: "riso", fala: 1, cima: 0.4, olhar: 0.3 });
   }),
-  A7("37b2", "um profeta como eu.", (t, d) => {
+  A7("37b2", "um profeta como eu.’", (t, d) => {
     const c = zum(t, d, 1, 1.09, 540, 840), u = ease(t / 1.2);
     return noite7(c, t) + clarao(700, 700, 720 * u, 0.9) + raios(700, 700, 900 * u + 1, t, 22, 0.35) + quem("moises", 260, 1330, 2.5, t, { pose: "aponta", cara: "riso", olhar: 0.8, cima: 0.4 }) + op(u, `<g style="filter:brightness(1.12)">${quem("jesus", 740, 1235, 2.4, t, { pose: "abre", cara: "feliz", olhar: -0.2 })}</g>`);
   }, { tr: "luz", som: [[0.4, "coro"]] }),
-  A7("37b3", "Ouvi o que ele disser.’", (t, d) => {
-    const c = zum(t, d, 1.02, 1.08, 540, 860);
-    return colinas(c, t, "ouro") + clarao(540, 820, 620, 0.8) + cam(c, quem("jesus", 540, 1215, 2.35, t, { pose: "prega", cara: "feliz", fala: 1, olhar: S(t) * 0.4 }) + fila7(t, ["menino", "mulher", "homem2", "menina"], 115, 285, 1300, 1.7, (i, n, x) => ({ dir: x < 540 ? 1 : -1, pose: ["queixo", "maos", "peito", "alegria"][i], cara: "feliz", olhar: 0.7, cima: 0.5 })) + E(t, [["idosa", -170, 1260, 1.9, { pose: "ouvido", cara: "feliz", cima: 0.4 }], ["homem", 1240, 1260, 1.9, { dir: -1, pose: "ouvido", cara: "feliz", cima: 0.4 }]]));
-  }, { tr: "funde", pausa: 0.3 }),
 
   A7("38a1", "Foi Moisés que esteve com o povo reunido no deserto.", (t, d) => {
     const c = zum(t, d, 1.08, 1);

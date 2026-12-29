@@ -6,7 +6,7 @@ const planos = [
     const u = ease(t / (d * 0.45)), v = ease((t - d * 0.5) / (d * 0.4)), y = lerp(760, 1040, u) - 170 * v;
     return ret("#cbbd9e") + cam([540, 860, 1], `<path d="M-900 900 H2000 V2400 H-900Z" fill="#b8a888"/>${vezes(5, (i) => `<path d="M-900 ${960 + i * 70 + i * i * 10} H2000" stroke="#a3916f" stroke-width="5"/>`)}` + vezes(9, (i) => g(-300 + i * 200, 1130 + (i % 3) * 50, 1 + sem(i) * 0.5, seixo(), i * 30)) + (v > 0 ? "" : g(505, 1150, 2.1, seixo())) + mao10(400, y, 28, 1.6, "#7d3f5e", "#c98f62", v > 0 ? g(110, 24, 1.35, seixo()) : "") + mao10(1010, lerp(700, 960, ease((t - 0.3) / (d * 0.5))), 146, 1.3, "#2f7f7d", "#e0ad80"));
   }, { tr: "funde", musica: "tenso", som: [[0.7, "batida"], [1.2, "batida"]] }),
-  cena(31, "31", "para atirar nele.", (t, d) => {
+  cena(31, "31", "outra vez para atirar nele.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12);
     return alpendre([540, 780, 1.1], t) + cam(c, clarao(540, 860, 460, 0.7) + J(540, 1190, 2.1, t, { pose: "maos", cara: "serio", olhar: [[0, -0.6], [0.8, 0.6]] }) + comPedra(1, 130, 1280, 2.2, t, { olhar: 0.7, cara: "bravo" }) + comPedra(3, 950, 1280, 2.2, t, { dir: -1, olhar: 0.7, cara: "bravo" }) + comPedra(4, -150, 1270, 2.1, t, { olhar: 0.7 }) + chefe(2, 1230, 1270, 2.1, t, { dir: -1, pose: "tapa10", cara: "triste", olhar: 0.7 }));
   }, { som: [[0.4, "vento"]] }),

@@ -81,7 +81,7 @@ const planos = [
     const c = [540, lerp(820, 720, ease(t / d)), 1.05];
     return ceuA("ouro", 540, 480, 1100)(c, t) + cam(c, chao2("#c9c06c", "#b3b05a", 1060) + pombaDeLuz(540, 440 + S(t * 2) * 12, 1.2, t) + rodaA(t, 9, 7, { x0: -260, passo: 262, y: 1260, s: 2, p: (i) => ({ cima: 1, cara: "riso", pose: varia(i, ["alegria", "maos", "peito"]) }) })) + bando(80 + t * 120, 620, t, 6, "#fff");
   }, { tr: "luz", som: [[0.1, "coro"], [0.7, "passaros"]] }),
-  A2("12a", "Todos estavam espantados e maravilhados,", (t, d) => {
+  A2("12a", "Todos estavam espantados e não sabiam o que pensar,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 760);
     return viela(c, t, "ouro") + cam(c, turmaA(t, [["capadocio", 180, 1330, 2.7, { pose: "pasmoA" }], ["egipcia", 540, 1345, 2.7, { pose: "tapa" }], ["frigio", 900, 1330, 2.7, { pose: "maos" }], ["arabe", -240, 1300, 2.5, {}], ["romano", 1320, 1300, 2.5, {}]], { cara: "surpresa", cima: 0.5, olhar: 0.4 }));
   }, { tr: "funde" }),

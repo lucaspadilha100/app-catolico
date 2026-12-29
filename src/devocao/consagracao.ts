@@ -419,7 +419,7 @@ const conteudo: ConteudoDaConsagracao = {
         { leitura: "LUK 23:39-46" },
         {
           texto:
-            "Na cruz, Jesus entrega tudo, até o último suspiro, nas mãos do Pai. Um ladrão o insulta; o outro reconhece o próprio pecado e confia: “Senhor, lembra-te de mim quando entrares no teu reino.” Jesus lhe promete o paraíso naquele mesmo dia. Conhecer Jesus é conhecer esse amor que se dá inteiro e nunca recusa quem se volta para ele.",
+            "Na cruz, Jesus entrega tudo, até o último suspiro, nas mãos do Pai. Um ladrão o insulta; o outro reconhece o próprio pecado e confia: “Jesus, lembra-te de mim quando entrares no teu Reino.” Jesus lhe promete o paraíso naquele mesmo dia. Conhecer Jesus é conhecer esse amor que se dá inteiro e nunca recusa quem se volta para ele.",
         },
         { rubrica: "Para ler mais: Imitação de Cristo, livro II, capítulo 12." },
         { pratica: "Reze hoje a Via-Sacra ou passe alguns minutos diante de um crucifixo." },

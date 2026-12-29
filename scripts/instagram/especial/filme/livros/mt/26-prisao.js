@@ -8,7 +8,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12), u = ease(t / 1);
     return noJardim(c, t, { luar: 0.35, lua: [900, 520, 60] }) + cam(c, tropa2(t, [[40, "t"], [290, "l"], [800, "r"], [1040, "tr"], [-230, ""], [1300, "p"]], 1130, 1.3, () => ({ anda: "anda", olhar: 0 })) + judas26(540, lerp(1170, 1250, u), lerp(1.9, 2.35, u), t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "abraca", olhar: [[0, 0.3], [1.2, -0.3]], cima: -0.5 }));
   }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
-  M26("a", 47, "e com ele uma grande multidão", 0, { usa: [P14, "Com ele vinha uma grande multidão"], som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
+  M26("a", 47, "e com ele uma grande multidão", 0, { usa: [P14, "Com ele vinha uma multidão"], som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
   M26("a", 47, "com espadas e paus:", 0, { usa: [P14, "armada de espadas e paus,"], som: [[0.3, "batida"]] }),
   M26("a", 47, "eram os servidores enviados", (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.1], [d, 640, 800, 1.1]]);

@@ -64,7 +64,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "JHN 11:23-27" },
         {
           texto:
-            "Diante do túmulo do irmão, Marta ouviu de Jesus uma das maiores palavras do Evangelho: eu sou a ressurreição e a vida. Jesus liga a fé na ressurreição à sua própria pessoa (CIC 994). E Marta respondeu com uma profissão de fé completa: eu creio que tu és o Cristo, o Filho de Deus vivo, que vieste a este mundo. Aquela mulher ocupada com a casa tinha o coração firme na fé. Peçamos a graça de crer em Jesus vencedor da morte, sobretudo quando perdemos alguém que amamos.",
+            "Diante do túmulo do irmão, Marta ouviu de Jesus uma das maiores palavras do Evangelho: eu sou a ressurreição e a vida. Jesus liga a fé na ressurreição à sua própria pessoa (CIC 994). E Marta respondeu com uma profissão de fé completa: eu creio que tu és o Cristo, o Filho de Deus, que vieste a este mundo. Aquela mulher ocupada com a casa tinha o coração firme na fé. Peçamos a graça de crer em Jesus vencedor da morte, sobretudo quando perdemos alguém que amamos.",
         },
         { linhas: ["Sim, Senhor, nós cremos que sois o Cristo, o Filho de Deus. Aumentai a nossa fé na ressurreição e na vida eterna. Amém."] },
       ],

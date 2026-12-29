@@ -128,7 +128,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08, 540, LARGO ? 840 : 840);
     return galeria(c, t, "dia") + cam(c, P("idoso", 60, 1280, 2.15, t, { k: 2, pose: "queixo", olhar: 0.7 }) + P("mulher2", 360, 1295, 2.25, t, { k: 4, pose: "sussurra", fala: [[0, 1], [d * 0.5, 0]], olhar: -0.6 }) + P("homem", 740, 1295, 2.3, t, { k: 1, pose: "maos", fala: [[0, 0], [d * 0.5, 1]], olhar: 0.7 }) + P("homem2", 1060, 1280, 2.2, t, { k: 6, dir: -1, pose: "peito", olhar: 0.7 }));
   }),
-  Q11(11, "56", "“O que pensais de ele não ter vindo à festa?”", (t, d) => {
+  Q11(11, "56", "“O que pensais? Será que ele vem à festa?”", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, LARGO ? 840 : 840);
     return galeria([540, 780, 1.15], t, "dia") + cam(c, P("homem", 290, 1310, 2.15, t, { k: 1, pose: "ombros", fala: 1, cara: "surpresa", olhar: 0.6 }) + P("mulher2", 820, 1310, 2.05, t, { k: 4, dir: -1, pose: "queixo", olhar: 0.6, cima: 0.4 })) + pensa11(560, 390, 0.84 * pop(t, 0.5, 0.4), "s11d", `<rect x="-300" y="-220" width="600" height="460" fill="#cfe6f6"/><path d="M-300 120 Q0 90 300 120 V240 H-300Z" fill="#a9d884"/>${g(-170, 150, 0.7, palmeira(t, 1))}${J(40, 230, 1.35, t, { pose: "maos" })}`);
   }, { som: [[0.6, "estouro"]] }),

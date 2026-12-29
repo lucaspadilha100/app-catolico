@@ -524,7 +524,7 @@ const ORACOES: OracaoDoDevocionario[] = [
     fonte: "propria",
     origem: "Texto da equipe do app",
     pt: [
-      "São Dimas, bom ladrão, que, crucificado ao lado de Jesus, reconhecestes a vossa culpa e lhe dissestes: Senhor, lembra-te de mim quando entrares no teu reino, e dele ouvistes a promessa do paraíso, rogai por nós.",
+      "São Dimas, bom ladrão, que, crucificado ao lado de Jesus, reconhecestes a vossa culpa e lhe dissestes: Jesus, lembra-te de mim quando entrares no teu Reino, e dele ouvistes a promessa do paraíso, rogai por nós.",
       "Alcançai-nos o arrependimento sincero e a confiança na misericórdia de Cristo, que acolhe quem se volta para ele. Intercedei pelos presos, pelos arrependidos e pelos agonizantes, para que na última hora se entreguem ao Senhor.",
       "Apresentai a Jesus a graça que neste momento vos peço. Amém.",
     ],

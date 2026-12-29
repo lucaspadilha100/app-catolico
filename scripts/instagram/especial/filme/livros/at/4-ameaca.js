@@ -114,11 +114,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return janela4(c, t, g(540, 900, 0.62, cidade15("#f0d9ac", "#d9bb86")) + `<path d="M100 860 H980 V1100 H100Z" fill="#dcc08e"/>` + muitos4(t, [[910, 0.62], [970, 0.74], [1040, 0.9]], { bracos: 0.6 })) + cam(c, at("magistrado", 100, 1360, 2.4, t, { pose: [[0, "maos"], [0.5, "roer4"]], cara: "surpresa", olhar: 0.7, cima: 0.2 }) + at("caifas", 990, 1370, 2.4, t, { dir: -1, pose: "queixo", cara: "serio", olhar: 0.7, cima: 0.2 }));
   }, { tr: "funde" }),
-  A4(29, 21, "porque todos celebravam o milagre", (t, d) => {
+  A4(29, 21, "porque todos glorificavam a Deus", (t, d) => {
     const c = zum(t, d, 1.06, 1);
     return rua4(c, t, "dia") + cam(c, todos4(t, [["h2", -260, 1215, 1.9], ["m3", -40, 1230, 1.95], ["h5", 1110, 1230, 1.95], ["m1", 1340, 1215, 1.9], ["v1", 170, 1220, 1.9], ["h4", 900, 1220, 1.9]], (q, i, x) => ({ dir: x < 540 ? 1 : -1, pose: i % 3 === 2 ? "ora" : "alegria", cara: "riso", olhar: 0.7 })) + [["c1", 0], ["c2", 1], ["c3", 2], ["c4", 3]].map(([q, i]) => { const a = t * 1.9 + i * PI / 2; return [S(a), at(q, 540 + C(a) * 260, 1262 + S(a) * 40, 1.8 + S(a) * 0.12, t, { anda: "corre", pose: "alegria", cara: "riso", dir: S(a) > 0 ? -1 : 1 })]; }).sort((a, b) => a[0] - b[0]).map((q) => q[1]).join("") + at("curado", 540, 1230 + salto(t % 0.9, 0.1, 80, 0.55), 2.1, t, { pose: "alegria", cara: "riso", olhar: S(t * 3) * 0.5 })) + bando(900 - t * 200, 420, t, 5, "#fff");
   }, { tr: "funde", musica: "gloria", som: [[0.2, "risada"], [1.2, "risada"]] }),
-  A4(29, 21, "que tinha acontecido.", (t, d) => {
+  A4(29, 21, "pelo que tinha acontecido.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), q = lerp(0, 1, ease((t - 0.3) / 1));
     return atrio4([540, 760, 1.2], t, "dia") + cam(c, `<g opacity="${n1(1 - 0.75 * q)}">${g(540, 1225, 2.2, `<path d="M-150 -8 H150 L166 14 H-166Z" fill="#c98f52"/>`)}</g>` + at("curado", 330, 1250, 2.2, t, { pose: [[0, "leva"], [1, "ergue"]], cara: "riso", olhar: [[0, 0.7], [1, 0]], cima: [[0, -0.6], [1, 0.8]] }) + at("v2", 790, 1250, 2.1, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + at("h3", 1040, 1235, 2, t, { dir: -1, pose: "ergue", cara: "riso", olhar: 0.5, cima: 0.8 }) + at("m2", 40, 1235, 2, t, { pose: "peito", cara: "riso", olhar: 0.7 }));
   }, { pausa: 0.6 }),

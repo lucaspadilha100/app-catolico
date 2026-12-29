@@ -22,7 +22,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12, 540, 840);
     return ceia22(t, c, { pose: "acolhe", olhar: [[0, -0.5], [1.4, 0.5]] }, (n, i) => ({ pose: i % 2 ? "peito" : "maos", cara: "feliz" }), { posta: 1, luz: 0.7 }) + lembranca(t);
   }, { tr: "luz" }),
-  L22(13, 12, "Ele vos mostrará uma grande sala no andar de cima,", CEI("Ele vos mostrará uma sala no andar de cima,"), { tr: "funde" }),
+  L22(13, 12, "Ele vos mostrará uma grande sala no andar de cima,", CEI("Ele vos mostrará uma sala grande no andar de cima,"), { tr: "funde" }),
   L22(13, 12, "toda arrumada.", (t, d) => {
     const c = chaves(t, [[0, 400, 760, 1.12], [d, 660, 760, 1.05]]);
     return cenaculo(c, t, { janela: "tarde", semLampada: 1 }) + cam(c, [[-60, 0], [240, 1], [840, 2], [1140, 3], [540, 4]].map(([x, i]) => g(x, 430, 0.8, pendente(t, i)) + clarao(x, 420, 240 * pop(t, 0.15 + i * 0.2, 0.4), 0.8)).join("") + toalha(1060, [[-300, cantaro], [540, ervas], [1330, cantaro]].map(([x, f]) => g(x, 1040, 0.8, f(1))).join("") + luzes(t, 1060)) + vezes(8, (i) => `<ellipse cx="${-240 + i * 220}" cy="1275" rx="92" ry="34" fill="${["#b5454a", "#3f7f8a", "#d9a94a"][i % 3]}"/><ellipse cx="${-240 + i * 220}" cy="1262" rx="80" ry="24" fill="#fff" opacity=".14"/>`));

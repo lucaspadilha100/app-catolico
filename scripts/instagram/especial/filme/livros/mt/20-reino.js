@@ -36,7 +36,7 @@ const planos = [
   M20("a", 25, "dominam os seus povos,", [RT20, "dominam os seus povos,"], { som: [[0.3, "passos"]] }),
   M20("a", 25, "e que os grandes exercem o seu poder sobre eles.", [RT20, "e que os grandes exercem o seu poder sobre eles."], { som: [[0.4, "batida"]] }),
   M20("a", 26, "Entre vós não será assim.", [RT20, "Entre vós não será assim."], { tr: "funde" }),
-  M20("a", 26, "Ao contrário, quem quiser ser o maior entre vós", [RT20, "Ao contrário, quem quiser ser o maior entre vós"], {}),
+  M20("a", 26, "Ao contrário, quem quiser ser grande entre vós", [RT20, "Ao contrário, quem quiser ser grande entre vós"], {}),
   M20("a", 26, "seja aquele que vos serve;", [RT20, "seja aquele que vos serve;"], { som: [[0.4, "risada"]] }),
   M20("a", 27, "e quem entre vós quiser ser o primeiro,", [RT20, "e quem entre vós quiser ser o primeiro,"], { som: [[0.3, "passos"]] }),
   M20("a", 27, "seja o vosso servo;", [RT20, "seja o vosso servo;"], { tr: "luz", som: [[0.4, "risada"]] }),

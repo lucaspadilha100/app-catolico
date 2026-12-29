@@ -281,3 +281,15 @@ O dono perguntou se estava tudo certo; a conferência anterior tinha deixado pas
 - O Novo Testamento agora segue a Nova Vulgata e a Ave-Maria também onde uma nota antiga de `fontes/biblia/revisao/conferencia/` mandava seguir o Figueiredo: vale este registro.
 - Ficou de propósito: 1Cor 9,22 "salvar a todos" (a Ave-Maria diz o mesmo); 1Cor 13,1 "sino".
 - Os 207 capítulos em desenho e os Evangelhos do dia foram comparados palavra por palavra com o texto novo.
+
+## Nova verificação da Bíblia inteira, com duas leituras (29/12/2026)
+
+O dono pediu para conferir tudo de novo. Os 73 livros foram lidos mais duas vezes, versículo a versículo, com a Ave-Maria e a Nova Vulgata ao lado. Erros antigos foram postos de propósito nas cópias de leitura para medir o quanto cada leitura pega: a primeira achou 134 de 144, a segunda, 160 de 192. Mudaram 1.510 versículos, quase todos em detalhe de palavra. Antes e depois em `docs/biblia/nova-vulgata-2026-12-29.json`, do item 3.769 em diante.
+
+- Rm 1,17; Gl 3,11; Hb 10,38: "viverá da fé".
+- Mt 27,46 "Eli, Eli"; Mc 15,34 "Eloí, Eloí": cada Evangelho com a sua forma.
+- Mt 27,24: "Eu sou inocente deste sangue". Lc 23,42: "Jesus, lembra-te de mim".
+- Zc 9,9: "montado num jumento". Is 12,3: "fontes da salvação". Is 11,2: "ciência e temor do Senhor".
+- Dn 3,58-59 e 3,77-78 na ordem da Nova Vulgata. Nm 15,5-6 com a divisão dos versículos de hoje.
+- Ficou de propósito: Mc 1,24 "Santo Deus" (decisão do dono) e a lista de casos em que as Bíblias católicas não concordam entre si.
+- Falas dos 207 capítulos em desenho, dos Evangelhos do dia, da Semana Santa e do Evangelho narrado regravadas onde o texto mudou.

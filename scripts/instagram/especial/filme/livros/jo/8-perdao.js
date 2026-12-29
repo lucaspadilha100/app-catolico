@@ -125,7 +125,7 @@ const planos = [
   V(13, 10, "Ninguém te condenou?”", (t, d) => patio([540, 740, 1.4], t, "ouro") + clarao(540, 700, 800, 0.8) + J(540, 1500, lerp(3.5, 3.7, t / d), t, { pose: "maos", fala: 1, cara: "feliz", olhar: 0.4, cima: -0.1, inclina: 5 }), { pausa: 0.8 }),
   V(14, 11, "Ela respondeu:", (t, d) => patio([540, 740, 1.4], t, "ouro") + clarao(220, 760, 800, 0.8) + perdoada(560, 1500, lerp(3.4, 3.55, t / d), t, { dir: -1, pose: [[0, "guarda"], [0.5, "peito"]], cara: "triste", olhar: [[0, 0], [0.7, 0.6]], cima: [[0, -0.9], [0.8, 0.3]], inclina: [[0, 12], [0.8, 0]] })),
   V(14, 11, "“Ninguém, Senhor.”", (t, d) => patio([540, 740, 1.45], t, "ouro") + clarao(180, 740, 900, 0.95) + perdoada(560, 1510, 3.65, t, { dir: -1, pose: "peito", cara: [[0, "triste"], [0.8, "feliz"]], fala: [[0.1, 1], [d * 0.75, 0]], olhar: 0.6, cima: 0.3, lagrima: 1 }), { pausa: 0.9 }),
-  V(15, 11, "Então Jesus disse: “Eu também não te condenarei.", (t, d) => {
+  V(15, 11, "Então Jesus disse: “Eu também não te condeno.", (t, d) => {
     const u = ease((t - 0.4) / 0.9), c = zum(t, d, 1.05, 1.16, 540, 810);
     return patio(c, t, "ouro") + clarao(540, 620, 900 * u, 0.9) + raios(540, 620, 1200 * u, t, 26, 0.4) + cam(c, pedrasNoChao(PEDRAS) + J(330, 1205, 2.45, t, { pose: [[0, "maos"], [0.4, "afaga"]], fala: 1, olhar: 0.7, cara: "feliz", inclina: 4 }) + perdoada(740, 1210, 2.15, t, { dir: -1, pose: "ora", cara: [[0, "triste"], [1.2, "feliz"]], olhar: 0.6, cima: [[0, -0.4], [1.2, 0.4]] }));
   }, { tr: "luz", musica: "gloria", som: [[0.4, "coro"]] }),

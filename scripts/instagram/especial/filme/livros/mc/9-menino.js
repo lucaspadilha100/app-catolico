@@ -158,11 +158,11 @@ const planos = [
     return deserto(c, t, "madrugada") + op(u, colinas(c, t, "ouro")) + cam(c, clarao(540, 950, 260 + 760 * u, 1) + raios(540, 950, 1200 * u, t, 24, 0.6) + g(150, 1180, 1.6 * pop(t, 0.5, 0.6), arvore(t, 1)) + g(940, 1180, 1.6 * pop(t, 0.7, 0.6), arvore(t, 4)) + pai(540, 1230, 2.6, t, { ajoelha: 1, pose: [[0, "maos"], [d * 0.6, "abre"]], cara: [[0, "triste"], [0.7, "surpresa"]], cima: [[0, -0.7], [0.6, -0.5], [1.4, 0.7]] }) + (t < d * 0.6 ? g(540, 975, 0.7 + 0.5 * u, chama(t)) : "") + vezes(9, (i) => g(-240 + i * 195, 1300 + (i % 2) * 26, 1.4 * pop(t, 0.5 + i * 0.07, 0.5), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3]))));
   }, { tr: "funde", som: [[0.5, "coro"]] }),
   Q(16, 24, "No mesmo instante,", (t, d) => aldeia([540, 740, 1.4], t) + clarao(540, 760, 900, 0.7) + pai(540, 1470, lerp(3.3, 3.7, ease(t / d)), t, { pose: "maos", cara: [[0, "triste"], [0.35, "surpresa"]], lagrima: 1, olhar: [[0, 0], [0.4, 0.5]], cima: [[0, -0.7], [0.4, 0.5]] }), { tr: "desliza" }),
-  Q(16, 24, "o pai do rapaz gritou, chorando:", (t, d) => {
+  Q(16, 24, "o pai do rapaz gritou:", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 0.98], [d, 540, 770, 1.35]]);
     return aldeia(c, t) + cam(c, povo(t, [-340, -150, 40, 1040, 1230, 1410], 1090, 1.75, (i) => ({ dir: i < 3 ? 1 : -1, pose: "peito", cara: "surpresa", olhar: 0.7 })) + clarao(540, 900, 640, 0.8) + pai(540, 1230, 2.5, t, { ajoelha: [[0, 1], [0.5, 1], [1, 0]], pose: [[0, "cobre"], [0.6, "abre"], [d * 0.7, "ergue"]], fala: [[0, 0], [0.7, 2]], cara: "triste", lagrima: 1, olhar: 0.2, cima: [[0, -0.6], [0.8, 0.5]] }));
   }, { som: [[0.5, "vento"]] }),
-  Q(17, 24, "“Sim, Senhor, eu creio!", (t, d) => {
+  Q(17, 24, "“Eu creio!", (t, d) => {
     const s = lerp(3.5, 4, ease(t / d)), lx = (i) => 540 + (i ? 1 : -1) * 105;
     return aldeia([540, 720, 1.5], t, "ouro") + clarao(540, 620, 1200, 0.95) + raios(540, 500, 1300, t, 26, 0.45) + pai(540, 1500 + (s - 3.5) * 200, s, t, { pose: [[0, "abre"], [0.7, "peito"]], fala: 2, cara: [[0, "triste"], [0.6, "surpresa"]], olhar: 0, cima: 0.45 }) + [0, 1].map((i) => vezes(2, (j) => { const u = (t * 0.7 + j / 2 + i * 0.25) % 1; return `<path d="M${n1(lx(i))} ${n1(740 + u * 190)} q15 27 0 40 q-19 -13 0 -40Z" fill="#9fdcf7" stroke="#fff" stroke-width="3" opacity="${S(u * PI).toFixed(2)}"/>`; })).join("");
   }, { tr: "luz", som: [[0.1, "coro"]], pausa: 0.6 }),

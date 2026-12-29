@@ -6,7 +6,7 @@ const comLanterna = (t) => g(0, 6, 0.9, lanterna(t, 1));
 const luaCheia = (x, y, r = 84) => clarao(x, y, r * 5, 0.5) + `<circle cx="${x}" cy="${y}" r="${r}" fill="#fdf3cf"/><circle cx="${x - 24}" cy="${y - 22}" r="${r * 0.18}" fill="#e6d9a8"/><circle cx="${x + 26}" cy="${y + 20}" r="${r * 0.24}" fill="#e6d9a8"/>`;
 
 const planos = [
-  V13(33, 33, "Ficai atentos, vigiai e orai,", (t, d) => {
+  V13(33, 33, "Ficai atentos e vigiai,", (t, d) => {
     const c = [540, 800, lerp(1.04, 1.14, t / d)], q = d / 3;
     return morro(c, t, "noite", { s: 1.1, luz: 0.9 }) + cam(c, clarao(540, 900, 620, 0.9) + ap("tiago", 130, 1215, 1.95, t, { pose: "olheiro", cara: "serio", olhar: S(t * 3) * 0.6 }) + ap("andre", 960, 1215, 1.95, t, { dir: -1, pose: "lampada", cara: "feliz", olhar: 0.5, mao: comLanterna(t) }) + P("jesus", 545, 1205, 2.3, t, { pose: [[0, "peito"], [q * 2, "ora"]], fala: [[0, 1], [d * 0.9, 0]], cara: "feliz", olhar: 0.1 }) + noChao("pedro", 330, 1290, 2, t, { pose: "ora", cara: "reza" }) + noChao("joao", 770, 1290, 2, t, { dir: -1, pose: "ora", cara: "reza" }));
   }, { tr: "funde", musica: "noite", som: [[0.3, "vento"]] }),
@@ -22,7 +22,7 @@ const planos = [
     const c = [540, 780, lerp(1.1, 1, t / d)];
     return solar(c, t, "dia", { aberta: 0.6 }) + cam(c, servo(0, 250, 1215, 1.75, t, { pose: "acena", cara: "riso", olhar: 0 }) + servo(1, 430, 1230, 1.75, t, { pose: "acena", cara: "feliz", olhar: 0 }) + servo(2, 640, 1230, 1.75, t, { pose: "acena", cara: "feliz", olhar: 0 }) + servo(3, 800, 1240, 1.95, t, { pose: "alegria", cara: "riso", olhar: 0 }) + porteiro(970, 1215, 1.75, t, { pose: "acena", cara: "triste", olhar: 0 }) + g(90, 1270, 1.2, galinha(t, 2)));
   }, { som: [[0.3, "porta"], [0.9, "risada"]] }),
-  V13(34, 34, "deu a cada um dos seus servos", (t, d) => {
+  V13(34, 34, "deu autoridade aos seus servos, a cada um", (t, d) => {
     const c = chaves(t, [[0, 420, 800, 1.1], [d, 620, 800, 1.06]]), h = 0.6;
     return solar(c, t, "dia", { aberta: 0.8 }) + cam(c, senhor(250, 1235, 2.2, t, { pose: [[0, "peito"], [0.3, "oferece"]], fala: 1, cara: "riso", olhar: 0.7 }) + servo(0, 570, 1235, 1.95, t, { dir: -1, pose: "lampada", cara: "riso", olhar: 0.7, mao: t > h ? vassoura : "" }) + servo(1, 780, 1215, 1.95, t, { dir: -1, pose: "carrega", cara: "feliz", olhar: 0.7 }) + (t > h + 0.4 ? g(780, 1080, 0.95 * pop(t, h + 0.4, 0.35), cantaro) : "") + servo(3, 980, 1260, 2.1, t, { dir: -1, pose: "ergue", cara: "riso", olhar: 0.7 }) + (t > h + 0.8 ? g(965, 800, 0.62 * pop(t, h + 0.8, 0.35), cesto(vezes(4, (i) => g(-45 + i * 30, -40, 0.6, pao())))) : ""));
   }, { tr: "funde", som: [[0.6, "batida"], [1, "batida"], [1.4, "batida"]] }),

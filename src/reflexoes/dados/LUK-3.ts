@@ -262,7 +262,7 @@ const parte: ParteDasReflexoes = {
     "LUK 23:35-43": {
       paragrafos: [
         "Na cruz, Jesus é rei de um modo que ninguém espera. Acima dele, a inscrição diz: “ESTE É O REI DOS JUDEUS.” Os chefes zombam, os soldados zombam, um dos ladrões também, e todos repetem a mesma provocação: que ele salve a si mesmo. Para eles, um rei de verdade se livraria daquela situação.",
-        "Jesus não se salva a si mesmo justamente porque veio salvar os outros. O seu trono é a cruz, e a sua coroa é de espinhos. O outro ladrão percebe isso. Reconhece a própria culpa, defende Jesus e pede: “Senhor, lembra-te de mim quando entrares no teu reino.” Ele vê um rei onde os outros veem um condenado. E recebe a promessa: “hoje estarás comigo no paraíso” (CIC 1021).",
+        "Jesus não se salva a si mesmo justamente porque veio salvar os outros. O seu trono é a cruz, e a sua coroa é de espinhos. O outro ladrão percebe isso. Reconhece a própria culpa, defende Jesus e pede: “Jesus, lembra-te de mim quando entrares no teu Reino.” Ele vê um rei onde os outros veem um condenado. E recebe a promessa: “hoje estarás comigo no paraíso” (CIC 1021).",
         "Celebrar Cristo Rei não é imaginar um poder como o dos governantes deste mundo. O seu Reino é de verdade e de graça, de justiça, de amor e de paz, e começa no coração de quem se entrega a ele. Nunca é tarde: o bom ladrão entrou no Reino no último instante, com uma oração humilde.",
       ],
       pergunta: "Jesus, lembra-te de mim quando entrares no teu reino.",

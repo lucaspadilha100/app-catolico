@@ -38,7 +38,7 @@ const parte: ParteDasReflexoes = {
     "MRK 1:29-39": {
       paragrafos: [
         "Saindo da sinagoga, Jesus entra na casa de Simão e André. A sogra de Simão está de cama, com febre. Jesus se aproxima, toma-a pela mão e a levanta. Curada, ela começa a servi-los. Ao entardecer, a cidade inteira se reúne à porta, trazendo doentes e possuídos, e Jesus cura muitos deles.",
-        "De madrugada, ainda bem cedo, ele sai para um lugar deserto e ali ora. Os discípulos vão atrás: “Todos estão à tua procura.” Mas Jesus não fica preso ao sucesso de Cafarnaum: “Vamos às aldeias e cidades vizinhas, para que eu pregue também lá; foi para isso que eu vim.” A oração a sós com o Pai sustenta a missão e mostra o caminho (CIC 2602).",
+        "De madrugada, ainda bem cedo, ele sai para um lugar deserto e ali ora. Os discípulos vão atrás: “Todos estão à tua procura.” Mas Jesus não fica preso ao sucesso de Cafarnaum: “Vamos às aldeias vizinhas, para que eu pregue também lá; foi para isso que eu vim.” A oração a sós com o Pai sustenta a missão e mostra o caminho (CIC 2602).",
         "Este dia de Jesus se parece com um dia nosso: casa, trabalho, gente que precisa de nós. Duas coisas chamam a atenção. A mulher curada responde servindo, e é assim que se agradece uma graça. E Jesus, no meio de tanta procura, guarda a madrugada para rezar. Se ele precisou desse tempo com o Pai, nós precisamos muito mais.",
       ],
       pergunta: "Em que hora do meu dia posso guardar um tempo só para rezar?",
@@ -101,7 +101,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 3:13-19": {
       paragrafos: [
-        "Jesus sobe ao monte e chama “os que ele quis”. Escolhe doze, para que ficassem com ele e para enviá-los a pregar, com o poder de curar doenças e de expulsar demônios (CIC 858). O número doze lembra as doze tribos de Israel: Jesus começa a reunir o novo povo de Deus.",
+        "Jesus sobe ao monte e chama “os que ele quis”. Escolhe doze, para que ficassem com ele e para enviá-los a pregar, com o poder de expulsar demônios (CIC 858). O número doze lembra as doze tribos de Israel: Jesus começa a reunir o novo povo de Deus.",
         "A ordem importa: primeiro ficar com ele, depois ser enviado. A missão nasce da convivência com Jesus. Os nomes são de gente comum, de temperamentos diferentes: pescadores, um cobrador de impostos, os “filhos do trovão”. E a lista termina com Judas, “aquele que o entregou”. A Igreja nunca foi feita de perfeitos, mas de chamados.",
         "Sobre esses doze, com Pedro à frente, Jesus edificou a sua Igreja, e os bispos são hoje os seus sucessores. Rezemos por eles e pelos padres. E lembremos que cada batizado também foi chamado pelo nome para estar com Jesus e levá-lo aos outros.",
       ],
@@ -197,7 +197,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 6:14-29": {
       paragrafos: [
-        "A fama de Jesus chega a Herodes, e a consciência dele se inquieta: “É João, a quem eu mandei degolar; ele ressuscitou dos mortos.” Marcos conta então como João morreu. Ele tinha dito ao rei, com franqueza, que não lhe era permitido viver com a mulher do irmão. Por isso foi preso.",
+        "A fama de Jesus chega a Herodes, e a consciência dele se inquieta: “É João, a quem eu mandei degolar; ele ressuscitou.” Marcos conta então como João morreu. Ele tinha dito ao rei, com franqueza, que não lhe era permitido viver com a mulher do irmão. Por isso foi preso.",
         "Herodes temia João, sabia que era justo e santo, e até o ouvia com gosto. Mas era um homem fraco. Numa festa, preso a um juramento leviano e à opinião dos convidados, manda degolar o profeta. Fica triste, mas não tem coragem de voltar atrás. João morre como testemunha da verdade e prepara o caminho de Jesus também na morte.",
         "A história mostra dois caminhos. O de João, que fala a verdade mesmo quando custa caro. E o de Herodes, que gosta de ouvir a palavra de Deus, mas não deixa que ela mude a sua vida, e acaba cedendo ao que os outros vão pensar. Peçamos a coragem de João e a graça de não sermos escravos da opinião alheia.",
       ],
@@ -302,7 +302,7 @@ const parte: ParteDasReflexoes = {
     "MRK 9:14-29": {
       paragrafos: [
         "Ao descer do monte, Jesus encontra os discípulos discutindo com os escribas, cercados de gente. Um pai trouxe o filho atormentado por um espírito mudo, e os discípulos não conseguiram expulsá-lo. O pai, cansado de anos de sofrimento, pede a Jesus: “se podes alguma coisa, ajuda-nos, tem compaixão de nós.”",
-        "Jesus devolve a dúvida: “‘Se podes’? Tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Sim, Senhor, eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios só sai “pela oração e pelo jejum”.",
+        "Jesus devolve a dúvida: “‘Se podes’? Tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios só sai “pela oração e pelo jejum”.",
         "A oração daquele pai pode ser a nossa. Muitas vezes cremos e duvidamos ao mesmo tempo, e não precisamos esconder isso de Deus. Basta entregar a fé pequena que temos e pedir que ele a complete. E há males que só se vencem com perseverança na oração e com sacrifício, e não com as nossas próprias forças.",
       ],
       pergunta: "Posso repetir de coração: “Eu creio! Ajuda a minha incredulidade”?",
@@ -365,7 +365,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 12:28b-34": {
       paragrafos: [
-        "Um escriba pergunta a Jesus qual é o primeiro de todos os mandamentos. Jesus responde com as palavras que todo judeu repetia: “Ouve, Israel, o Senhor teu Deus é o único Deus.” E continua: amar a Deus de todo o coração, de toda a alma, de todo o entendimento e de todas as forças. Logo une a isso o segundo: amar o próximo como a si mesmo.",
+        "Um escriba pergunta a Jesus qual é o primeiro de todos os mandamentos. Jesus responde com as palavras que todo judeu repetia: “Ouve, Israel, o Senhor nosso Deus é o único Senhor.” E continua: amar a Deus de todo o coração, de toda a alma, de todo o entendimento e de todas as forças. Logo une a isso o segundo: amar o próximo como a si mesmo.",
         "Jesus une os dois, e não há mandamento maior do que eles (CIC 2196). Quem ama a Deus aprende a amar o próximo, e o amor ao próximo mostra se o amor a Deus é verdadeiro. O escriba entende bem e diz que esse amor vale mais que todos os holocaustos e sacrifícios. Jesus lhe responde: “Não estás longe do Reino de Deus.”",
         "Não estar longe ainda não é estar dentro. O escriba entendeu a lei; falta-lhe seguir aquele que a cumpre por inteiro. Para nós também não basta saber os mandamentos de cor. A pergunta é se Deus ocupa de verdade o coração inteiro, e se isso se vê no modo de tratar quem está perto.",
       ],
@@ -485,7 +485,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 13:33-37": {
       paragrafos: [
-        "Jesus pede aos discípulos: “Ficai atentos, vigiai e orai, porque não sabeis quando chegará esse tempo.” Compara a situação a um homem que parte em viagem, deixa a casa, dá a cada servo o seu trabalho e manda o porteiro vigiar. O dono pode voltar à tarde, à meia-noite, ao cantar do galo ou de manhã.",
+        "Jesus pede aos discípulos: “Ficai atentos e vigiai, porque não sabeis quando chegará esse tempo.” Compara a situação a um homem que parte em viagem, deixa a casa, dá a cada servo o seu trabalho e manda o porteiro vigiar. O dono pode voltar à tarde, à meia-noite, ao cantar do galo ou de manhã.",
         "Vigiar não é ficar parado olhando o céu, nem viver com medo. É cuidar do trabalho que o Senhor confiou a cada um, com o coração acordado. O perigo de que Jesus fala é ser encontrado dormindo: acomodado, distraído, esquecido de que o Senhor vem. E ele termina: “O que vos digo, digo a todos: vigiai!” O dia não foi revelado a ninguém, e por isso cada dia conta (CIC 673).",
         "Os cristãos esperam a vinda gloriosa de Cristo no fim dos tempos, e também a sua vinda a cada um na hora da morte. Mas ele vem também agora, na Palavra, na Eucaristia, no pobre que bate à porta. O Advento nos acorda para essas vindas. Peçamos um coração desperto e fiel no que nos foi confiado.",
       ],
@@ -494,7 +494,7 @@ const parte: ParteDasReflexoes = {
     "MRK 1:1-8": {
       paragrafos: [
         "Marcos começa assim: “Princípio do Evangelho de Jesus Cristo, Filho de Deus.” Desde a primeira linha diz quem é Jesus. E logo apresenta João Batista, a voz que clama no deserto: “Preparai o caminho do Senhor, endireitai as suas estradas.”",
-        "João prega um batismo de penitência para o perdão dos pecados, e o povo vai até ele no Jordão, confessando os pecados. Vive com simplicidade, vestido de peles de camelo, comendo gafanhotos e mel silvestre. Não aponta para si mesmo: “Depois de mim vem alguém mais forte do que eu.” Não se acha digno nem de desamarrar a correia das suas sandálias. Ele batiza com água; o que vem batizará no Espírito Santo. João é o precursor que prepara o povo para o Senhor (CIC 523).",
+        "João prega um batismo de penitência para o perdão dos pecados, e o povo vai até ele no Jordão, confessando os pecados. Vive com simplicidade, vestido de pelos de camelo, comendo gafanhotos e mel silvestre. Não aponta para si mesmo: “Depois de mim vem alguém mais forte do que eu.” Não se acha digno nem de desamarrar a correia das suas sandálias. Ele batiza com água; o que vem batizará no Espírito Santo. João é o precursor que prepara o povo para o Senhor (CIC 523).",
         "Preparar o caminho do Senhor é tirar o que atrapalha a sua chegada: endireitar o que está torto na nossa vida, deixar o orgulho e o pecado que fecham a porta. O Advento é tempo bom para uma Confissão bem feita, como fazia o povo que ia a João confessando os pecados. E, como ele, somos chamados a apontar para Jesus, e não para nós.",
       ],
       pergunta: "O que eu preciso endireitar na minha vida para que o Senhor encontre o caminho aberto?",
@@ -565,7 +565,7 @@ const parte: ParteDasReflexoes = {
     },
     "MRK 9:2-9": {
       paragrafos: [
-        "Jesus leva Pedro, Tiago e João a um monte alto, num lugar afastado, e ali se transfigura. As suas roupas ficam resplandecentes, brancas como a neve. Elias e Moisés aparecem e conversam com ele. Pedro, sem saber o que dizer, quer fazer três tendas e ficar ali.",
+        "Jesus leva Pedro, Tiago e João a um monte alto, num lugar afastado, e ali se transfigura. As suas roupas ficam resplandecentes e muito brancas. Elias e Moisés aparecem e conversam com ele. Pedro, sem saber o que dizer, quer fazer três tendas e ficar ali.",
         "A nuvem os envolve, e o Pai declara: “Este é o meu Filho muito amado: ouvi-o.” Por um instante, os discípulos veem a glória do Filho de Deus, escondida na humanidade de Jesus. Depois tudo volta ao normal, e só Jesus fica com eles. Na descida, ele pede silêncio até que o Filho do Homem ressuscite dos mortos: só à luz da cruz e da Ressurreição a cena seria entendida.",
         "A Transfiguração também mostra para onde vamos. Ela antecipa a vinda gloriosa de Cristo, que transformará o nosso pobre corpo à semelhança do seu corpo glorioso (CIC 556). Enquanto caminhamos, a voz do Pai indica o caminho: ouvir o Filho. Quem o escuta, mesmo nas horas escuras, já leva dentro de si um pouco daquela luz.",
       ],

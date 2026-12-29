@@ -64,7 +64,7 @@ const planos = [
     const c = zum(t, d, 1.12, 1.02);
     return jerusalem([540, 740, 1.1], t, "ouro", { semArvore: 1 }) + cam(c, clarao(540, 820, 620, 0.8) + [["andre", 60, 1190], ["tome", 250, 1175], ["tiago", 820, 1175], ["mateus", 1010, 1190], ["filipe", -130, 1200], ["simao", 1210, 1200]].map(([n, x, y], i) => ap(n, x, y, 1.75, t, { dir: x < 540 ? 1 : -1, cara: i % 2 ? "riso" : "feliz", olhar: 0.7, pose: "maos" })).join("") + J(540, 1230, 2.4, t, { pose: [[0, "maos"], [0.4, "abraca"]], cara: "riso", olhar: S(t * 2.4) * 0.7 }));
   }, { tr: "luz", som: [[0.4, "risada"]] }),
-  V(7, 15, "Ele vos mostrará uma sala no andar de cima,", (t, d) => {
+  V(7, 15, "Ele vos mostrará uma sala grande no andar de cima,", (t, d) => {
     const u = cl(t / d), k = (q) => { const v = cl(u * 1.05 - q); return [lerp(330, 830, v), lerp(1190, 760, v)]; }, c = chaves(t, [[0, 480, 860, 1.1], [d, 640, 720, 1.14]]);
     return casaDentro([540, 740, 1.05], t) + cam(c, `<path d="M330 1230 L960 700 H2300 V2400 H330Z" fill="#c99a62"/>${vezes(11, (i) => `<rect x="${270 + i * 62}" y="${1200 - i * 49}" width="1900" height="50" fill="${i % 2 ? "#c08f58" : "#d4aa72"}"/>`)}` + clarao(980, 560, 620, 0.9) + [[0, (x, y) => dono(x, y, 1.75, t, { anda: "anda", pose: "lampada", cara: "riso", olhar: [[0, 0.5], [1.2, -0.7]], mao: g(0, -14, 0.8, lamparina(t)) })], [0.36, (x, y) => ap("pedro", x, y, 1.7, t, { anda: "anda", cara: "riso", olhar: 0.6, cima: 0.4 })], [0.68, (x, y) => ap("joao", x, y, 1.65, t, { anda: "anda", cara: "riso", olhar: 0.6, cima: 0.4 })]].reverse().map(([q, f]) => { const v = u * 0.42 + 0.5 - q * 0.75; return f(lerp(300, 1000, v), lerp(1205, 652, v)); }).join(""));
   }, { tr: "sobe", som: [[0.1, "passos"], [0.9, "passos"], [1.7, "passos"]] }),

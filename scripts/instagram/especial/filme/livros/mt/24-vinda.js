@@ -10,7 +10,7 @@ const planos = [
   A24(17, "Quem estiver no terraço não desça", [K, "Quem estiver no terraço não desça"], { tr: "desliza", som: [[0.4, "vento"]] }),
   A24(17, "para pegar alguma coisa em casa.", [K, "nem entre em casa para pegar alguma coisa."], { som: [[0.4, "porta"]] }),
   A24(18, "Quem estiver no campo não volte atrás", [K, "Quem estiver no campo não volte atrás"], { tr: "desliza", som: [[0.3, "passos"]] }),
-  A24(18, "para buscar a sua túnica.", [K, "para buscar a sua capa."], { som: [[0.4, "risada"]] }),
+  A24(18, "para buscar o seu manto.", [K, "para buscar a sua capa."], { som: [[0.4, "risada"]] }),
   A24(19, "Ai das que estiverem grávidas", [K, "Ai das mulheres que, naqueles dias, estiverem grávidas"], { tr: "funde", som: [[0.3, "vento"]] }),
   A24(19, "e das que estiverem amamentando naqueles dias!", [K, "ou amamentando!"]),
   Q24(20, "Rogai, pois, para que a vossa fuga", campo24("madrugada"), [540, 800, 1.05], [540, 790, 1.13], (t) => feixe(540, -300, 540, 1240, 140, 480, 0.5) + clarao(540, 880, 500, 0.8) + g(880, 1262, 0.9, saco(1)) + gente24(t, [pai24, 330, 1310, 2.15, "ora", "reza", { ajoelha: 1, cima: 0.5 }], [mae24, 700, 1310, 2.1, "ora", "reza", { ajoelha: 1, cima: 0.5 }], ["menina", 515, 1290, 1.85, "ora", "reza", { cima: 0.5 }], ["idoso", 70, 1262, 2.05, "ora", "reza", { cima: 0.5 }]), { tr: "luz" }),

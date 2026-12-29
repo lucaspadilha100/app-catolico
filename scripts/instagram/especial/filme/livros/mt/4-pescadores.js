@@ -72,7 +72,7 @@ const planos = [
     const c = chaves(t, [[0, 420, 780, 1.1], [d, 600, 780, 1.02]]);
     return praia(c, t, "ouro") + cam(c, clarao(260, 820, 620, 0.9) + g(800, 1150, 1.55, barco(t, P("tiago", -105, -6, 1.2, t, { dir: -1, pose: [[0, "maos"], [0.5, "peito"]], cara: "surpresa", olhar: 0.8, cima: [[0, -0.6], [0.4, 0.2]] }) + P("evangelista", 95, -6, 1.18, t, { ...J4, dir: -1, pose: [[0, "maos"], [0.6, "acena"]], cara: [[0, "surpresa"], [0.6, "riso"]], olhar: 0.8, k: 3 }), { semVela: 1 })) + P("jesus", 250, 1290, 2.65, t, { pose: [[0, "maos"], [0.25, "acena"]], fala: 1, cara: "feliz", olhar: 0.8 }));
   }, { tr: "desliza", som: [[0.6, "agua"]] }),
-  M4(6, 22, "Na mesma hora, eles deixaram as redes e o pai", (t, d) => {
+  M4(6, 22, "Na mesma hora, eles deixaram o barco e o pai", (t, d) => {
     const c = vem(t, d, 1.02, 1.1, 540, 780), s = Math.max(0, t - d * 0.62) * 260;
     return praia(c, t, "ouro") + cam(c, g(860, 1130, 1.25, barco(t, g(-60, -80, 1, panoDeRede(-170, 0, 170, 0, 40, t * 0.4, 6, "#e9d9b0")), { semVela: 1 })) + P("idoso", 700, 1230, 2.25, t, { dir: -1, roupa: ZEBEDEU, pose: [[0, "oferece"], [d * 0.62, "acena"]], cara: [[0, "surpresa"], [0.9, "feliz"]], olhar: 0.7 }) + P("evangelista", 440 - s, 1250, 2.1, t, { ...J4, dir: s ? -1 : 1, anda: s ? "anda" : 0, pose: s ? undefined : [[0, "maos"], [0.4, "ombroD4"]], cara: "feliz", olhar: 0.7 }) + P("tiago", 190 - s, 1260, 2.15, t, { dir: s ? -1 : 1, anda: s ? "anda" : 0, pose: s ? undefined : "peito", cara: "feliz", olhar: 0.7, k: 2 }));
   }, { tr: "funde", som: [[1.6, "passos"]] }),

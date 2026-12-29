@@ -326,7 +326,7 @@ const parte: ParteDasReflexoes = {
     "JHN 8:1-11": {
       paragrafos: [
         "Os escribas e fariseus trazem a Jesus uma mulher apanhada em adultério e a colocam no meio de todos. Citam a lei de Moisés e perguntam o que ele diz. Não estão preocupados com a mulher nem com a lei: querem uma armadilha para acusar Jesus. Ele se inclina e escreve com o dedo no chão, em silêncio.",
-        "Como insistem, Jesus se levanta: “Quem de vós não tiver pecado atire a primeira pedra.” Um por um, a começar pelos mais velhos, vão embora. Ficam só Jesus e a mulher. Ele, o único sem pecado, poderia condená-la, mas diz: “Também não te condenarei. Vai e não peques mais.” A misericórdia não chama o pecado de coisa boa; liberta a pessoa para recomeçar.",
+        "Como insistem, Jesus se levanta: “Quem de vós não tiver pecado atire a primeira pedra.” Um por um, a começar pelos mais velhos, vão embora. Ficam só Jesus e a mulher. Ele, o único sem pecado, poderia condená-la, mas diz: “Eu também não te condeno. Vai e não peques mais.” A misericórdia não chama o pecado de coisa boa; liberta a pessoa para recomeçar.",
         "É fácil ficar do lado dos que acusam e esquecer a pedra que temos nas próprias mãos. Este Evangelho nos tira dali e nos coloca no lugar da mulher, diante do olhar de Jesus. O Evangelho é a revelação da misericórdia de Deus para com os pecadores (CIC 1846). Na Confissão, ouvimos de novo essas palavras e somos enviados a uma vida nova. Quem foi perdoado aprende a não atirar pedras.",
       ],
       pergunta: "Que pedra eu carrego contra alguém e preciso largar hoje?",

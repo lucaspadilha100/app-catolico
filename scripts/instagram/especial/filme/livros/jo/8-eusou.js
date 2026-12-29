@@ -107,7 +107,7 @@ const planos = [
     const c = [540, lerp(830, 760, ease(t / d)), 1.05];
     return acampamento(c, t, "noite", { x: 930, s: 1.2 }) + cam(c, clarao(420, 900, 460, 0.7) + g(150, 1250, 1.5, lamparina(t)) + abraao(420, 1205, 2.4, t, { pose: [[0, "peito"], [d * 0.45, "ergue"]], cara: "feliz", cima: 0.9, olhar: 0.3 })) + vezes(18, (i) => g(540 + (sem(i) - 0.5) * 1950, 210 + sem(i + 9) * 420, (0.8 + sem(i + 2)) * (1 + 0.25 * S(t * 4 + i)), estrelaDoCeu(17)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  V(9, 56, "desejou muito ver o meu dia.", (t, d) => {
+  V(9, 56, "exultou porque ia ver o meu dia.", (t, d) => {
     const u = ease(t / d), c = [540, 780, 1.05];
     return acampamento(c, t, "noite", { x: 930, s: 1.2 }) + op(u, acampamento(c, t, "madrugada", { x: 930, s: 1.2 })) + sol(640, lerp(1080, 780, u), 90, t) + cam(c, `<path d="M-1300 1060 Q400 1000 2400 1070 V2400 H-1300Z" fill="#c99a86" opacity="${n1(u)}"/>` + abraao(330, 1210, 2.4, t, { pose: "cobre2", cara: "surpresa", olhar: 0.7, cima: 0.2 }) + P("idosa", 90, 1210, 2, t, { cara: "surpresa", olhar: 0.7 }) + g(930, 1130, 1.2, tenda(t, "#a8553a")));
   }, { tr: "luz", som: [[0.4, "coro"]] }),

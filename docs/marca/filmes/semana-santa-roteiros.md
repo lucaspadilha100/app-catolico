@@ -60,7 +60,7 @@ Uma grande multidão de judeus soube que Jesus estava ali, e vieram, não só po
 
 O que se vai ver: A sala da ceia à luz das lamparinas, os discípulos se olhando, o pão molhado na mão de Judas, a porta aberta para a noite e Pedro prometendo dar a vida.
 
-Ouvi, ilhas, e atendei, povos distantes: o Senhor me chamou desde o ventre; desde o ventre de minha mãe se lembrou do meu nome. Fez da minha boca uma espada afiada; protegeu-me à sombra da sua mão e fez de mim uma flecha escolhida; escondeu-me na sua aljava. [...] E eu disse: “Em vão trabalhei; sem fruto e inutilmente gastei as minhas forças. Portanto o meu juízo está com o Senhor, e a minha obra com o meu Deus.” (Is 49,1-2.4)
+Ouvi, ilhas, e atendei, povos distantes: o Senhor me chamou desde o ventre; desde o ventre de minha mãe se lembrou do meu nome. Fez da minha boca uma espada afiada; protegeu-me à sombra da sua mão e fez de mim uma flecha escolhida; escondeu-me na sua aljava. [...] E eu disse: “Em vão trabalhei; sem fruto e inutilmente gastei as minhas forças. Contudo, a minha causa está com o Senhor, e a minha recompensa está com o meu Deus.” (Is 49,1-2.4)
 
 “eu sei quem escolhi. Mas é preciso que se cumpra o que diz a Escritura: ‘Aquele que come o pão comigo levantará contra mim o seu calcanhar.’ Desde agora vos digo isto, antes que aconteça, para que, quando acontecer, creiais que eu sou.” [...] Depois de dizer estas palavras, Jesus ficou profundamente perturbado em espírito e declarou: “Em verdade, em verdade vos digo: um de vós me há de entregar.” Os discípulos olhavam uns para os outros, sem saber de quem ele falava. Um dos seus discípulos, aquele a quem Jesus amava, estava recostado à mesa junto ao peito de Jesus. Simão Pedro fez-lhe então um sinal e lhe disse: “Quem é aquele de quem ele fala?” Aquele discípulo, então, reclinando-se sobre o peito de Jesus, perguntou-lhe: “Senhor, quem é?” Jesus respondeu: “É aquele a quem eu der o pão molhado.” E, molhando o pão, deu-o a Judas, filho de Simão Iscariotes. (Jo 13,18-19.21-26)
 
@@ -189,7 +189,7 @@ Era objeto de desprezo e o último dos homens, um varão de dores, experimentado
 
 Quando os chefes dos sacerdotes e os guardas o viram, gritaram: “Crucifica-o! Crucifica-o!” Pilatos lhes disse: “Tomai-o vós mesmos e crucificai-o, porque eu não encontro nele crime algum.” [...] Entrou outra vez no pretório e disse a Jesus: “De onde és tu?” Mas Jesus não lhe deu resposta alguma. Pilatos então lhe disse: “Não me falas? Não sabes que tenho poder para te crucificar e poder para te soltar?” Jesus respondeu: “Não terias poder algum sobre mim, se não te fosse dado do alto.” [...] Pilatos lhes disse: “Hei de crucificar o vosso rei?” Os chefes dos sacerdotes responderam: “Não temos outro rei senão César.” (Jo 19,6.9-11.15)
 
-Pilatos viu que não conseguia nada e que o tumulto aumentava cada vez mais. Então mandou trazer água e lavou as mãos diante do povo, dizendo: “Eu sou inocente do sangue deste justo.” [...] Então Pilatos soltou-lhes Barrabás e, depois de mandar açoitar Jesus, entregou-o para ser crucificado. (Mt 27,24.26)
+Pilatos viu que não conseguia nada e que o tumulto aumentava cada vez mais. Então mandou trazer água e lavou as mãos diante do povo, dizendo: “Eu sou inocente deste sangue.” [...] Então Pilatos soltou-lhes Barrabás e, depois de mandar açoitar Jesus, entregou-o para ser crucificado. (Mt 27,24.26)
 
 Carregando a sua cruz, ele saiu para o lugar chamado Calvário, em hebraico Gólgota, (Jo 19,17)
 
@@ -215,7 +215,7 @@ Os que passavam blasfemavam contra ele, balançando a cabeça e dizendo: “Ah! 
 
 Porque, se é verdadeiro Filho de Deus, ele o amparará e o livrará das mãos dos seus adversários. (Sb 2,18)
 
-Um dos ladrões que estavam pendurados na cruz blasfemava contra ele, dizendo: “Se tu és o Cristo, salva-te a ti mesmo e a nós!” Mas o outro o repreendia, dizendo: “Nem tu temes a Deus, estando no mesmo suplício? Para nós, é com justiça, porque recebemos o castigo que as nossas obras merecem; mas este não fez mal nenhum.” E dizia a Jesus: “Senhor, lembra-te de mim quando entrares no teu reino.” Jesus lhe respondeu: “Em verdade te digo: hoje estarás comigo no paraíso.” (Lc 23,39-43)
+Um dos ladrões que estavam pendurados na cruz blasfemava contra ele, dizendo: “Se tu és o Cristo, salva-te a ti mesmo e a nós!” Mas o outro o repreendia, dizendo: “Nem tu temes a Deus, estando no mesmo suplício? Para nós, é com justiça, porque recebemos o castigo que as nossas obras merecem; mas este não fez mal nenhum.” E dizia: “Jesus, lembra-te de mim quando entrares no teu Reino.” Jesus lhe respondeu: “Em verdade te digo: hoje estarás comigo no paraíso.” (Lc 23,39-43)
 
 Junto à cruz de Jesus estavam de pé a sua mãe, a irmã de sua mãe, Maria, mulher de Cléofas, e Maria Madalena. Jesus, vendo a sua mãe e, ali presente, o discípulo que ele amava, disse à sua mãe: “Mulher, eis aí o teu filho.” Depois disse ao discípulo: “Eis aí a tua mãe.” E desde aquela hora o discípulo a recebeu em sua casa. (Jo 19,25-27)
 

@@ -42,7 +42,7 @@ const planos = [
     const k = d * 0.55, u = sai((t - k) / 0.9);
     return canto([820, 700, 1.5], t) + clarao(540, 740, 700 + 700 * u, 0.7 + 0.3 * u) + raios(540, 740, 1500 * u, t, 30, 0.6 * u) + oculto(540, 1490, 3.35, t, { dir: -1, pose: [[0, "noPeito"], [k, "acolhe"]], cara: [[0, "sereno"], [k, "riso"]], fala: [[0, 0], [k, 1]], olhar: 0.25 }) + op(u, jesus(540, 1490, 3.35, t, { dir: -1, pose: [[0, "noPeito"], [k, "acolhe"]], cara: "riso", fala: 1, olhar: 0.25, luz: 0.9 })) + faiscas(540, 760, t, k, 26, 620);
   }, { tr: "luz", musica: "gloria", pausa: 0.7, som: [[1, "coro"]] }),
-  Q(48, "Jo 20,16", "Ela se voltou e disse:", (t, d) => {
+  Q(48, "Jo 20,16", "Ela se voltou e lhe disse em hebraico:", (t, d) => {
     const k = 0.45, u = ease((t - k) / 0.6);
     return canto([240, 720, 1.4], t) + clarao(960, 640, 1000, 0.5 + 0.5 * u) + dama(0, 540, 1470, 3.15, t, { dir: t < k ? -1 : 1, pose: [[0, "ora"], [k + 0.15, "cobre"], [1.4, "noPeito"]], cara: [[0, "triste"], [k, "surpresa"], [1.1, "riso"]], lagrima: 1, olhar: 0.5, cima: [[0, -0.6], [k, 0.4]] }) + faiscas(540, 760, t, k + 0.2, 20, 560);
   }, { som: [[0.4, "vento"]] }),

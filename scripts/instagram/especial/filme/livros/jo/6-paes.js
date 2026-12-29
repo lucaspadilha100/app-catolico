@@ -115,7 +115,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 860, 1.2], [d, 540, 790, 0.99]]), q = (x) => cl((t - 0.15 - Math.abs(x - 540) / 1300) / 0.3);
     return relva(c, t, "ouro") + cam(c, vezes(4, (r) => vezes(23, (j) => { const s = 0.82 + r * 0.14, x = -640 + j * 104 + (r % 2) * 50; return gentinha(x, 1020 + r * 40, s, j + r * 20, t, { senta: q(x) * 2 }); })) + [["mulher2", 110, 1230, 2], ["menino", 320, 1275, 2.3], ["idosa", 550, 1230, 2], ["menina2", 770, 1275, 2.3], ["homem", 980, 1230, 2]].map(([n, x, y, s], i) => P(n, x, y + 26 * ease((t - 0.2 - i * 0.14) / 0.3), s, t, { dir: i < 3 ? 1 : -1, ajoelha: [[0.2 + i * 0.14, 0], [0.5 + i * 0.14, 1]], pose: "maos", cara: "riso", olhar: 0.4, k: i * 2 })).join(""));
   }, { som: [[0.4, "sombra"]] }),
-  V6("a", 10, "Eram umas cinco mil pessoas.", (t, d) => {
+  V6("a", 10, "Eram uns cinco mil homens.", (t, d) => {
     const c = chaves(t, [[0, 540, 900, 1.5], [d, 540, 760, 1]]);
     return cam(c, `<rect x="-1200" y="-600" width="3500" height="3400" fill="#8fce72"/>` + vezes(26, (i) => `<ellipse cx="${n1(sem(i) * 2600 - 700)}" cy="${n1(sem(i + 9) * 1700)}" rx="${n1(90 + sem(i) * 90)}" ry="30" fill="#79bb5e" opacity=".5"/>`)) + cam(c, vezes(15, (r) => { const s = 0.42 + r * 0.045, dx = 92 * s, n = Math.ceil(2300 / dx); return vezes(n, (j) => { const x = -620 + j * dx + (r % 2) * dx * 0.5; return gentinha(x + (sem(j + r * 31) - 0.5) * 14, 480 + r * (26 + r * 1.6) + sem(j * 3 + r) * 10, s, j + r * 57, t, { senta: 1, pula: 3 }); }); }) + clarao(540, 1200, 260, 0.5) + J(540, 1230, 1.25, t, { pose: "acolhe", olhar: 0 })) + letreiro("5.000", 540, 330, 220, t, 0.25, OURO);
   }, { tr: "funde", som: [[0.3, "estouro"]] }),

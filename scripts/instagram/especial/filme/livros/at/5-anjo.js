@@ -96,7 +96,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return salaPerto4(t, 540, 1.25) + cam(c, at("g1", 880, 1310, 2.2, t, { dir: -1, pose: [[0, "maos"], [0.6, "ombros4"]], cara: "surpresa", olhar: 0.6 }) + at("g0", 380, 1330, 2.45, t, { pose: [[0, "maos"], [0.4, "ombros4"]], fala: 1, cara: "surpresa", olhar: S(t * 3) * 0.7 }));
   }, { tr: "funde", pausa: 0.4 }),
-  A5(37, 24, "Quando ouviram isso, os chefes da guarda do templo", (t, d) => {
+  A5(37, 24, "Quando ouviram isso, o chefe da guarda do templo", (t, d) => {
     const c = zum(t, d, 1.02, 1.09);
     return salaPerto4(t, 540, 1.28) + cam(c, at("magistrado", 350, 1370, 2.6, t, { pose: [[0, "cruzados"], [1, "queixo"]], cara: [[0, "serio"], [0.9, "surpresa"]], olhar: [[0, 0.5], [1.4, -0.5]] }) + at("ch3", 780, 1360, 2.45, t, { dir: -1, pose: [[0, "maos"], [1.3, "nosOlhos"]], cara: "surpresa", olhar: 0.5 }));
   }, { tr: "funde" }),

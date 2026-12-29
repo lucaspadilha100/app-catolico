@@ -5,7 +5,7 @@ const J1 = "juizEx7", J2 = "juizBEx9", J3E = "juizCEx9";
 const escuro = (F, o = {}) => comG((c, t) => F({ h: 0.6, ...o })(c, t) + ret("#1c2236", o.v ?? 0.42) + nuvensPretasEx3(t, c));
 const PORTAE = escuro(PORTA7), CANE = escuro(CAN, { tendas: [], seco: 0.5, flor: 0 });
 const planos = [
-  q(12, "Quem matar um homem de propósito", PORTAE, { h: 0.6 }, Z, (t) => [juizesEx9(t, 540, 1240, vG(1.12, 1.25), [[J2, -180, { cima: -0.3 }], [J1, 0, {}], [J3E, 180, { dir: -1, cima: -0.3 }]])], { tr: "luz", musica: "tenso", som: [[0.3, "vento"]] }),
+  q(12, "Quem ferir um homem, e este morrer,", PORTAE, { h: 0.6 }, Z, (t) => [juizesEx9(t, 540, 1240, vG(1.12, 1.25), [[J2, -180, { cima: -0.3 }], [J1, 0, {}], [J3E, 180, { dir: -1, cima: -0.3 }]])], { tr: "luz", musica: "tenso", som: [[0.3, "vento"]] }),
   f(12, "será também morto.", (t, d) => { const k = [540, 900, 1.12 - 0.08 * t / d]; return PORTAE({})(k, t) + cam(k, g(540, 1240, vG(1.12, 1.25), bancoEx9(260)) + folhasSecasEx9(t, 16)); }, { som: [[0.2, "vento"]] }),
   q(13, "Mas, se ele não armou cilada,", CAN, { h: 0.66, seco: 0.6, flor: 0, tendas: [] }, Z, (t) => [g(vG(840, 960), 1190, 2.2, arvG(t, 3, "copa")), sentaEx9(t, "hebreu4", vG(420, 420), 1262, 1.6, { pose: "noRostoG", cara: "triste", cima: -0.4 })], { tr: "luz", som: [[0.3, "vento"]] }),
   q(13, "e foi Deus que fez o outro cair nas suas mãos,", CAN, { h: 0.62, seco: 0.6, flor: 0, tendas: [] }, [1, 1.1, 540, 780], (t) => [feixe(540, -300, 540, 1240, 100, 460, 0.6), clarao(540, 420, 420, 0.8), kG("hebreu4", 540, 1270, 1.55, t, { ajoelha: 1, pose: "maos", cara: "triste", cima: 0.8 })], { som: [[0.3, "coro"]] }),

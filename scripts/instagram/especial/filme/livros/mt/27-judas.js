@@ -81,8 +81,7 @@ const planos = [
     const c = z27(t, d, 1, 1.06);
     return campo27(c, t, "tarde", { luz: [240, 600, 800], cidade: 900 }) + cam(c, clarao(420, 900, 480, 0.5) + P("idoso", 360, 1230, 2.15, t, { k: 6, cara: "triste", pose: [[0, "maos"], [0.6, "estende"]], fala: 1, olhar: 0.6 }) + P("menino2", 660, 1245, 2.1, t, { k: 2, cara: "sereno", olhar: [[0, -0.6], [0.9, 0.7]], cima: 0.2 }) + tumba27(1010, 1230, 1));
   }, { tr: "funde" }),
-  M27(8, 8, "Haceldama,", (t, d) => campo27(z27(t, d, 1.05, 1.1), t, "tarde") + TARDE27(0.25) + cam([540, 785, 1.05], tumba27(230, 1200, 1.1) + tumba27(860, 1190, 1)) + letreiro("Haceldama", 540, 640, 150, t, 0.1, "#fff0d0"), { som: [[0.1, "coro"]] }),
-  M27(8, 8, "que quer dizer Campo de Sangue.", (t, d) => {
+  M27(8, 8, "Campo de Sangue.", (t, d) => {
     const c = z27(t, d, 1.02, 1.14, 540, 900);
     return campo27(c, t, "tarde", { terra: "#8f4a34" }) + TARDE27(0.25) + cam(c, tumba27(540, 1090, 0.9) + vezes(26, (i) => g(-380 + (i % 13) * 150 + sem(i) * 60, 1150 + Math.floor(i / 13) * 110 + sem(i + 3) * 40, 1.4 + (i > 12 ? 0.7 : 0), papoula27(t, i))));
   }, { pausa: 0.8, som: [[0.2, "vento"]] }),

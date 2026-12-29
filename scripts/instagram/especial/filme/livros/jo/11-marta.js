@@ -95,7 +95,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 830 : 850), u = ease(t / 0.8);
     return encontro(c, t, "ouro") + cam(c, clarao(340, 860, 640, 0.95) + J(340, 1250, 2.45, t, { pose: "estende", cara: "feliz", olhar: 0.7, cima: -0.4 }) + marta(780, 1260, 2.2, t, { dir: -1, ajoelha: u, pose: "ora", fala: 1, cara: "feliz", lagrima: 1, olhar: 0.7, cima: 0.7 }));
   }),
-  Q11(11, "27", "eu creio que tu és o Cristo, o Filho de Deus vivo,", (t, d) => colinas([540, 760, 1.2], t, "ouro") + clarao(540, 700, 1200, 1) + raios(540, 700, 1500, t, 34, 0.6) + feixe(540, -300, 540, 1300, 160, 520, 0.4) + J(540, lerp(1420, 1390, ease(t / d)), 2.95, t, { pose: "abre11", cara: "feliz", cima: [[0, 0], [1.2, 0.4]] }) + folhasDeLuz(t, 34), { tr: "luz", som: [[0.3, "coro"]] }),
+  Q11(11, "27", "eu creio que tu és o Cristo, o Filho de Deus,", (t, d) => colinas([540, 760, 1.2], t, "ouro") + clarao(540, 700, 1200, 1) + raios(540, 700, 1500, t, 34, 0.6) + feixe(540, -300, 540, 1300, 160, 520, 0.4) + J(540, lerp(1420, 1390, ease(t / d)), 2.95, t, { pose: "abre11", cara: "feliz", cima: [[0, 0], [1.2, 0.4]] }) + folhasDeLuz(t, 34), { tr: "luz", som: [[0.3, "coro"]] }),
   Q11(11, "27", "que vieste a este mundo.”", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, 540, LARGO ? 820 : 860);
     return estabulo(c, t) + clarao(540, 140, 640, 0.9) + feixe(540, -200, 540, 1120, 40, 300, 0.7) + cam(c, clarao(540, 980, 420, 0.9) + P("maria", 320, 1205, 1.8, t, { pose: "ora", cara: "feliz", olhar: 0.6, cima: -0.5 }) + P("jose", 770, 1205, 1.85, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.6, cima: -0.5 }) + g(540, 1115, 1.2, cocho(t))) + poeira(t, 26, "#fff3c8");

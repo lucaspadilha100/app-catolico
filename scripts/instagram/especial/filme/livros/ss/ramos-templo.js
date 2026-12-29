@@ -71,7 +71,7 @@ const planos = [
     const c = zum(t, d, 1.1, 1);
     return atrio(c, t, "dia") + feixe(540, -100, 540, 1200, 120, 460, 0.4) + cam(c, plateia(t, 1085, 1105, 1, 0.8, 0.8, { olhar: 0, bracos: 0 }) + P("idoso", 60, 1205, 1.8, t, { pose: "ergue", cara: "reza", cima: 0.5 }) + P("mulher", 1020, 1205, 1.8, t, { dir: -1, pose: "ora", cara: "reza" }) + P("idosa", -190, 1205, 1.8, t, { pose: "ora", cara: "reza", k: 6 }) + P("homem", 1270, 1205, 1.8, t, { dir: -1, pose: "ergue", cara: "reza", k: 8 }) + [0, 1, 2].map((i) => grego(i, [300, 545, 790][i], 1250, 2, t, { ajoelha: [[0.3 + i * 0.25, 0], [0.8 + i * 0.25, 1]], pose: [[0, "maos"], [0.4 + i * 0.25, "ora"]], cara: [[0, "feliz"], [0.9 + i * 0.25, "reza"]], cima: 0.4 })).join(""));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  cena("Jo 12,20", "jo20", "havia alguns gentios.", (t, d) => {
+  cena("Jo 12,20", "jo20", "havia alguns gregos.", (t, d) => {
     const c = [540, lerp(860, 740, ease(t / d)), 1];
     return atrio(c, t, "ouro") + cam(c, [-1, 1].map((l) => vezes(9, (i) => { const x = 540 + l * (90 + i * 118), y = 560 + 56 * S(PI * (i % 3) / 3 + 0.4) + S(t * 3 + i) * 5; return `<path d="M${x} ${n1(y)} h44 l-22 58Z" fill="${CAPAS[(i + (l > 0 ? 3 : 0)) % 7]}"/>`; })).join("") + plateia(t, 1040, 1150, 4, 0.85, 1.25, { pula: 16 }) + [["menina", 200], ["menino2", 480], ["menina2", 760], ["menino", 1010], ["menina", -160], ["menino2", 1300]].map(([n, x], i) => P(n, x, 1285 + salto((t + i * 0.12) % 0.55, 0, 60, 0.55), 1.95, t, { pose: "alegria", cara: "riso", olhar: S(t * 3 + i) * 0.5, k: i * 2 })).join("")) + bando(300 + t * 150, 330, t, 6, "#fff");
   }, { som: [[0.1, "risada"], [0.5, "passaros"]] }),

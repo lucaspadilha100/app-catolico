@@ -49,7 +49,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08, 640, 780);
     return noPe(c, t) + cam(c, sentadoNaPedra(t, { dir: -1, pose: "aponta", cara: "riso", fala: 1 }, 1.7) + asDuas(t, [330, 95], 1275, 1.75, (i) => ({ pose: i ? "noPeito" : "ora", cara: "riso", lagrima: 1, olhar: 0.8, cima: 0.5 })));
   }, { tr: "funde" }),
-  N28(7, 7, "que ele ressuscitou.", (t, d) => {
+  N28(7, 7, "que ele ressuscitou dos mortos.", (t, d) => {
     const c = zum(t, d, 1, 1.08);
     return cenaculo(c, t, { escuro: 0.3 }) + clarao(540, 420, 900 * ease(t / 0.8), 0.9) + cam(c, grupo(t, [[4, -230, 1200, 1.8], [2, 60, 1215, 1.95], [1, 1020, 1215, 1.95], [6, 1310, 1200, 1.8]], (i, x) => ({ dir: x < 540 ? 1 : -1, pose: "peito", cara: [[0, "triste"], [0.7, "surpresa"]], olhar: 0.5, cima: [[0, -0.4], [0.7, 0.7]] })) + apostolo(3, 690, 1250, 2.2, t, { dir: -1, pose: [[0, "ora"], [0.7, "ergue"]], cara: [[0, "triste"], [0.7, "riso"]], cima: [[0, -0.4], [0.7, 0.8]] }) + apostolo(0, 370, 1255, 2.3, t, { pose: [[0, "queixo"], [0.8, "abre"]], cara: [[0, "triste"], [0.8, "riso"]], cima: [[0, -0.4], [0.8, 0.8]] }));
   }, { tr: "luz", som: [[0.4, "coro"]] }),

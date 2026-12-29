@@ -17,7 +17,7 @@ const planos = [
     const s = lerp(2.75, 2.95, ease(t / d));
     return [monte(900, 60, 1.2, "#cfc0a0") + terraNua(1010), clarao(560, 760, 720, 0.95) + raios(560, 740, 900, t, 28, 0.35) + P("jesus", 560, 1360, s, t, { pose: [[0, "peito"], [0.45, "acolhe"]], cara: "riso", olhar: [[0, -0.3], [1, 0.2]] })];
   }), { tr: "luz" }),
-  cena("Zc 9,9", "zc3", "Ele é pobre e vem montado numa jumenta", profecia("zacarias", (t, d) => {
+  cena("Zc 9,9", "zc3", "Ele é pobre e vem montado num jumento", profecia("zacarias", (t, d) => {
     const x = lerp(440, 660, t / d), y = 1130, s = 2, sobe = -Math.abs(S(t * 8)) * 8;
     return [monte(930, 60, 0.6, "#cfc0a0") + monte(990, 40, 2.4, "#c2ae86") + [-260, 1010, 1300].map((q, i) => g(q, 1040, 1.2, arvore(t, i))).join("") + terraNua(1060) + g(x, y, s, jumento(t, 1)), clarao(x, 760, 420, 0.8) + g(x - 28, y - 140 + sobe, s * 0.95, boneco({ tipo: "jesus", pose: "maos", cara: "feliz", olhar: 0.4, voa: 1 }, t))];
   }), { tr: "funde", som: [[0.2, "passos"], [1.2, "passos"]] }),

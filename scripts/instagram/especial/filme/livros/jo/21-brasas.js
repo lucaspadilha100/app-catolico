@@ -30,7 +30,7 @@ const planos = [
     const u = cl(t / (d * 0.72)), n = Math.round(153 * u), c = zum(t, d, 1.02, 1);
     return praia([540, 700, 1.3], t, "ouro") + cam(c, vezes(153, (i) => { if (i >= n) return ""; const f = 8 - Math.floor(i / 17), x = 540 + ((i % 17) - 8) * 112 + (f % 2) * 50, y = 655 + f * 62; return g(x, y + S(t * 6 + i) * 3, [(i % 3 ? 1 : -1) * 0.78, 0.78], peixe(1, ["#7fa8c9", "#f0b35a", "#8fc6b0", "#d98a86", "#b7c4e6"][(i * 7) % 5]), S(t * 5 + i) * 6); })) + letreiro(String(Math.max(1, n)), 540, 500, 230, 2, 0, "#fff");
   }, { tr: "funde", som: [[0.1, "agua"], [1, "estouro"], [2, "estouro"]] }),
-  N21("b", 11, "E, mesmo com peixes tão grandes,", (t, d) => {
+  N21("b", 11, "E, mesmo com tantos peixes,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return praia([540, 700, 1.25], t, "ouro") + cam(c, D("tome", 170, 1280, 2.35, t, { pose: "peito", cara: "surpresa", olhar: 0.6 }) + D("natanael", 920, 1280, 2.35, t, { dir: -1, pose: "tapa", cara: "surpresa", olhar: 0.6 }) + g(555, 985, 3, peixe(1, "#7fa8c9"), S(t * 6) * 5));
   }, { som: [[0.4, "risada"]] }),
@@ -42,7 +42,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return praia21([540, 770, 1.1], t, { barco: 0 }) + cam(c, jesus(540, 1230, 2.6, t, { pose: [[0, "maos"], [0.6, "acolhe"]], cara: "riso", fala: [[0, 0], [0.6, 1]], olhar: [[0, -0.4], [1.1, 0.4]], luz: 0.8 }) + D("joao", 130, 1260, 2.15, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + D("pedro", 950, 1260, 2.2, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7 }) + D("tome", -130, 1250, 2.05, t, { pose: "peito", cara: "riso", olhar: 0.7 }) + D("natanael", 1210, 1250, 2.05, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + fogo21(540, 1240, 0.85, t));
   }, { tr: "funde" }),
-  N21("b", 12, "Nenhum dos que estavam à mesa tinha coragem de perguntar:", (t, d) => {
+  N21("b", 12, "Nenhum dos discípulos tinha coragem de perguntar:", (t, d) => {
     const c = chaves(t, [[0, 440, 790, 1.06], [d, 640, 790, 1.06]]);
     return praia21(c, t, { bx: 1500 }) + cam(c, [["filipe", -260, 1.95], ["tome", -40, 2.05], ["pedro", 190, 2.2], ["joao", 890, 2.15], ["natanael", 1120, 2.05], ["tiago", 1340, 1.95]].map(([n, x, s], i) => D(n, x, 1270, s, t, { ajoelha: 1, dir: x < 540 ? 1 : -1, pose: ["queixo", "maos", "peito"][i % 3], cara: ["surpresa", "feliz"][i % 2], olhar: [[0, 0.7], [0.8 + i * 0.12, -0.6], [1.7, 0.7]] })).join("") + fogo21(540, DEITADO ? 1075 : 1180, 1.2, t, { dois: 1 }));
   }),

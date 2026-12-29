@@ -86,7 +86,7 @@ const planos = [];
 
 // ---- as vestes prontas (39) ----
 // a lâmina com as palavras do capítulo 39
-const laminaEx13 = (t, o = {}) => { const s = "A Santidade é do Senhor", n = Math.ceil(s.length * cl(o.u ?? 1)); return laminaEx11(t, { ...o, u: 0 }) + (n ? `<text x="-270" y="16" font-family="Literata" font-weight="700" font-size="45" fill="#6b3f0c" stroke="#fff3c4" stroke-width="2.500" paint-order="stroke">${s.slice(0, n)}</text>` : ""); };
+const laminaEx13 = (t, o = {}) => { const s = "Santidade ao Senhor", n = Math.ceil(s.length * cl(o.u ?? 1)); return laminaEx11(t, { ...o, u: 0 }) + (n ? `<text x="-270" y="16" font-family="Literata" font-weight="700" font-size="45" fill="#6b3f0c" stroke="#fff3c4" stroke-width="2.500" paint-order="stroke">${s.slice(0, n)}</text>` : ""); };
 // o que na criação tem a cor de cada pedra, na ordem do peitoral
 const NAT13 = [
   (t) => `<path d="M0 -70 Q${n1(56 + S(t * 7) * 6)} -10 34 44 Q0 74 -34 44 Q-56 -6 0 -70Z" fill="#c4512e"/><path d="M0 -16 Q26 14 16 42 Q0 56 -16 42 Q-26 16 0 -16Z" fill="#f6b46a"/>`,

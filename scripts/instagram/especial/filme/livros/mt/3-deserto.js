@@ -39,7 +39,7 @@ const planos = [
     return ceu("tarde") + clarao(540, 860, 500 + 700 * l, 0.6 + 0.4 * l) + raios(540, 870, 1200 * l, t, 24, 0.45 * l) + cam(c, monte(900, 30, 1, "#8f7a5a") + monte(960, 20, 2.4, "#7f8a4a") + `<path d="${a}${b}Z" fill="#f6e3b0"/>` + vezes(8, (i) => { const q = 0.18 + Math.floor(i / 2) * 0.2, e = i % 2 ? 1 : -1, s = lerp(1.5, 0.5, q), v = pop(t, 0.95 + Math.floor(i / 2) * 0.12, 0.35); return g(m(q) + e * (w(q) + 60 * s), y(q), s, `<path d="M0 0 V-120" stroke="#6b4426" stroke-width="16" stroke-linecap="round"/>${g(-8, -128, 1.1, lamparina(t + i, v))}`); }) + P("mulher", 185, 1290, 2, t, { pose: "lampada", mao: g(0, -20, 1, lamparina(t)), cara: [[0, "sereno"], [1.2, "riso"]], olhar: 0.6, cima: 0.5 }) + P("menino2", 890, 1310, 2.1, t, { dir: -1, pose: [[0, "maos"], [1.1, "apontaAlto"]], cara: [[0, "surpresa"], [1.2, "riso"]], olhar: 0.6, cima: 0.5 }));
   }, { tr: "sobe", som: [[0.3, "vento"], [1.1, "coro"]] }),
 
-  M3(5, 4, "João usava uma roupa de peles de camelo", (t, d) => {
+  M3(5, 4, "João usava uma roupa de pelos de camelo", (t, d) => {
     const h = d * 0.5, c = chaves(t, [[0, 600, 980, 1.35], [h, 560, 860, 1.12], [d, 540, 780, 1.02]]);
     return areal(c, t, "dia") + cam(c, g(40, 1190, 1.95, camelo(t)) + batista(690, 1240, 2.55, t, { pose: [[0, "abre"], [h, "peito"]], cara: "feliz", olhar: [[0, 0], [h, -0.7]], cima: [[0, 0], [h, -0.5]] }) + P("menino", 250, 1290, 2.2, t, { pose: [[0, "maos"], [0.5, "leva"]], cara: [[0, "surpresa"], [0.9, "riso"]], olhar: 0.7, cima: [[0, 0], [h, 0.7]], k: 3 }));
   }, { tr: "luz", som: [[0.2, "passaros"]] }),

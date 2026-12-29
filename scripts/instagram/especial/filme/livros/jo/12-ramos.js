@@ -68,7 +68,7 @@ const planos = [
     const c = chaves(t, [[0, 380, 800, 1.16], [d, 640, 800, 1.06]]);
     return vila(c, t, "ouro") + cam(c, turma(t, [["pedro", 130, 1250, 2.15, { cara: "riso", olhar: 0.6 }], ["andre", 370, 1240, 2.1, { pose: "coca", cara: "surpresa" }], ["joao", 610, 1255, 2.15, { dir: 1, cara: "feliz", pose: "queixo" }], ["filipe", 850, 1240, 2.1, { pose: "ombros", cara: "surpresa" }], ["mateus", 1080, 1250, 2.1, { cara: "feliz" }], ["tiago", -100, 1240, 2.1]]) + vezes(5, (i) => palmaNoChao(100 + i * 220, 1300, 1, 60 + i * 20)));
   }, { tr: "funde", musica: "caminho", som: [[0.4, "risada"]] }),
-  Q12(16, 16, "os discípulos não refletiram sobre isso.", (t, d) => {
+  Q12(16, 16, "os discípulos não entenderam isso.", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return vila([540, 770, 1.25], t, "ouro") + cam(c, ap("tome", 880, 1390, 2.6, t, { dir: -1, pose: "ombros", cara: "surpresa", olhar: 0.6 }) + ap("andre", 330, 1400, 2.8, t, { pose: "coca", cara: "surpresa", olhar: [[0, 0.7], [1, -0.3]], cima: 0.4 }) + pergunta(560, 330, 150, t, 0.4));
   }, { som: [[0.3, "risada"]] }),
@@ -84,11 +84,11 @@ const planos = [
     const c = zum(t, d, 1.05, 1.16);
     return cenaDepois([540, 760, 1.6], t) + clarao(540, 760, 900, 0.9) + cam(c, g(540, 760, 2.15, rolo(t, 1, 1, 0) + `<rect x="-160" y="-108" width="320" height="216" rx="10" fill="#fff3cf"/><path d="M-160 70 Q0 50 160 70 V98 Q150 108 -150 108 Q-160 104 -160 70Z" fill="#c9a86a"/>` + g(6, 84, 0.5, clarao(0, -230, 260, 0.9) + montado(0, 0, 1, t, { cara: "feliz", olhar: 0 })) + g(-118, 90, 0.4, palma(1, -14)) + g(112, 90, 0.4, palma(1, -30))) + g(180, 1200, 1.5, lamparina(t)) + luzVela(230, 1170, 300, t));
   }),
-  Q12(16, 16, "e de que eles mesmos tinham ajudado", (t, d) => {
+  Q12(16, 16, "e de que era isso", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), u = ease((t - 0.3) / 0.7);
     return memoria3(campo(c, t, "dia") + cam(c, g(560, 1270, 2.35, burrico(t, { mantas: u >= 1 ? ["#c96f4a", "#e0a63a"] : ["#c96f4a"] })) + (u < 1 ? g(lerp(260, 560, u), lerp(800, 1000, u) - 60 * S(u * PI), 2.1, capaVoando(1, "#e0a63a", -10)) : "") + ap("filipe", 160, 1260, 2.3, t, { pose: "oferece", cara: "riso", olhar: 0.7 }) + ap("tadeu", 960, 1260, 2.3, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7 })));
   }, { tr: "luz", som: [[0.4, "batida"]] }),
-  Q12(16, 16, "para que se cumprisse.", (t, d) => {
+  Q12(16, 16, "que tinham feito a ele.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return cenaDepois([540, 760, 1.25], t) + clarao(540, 820, 820, 0.8) + cam(c, ap("pedro", 330, 1360, 2.6, t, { pose: "peito", cara: [[0, "surpresa"], [0.7, "riso"]], olhar: 0.7 }) + ap("joao", 770, 1370, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.6, "ora"]], cara: "riso", olhar: [[0, 0.7], [1.1, 0.1]], cima: [[0, 0], [1.1, 0.6]] }));
   }, { tr: "funde", som: [[0.5, "coro"]] }),

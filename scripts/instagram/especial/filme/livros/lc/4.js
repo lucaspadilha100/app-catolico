@@ -12,7 +12,7 @@ if (DEITADO) PARTES["lc-4-14-22"] = PARTES["lc-4-14-22"].map((p) => {
 const planos = [
   { f: 0, t: "Evangelho de Jesus Cristo segundo São Lucas. Capítulo 4.", limpo: 1, musica: "caminho", pausa: 0.9, som: [[0.2, "vento"], [1.2, "coro"]], d: capa("LUCAS", 4, (t, d, x) => R[0].d(t, d, x, DEITADO ? 0 : 330)) },
   ...trecho("4-tentacoes", 1, 2, { tr: "luz" }),
-  respiro(3, cena("mc-1-12-15", "e quarenta noites,"), { k: 1, som: [[0.2, "vento"]] }),
+  respiro(3, cena("mc-1-12-15", "Ali ficou quarenta dias,"), { k: 1, som: [[0.2, "vento"]] }),
   ...trecho("4-tentacoes", 3, 13),
   ...trecho("lc-4-14-22", 14, 22, { musica: "caminho" }),
   ...trecho("4-nazare", 23, 27),

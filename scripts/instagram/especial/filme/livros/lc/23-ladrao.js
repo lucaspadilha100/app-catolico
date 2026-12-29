@@ -11,7 +11,7 @@ const planos = [
   L23(62, 41, "porque recebemos", CRU("porque recebemos"), { tr: "funde", som: [[0.2, "sombra"]] }),
   L23(62, 41, "o que merecemos pelo que fizemos.", CRU("o que merecemos pelo que fizemos."), { tr: "funde" }),
   L23(62, 41, "Mas ele não fez mal nenhum.”", CRU("Mas ele não fez mal nenhum.”"), { tr: "luz", pausa: 0.8, som: [[0.2, "passaros"]] }),
-  L23(63, 42, "E dizia a Jesus: “Senhor, lembra-te de mim", CRU("E dizia a Jesus: “Senhor, lembra-te de mim"), { tr: "funde" }),
+  L23(63, 42, "E dizia: “Jesus, lembra-te de mim", CRU("E dizia: “Jesus, lembra-te de mim"), { tr: "funde" }),
   L23(63, 42, "quando entrares no teu Reino.”", CRU("quando entrares no teu Reino.”"), { tr: "luz", pausa: 0.9, som: [[0.2, "coro"]] }),
   L23(64, 43, "Jesus lhe respondeu: “Em verdade te digo:", CRU("Jesus lhe respondeu: “Em verdade te digo:"), { tr: "funde", musica: "gloria" }),
   L23(64, 43, "hoje estarás comigo no paraíso.”", CRU("hoje estarás comigo no paraíso.”"), { tr: "funde", pausa: 0.4 }),

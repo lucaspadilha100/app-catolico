@@ -56,11 +56,11 @@ const planos = [
     const c = chaves(t, [[0, 540, 840, 1.2], [d, 540, 780, 1]]), v = t * 130;
     return colinas(c, t) + cam(c, `<path d="M500 980 Q420 1080 -400 1190 V1250 Q440 1160 560 1060 Q660 1170 1500 1250 V1190 Q660 1080 580 980Z" fill="#e2c48c"/>` + clarao(540, 780, 420, 0.7) + P("jesus", 540, 1010, 1.65, t, { pose: [[0, "peito"], [0.2, "abre"]], cara: "riso", olhar: S(t * 4) * 0.7, cima: -0.3 }) + ap("pedro", 330 - v, 1190, 1.9, t, { dir: -1, anda: "anda", pose: "prega", fala: 1, cara: "riso", olhar: 0.5 }) + ap("andre", 130 - v, 1205, 1.9, t, { dir: -1, anda: "anda", cara: "riso", olhar: 0.5, pose: "aponta" }) + ap("tiago", 750 + v, 1190, 1.9, t, { anda: "anda", cara: "riso", olhar: 0.5, pose: "aponta" }) + ap("joao", 950 + v, 1205, 1.9, t, { anda: "anda", cara: "riso", fala: 1, olhar: 0.5, pose: "prega" }));
   } },
-  { f: 3, ref: "Mc 3,15", t: "e lhes deu o poder de curar doenças", tr: "funde", som: [[0.7, "coro"], [1.2, "risada"]], d: (t, d) => {
+  { f: 3, ref: "Mc 3,15", t: "e lhes deu o poder", tr: "funde", som: [[0.7, "coro"], [1.2, "risada"]], d: (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.12], [d, 530, 800, 1]]), v = t > 0.95;
     return casaDentro(c, t) + cam(c, clarao(180, 860, 380, 0.7) + P("jesus", 150, 1180, 2, t, { pose: "estende", cara: "feliz", olhar: 0.7 }) + ap("filipe", 470, 1200, 2.05, t, { pose: [[0, "peito"], [0.55, "estende"]], cara: [[0, "surpresa"], [1, "riso"]], olhar: 0.7, cima: -0.4 }) + (v ? "" : g(850, 1110, 0.75, cama(deitado("menina2", t, { cara: "triste", manta: "#e0a63a" })))) + (v ? g(850, 1110, 0.75, cama(`<path d="M-200 -62 Q-60 -110 120 -84 Q250 -70 290 -62Z" fill="#e0a63a"/>`)) + P("menina2", 850, 1065 + salto((t - 0.95) % 0.6, 0, 130, 0.52), 2.1, t, { pose: "alegria", cara: "riso", olhar: -0.4 }) : "") + clarao(790, 1010, 300 * cl(t - 0.5), 0.8) + faiscas(820, 960, t, 0.9, 26, 380));
   } },
-  { f: 3, ref: "Mc 3,15", t: "e de expulsar demônios.", som: [[0, "sombra"], [0.5, "vento"]], d: (t, d) => {
+  { f: 3, ref: "Mc 3,15", t: "de expulsar demônios.", som: [[0, "sombra"], [0.5, "vento"]], d: (t, d) => {
     const v = ease((t - 0.45) / 0.8);
     return casaDentro([600, 760, 1.25], t, { noite: 1 }) + multiplica("#2a2a5a", 0.65 * (1 - v)) + [[800, 700, 1.8], [960, 960, 1.9], [700, 1040, 1.5]].map(([x, y, s], i) => op(1 - v, g(x + 520 * v, y - 260 * v, s * (1 - 0.5 * v), vulto(t, i * 2), 40 * v))).join("") + clarao(460, 780, 420 + 700 * v, 0.95) + raios(460, 780, 900 * v, t, 20, 0.4) + ap("joao", 270, 1440, 2.9, t, { pose: [[0, "peito"], [0.35, "lampada"]], cara: [[0, "surpresa"], [0.4, "serio"], [1.1, "riso"]], olhar: 0.7, cima: 0.1, balanca: -1, mao: t > 0.3 ? lamparina(t) : "" }) + rajada(t, 5);
   } },

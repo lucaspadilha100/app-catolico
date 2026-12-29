@@ -15,7 +15,7 @@ const planos = [
     return horto(c, t, { luar: 0.35, lua: [900, 560, 60] }) + cam(c, tropa(t, [[60, "t"], [300, ""], [800, ""], [1020, "t"]], 1130, 1.25, () => ({ anda: "anda", olhar: 0 })) + ap("judas", 540, lerp(1170, 1235, u), lerp(1.9, 2.25, u), t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "abraca", cara: "triste", olhar: 0.3, cima: -0.4 })) + nome("Judas", 540, 360, t, 0.5);
   }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
   V(1, 43, "um dos doze.", (t, d) => jardimPerto(t, 400) + luar(0.35) + fogoLonge(100, 0.4) + ap("judas", 540, 1480, lerp(3.2, 3.35, ease(t / d)), t, { pose: "peito", cara: "triste", olhar: [[0, 0.7], [0.7, 0.2]], cima: [[0, 0], [0.8, -0.8]], inclina: 4 }), { som: [[0.3, "sombra"]] }),
-  V(1, 43, "Com ele vinha uma grande multidão", (t, d) => {
+  V(1, 43, "Com ele vinha uma multidão", (t, d) => {
     const c = chaves(t, [[0, 380, 780, 1], [d, 700, 780, 1.04]]);
     return horto(c, t) + cam(c, tropa(t, vezes2(9, (i) => [-420 + i * 230, i % 3 === 1 ? "t" : ""]), 1100, 1.35, () => ({ anda: "anda", olhar: 0.4 })) + tropa(t + 2, vezes2(8, (i) => [-380 + i * 260, i % 3 === 2 ? "t" : ""]), 1235, 1.75, () => ({ anda: "anda", olhar: 0.4 })));
   }, { som: [[0.1, "passos"], [0.7, "passos"], [1.3, "passos"]] }),
@@ -44,7 +44,7 @@ const planos = [
     const c = zum(t, d, 1, 1.08), u = ease(t / (d * 0.8));
     return horto(c, t, { luar: 0.35 }) + cam(c, tropa(t, [[-330, ""], [-160, "t"], [20, ""]], 1140, 1.5, () => ({ anda: "anda", olhar: 0.7 })) + halo(800, 1225, 2.2, 0.85) + ap("joao", 1060, 1210, 1.85, t, { dir: -1, pose: "abraca", cara: "surpresa", olhar: 0.8 }) + J(800, 1225, 2.2, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + ap("judas", lerp(120, 470, u), 1235, 2.1, t, { anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? undefined : "maos", cara: "triste", olhar: 0.6, cima: -0.3 }));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "passos"], [1.1, "passos"]] }),
-  V(3, 45, "e disse: “Salve, Mestre!”", (t, d) => {
+  V(3, 45, "e disse: “Mestre!”", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return jardimPerto(t, 640) + luar(0.35) + cam(c, halo(760, 1360, 2.7, 0.8) + J(770, 1360, 2.7, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7, cima: -0.2 }) + ap("judas", 310, 1360, 2.5, t, { pose: [[0, "maos"], [0.5, "oferece"]], fala: [[0, 0], [0.5, 1]], cara: "triste", olhar: [[0, 0.6], [1.4, 0.2]], cima: [[0, 0.1], [1.4, -0.6]] }));
   }),
