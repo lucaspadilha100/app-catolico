@@ -36,7 +36,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return lembranca(aldeia([540, 760, 1.05], t, "noite", 0.5) + clarao(540, 930, 700, 0.8) + cam(c, J(330, 1290, 2.4, t, { ajoelha: 1, pose: "prega", fala: 1, cara: "feliz", olhar: 0.7 }) + nicodemos(780, 1290, 2.35, t, { dir: -1, ajoelha: 1, pose: [[0, "maos"], [1, "queixo"]], cara: "feliz", olhar: 0.7, cima: 0.1 }) + g(555, 1235, 1.5, vela15(t))), 0.75);
   }, { tr: "luz", som: [[0.4, "vento"]] }),
-  Q(8, "Jo 19,39", "Ele trouxe quase cem medidas", (t, d) => {
+  Q(8, "Jo 19,39", "Ele trouxe quase cem libras", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 820);
     return viela([540, 740, 1.25], t, "tarde") + crepusculo(0.45) + cam(c, clarao(560, 900, 600, 0.8) + nicodemos(300, 1360, 2.6, t, { pose: [[0, "maos"], [0.6, "leva"]], cara: "triste", olhar: 0.7, cima: -0.3 }) + g(690, 1250, 1.75, vaso("#c2703f")) + g(960, 1265, 1.5, vaso("#8a5a7a")) + g(1250, 1250, 1.6, vaso("#5f8f9a")) + aroma(820, 960, t, 8, 460, 240));
   }),

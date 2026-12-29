@@ -21,11 +21,11 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12, 500, 780);
     return sala20(c, t, { escuro: 0.2 }) + cam(c, D("tome", 470, 1290, 2.6, t, { pose: [[0, "cruzados"], [0.7, "queixo"]], cara: "triste", fala: [[0, 0], [0.8, 1]], olhar: [[0, -0.4], [0.7, 0.6]], cima: -0.2 }) + D("pedro", 940, 1275, 2.2, t, { dir: -1, pose: "maos", cara: [[0, "riso"], [0.8, "surpresa"]], olhar: 0.7 }) + D("joao", 1190, 1265, 2.1, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7 }) + D("mateus", 60, 1265, 2.1, t, { pose: "maos", cara: "surpresa", olhar: 0.7 }) + D("tadeu", -190, 1255, 2, t, { pose: "queixo", cara: "surpresa", olhar: 0.7 }));
   }, { tr: "funde" }),
-  N20("b", 25, "“Se eu não vir a abertura dos cravos nas mãos dele,", (t, d) => {
+  N20("b", 25, "“Se eu não vir a marca dos pregos nas mãos dele,", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), y = 560 + S(t * 1.4) * 8;
     return sala20([540, 700, 1.3], t, { escuro: 0.35 }) + cam(c, D("tome", 330, 1400, 2.8, t, { pose: [[0, "maos"], [0.9, "para"]], cara: "triste", fala: 1, olhar: 0.6, cima: 0.5 }) + sonho(790, y, 0.95, "s25a", ret("#ffeab8") + palmaLuz(-110, 20, 0.95, -6, 1, t) + palmaLuz(120, 20, 0.95, 6, -1, t)));
   }),
-  N20("b", 25, "se não puser o meu dedo no lugar dos cravos", (t, d) => {
+  N20("b", 25, "se não puser o meu dedo no lugar dos pregos", (t, d) => {
     const c = zum(t, d, 1.03, 1.12, 560, 800), u = ease((t - 0.4) / 0.9);
     return sala20([540, 640, 1.6], t, { escuro: 0.3 }) + clarao(660, 760, 620, 0.7) + cam(c, op(0.85, palmaLuz(720, 780, 2.1, 4, -1, t)) + g(lerp(120, 520, u), lerp(1010, 830, u), 1.5, `<path d="M-420 150 L-60 24 L-44 88 L-380 260Z" fill="#5f8f9a"/><path d="M-70 18 Q-10 -30 60 -20 L70 40 Q20 90 -50 90Z" fill="${PELE[1]}"/><path d="M40 -4 L128 -30" stroke="${PELE[1]}" stroke-width="28" stroke-linecap="round"/><path d="M48 24 q28 4 26 22 M36 48 q28 4 22 22" stroke="#b98257" stroke-width="6" fill="none" stroke-linecap="round"/>`));
   }, { tr: "funde" }),
@@ -72,7 +72,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return sala20([540, 740, 1.2], t) + cam(c, clarao(420, 860, 640, 0.7) + jesus(340, 1290, 2.6, t, { pose: "acolhe", cara: "feliz", fala: 1, olhar: 0.7, luz: 0.7 }) + D("tome", lerp(930, 830, ease(t / d)), 1300, 2.4, t, { dir: -1, anda: t < d * 0.6 ? "anda" : 0, pose: "oferece", cara: "surpresa", lagrima: 1, olhar: 0.7 }) + D("joao", 1170, 1270, 2.1, t, { dir: -1, pose: "noPeito", cara: "feliz", olhar: 0.7 }) + D("pedro", -20, 1270, 2.1, t, { pose: "noPeito", cara: "feliz", olhar: 0.7 }));
   }),
-  N20("a", 27, "e põe no meu lado.", (t, d) => {
+  N20("a", 27, "e põe-na no meu lado.", (t, d) => {
     const c = zum(t, d, 1.05, 1.14, 520, 800);
     return sala20([540, 740, 1.25], t) + clarao(430, 860, 760, 0.7) + cam(c, jesus(380, 1320, 2.75, t, { dir: 1, pose: "noLado", cara: "feliz", olhar: 0.6, cima: -0.4, luz: 0.7 }) + chagas(380, 1320, 2.75, t, { maos: 0, lado: 1, dir: -1 }) + D("tome", 820, 1350, 2.35, t, { dir: -1, ajoelha: 1, pose: "toca", cara: "triste", lagrima: 1, olhar: 0.7, cima: 0.3 }));
   }),
@@ -81,12 +81,12 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return sala20(c, t) + cam(c, jesus(740, 1235, 2.45, t, { dir: -1, pose: "acolhe", cara: "feliz", olhar: 0.6, cima: -0.4, luz: 0.9 }) + D("tome", 300, 1285, 2.35, t, { ajoelha: [[0.1, 0], [0.7, 1]], pose: [[0, "tapa"], [0.6, "ora"]], cara: "triste", lagrima: 1, olhar: 0.7, cima: 0.6 }) + D("pedro", 10, 1240, 2, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + D("joao", 1060, 1240, 2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + D("andre", -220, 1240, 1.95, t, { pose: "peito", cara: "riso", olhar: 0.7 }) + D("filipe", 1290, 1240, 1.95, t, { dir: -1, pose: "peito", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde" }),
-  N20("b", 28, "“Senhor meu e Deus meu!”", (t, d) => {
+  N20("b", 28, "“Meu Senhor e meu Deus!”", (t, d) => {
     const u = ease(t / 1);
     return sala20([420, 700, 1.4], t) + clarao(900, 520, 1300, 0.6 + 0.4 * u) + raios(900, 460, 1600, t, 30, 0.45 * u) + D("tome", 540, 1470, lerp(3.2, 3.45, ease(t / d)), t, { pose: [[0, "ora"], [1, "noPeito"]], cara: [[0, "surpresa"], [0.9, "riso"]], lagrima: 1, fala: [[0, 1], [d - 0.5, 0]], olhar: 0.3, cima: 0.8 }) + poeira(t, 24);
   }, { tr: "luz", musica: "gloria", som: [[0.3, "coro"]] }),
   N20("a", 29, "Jesus lhe disse:", (t, d) => sala20([540, 700, 1.4], t) + clarao(540, 740, 1100, 0.8) + jesus(540, 1490, lerp(3.05, 3.2, ease(t / d)), t, { dir: -1, pose: "noPeito", cara: "riso", olhar: 0.5, cima: -0.3, luz: 0.8 }), { tr: "funde" }),
-  N20("a", 29, "“Tomé, tu creste porque me viste.", (t, d) => {
+  N20("a", 29, "“Tu creste porque me viste.", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return sala20([600, 750, 1.15], t) + cam(c, jesus(700, 1300, 2.6, t, { dir: -1, pose: [[0, "noPeito"], [0.7, "leva"]], cara: "riso", fala: 1, olhar: 0.7, cima: -0.4, luz: 0.8 }) + D("tome", 230, 1330, 2.35, t, { ajoelha: 1, pose: "ora", cara: "riso", lagrima: 1, olhar: 0.7, cima: 0.7 }));
   }),

@@ -1060,7 +1060,7 @@ const ORACOES: OracaoDoDevocionario[] = [
     fonte: "propria",
     origem: "Texto da equipe do app",
     pt: [
-      "São Tomé, apóstolo, que depois de duvidar da ressurreição encontrastes Jesus vivo e confessastes diante dele: Senhor meu e Deus meu, rogai por nós.",
+      "São Tomé, apóstolo, que depois de duvidar da ressurreição encontrastes Jesus vivo e confessastes diante dele: Meu Senhor e meu Deus, rogai por nós.",
       "Alcançai-nos a graça de crer sem ter visto, de vencer as dúvidas pela fé e de reconhecer o Senhor nas suas chagas e nos irmãos que sofrem. Fortalecei a fé dos que passam por crises e incertezas. Abençoai o povo da Índia e os cristãos que lá vivem. Apresentai ao Senhor a graça que neste momento vos peço. Amém.",
     ],
   },

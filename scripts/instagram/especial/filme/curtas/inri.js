@@ -42,7 +42,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 620, 1.35], [d, 540, 800, 1]]), u = ease(t / 0.8);
     return monteCruz(c, t, "tarde", 1.15, { placa: 0.001 + 1.2 * u }) + cam(c, faiscas(540, 400, t, 0.7, 12, 240) + [["mulher", 170, 1], ["homem2", 920, -1]].map(([p, x, e], i) => P(p, x, 1240, 1.8, t, { dir: e, olhar: 0.5, cima: 0.6, cara: "triste", pose: "ora", k: i * 3 + 1 })).join(""));
   }, { som: [[0.5, "porta"]] }),
-  Q(4, "Estava em hebraico, em grego e em latim,", (t, d) => {
+  Q(4, "Estava em hebraico, em latim e em grego,", (t, d) => {
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 760, 1.1]]), q = t < d * 0.42 ? 1 : t < d * 0.68 ? 2 : 3;
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 740, 1000, 0.8) + raios(540, 740, 1200, t, 24, 0.3) + `<rect x="494" y="-300" width="92" height="2600" fill="#5f4034"/>` + g(540, 740, 1, tabua19(1.18, 3, q), S(t * 1.4) * 1.2) + clarao(540, 740 + [-150, 20, 150][q - 1], 300, 0.35));
   }, { tr: "funde" }),

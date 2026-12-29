@@ -1,6 +1,6 @@
 # Fontes: Vídeo da Divina Misericórdia (04/04/2027)
 
-- Jo 20,19-31, o Evangelho do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 20,19 “A paz esteja convosco.”, 20,22 “Recebei o Espírito Santo.” e 20,28 “Senhor meu e Deus meu!”. O poder de perdoar os pecados é o versículo 23; os oito dias, o 26.
+- Jo 20,19-31, o Evangelho do dia. As falas entre aspas são letra da nossa Bíblia (`public/biblia/f1`): 20,19 “A paz esteja convosco.”, 20,22 “Recebei o Espírito Santo.” e 20,28 “Meu Senhor e meu Deus!”. O poder de perdoar os pecados é o versículo 23; os oito dias, o 26.
 - Catecismo da Igreja Católica, 1441 e 1461: Cristo confiou aos Apóstolos o ministério da reconciliação, que continua nos bispos e nos padres. https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1420-1532_po.html. Conferido em 26/12/2026.
 - São João Paulo II, homilia na canonização de Santa Faustina (30/04/2000), n. 4: o segundo domingo da Páscoa passa a se chamar, em toda a Igreja, Domingo da Divina Misericórdia. https://www.vatican.va/content/john-paul-ii/pt/homilies/2000/documents/hf_jp-ii_hom_20000430_faustina.html. Conferido em 26/12/2026.
 - Biografia de Santa Faustina no site do Vaticano: polonesa, cozinheira, jardineira e porteira do convento; o diário; o pedido da festa no primeiro domingo depois da Páscoa. https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000430_faustina_en.html. Conferido em 26/12/2026.

@@ -26,7 +26,7 @@ Quando se aproximavam de Jerusalém e de Betânia, perto do monte das Oliveiras,
 
 Muitos estendiam as suas capas no caminho, e outros cortavam ramos das árvores e os espalhavam pelo chão. (Mc 11,8)
 
-uma grande multidão, que tinha vindo para a festa, ouviu dizer que Jesus estava chegando a Jerusalém. Tomaram ramos de palmeira e saíram ao seu encontro, clamando: “Hosana! Bendito seja o Rei de Israel, que vem em nome do Senhor!” (Jo 12,12-13)
+uma grande multidão, que tinha vindo para a festa, ouviu dizer que Jesus estava chegando a Jerusalém. Tomaram ramos de palmeira e saíram ao seu encontro, clamando: “Hosana! Bendito o que vem em nome do Senhor, o Rei de Israel!” (Jo 12,12-13)
 
 Então alguns fariseus que estavam no meio do povo lhe disseram: “Mestre, repreende os teus discípulos.” Ele lhes respondeu: “Eu vos digo: se eles se calarem, as próprias pedras gritarão.” Quando chegou perto e viu a cidade, Jesus chorou sobre ela, dizendo: “Ah, se ao menos neste dia que agora te foi dado também tu conhecesses o que te pode trazer a paz! Mas agora isso está escondido aos teus olhos.” (Lc 19,39-42)
 
@@ -53,7 +53,7 @@ Eis o meu servo, eu o ampararei; o meu escolhido, em quem a minha alma pôs todo
 
 Uma grande multidão de judeus soube que Jesus estava ali, e vieram, não só por causa dele, mas também para ver Lázaro, a quem ele havia ressuscitado dos mortos. Os chefes dos sacerdotes, porém, decidiram matar também Lázaro, (Jo 12,9-10)
 
-“Agora a minha alma está perturbada. E que direi? Pai, livra-me desta hora. Mas foi para padecer nesta hora que eu vim. Pai, glorifica o teu nome.” Então veio uma voz do céu: “Não só já o glorifiquei, como ainda o glorificarei.” [...] “E eu, quando for levantado da terra, atrairei a mim todas as coisas.” (Dizia isto para indicar de que morte havia de morrer.) (Jo 12,27-28.32-33)
+“Agora a minha alma está perturbada. E que direi? ‘Pai, livra-me desta hora’? Mas foi para isso que eu cheguei a esta hora. Pai, glorifica o teu nome.” Então veio uma voz do céu: “Não só já o glorifiquei, como ainda o glorificarei.” [...] “E eu, quando for levantado da terra, atrairei a mim todas as coisas.” (Dizia isto para indicar de que morte havia de morrer.) (Jo 12,27-28.32-33)
 
 ## Terça-feira Santa, 23 de março
 **“Um de vós me há de entregar”** · cerca de 3 min
@@ -62,7 +62,7 @@ O que se vai ver: A sala da ceia à luz das lamparinas, os discípulos se olhand
 
 Ouvi, ilhas, e atendei, povos distantes: o Senhor me chamou desde o ventre; desde o ventre de minha mãe se lembrou do meu nome. Fez da minha boca uma espada afiada; protegeu-me à sombra da sua mão e fez de mim uma flecha escolhida; escondeu-me na sua aljava. [...] E eu disse: “Em vão trabalhei; sem fruto e inutilmente gastei as minhas forças. Contudo, a minha causa está com o Senhor, e a minha recompensa está com o meu Deus.” (Is 49,1-2.4)
 
-“eu sei quem escolhi. Mas é preciso que se cumpra o que diz a Escritura: ‘Aquele que come o pão comigo levantará contra mim o seu calcanhar.’ Desde agora vos digo isto, antes que aconteça, para que, quando acontecer, creiais que eu sou.” [...] Depois de dizer estas palavras, Jesus ficou profundamente perturbado em espírito e declarou: “Em verdade, em verdade vos digo: um de vós me há de entregar.” Os discípulos olhavam uns para os outros, sem saber de quem ele falava. Um dos seus discípulos, aquele a quem Jesus amava, estava recostado à mesa junto ao peito de Jesus. Simão Pedro fez-lhe então um sinal e lhe disse: “Quem é aquele de quem ele fala?” Aquele discípulo, então, reclinando-se sobre o peito de Jesus, perguntou-lhe: “Senhor, quem é?” Jesus respondeu: “É aquele a quem eu der o pão molhado.” E, molhando o pão, deu-o a Judas, filho de Simão Iscariotes. (Jo 13,18-19.21-26)
+“eu sei quem escolhi. Mas é preciso que se cumpra o que diz a Escritura: ‘Aquele que come o pão comigo levantará contra mim o seu calcanhar.’ Desde agora vos digo isto, antes que aconteça, para que, quando acontecer, creiais que eu sou.” [...] Depois de dizer estas palavras, Jesus ficou perturbado em espírito e declarou: “Em verdade, em verdade vos digo: um de vós me há de entregar.” Os discípulos olhavam uns para os outros, sem saber de quem ele falava. Um dos seus discípulos, aquele a quem Jesus amava, estava recostado à mesa junto ao peito de Jesus. Simão Pedro fez-lhe então um sinal, para que perguntasse: “Quem é aquele de quem ele fala?” Aquele discípulo, então, reclinando-se sobre o peito de Jesus, perguntou-lhe: “Senhor, quem é?” Jesus respondeu: “É aquele a quem eu der o pão molhado.” E, molhando o pão, deu-o a Judas, filho de Simão Iscariotes. (Jo 13,18-19.21-26)
 
 Logo depois do bocado, Satanás entrou nele. Jesus então lhe disse: “O que fazes, faze-o depressa.” Mas nenhum dos que estavam à mesa entendeu por que ele lhe dizia isso. Alguns pensavam que, como Judas era quem guardava a bolsa, Jesus lhe tinha dito: “Compra o que precisamos para o dia da festa”, ou que desse alguma coisa aos pobres. Judas, então, recebeu o bocado e saiu imediatamente. E já era noite. Depois que ele saiu, Jesus disse: “Agora o Filho do Homem é glorificado, e Deus é glorificado nele. Se Deus é glorificado nele, também Deus o glorificará em si mesmo, e logo o glorificará.” (Jo 13,27-32)
 
@@ -187,7 +187,7 @@ Os soldados teceram uma coroa de espinhos e a puseram sobre a cabeça dele, e o 
 
 Era objeto de desprezo e o último dos homens, um varão de dores, experimentado nos sofrimentos. (Is 53,3)
 
-Quando os chefes dos sacerdotes e os guardas o viram, gritaram: “Crucifica-o! Crucifica-o!” Pilatos lhes disse: “Tomai-o vós mesmos e crucificai-o, porque eu não encontro nele crime algum.” [...] Entrou outra vez no pretório e disse a Jesus: “De onde és tu?” Mas Jesus não lhe deu resposta alguma. Pilatos então lhe disse: “Não me falas? Não sabes que tenho poder para te crucificar e poder para te soltar?” Jesus respondeu: “Não terias poder algum sobre mim, se não te fosse dado do alto.” [...] Pilatos lhes disse: “Hei de crucificar o vosso rei?” Os chefes dos sacerdotes responderam: “Não temos outro rei senão César.” (Jo 19,6.9-11.15)
+Quando os chefes dos sacerdotes e os guardas o viram, gritaram: “Crucifica-o! Crucifica-o!” Pilatos lhes disse: “Tomai-o vós mesmos e crucificai-o, porque eu não encontro nele crime algum.” [...] Entrou outra vez no pretório e disse a Jesus: “De onde és tu?” Mas Jesus não lhe deu resposta alguma. Pilatos então lhe disse: “Não me falas? Não sabes que tenho poder para te soltar e poder para te crucificar?” Jesus respondeu: “Não terias poder algum sobre mim, se não te fosse dado do alto.” [...] Pilatos lhes disse: “Hei de crucificar o vosso rei?” Os chefes dos sacerdotes responderam: “Não temos outro rei senão César.” (Jo 19,6.9-11.15)
 
 Pilatos viu que não conseguia nada e que o tumulto aumentava cada vez mais. Então mandou trazer água e lavou as mãos diante do povo, dizendo: “Eu sou inocente deste sangue.” [...] Então Pilatos soltou-lhes Barrabás e, depois de mandar açoitar Jesus, entregou-o para ser crucificado. (Mt 27,24.26)
 
@@ -223,11 +223,11 @@ Desde a hora sexta, toda a terra ficou coberta de trevas até a hora nona. Por v
 
 Eu me derramei como água, e todos os meus ossos se desconjuntaram. O meu vigor secou como barro cozido, e a minha língua se colou à minha garganta; (Sl 21(22),15-16)
 
-Depois, sabendo Jesus que tudo estava cumprido, para que se cumprisse uma palavra da Escritura que ainda restava, disse: “Tenho sede.” (Jo 19,28)
+Depois, sabendo Jesus que tudo estava consumado, para que a Escritura se cumprisse plenamente, disse: “Tenho sede.” (Jo 19,28)
 
 Puseram fel na minha comida, e na minha sede me deram vinagre para beber. (Sl 68(69),22)
 
-Depois de tomar o vinagre, Jesus disse: “Tudo está cumprido.” (Jo 19,30)
+Depois de tomar o vinagre, Jesus disse: “Tudo está consumado.” (Jo 19,30)
 
 Jesus deu um grande grito e disse: “Pai, nas tuas mãos entrego o meu espírito.” E, dizendo isso, expirou. (Lc 23,46)
 
@@ -237,7 +237,7 @@ O centurião, que estava bem em frente dele, vendo que Jesus tinha expirado com 
 
 E todo o povo que assistia a esse espetáculo e via o que acontecia ia embora batendo no peito. (Lc 23,48)
 
-Quando chegaram a Jesus e viram que ele já estava morto, não lhe quebraram as pernas. Mas um dos soldados abriu-lhe o lado com uma lança, e imediatamente saiu sangue e água. [...] Porque estas coisas aconteceram para que se cumprisse esta palavra da Escritura: “Não lhe quebrareis osso algum.” E outra passagem da Escritura diz ainda: “Eles verão aquele a quem traspassaram.” (Jo 19,33-34.36-37)
+Quando chegaram a Jesus e viram que ele já estava morto, não lhe quebraram as pernas. Mas um dos soldados abriu-lhe o lado com uma lança, e imediatamente saiu sangue e água. [...] Porque estas coisas aconteceram para que se cumprisse esta palavra da Escritura: “Nenhum dos seus ossos será quebrado.” E outra passagem da Escritura diz ainda: “Eles verão aquele a quem traspassaram.” (Jo 19,33-34.36-37)
 
 Ele mesmo levou os nossos pecados em seu corpo sobre o madeiro, para que, mortos para os pecados, vivamos para a justiça. Por suas chagas fostes curados. (1Pd 2,24)
 
@@ -279,7 +279,7 @@ Pedro e o outro discípulo saíram, então, e foram ao sepulcro. Os dois corriam
 
 Tendo ressuscitado de manhã, no primeiro dia da semana, Jesus apareceu primeiro a Maria Madalena, (Mc 16,9)
 
-Maria, porém, ficou do lado de fora, junto ao sepulcro, chorando. [...] voltou-se para trás e viu Jesus de pé, mas não sabia que era Jesus. Jesus lhe disse: “Mulher, por que choras? A quem procuras?” Ela, pensando que era o jardineiro, disse-lhe: “Senhor, se foste tu que o levaste, dize-me onde o puseste, e eu o levarei.” Jesus lhe disse: “Maria!” Ela, voltando-se, disse-lhe: “Rabôni!” (que quer dizer Mestre). “Mas vai a meus irmãos e dize-lhes que vou para meu Pai e vosso Pai, para meu Deus e vosso Deus.” Maria Madalena foi anunciar aos discípulos que tinha visto o Senhor e que ele lhe tinha dito estas coisas. (Jo 20,11.14-18)
+Maria, porém, ficou do lado de fora, junto ao sepulcro, chorando. [...] voltou-se para trás e viu Jesus de pé, mas não sabia que era Jesus. Jesus lhe disse: “Mulher, por que choras? A quem procuras?” Ela, pensando que era o jardineiro, disse-lhe: “Senhor, se foste tu que o levaste, dize-me onde o puseste, e eu o levarei.” Jesus lhe disse: “Maria!” Ela, voltando-se, disse-lhe: “Rabôni!” (que quer dizer Mestre). “Mas vai a meus irmãos e dize-lhes que subo para meu Pai e vosso Pai, para meu Deus e vosso Deus.” Maria Madalena foi anunciar aos discípulos que tinha visto o Senhor e que ele lhe tinha dito estas coisas. (Jo 20,11.14-18)
 
 Este é o dia que o Senhor fez: regozijemo-nos e alegremo-nos nele. (Sl 117(118),24)
 

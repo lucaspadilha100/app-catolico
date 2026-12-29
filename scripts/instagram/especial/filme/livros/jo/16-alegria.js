@@ -31,7 +31,7 @@ const planos = [
     const c = pan(t, d, 480, 600, 1.06), x = 540 + S(t * 2.2) * 170;
     return quartoNoite(c, t, { luz: 0.6 }) + cam(c, cortina16(t) + clarao(540, 800, 300, 0.35) + papai(x, 1255, 2.2, t, { dir: C(t * 2.2) > 0 ? 1 : -1, anda: "anda", pose: undefined, cara: "surpresa", olhar: 0.6 }) + (LARGO ? quem("idoso", -190, 1225, 2, t, { dir: 1, pose: "ora", cara: "reza" }) + quem("menino", 1210, 1250, 1.95, t, { dir: -1, pose: "maos", cara: "surpresa" }) : ""));
   }, { tr: "funde", som: [[0.1, "passos"]] }),
-  Q16(2, 21, "Mas, depois que o menino nasce,", (t, d) => {
+  Q16(2, 21, "Mas, depois que a criança nasce,", (t, d) => {
     const c = Z(t, d, 1.04, 1.16, 540);
     return casaDentro(c, t) + clarao(540, 820, 900, 0.95) + raios(540, 820, 1000, t, 26, 0.3) + cam(c, leito(t, 540, 1290, 1.9, mamae(540, 1270, 2.15, t, { ...comBebe, cara: "riso", cima: -0.5, olhar: -0.4 })) + papai(150, 1280, 2.25, t, { dir: 1, pose: "peito", cara: [[0, "surpresa"], [0.7, "riso"]], olhar: 0.8 }) + quem("idosa", 950, 1280, 2.1, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }));
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),

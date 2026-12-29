@@ -105,11 +105,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return patioT([540, 780, 1.1], t, "tarde") + op(0.75, nuvensO(t, 330, 9, "#8a5a6a")) + multiplica("#7a5a80", 0.35) + cam(c, clarao(700, 860, 460, 0.6) + turma(t, [["joao", 140, 1300, 2.2, { cara: "triste" }], ["pedro", 370, 1290, 2.15, { cara: "triste", pose: "maos" }], ["andre", -100, 1290, 2.1, { cara: "triste" }]]) + J3(780, 1310, 2.5, t, { pose: "maos", fala: 1, cara: "triste", olhar: 0.6, cima: 0.3 }));
   }),
-  Q12(27, 27, "Pai, livra-me desta hora.", (t, d) => {
+  Q12(27, 27, "‘Pai, livra-me desta hora’?", (t, d) => {
     const c = chaves(t, [[0, 540, 760, 1], [d, 540, 850, 1.16]]);
     return patioT(c, t, "tarde") + op(0.75, nuvensO(t, 330, 9, "#8a5a6a")) + multiplica("#7a5a80", 0.45) + op(ease((t - 0.2) / 0.8), feixe(540, -200, 540, 1220, 90, 300, 0.9)) + cam(c, clarao(540, 900, 420, 0.8) + J3(540, 1200, 2, t, { ajoelha: 1, pose: "ora", fala: 1, cara: "triste", olhar: 0, cima: [[0, 0.3], [0.5, 0.9]] }));
   }),
-  Q12(27, 27, "Mas foi para sofrer nesta hora que eu cheguei até ela.", (t, d) => {
+  Q12(27, 27, "Mas foi para isso que eu cheguei a esta hora.", (t, d) => {
     const u = ease(t / d), c = [540, lerp(800, 870, u), lerp(1.04, 1.12, u)];
     return patioT(c, t, "tarde") + op(0.6, nuvensO(t, 330, 9, "#8a5a6a")) + multiplica("#a86a70", 0.3) + cam(c, clarao(540, 700, 720, 0.8) + sombraCruz(520, 1130, 1.25, 0.6 * u) + J3(560, 1130, 2, t, { pose: [[0, "maos"], [0.8, "peito"]], fala: [[0, 1], [d - 0.5, 0]], cara: [[0, "triste"], [1.2, "sereno"]], olhar: 0, cima: 0.5 }));
   }, { tr: "funde", som: [[0.5, "vento"]], larga: [540, 860, 0.94] }),
@@ -151,7 +151,7 @@ const planos = [
     return patioT(c, t, "ouro") + clarao(540, 420, 900, 0.8) + cam(c, turma(t, [["menino2", 90, 1300, 2.6, { cara: "riso" }], ["mulher", 310, 1290, 2.3, { cara: "feliz" }], ["homem2", 550, 1290, 2.4, { dir: 1, cara: "surpresa" }], ["idoso", 800, 1290, 2.35, { cara: "feliz", pose: "ora" }], ["menina", 1010, 1305, 2.6, { cara: "riso", pose: "ora" }], ["mulher2", 1240, 1290, 2.3, { cara: "feliz" }], ["homem", -140, 1290, 2.3]], { cima: 0.4 }) + feixe(540, -300, 540, 1400, 300, 900, 0.4));
   }, { som: [[0.3, "coro"]] }),
 
-  Q12(31, 31, "Agora é o julgamento do mundo.", (t, d) => {
+  Q12(31, 31, "Agora é o julgamento deste mundo.", (t, d) => {
     const u = ease(t / d), c = [540, 760, lerp(1.08, 1, u)];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 120, 1500), 0.12) + cam(c, clarao(lerp(-300, 240, u), 380, 1100, 1) + raios(lerp(-300, 240, u), 380, 1500, t, 30, 0.4) + mundo(540, 760, 330, t, { s: 0.001 }) + `<clipPath id="mu12"><circle cx="540" cy="760" r="331"/></clipPath><g clip-path="url(#mu12)">${escuro(lerp(60, 420, u), 560, lerp(330, 760, u), 0.92)}</g>`);
   }, { tr: "funde", musica: "tenso", som: [[0.3, "sombra"]] }),

@@ -18,6 +18,6 @@ const planos = [
   K(5, "lavando a louça,", casaDe(0), (t) => P("mulher", 360, 1265, 2.6, t, { cara: "reza", olhar: 0.5, pose: "oferece" }) + piaDeCozinha(t), { z: [1.12, 1, 640, 900], tr: "desliza", som: [[0.05, "agua"]] }),
   K(5, "na hora de um susto.", campo("tempestade"), (t) => rajadaDoce(t) + P("menino", 540, 1500, 4.3, t, { cara: "surpresa", cima: 0.4, pose: "peito", balanca: 1 }), { z: [1, 1.12, 540, 760], tr: "desliza", som: [[0.05, "trovao"]] }),
   K(6, "Escolha uma e repita o dia todo:", (c, t) => colinas(c, t, t < 0.8 ? "madrugada" : t < 1.6 ? "dia" : "noite"), (t) => (t < 1.6 ? solNoCeu(200 + t * 260, 640 - 120 * S(t * 2), 62, t) : lua(820, 520, 74)) + anda("menina", 180, 760, 1300, 2.8, t, 2.8, { cara: "riso", fala: 1 }), { tr: "funde", som: [[0.1, "passos"]] }),
-  K(6, "“Senhor meu e Deus meu!”", nave(ALVO), (t) => eleva(t) + povo(t, [["mulher2", 170, 1.6], ["homem", 910, 1.6]], () => ({ cara: "reza", cima: 0.6, pose: "ora" }), 1300), { z: [1, 1.12, 540, 640], tr: "luz", som: [[0.1, "coro"]] }),
+  K(6, "“Meu Senhor e meu Deus!”", nave(ALVO), (t) => eleva(t) + povo(t, [["mulher2", 170, 1.6], ["homem", 910, 1.6]], () => ({ cara: "reza", cima: 0.6, pose: "ora" }), 1300), { z: [1, 1.12, 540, 640], tr: "luz", som: [[0.1, "coro"]] }),
   { f: 7, ...fecho((t) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + P("jesus", 540, 1420, 2.8, t, { cara: "feliz", pose: "abre" }), "Orações curtas e longas no app."), t: "Jesus, eu confio em vós!" },
 ];

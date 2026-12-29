@@ -84,7 +84,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return patio(c, t, "ouro") + clarao(540, 700, 1000, 0.9) + cam(c, plateia(t, 1040, 1070) + J(540, 1200, 2.6, t, { pose: "peito", fala: 1, olhar: 0 }) + G(t, [["avozinha", 140, 1200, 2, { cara: [[0, "surpresa"], [0.9, "riso"]], cima: 0.2, pose: "maos" }], ["levita", 940, 1200, 2, { cara: "surpresa", pose: "peito" }], [4, -100, 1210, 2, { cara: "surpresa" }], [1, 1190, 1210, 2, { pose: "queixo" }]]));
   }, { tr: "luz", pausa: 0.7 }),
-  V(8, 26, "Tenho muitas coisas para vos dizer e muito de que vos condenar.", (t, d) => {
+  V(8, 26, "Tenho muitas coisas para dizer e para julgar a vosso respeito.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), n = 11;
     return tesouro(c, t, "dia", { cofres: [] }) + cam(c, vezes(n, (i) => { const u = pop(t, 0.15 + i * 0.17, 0.45), l = i % 2 ? 1 : -1, k = Math.floor(i / 2); return g(540 + l * (300 + (k % 3) * 110), 1180 - Math.floor(k / 3) * 120 - (k % 3) * 60, 1.5 * u, rolinho(1, l * 6 + k * 4, k % 2 ? "#d9a858" : "#c98f48")); }) + J(540, 1200, 2.4, t, { pose: "ombrinhos", fala: 1, cara: "serio", olhar: S(t * 2) * 0.6 }) + G(t, [[2, -230, 1200, 2, { cima: 0.2, cara: "surpresa" }], [3, 1310, 1200, 2, { cima: 0.2, cara: "surpresa" }]]));
   }, { tr: "funde", musica: "sereno", som: [[0.4, "batida"], [1.4, "batida"]] }),
@@ -92,11 +92,11 @@ const planos = [
     const u = ease(t / 0.9);
     return ceu("ouro") + doAlto(t, 540, u, 400, 440) + monte(1090, 50, 1, "#d6b264") + monte(1160, 30, 2, "#c79f50") + g(200, 1130, 0.9, oliveira(t, 1, OLIVA.ouro)) + g(-240, 1130, 1.1, oliveira(t, 2, OLIVA.ouro)) + g(1320, 1130, 1.1, oliveira(t, 3, OLIVA.ouro)) + J(540, 1220, 2, t, { pose: "ora", cara: "feliz", cima: 0.8 }) + g(820, 1230, 1.1, vira(pomba(t)));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  V(8, 26, "e o que eu digo no mundo", (t, d) => {
+  V(8, 26, "e o que ouvi dele", (t, d) => {
     const c = chaves(t, [[0, 420, 800, 1.06], [d, 640, 800, 1.06]]);
     return rua8(c, t, "ouro") + cam(c, J(280, 1200, 2.4, t, { pose: "conta", fala: 1, cara: "riso", olhar: 0.7, cima: -0.2 }) + G(t, [["menina2", 560, 1250, 2, { pose: "maos", cara: "riso", cima: 0.4 }], ["menino", 740, 1260, 2, { cara: "surpresa", cima: 0.4 }], ["rute", 930, 1195, 2.1, { cara: "riso" }], ["ze", 1150, 1200, 2.1], ["avo", 1350, 1210, 2], ["*joao", 30, 1190, 2], ["*tome", -180, 1200, 2]]));
   }, { tr: "funde", som: [[0.7, "risada"]] }),
-  V(8, 26, "é o que aprendi dele.”", (t, d) => {
+  V(8, 26, "é o que eu digo ao mundo.”", (t, d) => {
     const c = [540, lerp(800, 740, ease(t / d)), 1.1];
     return campo(c, t, "madrugada") + doAlto(t, 540, 0.8, 330, 340) + cam(c, g(140, 1160, 1.5, oliveira(t, 0, OLIVA.madrugada)) + baixo("jesus", 540, 1220, 2.3, t, { pose: "ora", cara: [[0, "reza"], [0.9, "feliz"]], cima: 0.7 }) + g(850, 1240, 1.2, vira(ovelha(t * 0.4))) + g(1230, 1160, 1.4, oliveira(t, 2, OLIVA.madrugada)));
   }, { tr: "luz", som: [[0.3, "vento"]], pausa: 0.6 }),

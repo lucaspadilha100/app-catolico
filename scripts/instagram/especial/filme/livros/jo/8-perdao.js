@@ -54,7 +54,7 @@ const planos = [
     const u = ease(t / d);
     return patio([540, 760, 1.35], t, "dia") + ch(2, 230, 1500 - 20 * u, 3, t, { cara: "serio", olhar: 0.6, cima: -0.1, tomba: 5 * u }) + ch(3, 860, 1500 - 20 * u, 3, t, { dir: -1, cara: "serio", olhar: 0.6, tomba: 5 * u }) + ch(1, 540, lerp(1540, 1500, u), 3.5, t, { cara: "serio", fala: [[0, 1], [d * 0.8, 0]], cima: -0.1, pose: "maos" }) + ch(4, -260, 1480, 2.9, t, { cara: "serio", olhar: 0.7 }) + ch(0, 1350, 1480, 2.9, t, { dir: -1, cara: "serio", olhar: 0.7 });
   }, { pausa: 0.8 }),
-  V(6, 6, "Os judeus diziam isso para pôr Jesus à prova", (t, d) => {
+  V(6, 6, "Eles diziam isso para pôr Jesus à prova", (t, d) => {
     const c = chaves(t, [[0, 420, 790, 1.12], [d, 600, 790, 1.04]]), v = ease((t - 0.8) / 0.5);
     return portico(c, t, "dia") + cam(c, clarao(930, 820, 300, 0.5) + J(930, 1180, 1.8, t, { pose: "maos", olhar: 0, cara: "feliz" }) + coluna(560, 1200, 1000, 150, PAL.dia) + ch(3, lerp(540, 405, v), 1210, 2.15, t, { pose: "queixo", cara: "serio", olhar: 0.9, k: 5 }) + coluna(560, 1230, 1040, 176, PAL.dia) + ch(2, 110, 1225, 2.3, t, { pose: "cochicha", fala: 1, cara: "serio", olhar: 0.7 }) + ch(4, -220, 1210, 2.2, t, { pose: "ouvido", cara: "serio", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "sombra"]] }),

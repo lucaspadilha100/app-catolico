@@ -1,6 +1,6 @@
 // partes: 20-respiros 20-manha 20-maria 20-cenaculo 20-tome ../ss/pascoa-corrida ../ss/pascoa-madalena ../ss/pascoa-cenaculo
 const R = PARTES["20-respiros"], CONFISSAO = PARTES["20-cenaculo"].at(-1);
-// a voz para depois de "Maria!", "Mestre" e "Senhor meu e Deus meu!"
+// a voz para depois de "Maria!", "Mestre" e "Meu Senhor e meu Deus!"
 const comPausa = (l, ...ps) => l.map((p) => { const q = ps.find(([txt]) => p.t.includes(txt)); return q ? { ...p, pausa: q[1] } : p; });
 const MADALENA = { 4: { t: "Depois de dizer isso, olhou para trás e viu Jesus de pé," }, 14: { t: "Mas vai aos meus irmãos e dize-lhes" }, 11: { musica: "gloria" } };
 const noCenaculo = PARTES["pascoa-cenaculo"].findIndex((p) => p.t === "os pecados lhes serão perdoados;");
@@ -23,8 +23,8 @@ const planos = [
   ...trecho("20-cenaculo", 19, 20),
   ...trecho("pascoa-cenaculo", 20, 23, { ajustes: { [noCenaculo]: { d: CONFISSAO.d } } }),
   respiro(2.8, R[3].d, { k: 3, som: [[0.4, "vento"]] }),
-  ...comPausa(trecho("20-tome", 24, 25), ["não crerei", 0.8]),
+  ...comPausa(trecho("20-tome", 24, 25), ["não vou crer", 0.8]),
   respiro(2.4, R[4].d, { k: 4, som: [[0.3, "passaros"]] }),
-  ...comPausa(trecho("20-tome", 26, 31), ["Deus meu", 1.2]),
+  ...comPausa(trecho("20-tome", 26, 31), ["meu Deus", 1.2]),
   fimDoCapitulo((t, d) => R[0].d(t + 2, d + 2, 540), "Continua no capítulo 21"),
 ];

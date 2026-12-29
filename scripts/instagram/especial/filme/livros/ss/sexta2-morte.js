@@ -53,15 +53,15 @@ const planos = comPausas([
     clarao(760, 880, 380, 0.6) + g(760, 1005, 1.25, jarra2("#b5673f", 1), 84) + `<circle cx="908" cy="${n1(lerp(985, 1010, cl(t / 0.8)))}" r="${n1(11 * (1 - cl((t - 0.6) / 0.5)))}" fill="#7fc4e8"/>`,
   ]), { pausa: 1 }),
 
-  V2("Jo 19,28", "Depois disso, Jesus sabia que tudo já estava cumprido.", (t, d) => {
+  V2("Jo 19,28", "Depois disso, Jesus sabia que tudo já estava consumado.", (t, d) => {
     const c = [540, 780, lerp(1.1, 1, t / d)], u = ease(t / d);
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 620, 760, 0.6) + vezes(5, (i) => { const q = ease((t - i * 0.22) / 0.7), a = -PI * (0.1 + 0.2 * i); return op(q, rolo2(t + i, 540 + C(a) * 480, 760 + S(a) * 400, 0.42, q, 4)); }) + cruz2(540, 1130, 0.9, t, { ...MADE, cabeca: 4 }));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
-  V2("Jo 19,28", "E, para se cumprir uma palavra da Escritura", (t, d) => {
+  V2("Jo 19,28", "E, para se cumprir plenamente a Escritura,", (t, d) => {
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 740, 700, 0.95) + raios(540, 740, 900, t, 22, 0.25) + rolo2(t, 540, 740, 1.6, ease(t / (d * 0.6)), 6));
   }, { tr: "funde" }),
-  V2("Jo 19,28", "que ainda restava, ele disse: “Tenho sede.”", (t, d) => {
+  V2("Jo 19,28", "ele disse: “Tenho sede.”", (t, d) => {
     const u = ease(t / d), c = [540, lerp(640, 590, u), lerp(1.35, 1.6, u)];
     return calvario(c, t, "breu", { ...TREVA2, semCidade: 1 }) + cam(c, cruz2(540, 1000, 1.08, t, { ...MADE, cabeca: lerp(12, 3, u) }));
   }, { tr: "funde", pausa: 0.9 }),
@@ -78,7 +78,7 @@ const planos = comPausas([
     const u = ease(t / 0.9), c = [540, 760, lerp(1.02, 1.08, t / d)];
     return calvario(c, t, "breu", { ...TREVA2, treva: 0.6 }) + cam(c, cruz2(540, 1000, 1.1, t, { ...MADE, cabeca: 9 }) + vulto(sold(1, 840, 1150, 1.35, t, { dir: -1, pose: "ergue", cima: 0.7 }), "#0e1026") + g(850, 850, 0.72, vara2(470) + esponja2(-480), lerp(0, -37, u)));
   }, { tr: "funde" }),
-  V2("Jo 19,30", "Jesus disse: “Tudo está cumprido.”", (t, d) => {
+  V2("Jo 19,30", "Jesus disse: “Tudo está consumado.”", (t, d) => {
     const u = ease(t / d), c = [540, lerp(700, 650, u), lerp(1.12, 1.25, u)];
     return calvario(c, t, "breu", { ...TREVA2, treva: 0.75 - 0.35 * u }) + cam(c, clarao(540, 540, 500 + 460 * u, 0.9 * u) + raios(540, 540, 1100 * u, t, 26, 0.35) + cruz2(540, 1000, 1.12, t, { ...MADE, cabeca: lerp(8, 0, u) }));
   }, { tr: "funde", pausa: 1.3, som: [[0.5, "coro"]] }),
@@ -163,7 +163,7 @@ const planos = comPausas([
     const c = [540, 780, lerp(1.02, 1.12, t / d)];
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 80, 1200), 0.1) + cam(c, clarao(540, 740, 700, 0.95) + raios(540, 740, 900, t, 22, 0.25) + rolo2(t, 540, 740, 1.6, ease(t / (d * 0.6)), 5));
   }, { tr: "funde" }),
-  V2("Jo 19,36", "“Não quebrareis nenhum dos seus ossos.”", (t, d) => {
+  V2("Jo 19,36", "“Nenhum dos seus ossos será quebrado.”", (t, d) => {
     const u = ease(t / d), c = [540, 780, lerp(1, 1.08, u)];
     return casaDentro(c, t, { noite: 1 }) + multiplica("#5a4a80", 0.35) + cam(c, clarao(540, 860, 700, 1) + raios(540, 860, 800, t, 22, 0.35 * u) + vulto(P("homem", 60, 1210, 1.9, t, { pose: "ora" }) + P("mulher", 1010, 1210, 1.9, t, { dir: -1, pose: "ora" }) + P("menino", -200, 1220, 1.9, t, { pose: "maos" }) + P("idoso", 1270, 1210, 1.9, t, { dir: -1, pose: "maos" }), "#3a2c50") + g(515, 1180, 3.1, ovelha(t * 0.4)));
   }, { tr: "luz", pausa: 0.9, som: [[0.3, "coro"]] }),

@@ -71,7 +71,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.16, 540, LARGO ? 880 : 900);
     return cenaculo(c, t, { semLampada: 1, luz: 0.35 }) + cam(c, clarao(540, 900, 520, 0.85) + J(540, 1215, 2.2, t, { pose: "peito", cara: "feliz", olhar: [[0, -0.5], [1, 0.5]] }) + G14(t, [["joao", 250, 1220, 1.95, { pose: "ora" }], ["pedro", 830, 1220, 1.95, { pose: "peito" }]]) + toalha(1070, servida(t, 1070)) + g(540, 1062, 1.2, `<rect x="-24" y="${n1(-46 + 14 * t / d)}" width="48" height="${n1(48 - 14 * t / d)}" rx="8" fill="#fbf3df"/>${g(0, -50 + 14 * t / d, 1.1, chama(t))}`));
   }),
-  Q14(9, 26, "Mas o Consolador, o Espírito Santo,", (t, d) => {
+  Q14(9, 26, "Mas o Paráclito, o Espírito Santo,", (t, d) => {
     const u = ease(t / d), c = [540, LARGO ? 840 : 800, lerp(1, 1.08, u)];
     return campo(c, t, "madrugada", { luz: 1 }) + sopro(t, 0.5, "#fff3c8") + pombaDeLuz(t, 540 + S(t * 1.4) * 40, (LARGO ? 560 : 640) + S(t * 2.2) * 20, lerp(1.4, 1.75, u));
   }, { tr: "luz", musica: "gloria", som: [[0, "vento"], [0.3, "coro"]] }),

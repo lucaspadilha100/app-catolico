@@ -15,7 +15,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return pasto(c, t, "ouro", { caminho: 1 }) + lembranca(cam(c, P("mulher2", 1010, 1180, 1.7, t, { dir: -1, pose: "alegria", cara: "riso", k: 3 }) + clarao(330, 860, 500, 0.7) + J(330, 1250, 2.45, t, { pose: [[0, "maos"], [0.4, "estende"]], cara: "feliz", olhar: 0.7, cima: -0.3 }) + paralitico(730, lerp(1330, 1250, ease((t - 0.5) / 0.7)), 2.2, t, { dir: -1, ajoelha: t < 0.9 ? 1 : 0, pose: [[0, "ora"], [1, "alegria"]], cara: [[0, "surpresa"], [0.9, "riso"]], cima: 0.4, olhar: 0.6 }) + g(620, 1300, 1.2, esteira()) + P("homem", 1230, 1210, 1.9, t, { dir: -1, pose: "alegria", cara: "riso", k: 4 })));
   }, { tr: "funde", som: [[0.6, "coro"]] }),
-  cena(32, "32a", "que fiz pelo poder de meu Pai.", (t, d) => {
+  cena(32, "32a", "da parte de meu Pai.", (t, d) => {
     const c = zum(t, d, 1.02, 1.08), n = Math.min(12, Math.floor(t * 8) + 3);
     return pasto(c, t, "ouro", { riacho: 1 }) + feixe(540, -300, 540, 1200, 120, 420, 0.65) + clarao(540, 220, 700, 0.9) + lembranca(cam(c, clarao(540, 860, 460, 0.7) + J(540, 1200, 2.35, t, { pose: "oferece", cara: "feliz", cima: 0.8, mao: g(4, -20, 1.1, pao()) }) + g(250, 1280, 1.3, cestao) + g(830, 1280, 1.3, cestao) + vezes(n, (i) => g((i % 2 ? 250 : 830) + ((i >> 1) % 3 - 1) * 62, 1128 - Math.floor((i >> 1) / 3) * 34, 0.75 * pop(t, (i - 3) / 8, 0.25), pao())) + P("menino", 20, 1270, 2.1, t, { pose: "alegria", cara: "riso", olhar: 0.7 }) + P("menina", 1060, 1270, 2.1, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }) + P("idoso", -190, 1250, 2, t, { pose: "ora", cara: "riso" }) + P("mulher", 1280, 1250, 2, t, { dir: -1, pose: "peito", cara: "riso" })), 0.7);
   }, { som: [[0.3, "coro"]] }),
@@ -100,7 +100,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08), pula = (i) => -Math.abs(S(t * 5 + i)) * 24;
     return pasto(c, t, "ouro") + clarao(540, 780, 800, 0.9) + raios(540, 780, 1100, t, 26, 0.35) + cam(c, J(540, 1180, 2.05, t, { pose: "acolhe", cara: "riso", fala: [[0, 1], [d - 0.5, 0]] }) + paralitico(190, 1240 + pula(0), 2.05, t, { pose: "alegria", olhar: 0.6 }) + curado(890, 1240 + pula(1), 2.05, t, { dir: -1, pose: "alegria", olhar: 0.6 }) + P("menina2", 370, 1300 + pula(2), 2, t, { pose: "alegria", cara: "riso" }) + P("menino", 710, 1300 + pula(3), 2, t, { dir: -1, pose: "alegria", cara: "riso" }) + P("mulher", -70, 1240 + pula(4), 2, t, { pose: "acena", cara: "riso" }) + P("idoso", 1150, 1240 + pula(5), 2, t, { dir: -1, pose: "alegria", cara: "riso" }) + P("idosa", -320, 1240 + pula(6), 2, t, { pose: "ora", cara: "riso" }) + P("homem2", 1400, 1240 + pula(7), 2, t, { dir: -1, pose: "alegria", cara: "riso" }));
   }, { tr: "luz", som: [[0.4, "coro"], [1, "risada"]] }),
-  cena(38, "38", "Assim conhecereis e acreditareis", (t, d) => {
+  cena(38, "38", "Assim sabereis e reconhecereis", (t, d) => {
     const c = zum(t, d, 1.02, 1.12), h = d * 0.4, u = cl((t - h) / 0.45);
     return alpendre([540, 780, 1.25], t, { frio: 0.15 }) + clarao(200, 700, 800, 0.8) + cam(c, comPedra(1, 910, 1280, 2.2, t, { dir: -1, olhar: 0.7, cara: "surpresa" }) + chefe(2, 470, 1340, 2.7, t, { pose: t < h ? "pedraNaMao" : "peito", mao: t < h ? g(4, -10, 0.62, seixo()) : "", cara: [[0, "surpresa"], [h + 0.4, "feliz"]], olhar: [[0, -0.7], [h, -0.7]], cima: 0.5 }) + (t >= h ? g(600, lerp(1040, 1350, u * u), 1.6, seixo(), 200 * u) : "")) + po11(600, 1350, t, h + 0.42, 6, 0.6);
   }, { tr: "funde", som: [[1.3, "batida"]] }),

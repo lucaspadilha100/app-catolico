@@ -25,7 +25,7 @@ const planos = [
     const c = chaves(t, [[0, 400, 800, 1.2], [d, 620, 800, 1.02]]);
     return lembranca(jardimDoTumulo(c, t) + cam(c, sepulcro(960, 1140, 1.15, 1, t, 0.35) + clarao(300, 860, 620, 0.9) + J(300, 1280, 2.6, t, { pose: [[0, "maos"], [0.15, "estica"]], fala: 2, cara: "surpresa", olhar: 0.7 }) + ondas(470, 730, t * 2.2, 5, 1, "#fff6d0")), 0.45);
   }, { tr: "luz", som: [[0.1, "estouro"], [0.6, "coro"]] }),
-  cena("Jo 11,44", "jo44", "No mesmo instante, aquele que tinha morrido saiu,", (t, d) => {
+  cena("Jo 11,44", "jo44", "O morto saiu,", (t, d) => {
     const u = ease((t - 0.3) / (d - 0.5)), c = zum(t, d, 1, 1.12, 540, 880), pulinho = -Math.abs(S(t * 7)) * 14 * (u < 0.98 ? 1 : 0);
     return lembranca(jardimDoTumulo(c, t) + cam(c, sepulcro(520, 1150, 1.45, 1, t, 0.9) + g(0, 0, 1, enfaixado(500, lerp(1150, 1270, u) + pulinho, lerp(1.35, 2, u), t, { tomba: S(t * 7) * 3, olhar: 0 })) + [["idoso", -60, 1], ["mulher2", -260, 1], ["homem", 1200, -1], ["idosa", 1380, -1]].map(([n, x, l], i) => P(n, x, 1300, 2, t, { dir: l, pose: i % 2 ? "peito" : "maos", cara: "surpresa", olhar: 0.7, k: i * 2 })).join("")), 0.4);
   }, { som: [[0.2, "porta"], [0.8, "passos"]] }),

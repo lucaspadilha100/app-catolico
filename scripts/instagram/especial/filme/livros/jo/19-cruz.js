@@ -41,7 +41,7 @@ const planos = [
     const c = chaves(t, [[0, 760, 780, 1.04], [d, 470, 790, 1.04]]);
     return saida2(c, t) + cam(c, clarao(1010, 640, 300, 0.7) + cruz2(1030, 815, 0.3, t, { cabeca: -6 }), 0.5) + cam(c, gente19(6, 560, 1225, 1.75, t, { pose: "maos", olhar: 0.6, cima: 0.5 }) + gente19(0, 800, 1235, 1.8, t, { pose: "noPeito", olhar: 0.6, cima: 0.5 }) + gente19(2, 250, 1230, 1.8, t, { anda: "anda", olhar: 0.6, cima: 0.4 }));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  ...["Ela estava escrita em hebraico,", "em grego", "e em latim."].map((frase, i) => J19(6, 20, frase, (t, d) => {
+  ...["Ela estava escrita em hebraico,", "em grego", "e em grego."].map((frase, i) => J19(6, 20, frase, (t, d) => {
     const c = [540, 740, lerp(1 + i * 0.04, 1.05 + i * 0.04, t / d)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 660, 1000, 1) + raios(540, 660, 1200, t + i * 2, 28, 0.35) + madeiro19 + `<rect x="-900" y="1040" width="2900" height="118" fill="#4a3040"/>` + g(540, 660, 1.16, tabua19(1, i + cl(t / 0.7), i + 1)));
   }, i ? {} : { tr: "funde", som: [[0.2, "coro"]] })),
@@ -58,8 +58,8 @@ const planos = [
     const c = zoom2(t, d, 1.02, 1.08);
     return sala(c, t, "tarde", { vista: "tarde" }) + cam(c, clarao(540, 560, 460, 0.7) + g(540, 480, 0.82, tabua19(1)) + chefe(0, 300, 1400, 2.4, t, { pose: [[0, "maos"], [0.4, "nega"]], fala: 1, cara: "serio", olhar: 0.6, cima: 0.7 }) + chefe(3, 820, 1400, 2.3, t, { dir: -1, pose: "cruzados", olhar: 0.5, cima: 0.7 }));
   }, { tr: "funde" }),
-  J19(7, 21, "mas o que ele diz:", (t, d) => sala([700, 730, 1.5], t, "tarde", { vista: "tarde" }) + clarao(540, 780, 560, 0.4) + chefe(0, 540, 1470, lerp(2.85, 2.95, ease(t / d)), t, { pose: "peito", fala: 1, cara: "serio", olhar: 0.6 })),
-  J19(7, 21, "‘Eu sou rei dos judeus.’”", (t, d) => {
+  J19(7, 21, "mas o que ele disse:", (t, d) => sala([700, 730, 1.5], t, "tarde", { vista: "tarde" }) + clarao(540, 780, 560, 0.4) + chefe(0, 540, 1470, lerp(2.85, 2.95, ease(t / d)), t, { pose: "peito", fala: 1, cara: "serio", olhar: 0.6 })),
+  J19(7, 21, "‘Eu sou o rei dos judeus.’”", (t, d) => {
     const u = ease(t / d);
     return sala([260, 700, 1.7], t, "madrugada", { vista: "tempestade" }) + multiplica("#5a5a88", 0.3) + feixe(540, -200, 540, 1500, 100, 480, 0.35) + clarao(540, 720, 760, 0.95) + op(0.4 * u, raios(540, 700, 1200, t, 28, 0.8)) + jesus2(540, 1470, lerp(2.95, 3.1, u), t, { pose: "amarrado", olhar: 0, cima: 0.1, roupa: PURP19 }) + VEU19;
   }, { tr: "luz", som: [[0.3, "coro"]] }),

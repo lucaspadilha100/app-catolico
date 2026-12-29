@@ -30,11 +30,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return campoTarde([540, 760, 1.1], t) + op(0.8, nuvens(t, 330, 9, "#8a5a6a")) + multiplica("#7a5a80", 0.3) + cam(c, clarao(360, 880, 520, 0.7) + ap("joao", 850, 1290, 2.15, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.7, cima: 0.3 }) + ap("andre", 1130, 1280, 2.1, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.7 }) + J(400, 1300, 2.6, t, { pose: [[0, "peito"], [0.3, "acolhe"]], fala: 1, cara: "triste", olhar: 0.7 }));
   }),
-  cena("Jo 12,27", "jo27", "Pai, livra-me desta hora.", (t, d) => {
+  cena("Jo 12,27", "jo27", "‘Pai, livra-me desta hora’?", (t, d) => {
     const c = zum(t, d, 1.08, 1);
     return campoTarde(c, t) + op(0.8, nuvens(t, 330, 9, "#8a5a6a")) + multiplica("#7a5a80", 0.3) + op(ease((t - 0.2) / 0.8), doCeu(540, 1100, t, 0.8)) + cam(c, clarao(540, 900, 520, 0.7) + ap("joao", 150, 1265, 1.9, t, { pose: "peito", cara: "triste", olhar: 0.7 }) + ap("pedro", 930, 1265, 1.9, t, { dir: -1, pose: "peito", cara: "triste", olhar: 0.7 }) + J(540, 1250, 2.35, t, { pose: "ora", fala: 1, cara: "triste", olhar: 0, cima: [[0, 0.3], [0.5, 0.9]] }));
   }),
-  cena("Jo 12,27", "jo27", "Mas foi para sofrer nesta hora que eu cheguei até ela.", (t, d) => {
+  cena("Jo 12,27", "jo27", "Mas foi para isso que eu cheguei a esta hora.", (t, d) => {
     const u = ease(t / d), c = [540, 780, lerp(1, 1.08, u)];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(700, 640, 700 * u + 200, 0.95) + raios(700, 640, 1000 * u, t, 26, 0.35), 0.4) + cam(c, monte(1000, 40, 1, "#8a4f4a"), 0.35) + cam(c, `<path d="M-1200 1130 Q300 1100 700 880 Q1050 1090 2300 1130 V2400 H-1200Z" fill="#5f3a44"/>` + op(ease((t - 0.4) / 0.9), g(700, 896, 1.1, cruz(1, "#3a2230", "#2a1826"))) + clarao(270, 920, 420, 0.7) + J(270, 1270, 2.4, t, { pose: [[0, "maos"], [0.8, "peito"]], fala: [[0, 1], [d - 0.5, 0]], cara: [[0, "triste"], [1.2, "serio"]], olhar: 0.7, cima: 0.3 }));
   }, { tr: "funde", som: [[0.5, "vento"]] }),

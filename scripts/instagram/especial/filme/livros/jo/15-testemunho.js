@@ -1,7 +1,7 @@
 // inclui: 15-pecas.js
 const Y = LARGO ? 850 : 820;
 const planos = [
-  Q15(1, 26, "Quando vier o Consolador,", (t, d) => {
+  Q15(1, 26, "Quando vier o Paráclito,", (t, d) => {
     const c = zum(t, d, 1, 1.1, 540, LARGO ? 850 : 840), u = ease(t / d);
     return mar(c, t, { ceu: "madrugada", atras: clarao(540, 960, 1000, 1) }) + pombaDeLuz(t, lerp(300, 540, u), lerp(420, 700, u), lerp(0.7, 1.35, u), { r: lerp(130, 180, u) }) + sopro(t, 0.5);
   }, { tr: "luz", musica: "gloria", som: [[0, "vento"], [0.3, "coro"]] }),

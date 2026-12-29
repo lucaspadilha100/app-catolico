@@ -49,11 +49,11 @@ const planos = [
     return campo(c, t, "madrugada", { luz: 0.6 }) + feixe(540, -200, 540, 1260, 80, 330, 0.7) + clarao(540, 100, 700, 0.8) + cam(c, g(240, 1180, 1.1, rocha(1)) + clarao(540, 900, 460, 0.7) + rezando(560, 1235, 2.2, t, { cara: "feliz", olhar: 0.4, cima: 1, pose: "ora" }));
   }, { tr: "luz", som: [[0, "vento"]] }),
   Q14(8, 10, "É o Pai, que está em mim,", (t, d) => cam([540, 740, 1], ceu("noite"), 1) + estrelas(t, 90, 1300) + feixe(540, -200, 540, 1500, 160, 620, 0.9) + clarao(540, 60, 1100, 1) + J(540, 1450, lerp(2.9, 3.1, ease(t / d)), t, { pose: "peito", fala: 1, cara: "feliz", olhar: 0, cima: 0.9 }) + peitoAceso(555, 1430, 2.9, 0.8)),
-  Q14(8, 10, "quem faz as obras.", (t, d) => {
+  Q14(8, 10, "quem faz as suas obras.", (t, d) => {
     const c = zum(t, d, 1.04, 1.16, 540, LARGO ? 850 : 820), q = 0.9;
     return rua(c, t, "dia") + cam(c, clarao(540, 860, 300 + 400 * ease((t - q) / 0.5), 0.9) + J(350, 1235, 2.3, t, { pose: [[0, "leva"], [q, "sobre14"]], cara: "feliz", olhar: 0.7 }) + P("leproso", 700, 1245, 2.1, t, { dir: -1, pose: [[0, "ora"], [q, "peito"]], cara: [[0, "triste"], [q, "riso"]], olhar: 0.7, cima: 0.3, roupa: { faixas: t > q ? 0 : 1, tunica: t > q ? "#e8d3a0" : "#a9a398" } }) + G14(t, [["mulher2", 1010, 1200, 1.75, { pose: [[0, "maos"], [q, "alegria"]], cara: [[0, "surpresa"], [q, "riso"]] }], ["andre", 60, 1200, 1.75, { cara: "feliz" }]]));
   }, { tr: "luz", som: [[0.8, "coro"]] }),
-  Q14(9, 11, "Crede em mim: eu estou no Pai,", (t, d) => {
+  Q14(9, 11, "Crede-me: eu estou no Pai,", (t, d) => {
     const c = zum(t, d, 1, 1.1, 540, LARGO ? 840 : 800), u = 0.5 + 0.5 * ease(t / d);
     return cam(c, ceu("dia"), 0.08) + clarao(540, 560, 1200, u) + raios(540, 560, 1600, t, 34, 0.7 * u) + cam(c, `<path d="M-900 1500 L-300 1190 L80 1290 L540 1040 L1000 1290 L1400 1180 L2100 1500 V2400 H-900Z" fill="#8a86b4"/><path d="M540 1040 L400 1116 L470 1130 L540 1100 L620 1134 L680 1116Z" fill="#fff"/>` + clarao(540, 820, 520, 1) + J(540, 1070, 2, t, { pose: "abre14", cara: "feliz", olhar: 0, cima: 0.7, roupa: VESTE, fala: 1 }) + nuvem(-60, 1180, 1.6) + nuvem(760, 1200, 1.6) + nuvem(-420, 1240, 1.7) + nuvem(1240, 1230, 1.7));
   }, { tr: "luz" }),

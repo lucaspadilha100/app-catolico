@@ -63,7 +63,7 @@ const conteudo: ConteudoDaNovena = {
         { leitura: "JHN 19:16-22" },
         {
           texto:
-            "Sobre a cruz, Pilatos manda escrever, em hebraico, em grego e em latim: Jesus Nazareno, Rei dos judeus. O título que era para ser uma zombaria proclama a verdade a todos os povos. O trono de Jesus é a cruz, e a sua coroa é de espinhos. Cristo exerce a sua realeza atraindo a si todos os homens pela sua morte e ressurreição (CIC 786). Peçamos a graça de reconhecer o nosso Rei no Crucificado.",
+            "Sobre a cruz, Pilatos manda escrever, em hebraico, em latim e em grego: Jesus Nazareno, Rei dos judeus. O título que era para ser uma zombaria proclama a verdade a todos os povos. O trono de Jesus é a cruz, e a sua coroa é de espinhos. Cristo exerce a sua realeza atraindo a si todos os homens pela sua morte e ressurreição (CIC 786). Peçamos a graça de reconhecer o nosso Rei no Crucificado.",
         },
         { linhas: ["Senhor Jesus, Rei coroado de espinhos, reinai sobre nós a partir da vossa cruz e atraí-nos a vós. Amém."] },
       ],

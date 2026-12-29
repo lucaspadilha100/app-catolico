@@ -32,7 +32,7 @@ const planos = [
     const c = zum(t, d, 1.1, 1.02, 560, 790);
     return dentro([620, 780, 1.05], t, { semPanos: 1, luz: 0.8 }) + cam(c, dama(0, 240, 1290, 2.4, t, { ajoelha: 1, pose: [[0, "ombros"], [1, "nosOlhos"]], cara: "triste", lagrima: 1, fala: [[0, 1], [d - 0.6, 0]], olhar: 0.6, cima: [[0, 0.4], [1, -0.4]] }) + anjo(1290, 1065, 1.85, t, { dir: -1, pose: "maos", olhar: 0.7, cima: 0.4, k: 4 }) + anjo(780, 1080, 2, t, { dir: -1, pose: "noPeito", olhar: 0.7, cima: [[0, 0], [1, 0.5]] }) + clarao(-160, 800, 420 * ease(t / d), 0.9));
   }),
-  N20("a", 17, "Jesus lhe disse: “Não me toques,", (t, d) => {
+  N20("a", 17, "Jesus lhe disse: “Não me retenhas,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return canto20([700, 760, 1.15], t) + cam(c, jesus(720, 1300, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.7, "para"]], cara: "feliz", fala: [[0, 0], [0.6, 1]], olhar: 0.7, cima: -0.3, luz: 0.8 }) + dama(0, 225, 1330, 2.25, t, { ajoelha: 1, pose: [[0, "oferece"], [1.1, "noPeito"]], cara: "riso", lagrima: 1, olhar: 0.7, cima: 0.6 }));
   }, { tr: "funde" }),

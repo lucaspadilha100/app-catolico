@@ -10,7 +10,7 @@ const planos = [
     const c = zum(t, d, 1.05, 1.13);
     return atrioFesta(c, t, "ouro") + cam(c, clarao(160, 860, 360, 0.6) + J(150, 1235, 2.2, t, { pose: "prega", cara: "feliz", fala: 1, olhar: 0.7 }) + elenco(t, [["eli", 500, 1245, 2.3, { dir: -1, pose: "ouvido", cara: "surpresa", olhar: 0.7 }], ["dan", 790, 1245, 2.25, { dir: -1, pose: [[0, "peito"], [1.2, "fala7"]], cara: "riso", fala: [[0, 0], [1.2, 1]], olhar: 0.7 }], ["rute", 1030, 1250, 2.1, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }], ["mara", 1280, 1245, 2.05, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }]]));
   }, { tr: "funde" }),
-  V7("b", 40, "“Este homem é mesmo um profeta!”", (t, d) => perto7(t, d, ruaDaFesta([540, 740, 1.35], t, "ouro", { cabanas: [[60, 1130, 1], [1040, 1130, 1]] }), ["dan", "mara", { cara: "riso" }], "eli", { pose: "um", cara: "riso", fala: 1, olhar: [[0, -0.5], [0.8, 0.5]] })),
+  V7("b", 40, "“Este homem é mesmo o Profeta!”", (t, d) => perto7(t, d, ruaDaFesta([540, 740, 1.35], t, "ouro", { cabanas: [[60, 1130, 1], [1040, 1130, 1]] }), ["dan", "mara", { cara: "riso" }], "eli", { pose: "um", cara: "riso", fala: 1, olhar: [[0, -0.5], [0.8, 0.5]] })),
   V7("b", 41, "Outros diziam: “Ele é o Cristo!”", (t, d) => {
     const c = zum(t, d, 1.03, 1.12);
     return ruaDaFesta(c, t, "ouro") + clarao(540, 700, 900, 0.7) + cam(c, elenco(t, [["rute", 330, 1250, 2.4, { pose: "peito", cara: "riso", fala: 1, olhar: 0.6, cima: 0.3 }], ["curado", 700, 1245, 2.4, { dir: -1, pose: "ora", cara: "riso", olhar: 0.6, cima: 0.3 }], ["menina2", 940, 1265, 2.3, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }], ["idosa", 80, 1250, 2.1, { pose: "ora", cara: "riso", olhar: 0.6 }]]) + alas(t, ["homem2", "mulher", "eli", "mulher2"], 1245, 2, { cara: "riso" }));
@@ -129,7 +129,7 @@ const planos = [
     return salaChefes(c, t, "noite") + cam(c, elenco(t, [["nico", 190, 1245, 2.3, { pose: "maos", cara: "sereno", olhar: 0.7 }], ["ch1", 600, 1240, 2.35, { dir: -1, pose: "nega", cara: "triste", fala: 1, olhar: 0.7 }], ["ch3", 890, 1245, 2.25, { dir: -1, pose: "cruzados", cara: "triste", olhar: 0.7 }], ["ch0", 1140, 1245, 2.1, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }], ["g0", -70, 1245, 2.05, { pose: "queixo", cara: "surpresa", olhar: 0.7 }], ["g1", -300, 1245, 2, { pose: "maos", cara: "surpresa", olhar: 0.7 }]]));
   }, { tr: "funde", som: [[0.2, "batida"]] }),
   V7("b", 52, "“Tu também és galileu?", (t, d) => perto7(t, d, salaChefes([540, 740, 1.3], t, "noite"), ["nico", "ch3", { cara: "triste" }], "ch1", { dir: -1, pose: "maos", cara: "surpresa", fala: 1, olhar: 0.7 })),
-  V7("b", 52, "Examina as Escrituras e verás", (t, d) => {
+  V7("b", 52, "Procura bem e verás", (t, d) => {
     const c = zum(t, d, 1.03, 1.12);
     return salaChefes(c, t, "noite") + cam(c, clarao(540, 940, 520, 0.8) + `<rect x="250" y="1110" width="580" height="34" rx="10" fill="#a56d3f"/><path d="M300 1140 V1330 M780 1140 V1330" stroke="#6b4426" stroke-width="30"/>` + quem("ch3", 180, 1240, 2.3, t, { pose: "maos", cara: "surpresa", fala: 1, olhar: 0.8, cima: -0.5 }) + quem("mestre", 900, 1240, 2.3, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.8, cima: -0.5 }) + g(540, 980, 1.15, rolo(t, 1, ease(t / 0.5))) + g(330, 1106, 1.2, lamparina(t)) + quem("nico", -60, 1245, 2.1, t, { pose: "peito", cara: "sereno", olhar: 0.7 }) + quem("ch1", 1130, 1245, 2.1, t, { dir: -1, pose: "cruzados", cara: "triste", olhar: 0.7 }));
   }, { tr: "desliza" }),

@@ -32,7 +32,7 @@ const planos = [
     const x = lerp(250, 760, t / d), c = [lerp(460, 600, t / d), 800, 1.04];
     return encontro(c, t, "tarde", { casas: [-560, -440, -320, -200, -80], oliva: 1050 }) + cam(c, marta(x, 1245, 2.3, t, { anda: "corre", cara: "triste", olhar: 0.7 }) + poeira(t, 0));
   }, { som: [[0.1, "passos"], [0.6, "passos"]] }),
-  Q11(4, "20", "Maria ficou em casa.", (t, d) => {
+  Q11(4, "20", "Maria ficou sentada em casa.", (t, d) => {
     const c = zum(t, d, 1.04, 1.14, 540, LARGO ? 900 : 860);
     return luto(c, t) + cam(c, feixe(800, 560, 480, 1200, 70, 280, 0.3) + ajoelhada(500, 1240, 2.35, 1, P("mulher", 0, 0, 1, t, { k: 2.7, ajoelha: 1, tomba: 4, pose: "ora", cara: "triste", cima: -0.7, lagrima: 1, roupa: MULHER })) + g(860, 1235, 1.4, vela(t)) + clarao(860, 1140, 160, 0.6));
   }, { tr: "funde" }),

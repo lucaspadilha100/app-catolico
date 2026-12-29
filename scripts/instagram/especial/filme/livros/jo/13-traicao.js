@@ -20,7 +20,7 @@ const planos = [
   }, { tr: "luz", som: [[0.2, "passaros"]] }),
   Q13(22, 18, "Mas é preciso que se cumpra o que diz a Escritura:", ve(1, { z: [1, 1.06], em: [540, 860] }), { tr: "funde" }),
   Q13(22, 18, "‘Aquele que come o pão comigo", ve(2, { z: [1.12, 1.02], em: [540, 860] }), { musica: "tenso" }),
-  Q13(22, 18, "se voltará contra mim.’", ve(3, { z: [1.12, 1.02], em: [540, 860] }), { som: [[0.6, "sombra"]] }),
+  Q13(22, 18, "levantou contra mim o calcanhar.’", ve(3, { z: [1.12, 1.02], em: [540, 860] }), { som: [[0.6, "sombra"]] }),
   Q13(23, 19, "Eu vos digo isto agora, antes que aconteça,", ve(4, { z: [0.96, 1.02], em: [540, 860] }), { tr: "funde", musica: "sereno" }),
   Q13(23, 19, "para que, quando acontecer,", (t, d) => {
     const c = [540, lerp(820, 780, t / d), 1.05];
@@ -46,7 +46,7 @@ const planos = [
   }, { som: [[0.1, "coro"]] }),
 
   Q13(25, 21, "Depois de dizer isso,", ve(6, { z: [1.16, 1.06], em: [540, 860] }), { tr: "funde", musica: "tenso" }),
-  Q13(25, 21, "Jesus ficou profundamente", (t, d) => {
+  Q13(25, 21, "Jesus ficou", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 850);
     return mesa3(t, c, clarao(560, 860, 640, 0.85) + turma(t, [["pedro", 880, 1240, 2.1, { cara: "surpresa" }], ["andre", 1120, 1235, 2.05, { cara: "surpresa" }], ["mateus", 0, 1235, 2.05]], { cara: "sereno", olhar: 0.7 }) + J(570, 1250, 2.45, t, { dir: -1, pose: "maos", cara: "triste", olhar: [[0, 0.5], [0.7, 0]], cima: [[0, 0], [0.7, -0.8]] }) + ap("joao", 270, 1250, 2.1, t, { pose: "peito", cara: [[0, "sereno"], [0.8, "triste"]], olhar: 0.7, cima: 0.4 }), { y: 1100 });
   }, {}),
@@ -60,7 +60,7 @@ const planos = [
   Q13(26, 22, "sem saber de quem ele falava.", ve(11, { z: [1.08, 1], em: [540, 860] }), {}),
   Q13(27, 23, "Um dos discípulos, aquele que Jesus amava,", ve(12, { z: [0.96, 1.04], em: [540, 860] }), { tr: "funde", musica: "sereno" }),
   Q13(27, 23, "estava à mesa, encostado ao peito de Jesus.", ve(13, { z: [1.02, 1.08], em: [540, 860] }), { som: [[0.6, "coro"]] }),
-  Q13(28, 24, "Simão Pedro fez um sinal a esse discípulo e lhe disse:", ve(14, { z: [1.08, 1], em: [540, 860] }), { tr: "funde" }),
+  Q13(28, 24, "Simão Pedro fez um sinal a esse discípulo, para que perguntasse:", ve(14, { z: [1.08, 1], em: [540, 860] }), { tr: "funde" }),
   Q13(28, 24, "“Quem é aquele de quem ele está falando?”", ve(15, { z: [0.98, 1.06], em: [540, 860] }), {}),
   Q13(29, 25, "Então esse discípulo se inclinou", (t, d) => sala([540, 760, 1.3], t) + clarao(480, 820, 760, 0.85) + ap("joao", 500, 1450, lerp(3, 3.1, t / d), t, { pose: "peito", cara: "triste", olhar: [[0, -0.7], [0.7, 0.7]], cima: [[0, 0], [0.7, 0.4]] }) + J(1120, 1440, 2.8, t, { dir: -1, pose: "maos", cara: "triste", olhar: 0.3 }), { tr: "funde" }),
   Q13(29, 25, "sobre o peito de Jesus e lhe perguntou:", ve(17, { z: [1.06, 1], em: [540, 860] }), {}),
@@ -72,7 +72,7 @@ const planos = [
   }, {}),
   Q13(31, 26, "Ele molhou o pão e o deu a Judas,", ve(21, { z: [1.02, 1.1], em: [540, 860] }), {}),
   Q13(31, 26, "filho de Simão Iscariotes.", ve(22, { z: [1.1, 1.02], em: [540, 860] }), {}),
-  Q13(32, 27, "Logo depois do pedaço de pão, Satanás entrou em Judas.", ve(23, { z: [1.02, 1.12], em: [540, 860] }), { tr: "funde", som: [[0.4, "sombra"], [0.6, "vento"]] }),
+  Q13(32, 27, "Logo que Judas recebeu o pedaço de pão, Satanás entrou nele.", ve(23, { z: [1.02, 1.12], em: [540, 860] }), { tr: "funde", som: [[0.4, "sombra"], [0.6, "vento"]] }),
   Q13(33, 27, "Jesus lhe disse:", ve(24, { z: [1.02, 1.08], em: [540, 860] }), { tr: "funde" }),
   Q13(33, 27, "“O que fazes, faze depressa.”", ve(25, { z: [0.96, 1.02], em: [540, 860] }), {}),
   Q13(34, 28, "Mas nenhum dos que estavam à mesa entendeu", ve(26, { z: [1.14, 1.04], em: [540, 860] }), { tr: "funde", musica: "caminho" }),

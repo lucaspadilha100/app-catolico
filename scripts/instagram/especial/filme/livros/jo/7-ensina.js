@@ -17,7 +17,7 @@ const planos = [
     const c = chaves(t, [[0, 440, 800, 1.07], [d, 640, 800, 1.07]]);
     return galeriaFesta(c, t, "dia") + cam(c, elenco(t, [["ch0", 210, 1240, 2.3, { pose: "maos", cara: "surpresa", olhar: 0.7 }], ["ch2", 480, 1245, 2.25, { dir: -1, pose: "queixo", cara: "surpresa", fala: fala2(t), olhar: 0.7 }], ["ch1", 760, 1240, 2.3, { pose: "peito", cara: "surpresa", olhar: 0.5 }], ["ch3", 1010, 1245, 2.2, { dir: -1, pose: "coca", cara: "surpresa", fala: fala2(t, 1), olhar: 0.6 }], ["mestre", -80, 1240, 2.1, { pose: "queixo", cara: "surpresa", olhar: 0.7 }], ["eli", -320, 1240, 2, { pose: "maos", cara: "surpresa", olhar: 0.7 }], ["moco", 1270, 1240, 2.1, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 }]]));
   }, { tr: "funde" }),
-  V7("b", 15, "“Como este homem conhece as letras,", (t, d) => {
+  V7("b", 15, "“Como este homem conhece as Escrituras,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return galeria(c, t, "ouro") + cam(c, clarao(540, 700, 520, 0.7) + g(540, 1010, 1.55, pergaminho(1, ease(t / 0.6), vezes(6, (i) => `<path d="M${240 - (i % 2) * 20} ${-130 + i * 52} h${n1(-cl(t * 2.4 - i * 0.22) * (440 - (i % 3) * 60))}" stroke="#8a6a3e" stroke-width="15" stroke-linecap="round" stroke-dasharray="30 24 14 24 44 24"/>`))) + quem("ch0", 130, 1290, 2.2, t, { pose: "maos", cara: "surpresa", fala: 1, olhar: 0.8 }) + quem("ch3", 955, 1290, 2.2, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.8 }));
   }, { tr: "luz" }),
@@ -97,8 +97,8 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return galeriaFesta(c, t, "ouro", { semLuz: 1 }) + cam(c, clarao(540, 820, 620, 0.8) + raios(540, 800, 700, t, 22, 0.25) + g(540, 860 + S(t * 1.6) * 6, 3, tabuas(1)) + `<rect x="330" y="1030" width="420" height="36" rx="8" fill="#e8d3ac"/><path d="M380 1064 H700 L670 1260 H410Z" fill="#d3b98c"/>` + quem("ch0", 130, 1250, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.3 }) + quem("ch2", 950, 1250, 2.2, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.3 }) + alas(t, ["mestre", "eli", "ch1", "ch3"], 1245, 2, { pose: "ora" }));
   }, { tr: "luz" }),
-  V7("b", 23, "Então, por que estais com raiva de mim,", (t, d) => rostoNoTemplo(t, d, "tarde", { j: { pose: "oferece", cara: "triste", olhar: [[0, -0.5], [0.8, 0.5]] } }), { tr: "funde" }),
-  V7("b", 23, "porque curei um homem por inteiro no sábado?", (t, d) => {
+  V7("b", 23, "Então, por que estais com raiva de mim", (t, d) => rostoNoTemplo(t, d, "tarde", { j: { pose: "oferece", cara: "triste", olhar: [[0, -0.5], [0.8, 0.5]] } }), { tr: "funde" }),
+  V7("b", 23, "por eu ter curado um homem por inteiro no sábado?", (t, d) => {
     const c = vai(t, d, 470, 610, 1.06), u = t / d;
     return ruaDaFesta(c, t, "ouro") + cam(c, clarao(lerp(420, 640, u), 900, 460, 0.7) + quem("curado", lerp(400, 640, u), 1240 - Math.abs(S(t * 5)) * 30, 2.45, t, { anda: "corre", pose: "leva7", cara: "riso", olhar: 0.4, cima: 0.4, mao: g(6, -10, 1, esteira7, -10) }) + P("menino", lerp(110, 330, u), 1262, 2.2, t, { anda: "corre", pose: "alegria", cara: "riso", olhar: 0.7 }) + P("mulher2", 1000, 1245, 2.1, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + P("idoso", 1220, 1240, 2.05, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + P("mulher", -160, 1240, 2, t, { pose: "acena", cara: "riso", olhar: 0.7 }));
   }, { tr: "luz", som: [[0.2, "passos"], [0.8, "risada"]] }),

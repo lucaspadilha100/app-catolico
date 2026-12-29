@@ -7,7 +7,7 @@ const planos = [
     const c = zum(t, d, 1.05, 1.2, 540, LARGO ? 850 : 820);
     return praia(c, t, "ouro") + cam(c, clarao(540, 880, 640, 0.8) + J(370, 1235, 2.35, t, { pose: [[0, "maos"], [0.3, "peito"]], fala: 1, cara: "feliz", olhar: 0.7 }) + ap("pedro", 720, 1245, 2.15, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.3 }));
   }, { tr: "luz", som: [[0, "agua"]] }),
-  Q14(1, 15, "guardai os meus mandamentos.", (t, d) => {
+  Q14(1, 15, "guardareis os meus mandamentos.", (t, d) => {
     const c = chaves(t, [[0, 400, LARGO ? 850 : 830, 1.08], [d, 680, LARGO ? 850 : 830, 1.08]]);
     return rua(c, t, "dia") + cam(c, clarao(540, 900, 760, 0.7) + G14(t, [["freira", 110, 1230, 1.95, { pose: "leva", olhar: 0.7, mao: g(6, -10, 0.85, pao()) }], ["idoso", 330, 1240, 1.9, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.7 }], ["jovem", 600, 1230, 1.95, { dir: 1, pose: "leva", mao: g(6, -30, 0.6, jarro("#5f9fb0")), olhar: 0.7 }], ["menina", 810, 1250, 1.95, { dir: -1, pose: "oferece", cara: "riso", olhar: 0.7, cima: 0.4 }], ["pai", 1040, 1225, 1.95, { dir: 1, pose: "abraca", cara: "riso", olhar: 0.7 }], ["avo", 1240, 1235, 1.9, { dir: -1, pose: "abraca", cara: "riso", olhar: 0.7 }], ["menino2", -120, 1245, 1.9, { pose: "acena", cara: "riso" }]]));
   }, { tr: "luz", som: [[0.2, "passaros"]] }),

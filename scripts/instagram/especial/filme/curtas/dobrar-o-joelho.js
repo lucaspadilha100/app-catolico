@@ -20,5 +20,5 @@ const planos = [
   K(6, "Nada de correria nem de meio pulinho!", nave(VERDE), (t) => `<g transform="translate(${n1(-60 + t * 210)} ${n1(-Math.abs(S(t * 7)) * 46)})">` + P("menino", 250, 1290, 2.8, t, { anda: "corre", cara: "riso", olhar: 0.5 }) + `</g>`, { z: [1, 1.05, 540, 880], tr: "corte", som: [[0.1, "passos"], [0.5, "passos"], [0.9, "passos"], [1.3, "risada"]] }),
   K(6, "Quem não consegue se inclina com amor.", nave(VERDE), (t) => { const u = dobra(t, 0.8, 0.9); return sacrarioAoLado(t, 840, 1060, 0.9) + P("idoso", 350, 1240, 2.6, t, { cara: [[0, "feliz"], [1, "reza"]], olhar: 0.4, cima: -0.8 * u, inclina: 8 * u, tomba: 13 * u, pose: "peito" }); }, { z: [1, 1.12, 520, 860], tr: "desliza" }),
   K(7, "No domingo, dobre devagar e diga baixinho:", nave(VERDE), (t) => umJoelho("menina2", 540, 1230, 3.9, t, dobra(t, 0.4, 1), { cara: "feliz", olhar: 0.4, cima: 0.3, pose: "peito" }), { z: [1, 1.1, 540, 900], tr: "funde" }),
-  { f: 7, ...fecho((t, d) => nave(ALVO)([540, 820, 1.06], t) + luzinha(860, 520, t, 1.1) + g(500, 1150, 1.5, sacrarioFechado(t)), "Missas perto de você no app."), t: "“Senhor meu e Deus meu!”" },
+  { f: 7, ...fecho((t, d) => nave(ALVO)([540, 820, 1.06], t) + luzinha(860, 520, t, 1.1) + g(500, 1150, 1.5, sacrarioFechado(t)), "Missas perto de você no app."), t: "“Meu Senhor e meu Deus!”" },
 ];

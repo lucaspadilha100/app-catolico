@@ -177,7 +177,7 @@ const conteudo: ConteudoDoDesafio = {
         { titulo: "Quatro olhares sobre a cruz" },
         {
           texto:
-            "Marcos mostra a Paixão em toda a sua dureza: os discípulos fogem, e Jesus morre com o grito do salmo, meu Deus, por que me abandonaste? (Mc 15,34). Mateus insiste no cumprimento das Escrituras e nos sinais da hora da morte: o véu do Templo se rasga, a terra treme (Mt 27,51). Lucas mostra Jesus que perdoa os que o crucificam (Lc 23,34), promete o paraíso ao ladrão arrependido e morre entregando o espírito nas mãos do Pai (Lc 23,46). João mostra o Senhor que dá a vida livremente: carrega ele mesmo a cruz (Jo 19,17), entrega a mãe ao discípulo amado e, antes de morrer, diz que tudo está cumprido (Jo 19,30). O Catecismo reúne essas palavras de Jesus na cruz, tiradas dos quatro Evangelhos (CIC 2605), e a piedade do povo as medita como as sete palavras.",
+            "Marcos mostra a Paixão em toda a sua dureza: os discípulos fogem, e Jesus morre com o grito do salmo, meu Deus, por que me abandonaste? (Mc 15,34). Mateus insiste no cumprimento das Escrituras e nos sinais da hora da morte: o véu do Templo se rasga, a terra treme (Mt 27,51). Lucas mostra Jesus que perdoa os que o crucificam (Lc 23,34), promete o paraíso ao ladrão arrependido e morre entregando o espírito nas mãos do Pai (Lc 23,46). João mostra o Senhor que dá a vida livremente: carrega ele mesmo a cruz (Jo 19,17), entrega a mãe ao discípulo amado e, antes de morrer, diz que tudo está consumado (Jo 19,30). O Catecismo reúne essas palavras de Jesus na cruz, tiradas dos quatro Evangelhos (CIC 2605), e a piedade do povo as medita como as sete palavras.",
         },
         {
           texto:

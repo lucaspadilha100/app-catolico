@@ -79,7 +79,7 @@ const planos = [
   }, { tr: "luz" }),
   Q13(47, 36, "mas depois me seguirás.”", ve(11, { z: [1.02, 1.12], em: [540, 860] }), { tr: "luz", som: [[0.3, "passos"], [0.6, "coro"]] }),
   Q13(48, 37, "Pedro lhe disse:", ve(12, { z: [1.08, 1.14], em: [540, 860] }), { tr: "funde" }),
-  Q13(48, 37, "“Por que não posso te seguir agora?", ve(13, { z: [0.96, 1.02], em: [540, 860] }), {}),
+  Q13(48, 37, "“Senhor, por que não posso te seguir agora?", ve(13, { z: [0.96, 1.02], em: [540, 860] }), {}),
   Q13(48, 37, "Eu darei a minha vida por ti!”", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 850);
     return caminhoLuz(c, t, 0) + multiplica("#5a5080", 0.3) + cam(c, clarao(420, 900, 520, 0.9) + J(330, 1225, 2.2, t, { pose: "maos", cara: "triste", olhar: 0.7 }) + ap("pedro", 660, 1275, 2.5, t, { pose: [[0, "peito"], [0.4, "acolhe"]], fala: 1, cara: "serio", olhar: 0.7, cima: 0.1 })) + escuro(480, 900, 1500, 0.5) + vento(t, 700, 520, 5);

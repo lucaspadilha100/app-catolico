@@ -144,7 +144,7 @@ const conteudo: ConteudoDoRoteiro = {
         { leitura: "JHN 19:25-30" },
         {
           texto:
-            "Junto à cruz estão Maria, outras mulheres e o discípulo amado. Jesus entrega a sua Mãe ao discípulo e, nele, a todos nós. Depois diz que tudo está cumprido, inclina a cabeça e entrega o espírito. Diante da morte do Senhor, fiquemos em silêncio e agradeçamos o amor que deu a vida por nós.",
+            "Junto à cruz estão Maria, outras mulheres e o discípulo amado. Jesus entrega a sua Mãe ao discípulo e, nele, a todos nós. Depois diz que tudo está consumado, inclina a cabeça e entrega o espírito. Diante da morte do Senhor, fiquemos em silêncio e agradeçamos o amor que deu a vida por nós.",
         },
         { rubrica: "Ajoelhe-se, se puder, e fique um momento em silêncio." },
         { linhas: ["Senhor Jesus, que morrestes para nos dar a vida, nas vossas mãos entregamos a nossa vida e a nossa morte."] },

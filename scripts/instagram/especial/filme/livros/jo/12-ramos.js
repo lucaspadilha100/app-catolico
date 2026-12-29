@@ -29,11 +29,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), T = VISTA[0] ? [540, 330] : [540, 330];
     return vila(c, t, "ouro", { casas: [-560, -260, 1340, 1640] }) + clarao(540, 700, 900, 0.7) + cam(c, plateia(t, 1040, 1120, 3, 0.85, 1.2, { boca: "a", pula: 22 }) + ["menina", "menino", "menina2", "menino2"].map((n, i) => P(n, 160 + i * 255, 1260 + salto((t + i * 0.13) % 0.6, 0, 60, 0.6), 2.5, t, { pose: "ora", cara: "riso", fala: 2, cima: 0.6, olhar: S(t * 3 + i) * 0.5, k: i * 2 })).join("") + comRamo("homem2", -150, 1260, 2.3, t, { fala: 2 }) + comRamo("mulher2", 1230, 1260, 2.3, t, { fala: 2, dir: -1 })) + letreiro("Hosana!", T[0], T[1], 190, t, 0.1, OURO);
   }, { tr: "luz", som: [[0.1, "coro"], [0.5, "risada"]] }),
-  Q12(13, 13, "Bendito seja o Rei de Israel,", (t, d) => {
+  Q12(13, 13, "Bendito o", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return campo([540, 780, 1.15], t, "ouro", { cidade: [250, 850, 0.8] }) + raios(560, 760, 1300, t, 28, 0.4) + cam(c, plateia(t, 1050, 1100, 2, 0.95, 1.15, { boca: "a" }) + montadoL(590, 1340, 2.75, t, { dir: -1, anda: 1, cara: "feliz", pose: [[0, "redea"], [0.6, "bencao"]], olhar: [[0, 0.5], [1, -0.2]] }) + comRamo("idosa", 1090, 1330, 2.3, t, { dir: -1, fala: 1 }) + comRamo("homem", -190, 1330, 2.3, t, { fala: 2, k: 4 }));
   }, { tr: "funde", som: [[0.2, "coro"]] }),
-  Q12(13, 13, "que vem em nome do Senhor!”", (t, d) => {
+  Q12(13, 13, "que vem em nome do Senhor, o Rei de Israel!”", (t, d) => {
     const c = chaves(t, [[0, 540, 900, 1.24], [d, 540, 770, 1.02]]);
     return porta(c, t, "ouro", { luzPorta: 0.9 }) + feixe(540, -200, 540, 1200, 140, 520, 0.5) + cam(c, plateia(t, 1060, 1090, 2, 0.75, 0.9, { boca: "a", pula: 18 }) + montadoL(530, 1210, 1.75, t, { anda: 1, cara: "riso", pose: "redea", olhar: 0.3 }) + vezes(6, (i) => capaNoChao(120 + i * 170, 1240 + (i % 2) * 26, 0.9, CAPAS[i % 7])) + comRamo("mulher", 70, 1290, 2.1, t, { fala: 2 }) + comRamo("menino", 260, 1310, 2.15, t, { fala: 2, k: 3 }) + comRamo("homem2", 1010, 1290, 2.1, t, { dir: -1, fala: 2, k: 5 }) + comRamo("menina", 850, 1310, 2.15, t, { dir: -1, fala: 2, k: 7 })) + bando(200 + t * 120, 380, t, 5, "#fff");
   }, { som: [[0.1, "coro"], [0.7, "passaros"]] }),

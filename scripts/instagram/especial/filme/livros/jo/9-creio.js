@@ -59,7 +59,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.12);
     return portico(c, t, "ouro") + clarao(420, 800, 620, 0.7) + cam(c, J(420, 1215, 2.6, t, { pose: [[0, "maos"], [0.5, "oferece"]], fala: [[0, 0], [0.5, 1]], cara: "serio", olhar: 0.7 }) + ele(120, 1210, 2.15, t, { cara: "feliz", olhar: 0.7 }) + ap("joao", -130, 1205, 2.05, t, { olhar: 0.7 }) + fila(t, [[2, 830, 1205, 2.3, { pose: "cruzados" }], [3, 1080, 1200, 2.25, { pose: "queixo", cara: "triste" }], [1, 1320, 1205, 2.15, {}]]));
   }, { tr: "funde", musica: "sereno" }),
-  V9(8, 41, "“Se fôsseis cegos, não teríeis culpa.", (t, d) => {
+  V9(8, 41, "“Se fôsseis cegos, não teríeis pecado.", (t, d) => {
     const c = zum(t, d, 1.03, 1.12, 540, 840);
     return lembranca9(rua9(c, t, "ouro") + cam(c, muroDaRua(690, 1130, 1700, 240) + clarao(640, 900, 620, 0.8) + J(370, 1215, 2.4, t, { pose: "daMao", cara: "feliz", olhar: 0.7, cima: -0.4 }) + eleSentado(790, 1230, 2.3, t, { dir: -1, pose: "maos", cara: "reza", cima: 0.4 }) + g(1060, 1262, 1.2, tigela(1, 1)) + g(1240, 1240, 1.5, gato(t)) + ap("andre", 60, 1205, 2, t, { olhar: 0.7 }) + ap("filipe", -170, 1205, 2, t, { olhar: 0.7 })));
   }, { tr: "luz" }),

@@ -21,5 +21,5 @@ const planos = [
   K(6, "Tudo bem: Jesus vem do mesmo jeito!", campo("ouro"), (t) => P("jesus", 540, 1240, 2.7, t, { cara: "feliz", pose: "abre" }), { tr: "luz", som: [[0.1, "coro"]] }),
   K(7, "Quando o sininho tocar, olhe para Jesus", nave(ALVO, { semAltar: 0 }), (t) => eleva(t) + P("menina2", 195, 1290, 2.2, t, { cara: "feliz", olhar: 0.6, cima: 0.9, pose: "ora" }), { tr: "sobe" }),
   K(7, "e diga baixinho, como São Tomé:", nave(ALVO), (t) => P("menina2", 540, 1300, 3.6, t, { cara: "reza", cima: 0.2, fala: 1, pose: "ora" }), { tr: "funde" }),
-  { f: 8, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + vivo(540, 1420, 2.6, t), "O Evangelho da Missa no app."), t: "“Senhor meu e Deus meu!”" },
+  { f: 8, ...fecho((t, d) => ceuLuz("ouro", 700, 900)([540, 820, 1.06], t) + vivo(540, 1420, 2.6, t), "O Evangelho da Missa no app."), t: "“Meu Senhor e meu Deus!”" },
 ];

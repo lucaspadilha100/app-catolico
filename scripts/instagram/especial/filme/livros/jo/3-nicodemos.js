@@ -59,7 +59,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 790, 1.02], [d, 480, 790, 1.12]]);
     return terraco(c, t) + cam(c, sentados(t, { fala: [[0, 0], [0.9, 1]], pose: [[0, "maos"], [0.8, "bencao"]], olhar: 0.7 }, { pose: "maos", olhar: 0.7, cara: "surpresa" }));
   }),
-  V3(9, 5, "quem não renascer da água e do Espírito Santo", (t, d) => {
+  V3(9, 5, "quem não renascer da água e do Espírito", (t, d) => {
     const c = chaves(t, [[0, 540, 800, 1.12], [d, 540, 770, 1]]), u = ease((t - d * 0.4) / 0.7);
     return jordao(c, t, "ouro") + clarao(560, 330, 700 * u, 1) + feixe(560, 200, 600, 1100, 50, 300, 0.6 * u) + cam(c, ap("pedro", 330, 1230, 2.25, t, { pose: "batiza", cara: "feliz", olhar: 0.7, cima: -0.2, mao: concha }) + P("homem", 690, 1235, 2.05, t, { dir: -1, pose: "ora", cara: [[0, "reza"], [d * 0.7, "riso"]], cima: 0.5, roupa: BRANCO3 }) + fio(596, 640, 650, 760, t, 12) + P("mulher", 1010, 1220, 2, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.6 }) + P("menino2", 60, 1260, 2.2, t, { pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.6 })) + (u > 0 ? op(u, g(620, lerp(180, 400, u), 1.35, pombaClara(t, 1.2))) : "");
   }, { tr: "luz", musica: "sereno", larga: [540, 790, 0.92], som: [[0.1, "agua"], [1.1, "coro"]] }),

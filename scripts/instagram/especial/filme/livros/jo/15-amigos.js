@@ -9,7 +9,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.16, 540, Y), q = 0.9;
     return rua(c, t, "dia") + cam(c, clarao(560, 920, 500, 0.7) + quem("jovem", 330, 1240, 2.2, t, { pose: "oferece", cara: "feliz", olhar: 0.7, mao: g(6, 8, 0.8, copo()) }) + g(110, 1225, 1.3, cantaro()) + quem("idoso", 760, 1240, 2.1, t, { dir: -1, pose: "maos", cara: [[0, "triste"], [q, "riso"]], olhar: 0.7, roupa: { tunica: "#b7a994", manto: "#8f8274" } }));
   }, { tr: "luz" }),
-  Q15(2, 15, "Já não vos chamarei servos,", (t, d) => {
+  Q15(2, 15, "Já não vos chamo servos,", (t, d) => {
     const u = ease((t - 0.5) / 0.9), c = zum(t, d, 1.04, 1.14, 540, Y);
     return campo(c, t, "madrugada", { luz: 0.8 }) + cam(c, clarao(540, 900, 640, 0.8) + (u < 0.35 ? apDeJoelhos("pedro", 730, 1240, 2.05, t, { dir: -1, pose: "ora", cara: "triste" }) : ap("pedro", 730, lerp(1330, 1240, u), 2.1, t, { dir: -1, pose: "peito", cara: "feliz", olhar: 0.7, cima: 0.2 })) + J(400, 1240, 2.35, t, { pose: [[0, "leva"], [0.6, "ombro15"]], fala: 1, cara: "feliz", olhar: 0.7, cima: [[0, -0.5], [0.8, 0]] }));
   }, { tr: "funde" }),

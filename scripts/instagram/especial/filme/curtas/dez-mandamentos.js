@@ -76,7 +76,7 @@ const planos = [
     const x = 220 + t * 70, c = [x + 320, 810, 1.02];
     return deserto(c, t, "ouro") + cam(c, clarao(x + 620, 800, 620, 0.9) + P("mulher", x - 60, 1215, 1.9, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + P("homem", x + 130, 1225, 1.9, t, { anda: "anda", cara: "riso", olhar: 0.6, k: 3 }) + P("menina", x + 40, 1290, 1.9, t, { anda: "anda", cara: "riso", olhar: 0.6, k: 6 }) + P("moises", x + 420, 1245, 2.5, t, { anda: "anda", cara: "feliz", olhar: 0.6, cima: 0.2, pose: "lampada", mao: `<path d="M0 -190 V190" stroke="#7d5230" stroke-width="13" stroke-linecap="round"/>` }));
   }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "passos"], [1.6, "passos"]] }),
-  Q(6, "“Se me amais, guardai os meus mandamentos.”", (t, d) => {
+  Q(6, "“Se me amais, guardareis os meus mandamentos.”", (t, d) => {
     const c = zu(t, d, 1, 1.14, 540, 800);
     return casaDentro(c, t, { noite: 1 }) + clarao(540, 760, 760, 0.8) + cam(c, P("jesus", 540, 1245, 2.8, t, { fala: 1, cara: "feliz", olhar: [[0, -0.4], [2, 0.4]], pose: [[0, "peito"], [1.2, "abre"]] }));
   }, { tr: "funde", som: [[0.2, "coro"]] }),

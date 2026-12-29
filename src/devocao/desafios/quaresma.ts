@@ -644,7 +644,7 @@ const conteudo: ConteudoDoDesafio = {
         { leitura: "JHN 19:25-30" },
         {
           texto:
-            "Junto da cruz estão Maria e o discípulo amado. Jesus dá a sua mãe por mãe ao discípulo (CIC 964), diz que tudo está cumprido e entrega o espírito. Hoje não há missa: a Igreja celebra a Paixão do Senhor e adora a cruz.",
+            "Junto da cruz estão Maria e o discípulo amado. Jesus dá a sua mãe por mãe ao discípulo (CIC 964), diz que tudo está consumado e entrega o espírito. Hoje não há missa: a Igreja celebra a Paixão do Senhor e adora a cruz.",
         },
         semanaSanta,
         viaSacra,

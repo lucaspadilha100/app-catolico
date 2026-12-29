@@ -76,8 +76,8 @@ const planos = [
     const u = ease(t / d), c = [540, 790, 1.06];
     return sala(c, t, "madrugada", { vista: "tempestade" }) + cam(c, clarao(300, 780, 520, 0.7) + coroado(300, 1230, 2.4, t, { olhar: 0.4 }) + pilatos(lerp(900, 800, u), 1230, 2.4, t, { dir: -1, anda: t < 1.2 ? "anda" : 0, pose: t < 1.2 ? undefined : "maos", fala: [[0, 0], [1.6, 1]], cara: "surpresa", olhar: 0.7 }));
   }, { tr: "funde" }),
-  S1(164, 164, "Jo 19,10", "Não sabes que tenho poder para te crucificar", (t, d) => sala([660, 740, 1.5], t, "madrugada", { vista: "tempestade" }) + g(210, 1390, [1.5, 1.4], `<path d="M-26 60 V-560 H26 V60Z M-210 -470 H210 V-420 H-210Z" fill="#17122a" opacity=".4"/>`, -5) + pilatos(620, 1460, 2.95, t, { dir: -1, pose: [[0, "peito"], [1.1, "pare"]], fala: 1, cara: "bravo", olhar: 0.7 }), { som: [[1.2, "sombra"]] }),
-  S1(165, 164, "Jo 19,10", "e poder para te soltar?”", (t, d) => {
+  S1(164, 164, "Jo 19,10", "Não sabes que tenho poder para te soltar", (t, d) => sala([660, 740, 1.5], t, "madrugada", { vista: "tempestade" }) + g(210, 1390, [1.5, 1.4], `<path d="M-26 60 V-560 H26 V60Z M-210 -470 H210 V-420 H-210Z" fill="#17122a" opacity=".4"/>`, -5) + pilatos(620, 1460, 2.95, t, { dir: -1, pose: [[0, "peito"], [1.1, "pare"]], fala: 1, cara: "bravo", olhar: 0.7 }), { som: [[1.2, "sombra"]] }),
+  S1(165, 164, "Jo 19,10", "e poder para te crucificar?”", (t, d) => {
     const c = [480, 790, lerp(1.1, 1.16, t / d)];
     return sala(c, t, "madrugada", { vista: "tempestade" }) + cam(c, clarao(300, 780, 520, 0.7) + coroado(300, 1230, 2.4, t, { olhar: 0.5 }) + pilatos(740, 1230, 2.4, t, { dir: -1, pose: "leva", fala: 1, olhar: 0.7, cima: -0.4 }));
   }, { pausa: 0.5 }),

@@ -49,7 +49,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.14, 540, Y);
     return cam(c, ceu("noite"), 0.08) + estrelas(t, 110, 900) + cam(c, monte(1060, 40, 1, "#4d5a94"), 0.5) + cam(c, `<path d="M-900 1130 Q300 1100 2100 1140 V2400 H-900Z" fill="#33406e"/>` + clarao(560, 920, 560, 0.8) + P("homem", 440, 1240, 2.3, t, { pose: "oferece", cara: "reza", tomba: S(t * 2) * 2, roupa: { tunica: "#f1e3bd", manto: "#7a4a9a", faixa: OURO, cabelo: "#a5622c", pele: 0 } }) + g(440, 1240 - 288 * 2.3, 1, `<path d="M-62 26 L-66 -30 L-32 -6 L0 -44 L32 -6 L66 -30 L62 26Z" fill="${OURO}" stroke="#a8762a" stroke-width="6" stroke-linejoin="round"/>`) + g(690, 985, 1.15, harpa15(t)) + g(880, 1262, 1.25, ovelha(t)));
   }, { tr: "luz" }),
-  Q15(4, 25, "‘Eles me odiarão sem motivo.’", (t, d) => {
+  Q15(4, 25, "‘Eles me odiaram sem motivo.’", (t, d) => {
     const c = zum(t, d, 1.03, 1.2, 540, Y);
     return campo(c, t, "tarde", { semArvore: 1, luz: 0.8 }) + cam(c, clarao(540, 900, 640, 0.9) + J(540, 1240, 2.6, t, { pose: "carrega", cara: "triste", olhar: 0, cima: -0.3 }) + g(560, 1085, 1.35, cordeiro15(t)));
   }, { tr: "funde", musica: "noite", pausa: 0.9 }),

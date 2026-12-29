@@ -47,7 +47,7 @@ const planos = [
     return casa1(c, t) + cam(c, clarao(540, 840, 620, 0.85) + [["tiago", 60, 1], ["joao", 240, 1], ["pedro", 960, -1], ["bartolomeu", 1130, -1], ["tadeu", -130, 1], ["menor", 1310, -1]].map(([n, x, e], i) => ap(n, x, 1165 - (i % 2) * 8, 1.75, t, { dir: e, pose: i % 2 ? "peito" : "maos", cara: "riso", olhar: 0.7 })).join("") + J(430, 1180, 2.05, t, { pose: "poeOmbro", cara: "riso", olhar: 0.7 }) + lazaro(735, 1175, 1.95, t, { dir: -1, pose: "maos", cara: "riso", fala: [[0, 1], [1, 0]], olhar: 0.7 }) + tabua(1060, comida(t, 1060)));
   }, { som: [[0.4, "risada"]] }),
 
-  Q12(3, 3, "Então Maria pegou uma medida de perfume", outra(CEIA[3].d, { z: [1.02, 1.14], em: [520, 830] }), { tr: "funde", som: [[0.2, "vento"]] }),
+  Q12(3, 3, "Então Maria pegou uma libra de perfume", outra(CEIA[3].d, { z: [1.02, 1.14], em: [520, 830] }), { tr: "funde", som: [[0.2, "vento"]] }),
   Q12(3, 3, "de nardo puro, muito caro.", (t, d) => {
     const c = zum(t, d, 1, 1.07);
     return casa1([540, 700, 1.6], t) + multiplica("#8a6a9a", 0.35) + clarao(560, 860, 760, 0.95) + cam(c, [-300, -60, 1010, 1240].map((x, i) => g(x, 1260, 2.3, nardo(t, i))).join("") + ela(500, 1470, 3.05, t, { pose: "abraca", cara: [[0, "feliz"], [1, "reza"]], olhar: 0.5, cima: -0.4 }) + g(735, 1130, 1.65, frasco(), 8 + S(t * 2) * 3) + aroma(770, 900, t, 5, 200) + faiscas(690, 1000, t, 0.2, 14, 260));
@@ -117,7 +117,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.13);
     return rua(c, t, "ouro", 0) + cam(c, clarao(540, 880, 560, 0.7) + P("idosa", 150, 1250, 2.1, t, { pose: "ora", cara: "surpresa", olhar: 0.7 }) + P("homem", 900, 1250, 2.15, t, { dir: -1, pose: "peito", cara: "surpresa", olhar: 0.7 }) + P("homem2", 1110, 1240, 2.05, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + P("mulher2", -60, 1240, 2.05, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + lazaro(520, 1265, 2.5, t, { pose: [[0, "peito"], [0.7, "acolhe"]], fala: 1, cara: "riso", olhar: [[0, -0.6], [0.9, 0.6]] }));
   }, { tr: "luz", musica: "caminho", som: [[0.4, "risada"]] }),
-  Q12(11, 11, "muitos se afastavam dos judeus", (t, d) => {
+  Q12(11, 11, "muitos judeus se afastavam", (t, d) => {
     const c = chaves(t, [[0, 400, 800, 1.12], [d, 640, 800, 1.04]]), x = t * 95;
     return rua(c, t, "tarde", 0.3) + cam(c, [[1, 40, 1.7], [4, -120, 1.65], [0, 200, 1.75]].map(([i, X, s]) => cchefe(i, X, 1190, s, t, { pose: i ? "peito" : "queixo", cara: "triste", olhar: 0.7 })).join("") + [["mulher", 0], ["homem", 250], ["menino", 460], ["idoso", 700], ["mulher2", 950]].map(([n, X], i) => P(n, 330 + X + x, 1235 + (i % 2) * 22, n === "menino" ? 2.1 : 2, t, { anda: "anda", cara: "feliz", olhar: 0.7, k: i * 2 })).join(""));
   }, { som: [[0.2, "passos"], [1, "passos"]] }),

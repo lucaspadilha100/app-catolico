@@ -44,7 +44,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.09);
     return pretorio([420, 740, 1.3], t, "dia") + sombrear(0.25) + cam(c, clarao(860, 820, 460, 0.65) + chefes18(t, 420, 1300, 2.4, (k) => ({ pose: k ? "maos" : [[0, "maos"], [0.7, "oferece"]], fala: k ? 0 : [[0, 0], [0.7, 1]] })) + calmo18(880, 1300, 2.4, t, { dir: -1, olhar: 0.1, cima: -0.3 }));
   }, { tr: "funde" }),
-  J18(4, 30, "nós não o entregaríamos a ti.”", (t, d) => pretorio([700, 740, 1.4], t, "dia") + sombrear(0.2) + chefe(1, 330, 1430, 2.65, t, { pose: "acolhe1", fala: 1, olhar: 0.7, cima: 0.3 }) + um(0, 800, 1420, 2.5, t, { dir: -1, cara: "triste", pose: "maos", olhar: [[0, 0.6], [1, 0]], cima: [[0, 0], [1, -0.6]] })),
+  J18(4, 30, "nós não o teríamos entregado a ti.”", (t, d) => pretorio([700, 740, 1.4], t, "dia") + sombrear(0.2) + chefe(1, 330, 1430, 2.65, t, { pose: "acolhe1", fala: 1, olhar: 0.7, cima: 0.3 }) + um(0, 800, 1420, 2.5, t, { dir: -1, cara: "triste", pose: "maos", olhar: [[0, 0.6], [1, 0]], cima: [[0, 0], [1, -0.6]] })),
 
   J18(5, 31, "Pilatos lhes disse: “Levai-o vós mesmos", (t, d) => {
     const c = zum(t, d, 1.08, 1.02);

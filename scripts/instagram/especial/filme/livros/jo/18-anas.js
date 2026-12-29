@@ -96,16 +96,16 @@ const planos = [
   J18(8, 17, "“Tu também não és um dos discípulos deste homem?”", (t, d) => perto1(t) + clarao(300, 860, 620, 0.5) + criada(540, 1450, lerp(2.95, 3.15, ease(t / d)), t, { pose: [[0, "queixo"], [1, "acolhe"]], cara: "surpresa", fala: [[0, 1], [d - 0.4, 0]], olhar: 0.7, tomba: 3 })),
   J18(8, 17, "Ele respondeu: “Não sou.”", (t, d) => perto1(t, { x: 420 }) + multiplica("#5a5490", 0.2) + clarao(860, 1000, 560, 0.4) + pedro(540, 1470, lerp(3, 3.15, ease(t / d)), t, { pose: [[0, "peito"], [0.9, "nega"], [2, "abraca"]], fala: [[0, 0], [0.9, 1], [d - 0.3, 0]], olhar: [[0, -0.6], [1, 0.5]], cima: [[0, 0], [1.6, -0.6]] })),
 
-  J18(9, 18, "Os servos e os guardas estavam de pé junto ao fogo,", (t, d) => {
+  J18(9, 18, "Os servos e os guardas tinham acendido um fogo,", (t, d) => {
     const y = VISTA[0] ? 90 : 0, c = chaves(t, [[0, 600, 700 + y, 1.02], [d, 520, 790 + y, 1.1]]);
     return patio1(c, t, { lua: [180, 260, 56] }) + cam(c, calor18(t) + [[0, 60, 1], [4, 1020, -1], [2, 1230, -1], [3, -150, 1], [1, 270, 1], [2, 820, -1]].map(([i, x, l], k) => servo18(i === 2 && k === 5 ? 0 : i, x, 1180 + (k > 3 ? 40 : 0), 1.8, t, { dir: l, pose: "aquece18", olhar: 0.6, cima: -0.3 })).join("") + g(545, 1195, 1.05, brasas18(t)));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  J18(9, 18, "porque fazia frio, e se aqueciam ali.", (t, d) => perto1(t, { x: 640 }) + luar(0.12) + calor18(t, 560) + g(0, VISTA[0] ? -80 : 0, 1, servo18(4, 250, 1370, 2.45, t, { pose: [[0, "abraca"], [1.2, "aquece18"]], olhar: 0.5, cima: -0.3 }) + servo18(2, 850, 1370, 2.45, t, { dir: -1, pose: [[0, "maos"], [0.8, "aquece18"]], olhar: 0.5, cima: -0.3 }) + g(550, 1230, 1.2, brasas18(t)))),
-  J18(10, 18, "Pedro também estava de pé com eles,", (t, d) => {
+  J18(9, 18, "porque fazia frio, e estavam ali de pé, aquecendo-se.", (t, d) => perto1(t, { x: 640 }) + luar(0.12) + calor18(t, 560) + g(0, VISTA[0] ? -80 : 0, 1, servo18(4, 250, 1370, 2.45, t, { pose: [[0, "abraca"], [1.2, "aquece18"]], olhar: 0.5, cima: -0.3 }) + servo18(2, 850, 1370, 2.45, t, { dir: -1, pose: [[0, "maos"], [0.8, "aquece18"]], olhar: 0.5, cima: -0.3 }) + g(550, 1230, 1.2, brasas18(t)))),
+  J18(10, 18, "Pedro também estava de pé com eles", (t, d) => {
     const c = zum(t, d, 1.03, 1.1);
     return perto1(t, { x: 640 }) + luar(0.12) + cam(c, calor18(t, 640) + servo18(0, 120, 1310, 2.2, t, { pose: "maos", olhar: 0.6 }) + servo18(1, 970, 1310, 2.2, t, { dir: -1, pose: "maos", olhar: 0.6 }) + pedro(540, 1350, 2.5, t, { pose: "maos", olhar: [[0, 0.5], [0.9, -0.5]], cima: [[0, 0.2], [0.9, -0.3]] }));
   }),
-  J18(10, 18, "aquecendo-se.", (t, d) => {
+  J18(10, 18, "e se aquecia.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, VISTA[0] ? 870 : 780);
     return patio1(c, t, { lua: [820, 260, 56] }) + cam(c, calor18(t, 640) + servo18(0, 60, 1200, 1.95, t, { pose: "maos", olhar: 0.6 }) + servo18(4, 1010, 1215, 1.95, t, { dir: -1, pose: "aquece18", olhar: 0.6, cima: -0.3 }) + servo18(1, 1220, 1200, 1.85, t, { dir: -1, pose: "maos", olhar: 0.6 }) + pedro(400, 1240, 2.3, t, { pose: "aquece18", olhar: [[0, 0.5], [1.4, -0.3], [2.3, 0.4]], cima: [[0, -0.3], [1.4, 0.4]] }) + g(700, 1205, 0.95, brasas18(t)));
   }),

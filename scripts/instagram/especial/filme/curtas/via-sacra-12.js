@@ -22,7 +22,7 @@ const planos = [
     const u = ease((t - 0.4) / 1);
     return calvario([lerp(500, 580, t / d), 720, 1.45], t, "ouro", { luz: [540, 300, 1000], semCidade: 1 }) + clarao(540, 640, 820, 0.8) + maria2(lerp(190, 300, u), 1510, 2.75, t, { pose: [[0, "noPeito"], [1.2, "leva"]], lagrima: 1, olhar: 0.7, cima: 0.05 }) + joao2(lerp(860, 765, u), 1510, 2.85, t, { dir: -1, pose: [[0, "ora"], [1.2, "noPeito"]], olhar: [[0, 0.1], [1, 0.75]], cima: [[0, 0.9], [1.1, 0]] });
   }, { tr: "funde" }),
-  Q(3, "Depois diz: “Tudo está cumprido.”", (t, d) => {
+  Q(3, "Depois diz: “Tudo está consumado.”", (t, d) => {
     const u = ease(t / d), c = [540, lerp(720, 660, u), lerp(1.08, 1.24, u)];
     return calvario(c, t, "breu", { ...TREVA2, treva: 0.75 - 0.35 * u }) + cam(c, clarao(540, 540, 500 + 460 * u, 0.9 * u) + raios(540, 540, 1100 * u, t, 26, 0.35) + cruz2(540, 1000, 1.12, t, { ...MADE, cabeca: lerp(8, 0, u) }));
   }, { tr: "funde", pausa: 0.3, som: [[0.2, "coro"]] }),

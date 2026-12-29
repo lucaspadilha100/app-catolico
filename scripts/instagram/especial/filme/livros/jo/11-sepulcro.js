@@ -69,7 +69,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.14, LARGO ? 640 : 560, LARGO ? 840 : 860), u = ease((t - 0.8) / 0.9);
     return horto(c, t, "ouro", 1, 0.45 * u, LARGO ? 760 : 800, LARGO ? 1.25 : 1.05) + cam(c, J(LARGO ? 160 : 270, 1270, LARGO ? 2.5 : 2.3, t, { pose: "estica", fala: [[0, 2], [d - 0.4, 0]], cara: "serio", olhar: 0.8 }) + ondas(LARGO ? 360 : 440, 850, t, 5, 1));
   }, { som: [[0.1, "estouro"], [0.9, "coro"]], pausa: 0.8 }),
-  Q11(8, "44", "No mesmo instante, aquele que tinha morrido saiu,", (t, d) => {
+  Q11(8, "44", "O morto saiu,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 850 : 860), u = ease((t - 0.2) / (d * 0.8)), y = lerp(1150, 1262, u), pulinho = Math.abs(S(t * 7)) * 14 * (u < 0.98 ? 1 : 0);
     return horto(c, t, "ouro", 1, 0.9, 560, 1.4) + cam(c, op(cl(t * 2.4), enfaixado(545, y - pulinho, lerp(1.45, 2.05, u), t, { olhar: S(t * 3) * 0.4, tomba: S(t * 7) * 3 })) + marta(70, 1270, 1.95, t, { pose: "choro", cara: "surpresa", olhar: 0.8 }) + ela(1030, 1270, 1.95, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.8 }));
   }, { tr: "luz", musica: "gloria", som: [[0.2, "coro"], [0.9, "passos"]] }),

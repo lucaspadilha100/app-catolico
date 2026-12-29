@@ -15,9 +15,9 @@ const GENTE19 = [["mulher", 1], ["idoso", 1], ["homem", 0], ["menina", 1], ["hom
 const parado19 = { quieto: 1, cabeca: -16 };
 
 const planos = [
-  JA19(20, 28, "Depois disso, Jesus sabia que tudo já estava cumprido.", MORTE, { tr: "funde", som: [[0.4, "coro"]] }),
-  JA19(20, 28, "E, para se cumprir uma palavra da Escritura", MORTE, { tr: "funde" }),
-  JA19(20, 28, "que ainda restava, ele disse: “Tenho sede.”", MORTE, { tr: "funde", pausa: 1 }),
+  JA19(20, 28, "Depois disso, Jesus sabia que tudo já estava consumado.", MORTE, { tr: "funde", som: [[0.4, "coro"]] }),
+  JA19(20, 28, "E, para se cumprir plenamente a Escritura,", MORTE, { tr: "funde" }),
+  JA19(20, 28, "ele disse: “Tenho sede.”", MORTE, { tr: "funde", pausa: 1 }),
   J19(21, 29, "Havia ali uma vasilha cheia de vinagre.", (t, d) => {
     const c = zoom2(t, d, 1.02, 1.12, 540, 860);
     return calvario([540, 900, 1.25], t, "breu", { ...TREVA19, treva: 0.6 }) + cam(c, op(0.9, cruz2(800, 960, 0.6, t, { ...NOITE19, cabeca: 6 })) + clarao(420, 1000, 420, 0.65) + g(420, 1175, 1.75, talha19));
@@ -36,7 +36,7 @@ const planos = [
   }, { tr: "funde", som: [[0.4, "vento"]] }),
 
   JA19(23, 30, "Depois de tomar o vinagre,", MORTE, { tr: "funde", pausa: 0.6 }),
-  JA19(24, 30, "Jesus disse: “Tudo está cumprido.”", MORTE, { tr: "funde", pausa: 1.6, som: [[0.5, "coro"]] }),
+  JA19(24, 30, "Jesus disse: “Tudo está consumado.”", MORTE, { tr: "funde", pausa: 1.6, som: [[0.5, "coro"]] }),
   J19(25, 30, "E, inclinando a cabeça,", (t, d) => expira19(t, d, 0), { tr: "funde", pausa: 0.3 }),
   J19(25, 30, "entregou o espírito.", (t, d) => expira19(t, d, 1), { tr: undefined, pausa: 0.05 }),
   { f: "m19s", ref: "Jo 19,30", t: "", mudo: 5, limpo: 1, d: (t, d) => expira19(t, d, 2) },
@@ -95,7 +95,7 @@ const planos = [
 
   JA19(31, 36, "Tudo isso aconteceu", MORTE, { tr: "funde" }),
   JA19(31, 36, "para se cumprir esta palavra da Escritura:", MORTE, { tr: "funde" }),
-  JA19(31, 36, "“Não quebrareis nenhum dos seus ossos.”", MORTE, { tr: "luz", som: [[0.3, "coro"]] }),
+  JA19(31, 36, "“Nenhum dos seus ossos será quebrado.”", MORTE, { tr: "luz", som: [[0.3, "coro"]] }),
   JA19(32, 37, "E outra passagem da Escritura diz ainda:", MORTE, { tr: "funde" }),
   JA19(32, 37, "“Eles verão aquele a quem traspassaram.”", MORTE, { tr: "luz", som: [[0.3, "coro"]] }),
 ];

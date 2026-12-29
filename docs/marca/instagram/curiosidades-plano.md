@@ -73,7 +73,7 @@ Dias livres no meio (30/11, 02/12, 04/12...) ficam para campanhas, a fila ou des
 - **Arte:** Fra Angelico, *Anunciação*, domínio público (`/home/user/app-catolico/public/imagens/devocao/anunciacao-fra-angelico.webp`).
 
 ### 03 · dom 22/11 (Cristo Rei) · O que quer dizer INRI
-- **Resposta:** são as iniciais, em latim, do letreiro que Pilatos pôs na cruz: Iesus Nazarenus Rex Iudaeorum, "Jesus Nazareno, Rei dos Judeus". O Evangelho conta que estava escrito em hebraico, em grego e em latim.
+- **Resposta:** são as iniciais, em latim, do letreiro que Pilatos pôs na cruz: Iesus Nazarenus Rex Iudaeorum, "Jesus Nazareno, Rei dos Judeus". O Evangelho conta que estava escrito em hebraico, em latim e em grego.
 - **Fonte:** Jo 19,19-20 (no app: "JESUS NAZARENO, REI DOS JUDEUS"); Vulgata, Jo 19,19 ("Jesus Nazarenus, Rex Judæorum", `fontes/vulgata/JHN.json`).
 - **No app:** Bíblia, João 19; Liturgia do dia (Cristo Rei).
 - **Arte:** Velázquez, *Cristo crucificado*, domínio público; a placa no alto mostra as três línguas (`/home/user/app-catolico/public/imagens/devocao/cristo-crucificado-velazquez.webp`, foco "50% 8%" para a placa numa lâmina de detalhe).

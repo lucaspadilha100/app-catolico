@@ -111,7 +111,7 @@ const planos = [
     return mar(c, t, { barco: 1.6, x: 500, ceu: "ouro", atras: margem21(t, 1080, { brasa: 1 }) + longe(1010, 1072, 0.7, t, { dir: -1 }), gente: tripula(t, [["natanael", -205, { pose: "peito", cara: "surpresa" }], ["pescador", -65, { pose: "tapa", cara: "surpresa" }], ["joao", 120, { pose: "aponta", cara: "riso", fala: [[0, 0], [0.8, 2]], olhar: [[0, -0.6], [1.4, 0.6]] }]]) });
   }, { pausa: 0.7, som: [[0.8, "coro"]] }),
   N21("b", 7, "Quando Simão Pedro ouviu que era o Senhor,", (t, d) => mar([640, 700, 1.4], t, { ceu: "ouro" }) + clarao(980, 640, 900, 0.8) + raios(980, 640, 1000, t, 24, 0.25) + pescador(500, 1490, lerp(3.1, 3.3, ease(t / d)), t, { pose: [[0, "tapa"], [1.2, "peito"]], cara: [[0, "surpresa"], [1.1, "riso"]], lagrima: 1, olhar: 0.7, cima: 0.1 }), { tr: "funde", som: [[0.3, "batida"]] }),
-  N21("b", 7, "vestiu a túnica, que tinha tirado,", (t, d) => {
+  N21("b", 7, "vestiu a túnica, porque estava nu,", (t, d) => {
     const c = [540, 750, 1.16], v = t > d * 0.42, cai = cl((t / d - 0.12) / 0.3);
     return mar(c, t, { barco: 1.6, ceu: "ouro", gente: tripula(t, [[v ? "pedro" : "pescador", -20, { pose: v ? "cinge" : "alegria", cara: "riso", olhar: 0.7 }], ["joao", 170, { dir: -1, pose: "ora", cara: "riso" }], ["tome", -190, { pose: "peito", cara: "surpresa" }]]) + (v ? "" : g(-20, lerp(-520, -330, cai), 1.1, `<path d="M-46 -40 L-110 10 L-84 44 L-52 22 L-62 140 H62 L52 22 L84 44 L110 10 L46 -40 Q0 -16 -46 -40Z" fill="#4b7fb0"/><path d="M-46 -40 L-52 22 L-62 140 H-14 L-8 -24Z" fill="#dcb24c"/>`, S(t * 9) * 6)) + faiscas(-20, -190, t, d * 0.42, 14, 170) });
   }, { som: [[0.8, "vento"]] }),

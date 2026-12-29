@@ -386,7 +386,7 @@ const conteudo: ConteudoDoDesafio = {
         { leitura: "JHN 19:25-30" },
         {
           texto:
-            "Junto à cruz está Maria, e Jesus a entrega como mãe ao discípulo amado e, nele, a todos nós (CIC 964). Depois diz: Tudo está cumprido. As Escrituras se realizam no amor que vai até o fim.",
+            "Junto à cruz está Maria, e Jesus a entrega como mãe ao discípulo amado e, nele, a todos nós (CIC 964). Depois diz: Tudo está consumado. As Escrituras se realizam no amor que vai até o fim.",
         },
         {
           pratica:

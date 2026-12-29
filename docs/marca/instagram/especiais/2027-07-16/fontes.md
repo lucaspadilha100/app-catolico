@@ -38,7 +38,7 @@ Roteiro: `scripts/instagram/especial/filme/curtas/especial-cunhau.js`. Conferido
 - "Pediram perdão a Deus e perdoaram quem lhes tirava a vida": mesma página da Arquidiocese, sobre Cunhaú. O trecho: Padre André "convidava a comunidade a rezar o ofício da agonia, se entregando a Jesus, pedindo perdão pelos seus pecados e perdoando a quem os tirava a vida". Mais adiante, no resumo dos motivos do martírio, diz que as vítimas "no momento último recitaram orações de súplicas de misericórdia a Deus para eles e seus agressores". Lido em 27/12/2026.
 - A festa de cada ano em Cunhaú, com Missa no dia 16: Arquidiocese de Natal, https://www.arquidiocesedenatal.org.br/post/igreja-recorda-378-anos-do-martírio-de-cunhaú e https://www.arquidiocesedenatal.org.br/post/canguaretama-celebra-festa-dos-mártires-de-cunhaú
 - "Protomártires do Brasil": São João Paulo II, homilia da beatificação, 5/3/2000 (já conferida em `docs/marca/instagram/curiosidades/2027-01-29-sao-mateus-moreira/fontes.md`).
-- "Eu sou o pão vivo que desceu do céu." (Jo 6,51) e "Senhor meu e Deus meu!" (Jo 20,28): Bíblia do app. Os mártires são venerados, não adorados: Catecismo, n. 957.
+- "Eu sou o pão vivo que desceu do céu." (Jo 6,51) e "Meu Senhor e meu Deus!" (Jo 20,28): Bíblia do app. Os mártires são venerados, não adorados: Catecismo, n. 957.
 
 O vídeo diz só "soldados": não nomeia outra confissão nem povo indígena, e nenhum agressor aparece. A morte é só sugerida (as portas fechadas, as velas, a luz na capela). Os rostos e a casula verde são do desenho; não há retrato deles.
 

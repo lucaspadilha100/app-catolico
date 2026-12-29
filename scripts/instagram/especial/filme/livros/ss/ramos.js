@@ -3,7 +3,7 @@ const P0 = PARTES["ramos-profecia"], FESTA = PARTES["ramos-festa"], TEMPLO = PAR
 const REI = FESTA.at(-1);
 PARTES.ramos1 = P0.slice(0, 6);
 PARTES.ramos2 = [...MC.slice(0, 15), { ...MC[15], t: "do lado de fora de uma porta," }, { ...FESTA[0], f: MC[15].f }, ...MC.slice(16, 27)];
-PARTES.ramos3 = [...FESTA.slice(1, 6), { ...MC[30], ref: "Jo 12,13", f: "jo13b" }, REI, { ...MC[31], ref: "Jo 12,13", f: "jo13b", t: "que vem em nome do Senhor!”" }];
+PARTES.ramos3 = [...FESTA.slice(1, 6), { ...MC[30], ref: "Jo 12,13", f: "jo13b" }, REI, { ...MC[31], ref: "Jo 12,13", f: "jo13b", t: "que vem em nome do Senhor, o Rei de Israel!”" }];
 PARTES.ramos4 = FESTA.slice(6, 17);
 PARTES.ramos5 = [...FESTA.slice(17, 23), ...TEMPLO.slice(0, 10), ...P0.slice(6)];
 PARTES.ramos6 = TEMPLO.slice(10);

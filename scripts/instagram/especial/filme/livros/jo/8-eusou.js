@@ -26,7 +26,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.14), u = ease((t - 0.2) / 0.6);
     return vila(c, t, "ouro") + cam(c, baixo("jesus", 430, 1225, 2.5, t, { pose: "estende", cara: "riso", olhar: 0.7, cima: -0.6, tomba: 6 }) + P("menina", 730, 1240, 2.2, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.6, cima: 0.1 }) + `<path d="M690 1236 q14 -26 34 0 q16 -24 34 2" stroke="#a5642f" stroke-width="8" fill="none" stroke-linecap="round"/>` + G(t, [["idosa", 970, 1200, 2, { cara: "riso", pose: "aplaude" }], ["*pedro", 130, 1190, 2, { cara: "feliz" }], ["*tiago", -90, 1200, 2, {}], ["moco", 1200, 1200, 2, {}]]) + g(lerp(1100, 1180, u), 1290, 1.2, galinha(t, 1, { anda: 1 })));
   }, { tr: "funde", som: [[0.6, "risada"]] }),
-  V(3, 50, "Há outro que vai procurá-la e que fará justiça.", (t, d) => {
+  V(3, 50, "Há quem a procure, e ele fará justiça.", (t, d) => {
     const u = ease(t / (d * 0.7)), b = 12 * (1 - u) * C(t * 5);
     return ceu("madrugada") + op(u, ceu("ouro")) + doAlto(t, 540, 0.5 + 0.5 * u, 330, 420) + monte(1130, 40, 1, "#a98a6a") + `<path d="M-1300 1200 Q540 1150 2400 1200 V2400 H-1300Z" fill="#c9a85e"/>` + g(540, 1190, 1.65, balanca(b, `<circle cy="-34" r="30" fill="#fff6d0"/>`, `<circle cy="-34" r="30" fill="#fff6d0"/>`)) + vezes(9, (i) => g(-440 + i * 250, 1290, 1.3 * pop(t, 0.3 + i * 0.1, 0.5), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3])));
   }, { tr: "luz", som: [[0.3, "coro"]] }),

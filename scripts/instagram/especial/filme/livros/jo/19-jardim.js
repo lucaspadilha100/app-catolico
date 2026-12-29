@@ -31,18 +31,18 @@ const planos = [
 
   JA19(44, 39, "Veio também Nicodemos,", SEPULTURA, { tr: "funde", som: [[0.2, "passos"], [1, "passos"]] }),
   JA19(44, 39, "aquele que tinha ido antes, de noite, procurar Jesus.", SEPULTURA, { tr: "luz", som: [[0.4, "vento"]] }),
-  JA19(44, 39, "Ele trouxe quase cem medidas", SEPULTURA, { tr: "funde" }),
+  JA19(44, 39, "Ele trouxe quase cem libras", SEPULTURA, { tr: "funde" }),
   JA19(44, 39, "de uma mistura de mirra e aloés.", SEPULTURA, { som: [[0.2, "batida"]] }),
 
-  J19(45, 40, "Eles tomaram o corpo de Jesus,", (t, d) => {
+  J19(45, 40, "Eles tomaram o corpo de Jesus", (t, d) => {
     const c = zoom19(t, d, 1.02, 1.09, 540, 830);
     return calvario(c, t, "tarde", { luz: [540, 520, 900], semCidade: 1 }) + crepusculo(0.4) + cam(c, crucificado(540, 880, 0.55, t, { vazia: 1, lencol: 1 }) + clarao(540, 980, 640, 0.75) + P("maria", 540, 1170, 1.95, t, { ajoelha: 1, pose: "ora", cara: "triste", lagrima: 1, olhar: 0, cima: -0.7, k: 2 }) + jose(180, 1195, 2, t, { ajoelha: 1, pose: "junto", cara: "triste", olhar: 0.6, cima: -0.6, inclina: 6 }) + nicodemos(900, 1195, 2, t, { dir: -1, ajoelha: 1, pose: "junto", cara: "triste", olhar: 0.6, cima: -0.6, inclina: 6 }) + g(540, 1130, 1.5, envolto()));
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  J19(45, 40, "embalsamaram-no com os perfumes", (t, d) => {
+  JA19(45, 40, "e o envolveram em lençóis,", ["sabado-sepultura", "envolveu-o num lençol"], { tr: "funde", som: [[0.3, "vento"]] }),
+  J19(45, 40, "com os perfumes,", (t, d) => {
     const c = zoom19(t, d, 1.03, 1.12, 540, 850);
     return horto([540, 740, 1.2], t, "tarde", { flor: 0.7 }) + crepusculo(0.45) + cam(c, clarao(540, 980, 660, 0.85) + `<rect x="150" y="1130" width="780" height="70" rx="20" fill="#b8a39c"/>` + g(540, 1100, 1.75, envolto()) + g(20, 1215, 1.35, vaso("#c2703f")) + g(1050, 1215, 1.35, vaso("#8a5a7a")) + g(-210, 1215, 1.2, vaso("#5f8f9a")) + g(1290, 1215, 1.2, vaso("#b5894a")) + aroma(540, 980, t, 9, 640, 300));
   }, { tr: "funde" }),
-  JA19(45, 40, "e o envolveram em lençóis,", ["sabado-sepultura", "envolveu-o num lençol"], { tr: "funde", som: [[0.3, "vento"]] }),
   J19(45, 40, "como os judeus costumam sepultar os mortos.", (t, d) => {
     const c = zoom19(t, d, 1, 1.08);
     return horto(c, t, "tarde", { tumulo: [860, 1090, 0.9, 1, 0], semCruz: 0, flor: 0.7 }) + crepusculo(0.45) + cam(c, clarao(540, 1000, 620, 0.7) + dama(0, 190, 1160, 1.75, t, { cara: "triste", lagrima: 1, pose: "ora", olhar: 0.5, cima: -0.4 }) + P("evangelista", 430, 1150, 1.8, t, { cara: "triste", pose: "noPeito", olhar: 0.3, cima: -0.5, k: 5, roupa: { aureola: 0 } }) + P("maria", 650, 1150, 1.75, t, { dir: -1, cara: "triste", pose: "ora", olhar: 0.3, cima: -0.5, k: 2 }) + dama(1, 890, 1160, 1.75, t, { dir: -1, cara: "triste", pose: "noPeito", olhar: 0.5, cima: -0.4 }) + jose(-70, 1200, 1.85, t, { pose: "noPeito", olhar: 0.5, cima: -0.4 }) + nicodemos(1150, 1200, 1.8, t, { dir: -1, pose: "lampada", mao: lanterna(t, 0.8), olhar: 0.5, cima: -0.4 }) + clarao(540, 1050, 300, 0.4) + `<rect x="215" y="1114" width="650" height="112" rx="20" fill="#b8a39c"/>` + g(540, 1090, 1.45, envolto()));

@@ -38,7 +38,7 @@ const parte: ParteDasReflexoes = {
     "JHN 18:1-19:42": {
       paragrafos: [
         "A Paixão segundo São João mostra Jesus senhor da sua hora. No horto, ele vai ao encontro dos que o buscam, e quando diz “Eu sou”, eles recuam e caem por terra. Aceita beber “o cálice que o Pai me deu”. Diante de Pilatos, declara que o seu reino não é deste mundo. Ninguém lhe toma a vida: ele a entrega por amor (CIC 609).",
-        "Ao redor dele, cada um se revela. Pedro nega três vezes junto ao fogo. Pilatos sabe que Jesus é inocente e o entrega por medo. Os chefes gritam que não têm outro rei senão César. Mas junto à cruz estão de pé a sua mãe e o discípulo amado, e Jesus os entrega um ao outro. Depois diz “Tenho sede” e “Tudo está cumprido”, e entrega o espírito.",
+        "Ao redor dele, cada um se revela. Pedro nega três vezes junto ao fogo. Pilatos sabe que Jesus é inocente e o entrega por medo. Os chefes gritam que não têm outro rei senão César. Mas junto à cruz estão de pé a sua mãe e o discípulo amado, e Jesus os entrega um ao outro. Depois diz “Tenho sede” e “Tudo está consumado”, e entrega o espírito.",
         "Do lado aberto pela lança saem sangue e água, sinais do Batismo e da Eucaristia que nascem da cruz (CIC 1225). Na túnica sem costura, que os soldados não rasgam, São Cipriano, no livro Sobre a unidade da Igreja, viu a unidade da Igreja.",
         "Diante da cruz não cabe pressa. Fiquemos com Maria, em silêncio, e olhemos para aquele que nos amou até o fim. Ali estão os nossos pecados, e ali está o perdão.",
       ],
@@ -70,7 +70,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 20:19-31": {
       paragrafos: [
-        "Na tarde da Páscoa, os discípulos estão trancados por medo. Jesus vem, põe-se no meio deles e diz: “A paz esteja convosco.” Mostra as mãos e o lado, sopra sobre eles e dá o Espírito Santo, com o poder de perdoar os pecados. Tomé não estava. Oito dias depois, Jesus volta, convida-o a tocar as feridas, e Tomé confessa: “Senhor meu e Deus meu!”",
+        "Na tarde da Páscoa, os discípulos estão trancados por medo. Jesus vem, põe-se no meio deles e diz: “A paz esteja convosco.” Mostra as mãos e o lado, sopra sobre eles e dá o Espírito Santo, com o poder de perdoar os pecados. Tomé não estava. Oito dias depois, Jesus volta, convida-o a tocar as feridas, e Tomé confessa: “Meu Senhor e meu Deus!”",
         "As chagas do Ressuscitado não desapareceram. São o sinal do amor que foi até o fim, e por elas nos chega a misericórdia. Na mesma tarde em que mostra as feridas, Jesus confia aos Apóstolos o perdão dos pecados: é a origem do sacramento da Penitência, que a Igreja celebra até hoje por meio dos bispos e dos sacerdotes (CIC 1485). Ninguém precisa ficar trancado na culpa.",
         "Jesus também não desiste de Tomé. Vem de novo, por causa de um só, e transforma a dúvida em profissão de fé. E deixa uma palavra para nós: “Bem-aventurados os que não viram e creram!” Não vimos com os olhos, mas cremos pelo testemunho dos Apóstolos, que chega até nós na Igreja. Abramos as portas fechadas do medo e deixemos o Senhor entrar com a sua paz.",
       ],
@@ -190,7 +190,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 15:26-16:4": {
       paragrafos: [
-        "Jesus anuncia o Consolador, “o Espírito de verdade, que procede do Pai”, que dará testemunho dele. E acrescenta: “também dareis testemunho”. Logo depois avisa que os discípulos serão expulsos das sinagogas, e que haverá quem os mate pensando servir a Deus.",
+        "Jesus anuncia o Paráclito, “o Espírito de verdade, que procede do Pai”, que dará testemunho dele. E acrescenta: “também dareis testemunho”. Logo depois avisa que os discípulos serão expulsos das sinagogas, e que haverá quem os mate pensando servir a Deus.",
         "Jesus fala dessas coisas antes, para que os discípulos não percam a fé quando acontecerem. A perseguição não é sinal de que Deus os abandonou. O testemunho cristão nasce de duas fontes que caminham juntas: o Espírito Santo, que fala por dentro, e a vida dos discípulos, que estiveram com Jesus e contam o que viram.",
         "Quando é incompreendido por causa da fé, o cristão aprende com Jesus a não responder ao mal com o mal. O nosso testemunho, guiado pelo Espírito, é feito de verdade e de mansidão, mesmo quando nos custa.",
       ],
@@ -198,7 +198,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 16:5-11": {
       paragrafos: [
-        "Os discípulos estão tristes porque Jesus diz que vai partir. Ele responde: “é melhor para vós que eu vá”. Se ele não for, o Consolador não virá. E quando o Espírito vier, convencerá o mundo a respeito do pecado, da justiça e do juízo.",
+        "Os discípulos estão tristes porque Jesus diz que vai partir. Ele responde: “é melhor para vós que eu vá”. Se ele não for, o Paráclito não virá. E quando o Espírito vier, convencerá o mundo a respeito do pecado, da justiça e do juízo.",
         "Parece estranho que seja bom Jesus partir. Mas a sua ida ao Pai, pela cruz e pela ressurreição, abre caminho para o dom do Espírito Santo, que fará Cristo presente de modo novo em toda a Igreja. O Espírito mostra ao mundo onde está o pecado, que é recusar crer em Jesus; mostra que a justiça está do lado de Cristo, que volta glorioso para o Pai; e mostra que o príncipe deste mundo já foi vencido.",
         "Há perdas que nos deixam tristes e sem entender. Deus sabe tirar delas um bem maior. Confiar nele quando não vemos é parte da fé.",
       ],
@@ -286,7 +286,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 19:25-34": {
       paragrafos: [
-        "Junto à cruz estão de pé a mãe de Jesus, outras mulheres e o discípulo amado. Jesus olha para eles e diz à mãe: “Mulher, eis aí o teu filho.” E ao discípulo: “Eis aí a tua mãe.” Depois diz “Tenho sede”, toma o vinagre e diz: “Tudo está cumprido.” Já morto, tem o lado aberto por uma lança, “e imediatamente saiu sangue e água”.",
+        "Junto à cruz estão de pé a mãe de Jesus, outras mulheres e o discípulo amado. Jesus olha para eles e diz à mãe: “Mulher, eis aí o teu filho.” E ao discípulo: “Eis aí a tua mãe.” Depois diz “Tenho sede”, toma o vinagre e diz: “Tudo está consumado.” Já morto, tem o lado aberto por uma lança, “e imediatamente saiu sangue e água”.",
         "A Tradição viu neste momento o nascimento da Igreja: do lado aberto de Cristo adormecido na cruz brotam os sacramentos, e a Igreja nasce dele (CIC 766). Junto à cruz, Jesus entrega Maria como mãe ao discípulo, e nele a todos os discípulos. Por isso a Igreja a honra como Mãe da Igreja (CIC 963).",
         "O discípulo levou Maria para a sua casa. Também nós podemos acolhê-la na nossa vida, na reza do terço, na confiança de filhos. Ela, que esteve de pé na hora mais dura, nos ensina a permanecer junto de Jesus quando tudo parece perdido.",
       ],
@@ -294,7 +294,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 20:24-29": {
       paragrafos: [
-        "Tomé não estava quando Jesus apareceu aos discípulos. Ao ouvir “Vimos o Senhor!”, ele exige provas: ver e tocar as marcas dos cravos e do lado. Oito dias depois, Jesus volta, convida-o a tocar as feridas e diz: “não sejas incrédulo, mas homem de fé.” Tomé responde: “Senhor meu e Deus meu!”",
+        "Tomé não estava quando Jesus apareceu aos discípulos. Ao ouvir “Vimos o Senhor!”, ele exige provas: ver e tocar as marcas dos cravos e do lado. Oito dias depois, Jesus volta, convida-o a tocar as feridas e diz: “não sejas incrédulo, mas homem de fé.” Tomé responde: “Meu Senhor e meu Deus!”",
         "Tomé não era um homem frio. Foi ele quem disse, antes da ressurreição de Lázaro: “Vamos nós também, para morrermos com ele.” Jesus não o rejeita: vem por causa dele e o leva à mais clara profissão de fé de todo o Evangelho. São Gregório Magno, nas Homilias sobre os Evangelhos, ensina que a dúvida de Tomé, curada pelo Senhor, serviu mais à nossa fé do que a fé dos que logo creram.",
         "Segundo uma antiga tradição, Tomé levou o Evangelho até a Índia e ali deu a vida por Cristo. Nós somos os que Jesus chamou de bem-aventurados: os que não viram e creram. Quando a dúvida vier, levemos as nossas perguntas a Jesus, dentro da comunidade, como Tomé fez ao voltar para junto dos irmãos.",
       ],
@@ -350,7 +350,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 14:15-21": {
       paragrafos: [
-        "Jesus diz aos discípulos: “Se me amais, guardai os meus mandamentos.” E promete pedir ao Pai “outro Paráclito”, o Espírito de verdade, que permanecerá com eles e estará neles. Depois acrescenta uma frase cheia de ternura: “Não vos deixarei órfãos: eu voltarei para vós.”",
+        "Jesus diz aos discípulos: “Se me amais, guardareis os meus mandamentos.” E promete pedir ao Pai “outro Paráclito”, o Espírito de verdade, que permanecerá com eles e estará neles. Depois acrescenta uma frase cheia de ternura: “Não vos deixarei órfãos: eu voltarei para vós.”",
         "Amor e obediência andam juntos. Guardar os mandamentos não é cumprir regras friamente, mas responder ao amor de quem nos amou primeiro. E Jesus não nos deixa sozinhos nessa tarefa: dá o Espírito Santo, que o mundo não conhece, mas que mora em quem crê. Por ele, Jesus continua presente, e nós entramos na comunhão que une o Pai e o Filho: “eu estou em meu Pai, e vós em mim, e eu em vós.”",
         "Muita gente se sente órfã: sem rumo, sem apoio, sem ninguém. A promessa de Jesus vale para cada um. Ele vive, e porque ele vive, nós também viveremos. Quem guarda a sua palavra experimenta, aos poucos, que não está só: o Senhor se manifesta a quem o ama.",
       ],

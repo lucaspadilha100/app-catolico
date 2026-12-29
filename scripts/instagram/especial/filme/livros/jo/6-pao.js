@@ -20,7 +20,7 @@ const planos = [
     const c = zum(t, d, 1.04, 1.12);
     return sinag(c, t, "tarde") + cam(c, sentados(t, 1100, 1.5, (i) => ({ cara: i % 2 ? "surpresa" : "triste" }), { vao: [540, 190], k: 2 }) + clarao(540, 840, 520, 0.6) + J(540, 1235, 2.5, t, { pose: "peito", cara: "feliz", olhar: [[0, -0.6], [0.8, 0.6]] }));
   }),
-  V6("b", 41, "“Eu sou o pão vivo", (t, d) => fala(t, d, (c) => sinag(c, t, "tarde"), { luz: 0.95, j: { pose: [[0, "peito"], [0.4, "acolhe"]], cara: "feliz", olhar: 0 } }), { tr: "luz", som: [[0.2, "coro"]] }),
+  V6("b", 41, "“Eu sou o pão", (t, d) => fala(t, d, (c) => sinag(c, t, "tarde"), { luz: 0.95, j: { pose: [[0, "peito"], [0.4, "acolhe"]], cara: "feliz", olhar: 0 } }), { tr: "luz", som: [[0.2, "coro"]] }),
   V6("b", 41, "que desceu do céu.”", (t, d) => {
     const c = [540, 780, lerp(1.08, 1.2, ease(t / d))];
     return presepio(c, t) + estrelas(t, 12, 380);
@@ -48,7 +48,7 @@ const planos = [
     return sinag(c, t, "tarde") + cam(c, alas(t, ["homem", "mulher2", "moco", "idosa"], 1235, 2, { cara: "surpresa" }) + clarao(560, 830, 460, 0.6) + quem("noe", 130, 1240, 2.2, t, { pose: [[0, "cochicha"], [h, "maos"]], cara: "surpresa", fala: [[0, 1], [h, 0]], olhar: [[0, -0.6], [h, 0.7]] }) + quem("dan", 990, 1240, 2.2, t, { dir: -1, pose: [[0, "cochicha"], [h, "peito"]], cara: "surpresa", olhar: [[0, -0.6], [h, 0.7]] }) + J(560, 1240, 2.5, t, { pose: [[0, "prega"], [h, "acolhe"]], cara: "feliz", fala: 1, olhar: [[0, -0.6], [1.1, 0.6]] }));
   }),
   V6("b", 44, "Ninguém pode vir a mim,", (t, d) => fala(t, d, (c) => sinag(c, t, "tarde"), { luz: 0.75, j: { pose: [[0, "peito"], [0.6, "prega"]], cara: "serio", olhar: [[0, 0], [0.8, 0.5]] } }), { tr: "funde" }),
-  V6("b", 44, "se o Pai, que me enviou, não o trouxer.", (t, d) => {
+  V6("b", 44, "se o Pai, que me enviou, não o atrair.", (t, d) => {
     const u = ease(t / d), c = [540, 780, 1.03], x = lerp(-60, 420, u);
     return relva(c, t, "tarde", {}) + ceuDoPai(t, 0.8, 540) + feixe(540, -200, x, 1260, 40, 190, 0.7) + cam(c, clarao(x, 1000, 260, 0.8) + clarao(860, 860, 460, 0.7) + J(860, 1230, 2.35, t, { dir: -1, pose: "acolhe", cara: "riso", olhar: 0.7 }) + quem("dan", x, 1240, 2.15, t, { anda: "anda", cara: [[0, "surpresa"], [d * 0.5, "riso"]], olhar: 0.7, cima: [[0, 0.8], [d * 0.6, 0.1]] }) + P("menino2", 1210, 1262, 2.1, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.7 }) + ap("joao", 1400, 1230, 1.95, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + P("idosa", -330, 1230, 1.9, t, { pose: "ora", cara: "feliz", cima: 0.8 }));
   }, { tr: "luz", som: [[0.3, "coro"], [1, "passos"]] }),

@@ -17,7 +17,7 @@ const planos = [
     return campo(c, t, "ouro", {}) + clarao(540, 420, 1000, 0.8) + cam(c, J(540, 1210, 2.4, t, { pose: "abre14", cara: "riso", olhar: [[0, -0.6], [1, 0.6]], cima: -0.2 }) + [["pedro", 150, 1235, 2], ["menina", 320, 1290, 2], ["irma", 930, 1235, 2], ["menino2", 760, 1290, 2], ["idosa", -60, 1220, 1.95], ["joao", 1130, 1220, 1.95], ["homem2", -260, 1210, 1.9], ["mae", 1330, 1210, 1.9]].sort((a, b) => a[2] - b[2]).map(([n, x, y, s]) => quem(n, x, y, s, t, { dir: x < 540 ? 1 : -1, cara: "riso", olhar: 0.8, cima: 0.3, pose: "ora" })).join(""));
   }, { tr: "funde", pausa: 0.7 }),
   Q17(3, 3, "E a vida eterna é esta:", (t, d) => oracao(t, d, "noite", { pose: "peito", cima: [[0, 0.4], [0.8, 0.9]] }, { lados: ["andre", "tome"] }), { tr: "luz" }),
-  Q17(3, 3, "que eles conheçam a ti como o único Deus verdadeiro,", (t, d) => {
+  Q17(3, 3, "que eles conheçam a ti, o único Deus verdadeiro,", (t, d) => {
     const c = Z(t, d, 1, 1.1), u = ease(t / 1.6);
     return cam(c, ceu("noite"), 0.1) + op(u, cam(c, ceu("ouro"), 0.1)) + estrelas(t, 60, 800) + clarao(540, 200, 500 + 900 * u, 1) + raios(540, 200, 600 + 1100 * u, t, 36, 0.6) + cam(c, monte(1000, 90, 1.2, "#8a6a9a") + chao17(1130, "#6a5488") + fileira(t, ["avo", "homem", "menina2", "freira", "escriba", "mulher"], LARGO ? [-220, 60, 320, 600, 900, 1200] : [100, 380, 640, 930], 1250, 2, (i) => ({ pose: ["ceu14", "ora", "peito"][i % 3], cara: "feliz", cima: 1, olhar: 0.3 })));
   }, { tr: "funde", som: [[0.4, "coro"]] }),
@@ -38,8 +38,8 @@ const planos = [
     ];
     return cam([540, 740, 1], ceu("madrugada"), 1) + estrelas(t, 90, 1300) + clarao(540, 640, 1100, 0.7) + cam(c, ps.map(([x, y, r], i) => { const u = pop(t, 0.1 + i * 0.55, 0.45); return u <= 0.01 ? "" : disco(x, y, r * u, `obra${i}`, cs[i](x, y)); }).join("")) + chaoDeNuvem(t, LARGO ? 1120 : 1190);
   }, { tr: "luz", som: [[0.1, "coro"]], pausa: 0.8 }),
-  Q17(5, 5, "E agora, Pai, glorifica-me em ti mesmo,", (t, d) => oracao(t, d, "madrugada", { pose: [[0, "peito"], [0.6, "reza17"]], cima: 1, cara: "feliz" }, { luz: 0.95, lados: ["joao", "filipe"] }), { tr: "luz" }),
-  Q17(5, 5, "com aquela glória que eu tive em ti", (t, d) => {
+  Q17(5, 5, "E agora, Pai, glorifica-me junto de ti,", (t, d) => oracao(t, d, "madrugada", { pose: [[0, "peito"], [0.6, "reza17"]], cima: 1, cara: "feliz" }, { luz: 0.95, lados: ["joao", "filipe"] }), { tr: "luz" }),
+  Q17(5, 5, "com aquela glória que eu tinha junto de ti", (t, d) => {
     const u = ease(t / d);
     return ceuAberto(t, "ouro", 640, 0.7) + clarao(540, 640, 800 + 500 * u, 1) + vezes(3, (i) => `<circle cx="540" cy="640" r="${n1(240 + i * 170 + S(t * 1.5 + i) * 14 + u * 60)}" fill="none" stroke="#fff" stroke-width="${10 - i * 2}" opacity="${(0.55 - i * 0.13).toFixed(2)}"/>`) + clarao(540, 640, 420, 1) + chuvaDeLuz(t, 30, 0.9);
   }, { tr: "luz", musica: "gloria", som: [[0.1, "coro"]] }),

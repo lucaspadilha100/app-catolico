@@ -16,7 +16,7 @@ const planos = [
     const c = Z(t, d, 1.08, 1.2, 560);
     return campo(c, t, "tempestade", { semFlor: 1 }) + feixe(760, -200, 700, 1300, 80, 300, 0.7) + cam(c, clarao(720, 960, 420, 0.7) + P("homem2", 420, 1250, 2.4, t, { dir: 1, pose: "tapaOlhos", cara: "triste", balanca: 1, cima: -0.5 }) + J(760, 1235, 2.35, t, { dir: -1, pose: "leva", cara: "triste", olhar: 0.8 }));
   }, { tr: "funde", musica: "noite", som: [[0, "vento"]] }),
-  Q16(2, 9, "porque não creram em mim.", (t, d) => {
+  Q16(2, 9, "porque não creem em mim.", (t, d) => {
     const c = Z(t, d, 1.03, 1.12), x = ease(t / d) * 170;
     return colinas(c, t, "tarde") + cam(c, clarao(540, 900, 520, 0.9) + J(540, 1180, 2.35, t, { pose: "acolhe", cara: "triste", olhar: [[0, -0.6], [1, 0.6]] }) + P("homem", 190 - x, 1250, 2.05, t, { dir: -1, anda: "anda", cara: "serio", olhar: 0.8 }) + P("fariseu", 900 + x, 1250, 2.05, t, { dir: 1, anda: "anda", cara: "serio", olhar: 0.8 }));
   }, { tr: "desliza", som: [[0, "passos"]] }),

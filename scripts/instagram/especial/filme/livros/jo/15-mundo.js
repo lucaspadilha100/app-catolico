@@ -57,7 +57,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, Y);
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(700, 940, 800, 0.9), 0.3) + cam(c, monte(1060, 30, 2, "#c9774a"), 0.6) + cam(c, `<path d="M-900 1130 Q300 1110 2100 1140 V2400 H-900Z" fill="#a85f3c"/>` + g(850, 1160, 2.5, arvore(t, 1, "#7f9a45", "#5f7a35")) + quem("frade", 300, 1235, 2.2, t, { pose: "leva", fala: 1, cara: "feliz", olhar: 0.7, mao: g(0, 14, 0.7, cruz(0.5, "#7a4b34", "#5a3524")) }) + G14(t, [["mulher2", 620, 1225, 2, { dir: -1, pose: "peito", cara: "riso" }], ["jovem", 890, 1230, 2, { dir: -1, pose: "peito" }], ["menino2", 735, 1262, 2, { dir: -1, pose: "ora", cara: "riso", cima: 0.3 }], ["menina2", 1030, 1258, 1.9, { dir: -1, cara: "riso" }]]));
   }, { tr: "luz", pausa: 0.5 }),
-  Q15(4, 21, "Mas eles vos farão todos esses males", (t, d) => {
+  Q15(4, 21, "Mas eles vos farão tudo isso", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 850 : 830);
     return cela(c, t) + cam(c, clarao(540, 960, 520, 0.8) + ap("pedro", 370, 1235, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0.3, cima: 0.8 }) + P("estevao", 720, 1240, 2.15, t, { dir: -1, pose: "peito", cara: "reza", cima: 0.6 }) + g(110, 1240, 1.1, `<path d="M-60 0 H60 L48 -50 H-48Z" fill="#8a7a5a"/><ellipse cy="-50" rx="48" ry="12" fill="#a8d0e0"/>`)) + poeira(t, 20, "#fff3c8");
   }, { tr: "funde", musica: "noite", som: [[0, "porta"]] }),

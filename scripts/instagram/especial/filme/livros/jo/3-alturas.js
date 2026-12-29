@@ -22,11 +22,11 @@ const planos = [
     const u = ease(t / 0.9), v = ease((t - 0.6) / 1), c = [560, 770, lerp(0.98, 1.05, t / d)];
     return deserto(c, t, "tarde", ["#c98a6a", "#d99a62", "#e8b878"]) + op(v, cam(c, ceu("ouro"), 0.08)) + op(v, cam(c, monte(1060, 40, 1.4, "#8a5a5a") + monte(1150, 24, 3, "#6b4450"))) + clarao(610, 640, 900, 0.95) + raios(620, 640, 1100 * v, t, 26, 0.45) + cam(c, op(1 - u, g(610, 1190, 1.12, serpente(t))) + op(u, crucificado(610, 1190, 1.12, t, { cabeca: 8 }))) + op(v, cam(c, vultoM(P("mulher", 250, 1230, 1.7, t, { pose: "ora", cima: 0.6 })) + vultoM(P("homem", 970, 1230, 1.7, t, { dir: -1, pose: "ora", cima: 0.6 }))));
   }, { som: [[0.6, "coro"]] }),
-  V3(3, 15, "para que todo aquele que crê nele não se perca,", (t, d) => {
+  V3(3, 15, "para que todo aquele que crê nele", (t, d) => {
     const u = ease((t - 0.5) / (d * 0.6)), c = [540, 790, 1.02], y = lerp(1330, 1175, u);
     return cam(c, ceu("breu"), 0.08) + clarao(300, 500, 900, 0.8) + cam(c, `<path d="M-1300 1130 H540 L600 1220 L560 2500 H-1300Z" fill="#5a5470"/><path d="M-1300 1130 H540 L548 1150 H-1300Z" fill="#8d86a8"/><path d="M1010 1220 L1070 1130 H2400 V2500 H1050Z" fill="#4a4562"/><rect x="560" y="1230" width="490" height="1300" fill="#17142a"/>` + P("homem2", 770, y + 40, 2.05, t, { dir: -1, pose: "ergue", cara: [[0, "triste"], [d * 0.55, "riso"]], cima: 0.6, olhar: 0.6 }) + `<path d="M556 1290 Q800 1250 1056 1290 V2500 H556Z" fill="#17142a" opacity=".9"/>` + clarao(330, 860, 560, 0.9) + J3(330, 1145, 2.4, t, { pose: "segue3", inclina: 8, tomba: 7, cima: -0.3, olhar: 0.7 }) + P("mulher2", 40, 1145, 1.95, t, { pose: "ora", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.1, "sombra"], [1, "coro"]] }),
-  V3(3, 15, "mas tenha a vida eterna.", (t, d) => {
+  V3(3, 15, "tenha a vida eterna.", (t, d) => {
     const u = ease(t / (d * 0.8)), c = [540, 780, lerp(1.08, 1, t / d)];
     return cam(c, ceu("madrugada"), 0.08) + op(u, cam(c, ceu("ouro"), 0.08)) + clarao(540, lerp(1050, 560, u), 1100, 1) + raios(540, lerp(1050, 560, u), 1300 * u, t, 30, 0.6) + `<circle cx="540" cy="${n1(lerp(1160, 560, u))}" r="120" fill="#fffbe0"/>` + cam(c, monte(1040, 40, 1, "#a8c46a") + monte(1130, 22, 2.6, "#8fbf6b") + vezes(16, (i) => { const p = pop(t, 0.05 + ((i * 5) % 16) * 0.08, 0.5); return g(-420 + i * 128, 1190 + (i % 3) * 46, 2.1 * p, flor(t, i, ["#fff", "#ff9bb0", "#ffd35c", "#b9a2ff"][i % 4])); }) + g(300, 900, 1.6 * u, borboleta(t, "#ff8a5c")) + g(800, 830, 1.4 * u, borboleta(t + 1, "#ffb0c0")));
   }, { tr: "luz", som: [[0.2, "coro"], [1, "passaros"]] }),
@@ -70,7 +70,7 @@ const planos = [
     const c = chaves(t, [[0, 480, 790, 1.02], [d, 560, 790, 1.08]]);
     return cam(c, ceu("madrugada"), 0.08) + clarao(300, 820, 900, 1) + raios(300, 820, 900, t, 22, 0.4) + cam(c, monte(1110, 24, 1, "#8a7a96") + monte(1160, 14, 2, "#75688a") + J3(310, 1225, 2.4, t, { pose: [[0, "maos"], [0.6, "segue3"]], cara: "triste", olhar: 0.7 }) + P("homem", lerp(760, 830, t / d), 1230, 2.25, t, { dir: 1, pose: "cruzados", cara: [[0, "serio"], [d * 0.7, "triste"]], olhar: [[0, 0.5], [d * 0.6, 0.5], [d * 0.8, -0.4]], cima: -0.2 }) + P("menina", 60, 1255, 2.3, t, { pose: "ora", cara: "feliz", olhar: 0.7, cima: 0.7 }));
   }, { som: [[0.4, "vento"]] }),
-  V3(8, 19, "E o motivo da condenação é este:", (t, d) => {
+  V3(8, 19, "O julgamento é este:", (t, d) => {
     const c = chaves(t, [[0, 520, 790, 1.1], [d, 550, 790, 1.02]]);
     return terraco(c, t) + cam(c, sentados(t, { fala: 1, pose: "conta3", cara: "feliz", olhar: 0.7 }, { pose: "queixo", cara: "serio", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

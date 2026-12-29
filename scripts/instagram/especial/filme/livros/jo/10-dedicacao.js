@@ -16,7 +16,7 @@ const planos = [
     const x = lerp(260, 640, t / d), c = [lerp(480, 580, t / d), 780, 1.04];
     return atrio(c, t, "dia") + multiplica("#b4c2de", 0.4) + cam(c, embrulhado("idosa", 930, 1190, 1.75, t, { dir: -1, cara: "riso", olhar: 0.6, k: 2 }) + P("homem", -40, 1190, 1.75, t, { pose: "cruzados", olhar: 0.6, k: 4 }) + P("mulher2", 1290, 1200, 1.8, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.6 }) + clarao(x, 860, 480, 0.7) + J(x, 1245, 2.3, t, { anda: "anda", cara: "feliz", olhar: 0.5 }) + bafo(x + 75, 800, t) + [250, 390, 830].map((q, i) => g(q + (x > q - 200 ? (x - q + 200) * 0.5 * (i % 2 ? 1 : -1) : 0), 1290, 0.95, pomba(t, i))).join("")) + flocos(t, 22, 0.6);
   }, { som: [[0.2, "passos"], [1, "passos"]] }),
-  cena(23, "23", "na varanda de Salomão.", (t, d) => {
+  cena(23, "23", "no Pórtico de Salomão.", (t, d) => {
     const c = chaves(t, [[0, 700, 720, 1.12], [d, 480, 790, 1]]), x = lerp(760, 560, t / d);
     return alpendre(c, t) + cam(c, clarao(x, 880, 460, 0.65) + J(x, 1220, 2.1, t, { dir: -1, anda: "anda", cara: "feliz", olhar: 0.5 }) + ap("joao", x + 250, 1200, 1.75, t, { dir: -1, anda: "anda", olhar: 0.6 }) + ap("pedro", x + 450, 1220, 1.8, t, { dir: -1, anda: "anda", olhar: 0.6 }) + bafo(x - 65, 810, t, -1) + colunaT(110, 1330, 1100, 1.35));
   }, { tr: "desliza", som: [[0.3, "passos"], [0.9, "vento"]] }),
@@ -88,11 +88,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1), u = ease(t / 0.9);
     return pasto(c, t, "madrugada", { semArvore: 1 }) + feixe(540, -300, 540, 1300, 160, 560, 0.7 * u) + clarao(540, 220, 900, u) + raios(540, 200, 1100, t, 26, 0.4 * u) + cam(c, J(540, 1230, 2.35, t, { pose: "abre", fala: [[0, 1], [d - 0.4, 0]], cara: "feliz", cima: 0.8 }) + rebanho(t, [["mel", 240, 1270, 1.8], ["canela", 830, 1265, 1.8, { dir: -1 }], ["pingo", 400, 1300, 1.6], ["topete", 1040, 1250, 1.8, { dir: -1 }], ["vovo", 30, 1250, 1.8], ["carvao", 1270, 1260, 1.8, { dir: -1 }], ["malha", -190, 1260, 1.8]], { cara: "riso", cima: 0.9, olhar: 0.5 })) + poeira(t, 30, "#fff3c8");
   }, { tr: "funde", som: [[0.3, "coro"]] }),
-  cena(29, "29", "é maior do que todas as coisas,", (t, d) => {
+  cena(29, "29", "é maior do que tudo,", (t, d) => {
     const c = chaves(t, [[0, 540, 1010, 1.7], [d, 540, 760, 0.86]]);
     return cam(c, ceu("noite"), 0.08) + cam(c, estrelas(t, 130, 1100), 0.2) + clarao(540, lerp(520, 300, ease(t / d)), 1000, 0.95) + raios(540, lerp(520, 300, ease(t / d)), 1300, t, 28, 0.35) + cam(c, monte(980, 90, 0.8, "#4a4a86"), 0.45) + cam(c, monte(1080, 60, 2, "#3d5a7a"), 0.7) + cam(c, `<path d="M-1200 1200 Q540 1000 2300 1200 V2400 H-1200Z" fill="#4d7a62"/>` + clarao(540, 1090, 420, 0.7) + ["mel", "canela", "topete", "pingo", "vovo", "carvao", "malha"].map((n, i) => ov(n, 230 + i * 104, 1122 + (i % 2) * 34, 0.95, t, { dir: i < 3 ? 1 : -1, cara: "feliz", cima: 1, k: i })).join(""));
   }, { som: [[0.3, "coro"]] }),
-  cena(29, "29", "e ninguém pode arrancá-las da mão de meu Pai.", (t, d) => {
+  cena(29, "29", "e ninguém pode arrancar nada da mão de meu Pai.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), r = 470 + S(t * 2) * 14;
     return pasto(c, t, "tempestade", { semFlor: 1, semArvore: 1 }) + chuva(t, 60, 0.4) + cam(c, op(0.8, g(lerp(-60, -190, t / d), 1190, [-1.35, 1.35], recorte(lobo(t, 0, { manso: 1, anda: 1 }), "#1e2436"))) + `<radialGradient id="abrigo"><stop offset="0" stop-color="#fff6d2" stop-opacity=".98"/><stop offset=".72" stop-color="#ffe9a8" stop-opacity=".85"/><stop offset="1" stop-color="#ffd873" stop-opacity="0"/></radialGradient><circle cx="560" cy="960" r="${n1(r * 1.25)}" fill="url(#abrigo)"/><ellipse cx="560" cy="1210" rx="430" ry="70" fill="#a9c96a"/>` + rebanho(t, [["canela", 370, 1150, 1.6], ["topete", 700, 1150, 1.6, { dir: -1 }], ["mel", 330, 1225, 1.8], ["vovo", 800, 1225, 1.75, { dir: -1 }], ["pingo", 560, 1255, 1.8]], { cara: [[0, "feliz"], [d * 0.5, "reza"]], cima: 0.8 })) + feixe(560, -300, 560, 1100, 160, 420, 0.5) + poeira(t, 26, "#fff3c8");
   }, { som: [[0.2, "vento"], [1, "coro"]] }),

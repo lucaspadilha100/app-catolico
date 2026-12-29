@@ -1,7 +1,7 @@
 # Fontes: Vídeo do Sagrado Coração de Jesus (04/06/2027)
 
 - Calendário (`src/liturgia`): sexta-feira, 04/06/2027, solenidade do Sagrado Coração de Jesus, branco.
-- Jo 19,33-34 e Jo 20,25-28. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 19,34 “abriu o lado de Jesus com uma lança, e imediatamente saiu sangue e água.”; 20,27 “Aproxima a tua mão e põe no meu lado.”; 20,28 “Senhor meu e Deus meu!”. Que Jesus já tinha morrido: 19,33.
+- Jo 19,33-34 e Jo 20,25-28. Entre aspas, só letra da nossa Bíblia (`public/biblia/f1`): 19,34 “abriu o lado de Jesus com uma lança, e imediatamente saiu sangue e água.”; 20,27 “Aproxima a tua mão e põe-na no meu lado.”; 20,28 “Meu Senhor e meu Deus!”. Que Jesus já tinha morrido: 19,33.
 - Catecismo da Igreja Católica, 478 (Jesus nos amou a todos, e a cada um, com um coração humano; o Coração trespassado). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap2_422-682_po.html. Conferido em 27/12/2026.
 - Catecismo, 1225 (o sangue e a água do lado são figuras do Batismo e da Eucaristia). https://www.vatican.va/archive/cathechism_po/index_new/p2s2cap1_1210-1419_po.html. Conferido em 27/12/2026.
 - Catecismo, 766 (a Igreja nasce do lado aberto de Cristo). https://www.vatican.va/archive/cathechism_po/index_new/p1s2cap3_683-1065_po.html. Conferido em 27/12/2026.

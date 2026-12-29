@@ -71,7 +71,7 @@ const planos = [
     const u = ease(t / d), c = Z(t, d, 1, 1.06);
     return campo(c, t, "madrugada", { luz: 1, semArvore: 1 }) + cam(c, viaDeLuz(540, 1080, 1) + clarao(540, lerp(980, 860, u), 420, 1) + J(540, lerp(1210, 1120, u), lerp(2, 1.4, u), t, { anda: "anda", pose: "acolhe", cara: "riso", olhar: [[0, 0], [1, -0.5]] }) + G14(t, [["andre", 90, 1290, 2, { cara: "triste", pose: "maos" }], ["tome", 990, 1290, 2, { cara: "triste", pose: "peito" }], ["mateus", -120, 1270, 1.9, { cara: "triste" }], ["tadeu", 1200, 1270, 1.9, { cara: "triste" }]]));
   }, { tr: "luz", som: [[0.1, "passos"]] }),
-  Q16(9, 7, "Se eu não for, o Consolador não virá a vós.", (t, d) => {
+  Q16(9, 7, "Se eu não for, o Paráclito não virá a vós.", (t, d) => {
     const c = Z(t, d, 1.12, 1.02), u = t / d;
     return cam(c, ceu("noite"), 0.08) + estrelas(t, 60, 800) + clarao(700, 330, 520, 0.8) + g(700, 330, 0.42, espirito(t, 1, 180)) + vezes(7, (i) => nuvem(-300 + i * 260 + u * 60, 330 + (i % 2) * 70, 1.7, 0.9, "#5a628f")) + cam(c, `<path d="M-900 1130 Q300 1090 2100 1130 V2400 H-900Z" fill="#2a3462"/>` + sobrado(t, 540, 1160, 1.05, 1) + g(170, 1230, 1.3, oliveira(t, 1, 1)) + g(960, 1230, 1.3, oliveira(t, 2, 1)) + g(-220, 1220, 1.3, oliveira(t, 3, 1)) + g(1290, 1220, 1.3, oliveira(t, 4, 1)));
   }, { tr: "funde", som: [[0.2, "vento"]] }),

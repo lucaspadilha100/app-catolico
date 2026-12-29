@@ -189,7 +189,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 5:17-30": {
       paragrafos: [
-        "Jesus é perseguido por ter curado em dia de sábado. Ele responde: “Meu Pai não para de trabalhar até agora, e eu também trabalho sem parar.” A frase escandaliza ainda mais, porque Jesus chama Deus de seu Pai e se faz igual a ele. E Jesus não recua: explica que o Filho faz o que vê o Pai fazer, e que os dois agem juntos.",
+        "Jesus é perseguido por ter curado em dia de sábado. Ele responde: “Meu Pai trabalha até agora, e eu também trabalho.” A frase escandaliza ainda mais, porque Jesus chama Deus de seu Pai e se faz igual a ele. E Jesus não recua: explica que o Filho faz o que vê o Pai fazer, e que os dois agem juntos.",
         "Jesus fala do poder de dar a vida e de julgar. Assim como o Pai ressuscita os mortos, o Filho dá a vida a quem quer. E o Pai deu ao Filho todo o juízo (CIC 679). Quem ouve a palavra de Jesus e crê já passou da morte para a vida. E no último dia, todos os que estão nos sepulcros ouvirão a voz do Filho de Deus: uns para a ressurreição da vida, outros para a condenação.",
         "A vida eterna começa agora, na escuta e na fé. O texto lembra também a seriedade das nossas escolhas. Mas o juiz é o mesmo que deu a vida por nós. Podemos viver em esperança, buscando como ele não a nossa vontade, mas a vontade do Pai.",
       ],
@@ -269,7 +269,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 6:44-51": {
       paragrafos: [
-        "“Ninguém pode vir a mim, se o Pai, que me enviou, não o trouxer”. A fé começa por iniciativa de Deus. É ele quem nos atrai, quem ensina o coração, quem desperta o desejo de ir a Jesus. Quem ouviu o Pai e aprendeu dele vem ao Filho.",
+        "“Ninguém pode vir a mim, se o Pai, que me enviou, não o atrair”. A fé começa por iniciativa de Deus. É ele quem nos atrai, quem ensina o coração, quem desperta o desejo de ir a Jesus. Quem ouviu o Pai e aprendeu dele vem ao Filho.",
         "Jesus repete: “Eu sou o pão da vida.” O maná do deserto sustentou o povo, mas não venceu a morte. O pão que Jesus dá é diferente: quem dele comer não morre, vive eternamente. E ele diz qual é esse pão: “é a minha carne, para a vida do mundo.” Na Eucaristia, recebemos o corpo que Cristo entregou na cruz.",
         "Se a fé é dom, podemos pedi-la: Pai, atrai-me ao teu Filho. E podemos rezar por quem está longe, pois o Pai continua a atrair. O pão da vida não é prêmio para os perfeitos; é alimento para quem caminha. Por isso nos aproximamos dele em estado de graça e com o coração preparado (CIC 1385).",
       ],
@@ -374,7 +374,7 @@ const parte: ParteDasReflexoes = {
     "JHN 10:1-10": {
       paragrafos: [
         "Jesus usa uma imagem conhecida de todos: o curral das ovelhas. O pastor entra pela porta, as ovelhas ouvem a sua voz, ele as chama pelo nome e vai à frente delas. O ladrão, ao contrário, sobe por outro lado. As ovelhas não seguem um estranho, porque não conhecem a sua voz. Os que ouviam não entenderam a parábola.",
-        "Então Jesus diz de modo mais claro: “eu sou a porta das ovelhas.” Quem entra por ele será salvo, entrará e sairá e encontrará pastagens. A Igreja é o rebanho cuja única porta é Cristo (CIC 754). E Jesus diz o motivo da sua vinda: “Eu vim para que as ovelhas tenham vida, e vida em abundância ainda maior.”",
+        "Então Jesus diz de modo mais claro: “eu sou a porta das ovelhas.” Quem entra por ele será salvo, entrará e sairá e encontrará pastagens. A Igreja é o rebanho cuja única porta é Cristo (CIC 754). E Jesus diz o motivo da sua vinda: “Eu vim para que as ovelhas tenham vida, e a tenham em abundância.”",
         "Muitas vozes nos chamam: propagandas, opiniões, promessas fáceis. Algumas vêm para roubar a paz e destruir. Reconhecer a voz do Bom Pastor pede convivência com ele: oração, Escritura, Eucaristia. No tempo da Páscoa, a Igreja reza também pelas vocações, para que não faltem pastores segundo o coração de Cristo.",
       ],
       pergunta: "Que vozes eu escuto mais do que a voz do Bom Pastor?",
@@ -398,7 +398,7 @@ const parte: ParteDasReflexoes = {
     "JHN 10:27-30": {
       paragrafos: [
         "Este Evangelho é curto, mas reúne o essencial da imagem do Bom Pastor. Jesus diz das suas ovelhas: ouvem a sua voz, ele as conhece, elas o seguem. São três verbos de uma relação viva. As ovelhas não são números num rebanho; são conhecidas uma a uma.",
-        "Jesus faz uma promessa: “Eu lhes dou a vida eterna. Elas jamais perecerão, e ninguém vai arrancá-las da minha mão.” E explica de onde vem essa força: o que o Pai lhe deu é maior do que todas as coisas, e ninguém pode arrebatar da mão do Pai. Por isso termina: “Eu e o Pai somos uma só coisa.” O Filho é um com o Pai, um só Deus, e é nessa unidade que estamos guardados.",
+        "Jesus faz uma promessa: “Eu lhes dou a vida eterna. Elas jamais perecerão, e ninguém vai arrancá-las da minha mão.” E explica de onde vem essa força: o que o Pai lhe deu é maior do que tudo, e ninguém pode arrancar nada da mão do Pai. Por isso termina: “Eu e o Pai somos uma só coisa.” O Filho é um com o Pai, um só Deus, e é nessa unidade que estamos guardados.",
         "No tempo da Páscoa, a Igreja nos faz contemplar o Ressuscitado como o pastor que guia o seu povo. Reza também pelas vocações, para que muitos jovens escutem a voz do Senhor e o sigam no sacerdócio e na vida consagrada. E cada um de nós pode perguntar se reconhece, no meio de tanto barulho, a voz de quem nos chama pelo nome.",
       ],
       pergunta: "Vou rezar hoje por um padre ou uma religiosa que conheço, e pelas vocações.",

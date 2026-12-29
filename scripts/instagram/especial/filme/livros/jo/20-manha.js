@@ -59,7 +59,7 @@ const planos = [
     const c = chaves(t, [[0, 640, 1010, 1.35], [d, 720, 1000, 1.3]]);
     return dentro(c, t, { semPanos: 1, luz: 0.9 }) + cam(c, clarao(700, 1130, 460, 0.95) + panosNoChao + vezes(9, (i) => { const v = (t * 0.25 + i / 9) % 1; return `<circle cx="${n1(500 + i * 52 + S(t + i) * 16)}" cy="${n1(1130 - v * 330)}" r="${n1(4 + sem(i) * 5)}" fill="#fff6d2" opacity="${(0.9 * S(v * PI)).toFixed(2)}"/>`; }));
   }),
-  N20("a", 7, "mas dobrado num lugar à parte.", (t, d) => {
+  N20("a", 7, "mas enrolado num lugar à parte.", (t, d) => {
     const c = zum(t, d, 1.25, 1.45, 1120, 900);
     return dentro(c, t, { semPanos: 1, luz: 0.8 }) + cam(c, clarao(1120, 940, 480, 1) + raios(1120, 930, 560, t, 22, 0.35) + g(1120, 992, 1.9, lenco20()) + vezes(7, (i) => { const v = (t * 0.25 + i / 7) % 1; return `<circle cx="${n1(960 + i * 54 + S(t + i) * 16)}" cy="${n1(930 - v * 260)}" r="${n1(4 + sem(i) * 4)}" fill="#fff6d2" opacity="${(0.9 * S(v * PI)).toFixed(2)}"/>`; }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),

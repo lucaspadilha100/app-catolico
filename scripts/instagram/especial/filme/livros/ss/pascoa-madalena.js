@@ -54,7 +54,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.08);
     return canto([700, 760, 1.15], t) + cam(c, jesus(680, 1310, 2.65, t, { dir: -1, pose: [[0, "maos"], [0.6, "leva"]], cara: "riso", fala: 1, olhar: 0.6, cima: -0.2, luz: 0.8 }) + dama(0, 190, 1330, 2.2, t, { ajoelha: 1, pose: "ora", cara: "riso", lagrima: 1, olhar: 0.7, cima: 0.7 }));
   }, { tr: "funde" }),
-  Q(50, "Jo 20,17", "que vou para meu Pai e vosso Pai,", (t, d) => {
+  Q(50, "Jo 20,17", "que subo para meu Pai e vosso Pai,", (t, d) => {
     const c = zum(t, d, 1.05, 1);
     return cam(c, ceu("ouro"), 0.08) + cam(c, nuvem(-160, 460, 1.3) + nuvem(1050, 520, 1.3), 0.3) + doAlto(t, 540, 1, 1.5) + raios(540, 120, 1500, t, 30, 0.4) + cam(c, monte(1090, 40, 2.2, "#a9c97c"), 0.7) + cam(c, `<path d="M-900 1190 Q540 1120 2300 1190 V2400 H-900Z" fill="#84b862"/>` + florido(t, 1330) + jesus(540, 1230, 2.35, t, { pose: "apontaAlto", cara: "riso", fala: 1, cima: 0.8, luz: 0.8 }) + dama(0, 130, 1265, 1.95, t, { ajoelha: 1, pose: "ora", cara: "riso", olhar: 0.5, cima: 0.9 }));
   }, { som: [[0.2, "coro"]] }),

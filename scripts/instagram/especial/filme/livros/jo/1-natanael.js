@@ -27,7 +27,7 @@ const planos = [
     const x = 560 + t * 95, c = [x - 60, 780, 1.02];
     return campo(c, t, "madrugada") + op(ease(t / d), campo(c, t, "dia")) + clarao(900, lerp(760, 420, t / d), 620, 0.8) + cam(c, emFila(t, x + 40, 1205, 1.85, ["andre", "joao", "pedro"], 215) + halo(x + 110, 1215, 2.1) + J1(x + 110, 1220, 2.1, t, { anda: "anda", pose: [[0, "leva"], [d * 0.4, "aponta"]], cara: "riso", olhar: [[0, -0.5], [d * 0.35, 0.7]] }) + g(x - 720, 1270, 1.2, cabra(t, 0, { anda: 1 }))) + letreiro("Galileia", 540, 400, 150, t, d * 0.55, "#fff", 0.04);
   }, { tr: "funde", som: [[0.2, "passaros"], [1, "passos"]] }),
-  V1(1, 43, "Lá encontrou Filipe", (t, d) => {
+  V1(1, 43, "Encontrou Filipe", (t, d) => {
     const v = t > d * 0.42, c = chaves(t, [[0, 640, 800, 1.18], [d, 560, 795, 1.04]]), x = lerp(-60, 330, sai(t / (d * 0.6)));
     return vila(c, t) + cam(c, halo(x, 1215, 2.1, 0.5) + J1(x, 1215, 2.1, t, { anda: t < d * 0.6 ? "anda" : 0, cara: "riso", olhar: 0.6 }) + filipe(790, 1220, 2.2, t, { dir: v ? -1 : 1, pose: v ? "ombros" : "despeja", cara: [[0, "feliz"], [d * 0.42, "surpresa"]], olhar: v ? 0.8 : 0.5, cima: v ? 0.2 : -0.5, mao: v ? "" : g(10, 6, 0.55, cesto()) }) + (v ? g(700, 1240, 0.7, cesto()) : "") + [0, 1, 2].map((i) => g(880 + i * 90, 1270 + (i % 2) * 30, 1.2, i === 1 ? galinha(t, i, { cor: "#d9a066" }) : vira(galinha(t, i)))).join("") + vezes(9, (i) => `<ellipse cx="${800 + i * 30}" cy="${1262 + (i % 3) * 18}" rx="6" ry="4" fill="#e8b93f"/>`));
   }, { tr: "desliza", som: [[0.1, "passos"], [0.9, "risada"]] }),

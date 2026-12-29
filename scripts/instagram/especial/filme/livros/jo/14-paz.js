@@ -58,12 +58,12 @@ const planos = [
     const u = ease((t - 0.2) / 0.9), c = zum(t, d, 1.04, 1.16, 540, LARGO ? 850 : 810);
     return campo(c, t, "noite", { semFlor: 1 }) + clarao(540, 820, 400 + 900 * u, 1) + raios(540, 820, 1300 * u + 1, t, 34, 0.45) + [-1, 1].map((l) => vezes(6, (i) => nuvem(540 + l * (330 + i * 170 + 520 * u) - 140, 430 + i * 130 + S(t * 2 + i) * 14, 2, 0.92, "#0c0a1c"))).join("") + cam(c, clarao(540, 880, 480, 0.8) + J(540, 1235, 2.4, t, { pose: "parado", cara: "feliz", fala: 1, olhar: 0 }));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  Q14(5, 31, "Mas, para que o mundo conheça que eu amo o Pai", (t, d) => salaPerto(t, { luz: 0.4 }) + feixe(540, -200, 540, 1400, 150, 620, 0.6) + clarao(540, 60, 1000, 0.9) + J(540, 1450, lerp(2.95, 3.15, ease(t / d)), t, { pose: [[0, "peito"], [1.3, "ora"]], fala: 1, cara: "feliz", olhar: 0, cima: [[0, 0], [1.1, 0.9]] }), { tr: "funde", musica: "sereno" }),
-  Q14(5, 31, "e que faço como ele me mandou,", (t, d) => {
+  Q14(5, 31, "Mas é preciso que o mundo saiba que eu amo o Pai", (t, d) => salaPerto(t, { luz: 0.4 }) + feixe(540, -200, 540, 1400, 150, 620, 0.6) + clarao(540, 60, 1000, 0.9) + J(540, 1450, lerp(2.95, 3.15, ease(t / d)), t, { pose: [[0, "peito"], [1.3, "ora"]], fala: 1, cara: "feliz", olhar: 0, cima: [[0, 0], [1.1, 0.9]] }), { tr: "funde", musica: "sereno" }),
+  Q14(5, 31, "e que faço como ele me mandou.", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, 540, LARGO ? 850 : 810), u = ease(t / d);
     return getsemani(c, t, { semArvore: 1 }) + feixe(540, -200, 540, 1300, 90, 380, 0.8) + clarao(540, 40, 800, 0.9) + sombraDaCruz(540, 980, 1.25, 0.28 * u) + cam(c, clarao(540, 900, 460, 0.8) + J(540, 1235, 2.3, t, { pose: "ceu14", cara: "feliz", fala: 1, olhar: 0, cima: 1 }));
   }, { tr: "luz" }),
-  Q14(5, 31, "levantai-vos,", (t, d) => {
+  Q14(5, 31, "Levantai-vos,", (t, d) => {
     const c = zum(t, d, 1.04, 1.12, 540, LARGO ? 850 : 810), s0 = (i) => lerp(1370, 1240, ease((t - 0.2 - i * 0.08) / 0.5));
     return cenaculo(c, t) + cam(c, clarao(540, 860, 640, 0.8) + G14(t, [["filipe", 20, s0(0) - 40, 1.8], ["tiago", 1060, s0(1) - 40, 1.8], ["mateus", -160, s0(2) - 45, 1.75], ["tome", 1230, s0(3) - 45, 1.75]]) + J(540, 1230, 2.4, t, { pose: [[0, "maos"], [0.2, "bencao"]], fala: 1, cara: "feliz", olhar: [[0, -0.5], [0.6, 0.5]] }) + G14(t, [["joao", 240, s0(4), 2.05, { cara: "surpresa" }], ["pedro", 840, s0(5), 2.05, { cara: "feliz" }]]) + (t < 0.75 ? toalha(lerp(1100, 1300, ease(t / 0.7)), servida(t, lerp(1100, 1300, ease(t / 0.7)))) : ""));
   }, { tr: "funde" }),

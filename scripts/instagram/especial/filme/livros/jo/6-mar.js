@@ -33,7 +33,7 @@ const planos = [
     const c = zum(t, d, 1, 1.08);
     return mar(c, t, { ceu: "noite", barco: 0, atras: `<path d="M-700 1100 Q-200 720 200 640 Q560 700 900 1000 Q1000 1080 1100 1100Z" fill="#34508a"/>` + clarao(205, 590, 260, 0.9) + J(205, 665, 0.62, t, { ajoelha: 1, pose: "ora", cara: "reza", olhar: 0.3, cima: 0.5 }) }) + cam(c, bote6(t, 760, 1210, 1.5, aBordo(t, [["pedro", -150, { dir: -1, pose: "cobre", cara: "triste", olhar: 0.7, cima: 0.4 }], ["joao", 20, { dir: -1, pose: "ora", cara: "triste", olhar: 0.7, cima: 0.4 }], ["tiago", 180, { dir: -1, pose: "rema", cara: "triste", olhar: 0.6 }]])));
   }, { som: [[0.4, "vento"], [1.4, "agua"]] }),
-  V6("a", 18, "O mar ficava agitado,", (t, d) => {
+  V6("a", 18, "O mar estava agitado,", (t, d) => {
     const u = ease(t / d), c = [540, 790, 1.04];
     return bravo6(c, t, bote6(t, 540, lerp(1170, 1130, u), 1.7, aBordo(t, [["andre", -170, { pose: "rema", cara: "surpresa", olhar: 0.5 }], ["pedro", 10, { pose: "abraco", cara: "surpresa", olhar: S(t * 4) * 0.8 }], ["tiago", 185, { dir: -1, pose: "rema", cara: "surpresa", olhar: 0.5 }]]), { f: 1 + 2.4 * u, vel: 2.4 }) + ondao(t, lerp(1300, 1210, u), "#2c5a94", 50 + 60 * u) + espuma6(t, 1190));
   }, { tr: "funde", som: [[0.2, "agua"], [1, "trovao"]], musica: "tenso" }),

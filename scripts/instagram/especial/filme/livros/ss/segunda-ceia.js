@@ -15,7 +15,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1);
     return casa1([540, 740, 1.3], t) + cam(c, clarao(540, 820, 760, 0.85) + ap("andre", 1090, 1330, 2.1, t, { dir: -1, pose: "maos", olhar: 0.7, cara: "riso" }) + ap("joao", -40, 1330, 2.1, t, { pose: "maos", cara: "riso", olhar: 0.7 }) + lazaro(780, 1360, 2.5, t, { dir: -1, pose: [[0, "maos"], [0.8, "peito"]], cara: "riso", olhar: [[0, 0.7], [1.6, 0.2]] }) + J(330, 1370, 2.6, t, { pose: [[0, "maos"], [0.5, "poeOmbro"]], cara: "riso", olhar: 0.7 }) + toalha(1130, vezes(6, (i) => g(-200 + i * 290, 1126, 1.1, i % 2 ? copo() : chato())))) + nome("Lázaro", 540, 330, t, 0.3, 110);
   }, { som: [[0.6, "risada"]] }),
-  cena("Jo 12,3", "jo3", "Então Maria pegou uma medida de perfume", (t, d) => {
+  cena("Jo 12,3", "jo3", "Então Maria pegou uma libra de perfume", (t, d) => {
     const c = zum(t, d, 1.03, 1.12), a = ease(t / 0.9);
     return casa1([540, 760, 1.15], t) + cam(c, clarao(520, 900, 700, 0.95) + g(900, 1250, 1.5, `<path d="M-120 0 V-110 H120 V0Z" fill="#9a6538"/><path d="M-120 -110 L-96 -200 H144 L120 -110Z" fill="#b5763f"/><path d="M-120 -56 H120" stroke="#7d4f2a" stroke-width="9"/>`) + ela(440, 1260, 2.55, t, { pose: [[0, "oferece"], [0.8, "jarro"]], cara: [[0, "feliz"], [1, "riso"]], olhar: [[0, 0.8], [1, 0.1]], cima: [[0, 0], [1, -0.3]], mao: t < 0.95 ? "" : g(-40, 58, 0.62, frasco()) }) + (t < 0.95 ? g(lerp(890, 440, a), lerp(1060, 1100, a) - 60 * S(a * PI), 1.8, frasco()) : ""));
   }, { tr: "luz", som: [[0.2, "vento"]] }),
