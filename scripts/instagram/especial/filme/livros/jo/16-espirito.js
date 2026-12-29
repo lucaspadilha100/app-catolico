@@ -45,7 +45,7 @@ const planos = [
     const c = Z(t, d, 1, 1.12), u = ease(t / d);
     return ceuAberto(t, "madrugada", 380) + nuvens(t, 980, 10, "#e9b8d0") + cam(c, `<path d="M-900 1130 Q200 1040 1000 1120 T2100 1100 V2400 H-900Z" fill="#6b4f8a"/>` + vezes(9, (i) => g(-420 + i * 240, 1150 + (i % 2) * 20, 0.5, casa(220, 250 + (i % 3) * 60, "#8a6aa8", { luz: 1 })))) + pombaDeLuz(t, lerp(700, 540, u), lerp(180, 520, u), lerp(0.8, 1.7, u), { r: 200 - 20 * u });
   }, { tr: "luz", musica: "gloria", som: [[0, "vento"], [0.7, "coro"]] }),
-  Q16(6, 13, "ele vos ensinará todas as verdades.", (t, d) => {
+  Q16(6, 13, "ele vos guiará em toda a verdade.", (t, d) => {
     const c = Z(t, d, 1.02, 1.12);
     return casaDentro(c, t) + pombaDeLuz(t, 540, 330, 0.6, { o: 0.8 }) + feixe(540, 330, 540, 1300, 60, 520, 0.45) + cam(c, (LARGO ? escreve16("simao", -220, 1240, 1.9, t, { cara: "feliz", cima: -0.4 }) + escreve16("tiago", 1300, 1240, 1.9, t, { dir: -1, cara: "feliz", cima: -0.4 }) : "") + escreve16("mateus", 270, 1250, 2.15, t, { cara: "feliz", olhar: 0.3, cima: [[0, 0.8], [0.9, -0.6]] }) + escreve16("joao", 810, 1250, 2.15, t + 1, { dir: -1, cara: "feliz", olhar: 0.3, cima: [[0, -0.6], [1.1, 0.8]] }));
   }, { tr: "funde" }),

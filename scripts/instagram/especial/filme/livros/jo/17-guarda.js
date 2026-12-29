@@ -12,8 +12,8 @@ const planos = [
     const u = ease(t / d);
     return ceuAberto(t, "ouro", 260, 0.7) + clarao(540, 260, 900, 1) + nuvens(t, 760, 7, "#fff3d8") + cam([540, 740, 1], J(540, lerp(1160, 1010, u), lerp(2.2, 1.8, u), t, { pose: "ceu14", cara: "feliz", cima: 1, olhar: 0.1 })) + nuvens(t + 4, 1140, 10, "#fff");
   }, { tr: "luz", som: [[0.2, "coro"]], pausa: 0.6 }),
-  Q17(2, 11, "Pai Santo, guarda em teu nome", (t, d) => oracao(t, d, "noite", { pose: [[0, "peito"], [0.5, "reza17"]], cima: 1 }, { luz: 0.95, lados: ["tome", "andre"] }), { tr: "luz" }),
-  Q17(2, 11, "aqueles que me deste,", (t, d) => {
+  Q17(2, 11, "Pai Santo, guarda-os em teu nome,", (t, d) => oracao(t, d, "noite", { pose: [[0, "peito"], [0.5, "reza17"]], cima: 1 }, { luz: 0.95, lados: ["tome", "andre"] }), { tr: "luz" }),
+  Q17(2, 11, "que me deste,", (t, d) => {
     const c = Z(t, d, 1.08, 1);
     return campo(c, t, "tempestade", { semFlor: 1 }) + chuva(t, 60, 0.4) + rajada(t, 8) + cam(c, cupula(540, 1300, LARGO ? 720 : 480, t) + G14(t, (LARGO ? [["mateus", 20, 1215, 1.75], ["andre", 190, 1240, 1.85], ["joao", 370, 1255, 1.95], ["pedro", 560, 1262, 2], ["tiago", 745, 1255, 1.95], ["filipe", 920, 1240, 1.85], ["tome", 1080, 1215, 1.75]] : [["andre", 200, 1215, 1.7], ["filipe", 880, 1215, 1.7], ["joao", 350, 1245, 1.85], ["tiago", 730, 1245, 1.85], ["pedro", 540, 1258, 1.95]]).map(([n, x, y, s], i) => [n, x, y, s, { dir: x < 540 ? 1 : -1, pose: ["ora", "peito"][i % 2], cara: i % 3 ? "feliz" : "reza", cima: 0.6 }])));
   }, { tr: "funde", som: [[0, "trovao"], [0.5, "vento"]] }),
@@ -25,11 +25,11 @@ const planos = [
     const c = Z(t, d, 1.02, 1.14);
     return mar([540, 740, 1], t, { ceu: "noite" }) + lua(800, 330, 70, 0.5) + cam(c, `<path d="M-900 1090 Q300 1050 2100 1090 V2400 H-900Z" fill="#4a4a72"/>` + J(330, 1225, 2.2, t, { dir: 1, fala: 1, pose: "maos", cara: "riso", olhar: 0.8 }) + G14(t, [["pedro", 790, 1225, 2.05, { dir: -1, cara: "riso", olhar: 0.8 }], ["joao", 80, 1215, 1.95, { dir: 1, cara: "riso", olhar: 0.8, pose: "peito" }], ["andre", 1020, 1215, 1.95, { dir: -1, cara: "riso", olhar: 0.8 }], ["filipe", 1250, 1205, 1.9, { dir: -1, cara: "feliz", olhar: 0.8 }], ["tiago", -170, 1205, 1.9, { dir: 1, cara: "feliz", olhar: 0.8 }]]) + caldeira(t, 560, 1262, 1));
   }, { tr: "luz", musica: "noite", som: [[0, "agua"]] }),
-  Q17(3, 12, "eu os guardava em teu nome.", (t, d) => {
+  Q17(3, 12, "eu os guardava em teu nome,", (t, d) => {
     const c = Z(t, d, 1.02, 1.14, 500);
     return noJardim(c, t, {}) + cam(c, clarao(420, 900, 560, 0.7) + g(60, 1200, 1.5, oliveira(t, 1, 1)) + G14(t, [["andre", 700, 1195, 1.95, { dir: -1, pose: "ora", cara: "dorme", tomba: -6, cima: -0.6, ajoelha: 1 }], ["joao", 920, 1200, 1.95, { dir: -1, pose: "ora", cara: "dorme", tomba: 7, cima: -0.6, ajoelha: 1 }], ["tiago", 1140, 1185, 1.9, { dir: -1, pose: "ora", cara: "dorme", tomba: 5, cima: -0.6, ajoelha: 1 }]]) + J(330, 1230, 2.35, t, { dir: 1, pose: [[0, "maos"], [0.5, "leva"]], cara: "feliz", olhar: 0.7, cima: [[0, 0.8], [1, -0.2]] }));
   }, { tr: "funde", som: [[0.2, "vento"]] }),
-  Q17(4, 12, "Conservei os que me deste,", (t, d) => {
+  Q17(4, 12, "que me deste. Eu os protegi,", (t, d) => {
     const c = Z(t, d, 1.02, 1.12);
     return colinas(c, t, "tarde") + cam(c, J(540, 1235, 2.4, t, { pose: "carrega", cara: "riso", cima: -0.5, olhar: 0.2, mao: g(6, 8, 0.85, ovelha(t)) }) + [[180, 1250, 1.3], [850, 1255, 1.3], [-90, 1230, 1.2], [1090, 1230, 1.2], [20, 1290, 1.25], [980, 1295, 1.2]].map(([x, y, s], i) => g(x, y, i % 2 ? [-s, s] : s, ovelha(t, i))).join("") + (LARGO ? g(-330, 1260, 1.25, ovelha(t, 7)) + g(1350, 1260, [-1.25, 1.25], ovelha(t, 8)) : ""));
   }, { tr: "luz", som: [[0.1, "passaros"]] }),

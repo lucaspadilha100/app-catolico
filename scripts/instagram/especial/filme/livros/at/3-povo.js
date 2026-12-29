@@ -57,7 +57,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 770);
     return patio3("ouro", { x: 760 })(c, t) + cam(c, turmaA(t, [["joao", 900, 1290, 2.3, { dir: -1, cara: "feliz", pose: "nega", olhar: 0.5 }], ["homemB", -130, 1280, 2.1, { dir: 1, cara: "surpresa" }], ["parente2", 1230, 1280, 2.1, { dir: -1, cara: "surpresa" }]]) + at("pedro", 400, 1350, 2.7, t, { fala: 1, cara: "feliz", pose: "pasmoA", olhar: [[0, -0.6], [0.6, 0.6], [1.2, -0.4]] }));
   }),
-  A3("12a", "como se tivéssemos feito este homem andar pela nossa própria força ou poder?", (t, d) => {
+  A3("12a", "como se tivéssemos feito este homem andar pela nossa própria força ou piedade?", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 790);
     return portico3("ouro")(c, t) + cam(c, quemA("coxo", 540, 1310 - pulo3(t, 36, 6), 2.5, t, { voa: 1, cara: "riso", pose: "abre", cima: -0.6, olhar: S(t * 3) * 0.5 }) + turmaA(t, [["pedro", 60, 1290, 2.2, { dir: 1, fala: 1, cara: "riso", pose: "maos", olhar: 0.7 }], ["joao", 1020, 1290, 2.2, { dir: -1, cara: "riso", pose: "maos", olhar: 0.7 }], ["menino", -190, 1300, 2, { dir: 1, cara: "riso", olhar: 0.7 }], ["moca1", 1290, 1285, 2.1, { dir: -1, cara: "riso", olhar: 0.7 }]]));
   }, { tr: "funde", som: [[0.3, "risada"], [0.6, "passos"]] }),

@@ -302,7 +302,7 @@ const parte: ParteDasReflexoes = {
     "MRK 9:14-29": {
       paragrafos: [
         "Ao descer do monte, Jesus encontra os discípulos discutindo com os escribas, cercados de gente. Um pai trouxe o filho atormentado por um espírito mudo, e os discípulos não conseguiram expulsá-lo. O pai, cansado de anos de sofrimento, pede a Jesus: “se podes alguma coisa, ajuda-nos, tem compaixão de nós.”",
-        "Jesus devolve a dúvida: “Se tu podes crer, tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Sim, Senhor, eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios só sai “pela oração e pelo jejum”.",
+        "Jesus devolve a dúvida: “‘Se podes’? Tudo é possível a quem crê.” E o pai grita, chorando, uma das orações mais sinceras do Evangelho: “Sim, Senhor, eu creio! Ajuda a minha incredulidade.” Jesus liberta o rapaz, toma-o pela mão e o levanta. Depois explica aos discípulos que essa espécie de demônios só sai “pela oração e pelo jejum”.",
         "A oração daquele pai pode ser a nossa. Muitas vezes cremos e duvidamos ao mesmo tempo, e não precisamos esconder isso de Deus. Basta entregar a fé pequena que temos e pedir que ele a complete. E há males que só se vencem com perseverança na oração e com sacrifício, e não com as nossas próprias forças.",
       ],
       pergunta: "Posso repetir de coração: “Eu creio! Ajuda a minha incredulidade”?",

@@ -70,11 +70,11 @@ const planos = [
     const c = zum(t, d, 1.04, 1.14, 540, 900);
     return casaDentro([540, 760, 1.4], t, { noite: 1 }) + clarao(540, 900, 760, 0.9) + cam(c, mesa24(t, 540, 1080, 660, g(-250, -84, 1.05, peixeAssado(1)) + g(190, -96, 1.35, favo(1)))) + poeira(t, 14, "#ffe9ae");
   }, { pausa: 0.4 }),
-  L24(67, 43, "Jesus comeu diante deles,", (t, d) => {
+  L24(67, 43, "Jesus pegou o peixe", (t, d) => {
     const c = zum(t, d, 1.02, 1.08);
     return cenaculoNoite(c, t) + cam(c, jesus(540, 1190, 2.45, t, { pose: "come24", cara: "feliz", fala: S(t * 9) > 0.2 ? 1 : 0, olhar: S(t * 1.6) * 0.5, luz: 0.8 }) + [["pedro", 150, 1], ["joao", 930, -1], ["filipe", -170, 1], ["tiago", 1250, -1]].map(([n, x, l], i) => D(n, x, 1210, 2, t, { dir: l, pose: i % 2 ? "maos" : "peito", cara: i % 2 ? "riso" : "surpresa", olhar: 0.7 })).join("") + mesa24(t, 540, 1190, 900, g(-190, -60, 1, peixeAssado(0.85)) + g(210, -64, 1, favo(0.95))));
   }, { tr: "luz" }),
-  L24(67, 43, "tomou o que sobrou e lhes deu.", (t, d) => {
+  L24(67, 43, "e comeu diante deles.", (t, d) => {
     const u = ease(t / 1.2), c = vai(t, d, 480, 590, 1.05);
     return cenaculoNoite(c, t) + cam(c, jesus(330, 1200, 2.4, t, { pose: "estende", cara: "riso", olhar: 0.7, luz: 0.7 }) + D("simao", 800, 1215, 2.15, t, { dir: -1, pose: "estende", cara: "riso", olhar: 0.7, cima: -0.2 }) + D("tadeu", 1240, 1200, 2, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + mesa24(t, 540, 1190, 900, g(-120, -64, 1, favo(0.95))) + g(lerp(500, 600, u), 985, 1, peixeAssado(0.72)));
   }, { pausa: 0.6 }),

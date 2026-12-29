@@ -26,7 +26,7 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return patio(c, t) + cam(c, brasa(t, 600, 1100, 0.5) + gente(t, { cara: "firme" }) + criada(690, 1240, 2, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7 }) + ap("pedro", 280, 1250, 2.2, t, { pose: [[0, "peito"], [0.4, "nega"]], fala: [[0, 0], [0.6, 1]], cara: "triste", olhar: [[0, 0.6], [0.7, -0.6]] }));
   }, { tr: "funde" }),
-  V(3, 68, "“Nem o conheço, nem sei o que dizes.”", (t, d) => patio([540, 740, 1.35], t) + brasa(t, 900, 1100, 0.55) + ap("pedro", 540, 1480, lerp(3.1, 3.25, ease(t / d)), t, { pose: [[0, "nega"], [1.5, "abraca"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.5], [0.8, -0.6], [1.6, 0]], cima: [[0, 0], [1.6, -0.6]] })),
+  V(3, 68, "“Não sei nem entendo o que dizes.”", (t, d) => patio([540, 740, 1.35], t) + brasa(t, 900, 1100, 0.55) + ap("pedro", 540, 1480, lerp(3.1, 3.25, ease(t / d)), t, { pose: [[0, "nega"], [1.5, "abraca"]], fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: [[0, 0.5], [0.8, -0.6], [1.6, 0]], cima: [[0, 0], [1.6, -0.6]] })),
   V(4, 68, "E saiu para a entrada do pátio.", (t, d) => {
     const u = t / d, c = zum(t, d, 1, 1.05);
     return portico(c, t) + cam(c, ap("pedro", lerp(140, 520, u), lerp(1260, 1210, u), lerp(2.1, 1.85, u), t, { anda: "anda", pose: "abraca", cara: "triste", olhar: [[0, -0.6], [1, 0.4]], cima: -0.4 }));

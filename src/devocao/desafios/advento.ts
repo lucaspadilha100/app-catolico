@@ -257,7 +257,7 @@ const conteudo: ConteudoDoDesafio = {
         { leitura: "ISA 45:8" },
         {
           texto:
-            "Derramai, ó céus, o vosso orvalho, e as nuvens façam chover o Justo. Este versículo, em latim Rorate caeli, é cantado há séculos no Advento. O Salvador que a terra devia fazer brotar nasceu da Virgem Maria.",
+            "Derramai, ó céus, lá das alturas o vosso orvalho, e as nuvens façam chover a justiça. Este versículo, em latim Rorate caeli, é cantado há séculos no Advento. A salvação que a terra devia fazer brotar é Jesus, nascido da Virgem Maria.",
         },
         {
           pratica:

@@ -18,11 +18,11 @@ const planos = [
     const c = [540, lerp(860, 720, ease(t / d)), 1.05];
     return jardim3("ouro")(c, t) + cam(c, clarao(540, 440, 760, 1) + raios(540, 440, 1200, t, 28, 0.45) + [[210, 1220, 1.7, 1], [400, 1240, 1.8, 4], [600, 1235, 1.8, 7], [800, 1220, 1.7, 12], [-60, 1230, 1.7, 15], [1080, 1230, 1.7, 18]].map(([x, y, s, i]) => gentA(x, y, s, i, t, { bracos: i % 3 === 1 })).join("") + g(500, 1290, 1.1, ovelha(t)));
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  A3("20a", "os tempos de alívio, e ele enviar Jesus Cristo,", (t, d) => {
+  A3("20a", "os tempos de alívio, e ele enviar Jesus,", (t, d) => {
     const c = [540, lerp(720, 790, ease(t / d)), 1.05], y = lerp(1020, 1190, ease(t / d));
     return ceuA("ouro", 540, 520, 1300)(c, t) + cam(c, [[80, 900, 0], [1000, 900, 1], [-200, 1020, 2], [1290, 1020, 3]].map(([x, yy, i]) => P("anjo", x, yy + S(t * 2 + i) * 12, 1.45, t, { voa: 1, dir: x > 540 ? -1 : 1, pose: "ora", cara: "feliz", k: i })).join("") + turmaA(t, [["jesus", 540, y, 2.5, { voa: 1, pose: "acolhe", cara: "feliz" }]]) + nuvem(540, y + 60, 2.3, 1, "#fff8e6") + nuvem(-60, 1290, 2.2, 1, "#fff8e6") + nuvem(1140, 1290, 2.2, 1, "#fff8e6"));
   }, { tr: "funde", musica: "gloria", som: [[0.2, "coro"]] }),
-  A3("20a", "que já vos foi anunciado.", (t, d) => {
+  A3("20a", "o Cristo que vos foi destinado.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, 760);
     return portico3("ouro")(c, t) + cam(c, turmaA(t, [["joao", 990, 1300, 2.4, { dir: -1, cara: "riso", pose: "maos", olhar: 0.6 }], ["menino", 90, 1320, 2.2, { dir: 1, cara: "riso", pose: "maos", olhar: 0.7, cima: 0.5 }], ["avo1", -190, 1300, 2.3, { dir: 1, cara: "riso", pose: "ora", olhar: 0.7 }], ["homemA", 1290, 1300, 2.3, { dir: -1, cara: "feliz" }]]) + at("pedro", 540, 1380, 2.85, t, { fala: 1, cara: "riso", pose: "noPeito", olhar: S(t * 2) * 0.6 }));
   }, { tr: "funde" }),
@@ -102,7 +102,7 @@ const planos = [
     const c = [540, 790, lerp(1.12, 1, ease(t / d))];
     return ceuA("ouro", 540, 620, 1100)(c, t) + cam(c, g(540, 1560, 2.6, globoA(200, t * 0.6)) + [[-130, -34, "homemC", "moca1", "menina"], [150, -15, "parente2", "moca2", "menino2"], [540, 0, "homemA", "avo1", "menino"], [930, 15, "homemB", "parente3", "menina2"], [1210, 34, "parente1", "moca1", "menina"]].map(([x, a, p, m, f], i) => `<g transform="translate(${x} ${n1(1050 + Math.abs(a) ** 1.7 * 0.62)}) rotate(${a * 0.5})">${quemA(p, -84, 0, 1.45, t, { cara: "riso", dir: 1, pose: "maos", k: i })}${quemA(m, 84, 0, 1.4, t, { cara: "riso", dir: -1, pose: "maos", k: i + 2 })}${quemA(f, 0, 36 - Math.abs(S(t * 4 + i)) * 16, 1.3, t, { cara: "riso", pose: "alegria", k: i + 4 })}</g>`).join("")) + bando(120 + t * 120, 420, t, 6, "#fff");
   }, { tr: "luz", som: [[0.3, "risada"], [0.9, "passaros"]] }),
-  A3("26a", "Deus ressuscitou o seu Filho", (t, d) => {
+  A3("26a", "Deus ressuscitou o seu Servo", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 770);
     return portico3("ouro")(c, t) + cam(c, clarao(540, 300, 480, 0.8) + turmaA(t, [["homemB", 60, 1280, 2.1, { dir: 1, cara: "surpresa" }], ["moca2", 1020, 1280, 2.1, { dir: -1, cara: "surpresa", pose: "peito" }], ["menino2", -160, 1290, 2, { dir: 1 }], ["avoh", 1250, 1275, 2.1, { dir: -1, pose: "ora" }]], { olhar: 0.7 }) + at("pedro", 540, 1380, 2.85, t, { fala: 1, cara: "feliz", pose: "maos", olhar: S(t * 2) * 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),

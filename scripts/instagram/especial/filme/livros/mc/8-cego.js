@@ -71,9 +71,9 @@ const planos = [
     const x = lerp(-60, 380, t / d), c = [540, 790, 1.02], a = ease((t - d * 0.35) / 0.4);
     return campo(c, t, "ouro") + cam(c, `<path d="M-1200 1170 Q400 1150 2300 1170 V1290 Q800 1270 -1200 1300Z" fill="#f0d9a4"/>` + g(860, 1160, 2, casa(230, 250, "#f1dcb8", { luz: 1 })) + clarao(860, 1050, 320 * a, 0.9) + cego(x, 1220, 2.2, t, { anda: "corre", pose: "abre", cara: "riso", olhar: 0.7 }) + P("mulher", lerp(860, 760, a), 1200, 2 * Math.max(0.01, Math.min(1, a * 3)), t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }) + P("menina2", lerp(860, 590, a), 1240, 2.1 * Math.max(0.01, Math.min(1, a * 3)), t, { dir: -1, anda: "corre", pose: "alegria", cara: "riso", olhar: 0.7 }));
   }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "risada"]] }),
-  V8(6, 26, "e, se entrares na aldeia,", (t, d) => {
+  V8(6, 26, "e não entres sequer", (t, d) => {
     const x = lerp(200, 620, t / d), c = [540, 790, 1.02];
     return aldeia(c, t, "tarde", 1) + cam(c, P("idosa", 130, 1160, 1.9, t, { pose: "boca", cara: "surpresa", olhar: 0.7 }) + P("homem2", 960, 1170, 1.95, t, { dir: -1, pose: "coca", cara: "surpresa", olhar: 0.7 }) + cego(x, 1225, 2.2, t, { anda: "anda", cara: "feliz", olhar: S(t * 4) * 0.8, cima: 0.3 }) + vezes(3, (i) => g(x - 190 - i * 110, 1285 + (i % 2) * 14, 1 - i * 0.1, galinha(t, i, { corre: 1 }))));
   }, { som: [[0.2, "passos"], [1, "risada"]] }),
-  V8(6, 26, "não contes isso a ninguém.”", (t, d) => aldeia([540, 760, 1.35], t, "tarde", 1) + P("idosa", 130, 1420, 2.5, t, { pose: "ouvido", cara: "surpresa", olhar: 0.8, inclina: 8 }) + P("homem2", 960, 1420, 2.5, t, { dir: -1, pose: "ouvido", cara: "surpresa", olhar: 0.8, inclina: 8 }) + cego(540, 1500, 3.3, t, { pose: [[0, "maos"], [0.4, "psiu"]], cara: "feliz", olhar: [[0, -0.8], [0.9, 0.8], [1.5, 0]], cima: 0.2 }) + g(800, 1250, 1.5, vira(galinha(t, 2))), { som: [[0.9, "risada"]] }),
+  V8(6, 26, "na aldeia.”", (t, d) => aldeia([540, 760, 1.35], t, "tarde", 1) + P("idosa", 130, 1420, 2.5, t, { pose: "ouvido", cara: "surpresa", olhar: 0.8, inclina: 8 }) + P("homem2", 960, 1420, 2.5, t, { dir: -1, pose: "ouvido", cara: "surpresa", olhar: 0.8, inclina: 8 }) + cego(540, 1500, 3.3, t, { pose: [[0, "maos"], [0.4, "psiu"]], cara: "feliz", olhar: [[0, -0.8], [0.9, 0.8], [1.5, 0]], cima: 0.2 }) + g(800, 1250, 1.5, vira(galinha(t, 2))), { som: [[0.9, "risada"]] }),
 ];

@@ -294,7 +294,7 @@ const parte: ParteDasReflexoes = {
     "LUK 2:15-20": {
       paragrafos: [
         "Depois que os anjos voltam para o céu, os pastores dizem uns aos outros: “Vamos até Belém ver o que aconteceu.” Vão com grande pressa e encontram Maria, José e o menino deitado na manjedoura, como lhes tinha sido dito. Contam o que ouviram, e todos se admiram. Depois voltam, glorificando e louvando a Deus.",
-        "Os pastores ouviram, foram, viram e anunciaram. É o caminho de todo discípulo. Não ficaram discutindo o anúncio: puseram-se a caminho. O que encontraram era muito simples, mas eles “reconheceram que era verdade” do que o anjo dissera. A fé enxerga no pequeno a grandeza de Deus. E Maria, no meio de tudo, guardava e meditava essas coisas no coração.",
+        "Os pastores ouviram, foram, viram e anunciaram. É o caminho de todo discípulo. Não ficaram discutindo o anúncio: puseram-se a caminho. O que encontraram era muito simples, mas eles “contaram o que lhes tinha sido dito sobre aquele menino”. A fé enxerga no pequeno a grandeza de Deus. E Maria, no meio de tudo, guardava e meditava essas coisas no coração.",
         "A Igreja nos convida a fazer o mesmo caminho dos pastores: ir até o Senhor, sobretudo na missa, contemplá-lo e voltar para casa louvando a Deus, contando aos outros a alegria do encontro. E, como Maria, guardar no coração o que Deus nos mostra, para que o Natal não passe como uma festa de um dia só.",
       ],
       pergunta: "Depois de encontrar Jesus, volto para casa louvando a Deus e contando aos outros?",

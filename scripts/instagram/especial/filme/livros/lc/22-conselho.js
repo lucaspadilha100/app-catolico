@@ -34,7 +34,7 @@ const planos = [
     const c = [lerp(420, 620, ease(t / d)), 800, 1.14];
     return conselho(c, t, { semLuz: 1 }) + cam(c, clarao(540, 840, 700, 0.45) + [1, 4, 2, 5, 3].map((k, i) => chefe(k, -70 + i * 300, 1230 + (i % 2) * 16, 2.25, t, { dir: i < 3 ? 1 : -1, pose: ["maos", "queixo", "peito", "maos", "queixo"][i], cara: i === 1 ? "triste" : i === 3 ? "surpresa" : "serio", olhar: [[0, 0.5], [1 + i * 0.2, -0.5]], cima: i === 1 ? -0.5 : 0 })).join(""));
   }, { tr: "funde" }),
-  L22(75, 68, "não me respondereis nem me deixareis ir.", (t, d) => perto22(t) + J22(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.2 })),
+  L22(75, 68, "não me respondereis.", (t, d) => perto22(t) + J22(540, 1470, lerp(3.1, 3.25, ease(t / d)), t, { fala: [[0, 1], [d - 0.4, 0]], cara: "triste", olhar: 0.2 })),
   L22(76, 69, "Mas, depois disto, o Filho do Homem", SIN("E vereis o Filho do Homem"), { tr: "luz", som: [[0.2, "coro"]] }),
   L22(76, 69, "estará sentado à direita do poder de Deus.”", SIN("sentado à direita do poder de Deus,"), { tr: "funde", silencio: 0.5 }),
   L22(77, 70, "Então todos perguntaram:", (t, d) => {

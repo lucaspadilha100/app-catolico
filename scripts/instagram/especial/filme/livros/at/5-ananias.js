@@ -37,7 +37,7 @@ const planos = [
   }, { larga: [540, 900, 0.96] }),
 
   A5(4, 3, "Pedro disse: “Ananias,", (t, d) => casaDosIrmaos5([540, 740, 1.3], t, 0.15) + pedroAt(540, lerp(1450, 1480, ease(t / d)), 2.95, t, { pose: [[0, "maos"], [0.6, "noPeito"]], cara: "triste", fala: [[0, 0], [0.4, 1]], olhar: 0.3, cima: -0.3 }), { tr: "funde", musica: "tenso" }),
-  A5(5, 3, "por que Satanás tentou o teu coração,", (t, d) => {
+  A5(5, 3, "por que Satanás encheu o teu coração,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1), u = ease(t / 1.2);
     return deNoite5([540, 740, 1.25], t) + multiplica("#5a4f86", 0.55) + clarao(500, 900, 420, 0.4) + cam(c, `<g opacity="${(0.62 * u).toFixed(2)}"><path d="M-300 1300 Q${n1(120 + S(t * 1.6) * 20)} 1180 ${n1(700 + S(t * 1.3) * 14)} 1180 Q1010 1080 ${n1(930 + S(t * 1.8) * 16)} 760 Q880 520 ${n1(690 + S(t * 1.5) * 16)} 560 Q600 590 660 650 Q780 640 800 800 Q820 1010 560 1060 Q160 1100 -300 1180Z" fill="#1a1230"/></g>` + at("ananias", 470, 1330, 2.5, t, { pose: [[0, "queixo"], [1.4, "peito"]], cara: "serio", olhar: [[0, -0.3], [1, 0.8]], cima: -0.2 }));
   }, { tr: "funde", som: [[0.3, "sombra"]] }),

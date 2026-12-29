@@ -24,8 +24,8 @@ const planos = [
     const u = sai(t / (d * 0.8)), c = zum(t, d, 1.04, 1.12);
     return estrada12(c, t, "tarde") + cam(c, [[-420, 1], [-150, 0.85], [790, 0.9], [1060, 1.05], [1350, 0.95]].map(([x, s], i) => g(x, 1080, s, casa(230, 230 + (i % 2) * 70, TONS.dia[i % 4], { luz: i % 2 ? 0.7 : 0.3 }))).join("") + g(560, 1085, 1.1, oliveira(t, 2)) + `<path d="M-1200 1140 Q300 1105 2300 1140 V1330 Q800 1290 -1200 1340Z" fill="#e0bd8a"/>` + clarao(lerp(-60, 330, u), 880, 420, 0.7) + ["tiago", "andre", "pedro"].map((n, i) => ap(n, lerp(-620, -230, u) + i * 135, 1190 + (i % 2) * 20, 1.75, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "maos", olhar: 0.7, cara: "riso" })).join("") + J(lerp(-60, 330, u), 1230, 2.25, t, { anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "passa", cara: "riso", olhar: 0.7 }) + marta(930, 1235, 2.05, t, { dir: -1, pose: "maos", cara: "riso", olhar: 0.7 }) + lazaro(lerp(900, 660, u), 1240, 2.2, t, { dir: -1, anda: u < 0.96 ? "anda" : 0, pose: u < 0.96 ? undefined : "passa", cara: "riso", olhar: 0.7 }));
   }, { som: [[0.1, "passos"], [0.9, "risada"]] }),
-  de(1, 1, "onde tinha morrido", "segunda-lazaro", 1, { z: 1.12, em: [520, 850] }, { som: [[0.3, "vento"]] }),
-  Q12(1, 1, "Lázaro, que Jesus ressuscitou.", (t, d) => {
+  de(1, 1, "onde estava", "segunda-lazaro", 1, { z: 1.12, em: [520, 850] }, { som: [[0.3, "vento"]] }),
+  Q12(1, 1, "Lázaro, que ele tinha ressuscitado dos mortos.", (t, d) => {
     const c = zum(t, d, 1.02, 1.1);
     return porta12(c, t, "tarde") + cam(c, clarao(540, 860, 620, 0.9) + ela(60, 1230, 1.95, t, { pose: "ora", cara: "riso", olhar: 0.7 }) + marta(1040, 1235, 1.95, t, { dir: -1, pose: "ora", cara: "riso", olhar: 0.7 }) + lazaro(745, 1255, 2.3, t, { dir: -1, pose: "junto", cara: [[0, "feliz"], [0.8, "riso"]], olhar: 0.7 }) + J(380, 1265, 2.4, t, { pose: [[0, "passa"], [0.5, "poeOmbro"]], cara: "riso", olhar: 0.7 }));
   }, { tr: "luz", som: [[0.3, "coro"]] }),

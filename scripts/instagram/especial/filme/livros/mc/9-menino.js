@@ -149,11 +149,11 @@ const planos = [
     return aldeia(c, t) + escuro(0.2) + cam(c, clarao(900, 720, 900, 0.9) + pai(350, 1190, 2.4, t, { ajoelha: 1, pose: [[0, "peito"], [0.5, "estende"]], fala: 1, cara: "triste", lagrima: 1, olhar: 0.7, cima: 0.7 }) + erguido(540, 1250, 2.4, t, 0, { cara: "reza", pose: "peito" }) + P("jesus", lerp(960, 860, sai(t / d)), 1200, 2.5, t, { dir: -1, pose: [[0, "peito"], [0.8, "estende"]], cara: "feliz", olhar: 0.7, cima: -0.4 }));
   }),
 
-  Q(15, 23, "Jesus lhe disse: “Se tu podes crer,", (t, d) => {
+  Q(15, 23, "Jesus lhe disse: “‘Se podes’?", (t, d) => {
     const s = lerp(3.3, 3.75, ease(t / d));
     return aldeia([540, 720, 1.4], t, "ouro") + clarao(540, 760, 1000, 0.95) + raios(540, 760, 1100, t, 24, 0.35) + P("jesus", 540, 1470 + (s - 3.3) * 170, s, t, { pose: [[0, "maos"], [0.8, "estende"]], fala: 1, cara: "feliz", olhar: [[0, -0.5], [d, -0.1]], cima: -0.2 });
   }, { tr: "luz", som: [[0.2, "coro"]] }),
-  Q(15, 23, "tudo é possível a quem crê.”", (t, d) => {
+  Q(15, 23, "Tudo é possível a quem crê.”", (t, d) => {
     const u = ease((t - 0.35) / 1.1), c = [540, 790, lerp(1.14, 1, t / d)];
     return deserto(c, t, "madrugada") + op(u, colinas(c, t, "ouro")) + cam(c, clarao(540, 950, 260 + 760 * u, 1) + raios(540, 950, 1200 * u, t, 24, 0.6) + g(150, 1180, 1.6 * pop(t, 0.5, 0.6), arvore(t, 1)) + g(940, 1180, 1.6 * pop(t, 0.7, 0.6), arvore(t, 4)) + pai(540, 1230, 2.6, t, { ajoelha: 1, pose: [[0, "maos"], [d * 0.6, "abre"]], cara: [[0, "triste"], [0.7, "surpresa"]], cima: [[0, -0.7], [0.6, -0.5], [1.4, 0.7]] }) + (t < d * 0.6 ? g(540, 975, 0.7 + 0.5 * u, chama(t)) : "") + vezes(9, (i) => g(-240 + i * 195, 1300 + (i % 2) * 26, 1.4 * pop(t, 0.5 + i * 0.07, 0.5), flor(t, i, ["#fff", "#ffd35c", "#ff9bb0"][i % 3]))));
   }, { tr: "funde", som: [[0.5, "coro"]] }),

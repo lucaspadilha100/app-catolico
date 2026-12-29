@@ -4,11 +4,11 @@ const planos = [
     const x = 190 + t * 90, c = [lerp(500, 590, t / d), 770, 1.02];
     return colinas(c, t, "ouro") + cam(c, vezes(5, (i) => g(620 + i * 250, 1080, 1, casa(230, 240 + (i % 2) * 70, TONS.dia[i % 4], { luz: i % 2 ? 0.6 : 0 }))) + `<path d="M-900 1140 Q300 1100 2300 1140 V1290 Q1100 1270 -900 1300Z" fill="#efd9a0"/>` + g(420, 1110, 1.2, oliveira(t, 1)) + ap("tiago", x - 380, 1200, 1.6, t, { anda: "anda", olhar: 0.6 }) + ap("andre", x - 250, 1195, 1.6, t, { anda: "anda", olhar: 0.6 }) + ap("pedro", x - 130, 1215, 1.65, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + ap("joao", x + 20, 1205, 1.6, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + clarao(x + 200, 940, 380, 0.6) + J(x + 200, 1220, 1.95, t, { anda: "anda", cara: "riso", olhar: 0.6 }) + marta(1010, 1225, 1.85, t, { dir: -1, pose: "acena", cara: "riso", olhar: 0.7 })) + nome("Betânia", 540, 350, t);
   }, { tr: "luz", som: [[0.2, "passos"], [0.9, "passaros"]] }),
-  cena("Jo 12,1", "jo1", "onde tinha morrido", (t, d) => {
+  cena("Jo 12,1", "jo1", "onde estava", (t, d) => {
     const c = zum(t, d, 1.1, 1.02);
     return lembranca(jardimDoTumulo(c, t, "tarde") + cam(c, g(-150, 1140, 1.6, oliveira(t, 1)) + g(1330, 1140, 1.6, oliveira(t, 3)) + sepulcro(640, 1150, 1.25, 0, t) + ela(180, 1240, 2.05, t, { pose: "peito", cara: "triste", lagrima: 1, olhar: 0.6, cima: -0.3, inclina: 6 }) + marta(340, 1255, 2.05, t, { dir: -1, pose: "poeOmbro", cara: "triste", lagrima: 1, olhar: 0.4 })), 0.6);
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  cena("Jo 12,1", "jo1", "Lázaro, que Jesus ressuscitou.", (t, d) => {
+  cena("Jo 12,1", "jo1", "Lázaro, que ele tinha ressuscitado dos mortos.", (t, d) => {
     const c = zum(t, d, 1.02, 1.12), u = ease((t - 0.2) / 0.6);
     return lembranca(jardimDoTumulo(c, t) + cam(c, sepulcro(880, 1130, 0.95, 1, t, 0.5) + clarao(500, 860, 760, 0.9) + raios(500, 840, 1000, t, 24, 0.3) + ela(lerp(40, 235, u), 1240, 2, t, { pose: "ampara", cara: "riso", olhar: 0.7 }) + marta(lerp(940, 755, u), 1240, 2, t, { dir: -1, pose: "ampara", cara: "riso", olhar: 0.7 }) + lazaro(495, 1250, 2.3, t, { pose: "peito", cara: "riso", olhar: S(t * 2) * 0.6 })), 0.5);
   }, { tr: "luz", som: [[0.3, "coro"], [0.8, "risada"]] }),

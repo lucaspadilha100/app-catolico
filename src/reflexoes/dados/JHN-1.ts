@@ -22,7 +22,7 @@ const parte: ParteDasReflexoes = {
     "JHN 1:6-8.19-28": {
       paragrafos: [
         "O Evangelho junta dois momentos sobre João Batista. Primeiro, o começo do Evangelho diz quem ele é: um homem enviado por Deus, que veio como testemunha, para dar testemunho da luz. Depois, vemos esse testemunho na prática, quando as autoridades de Jerusalém mandam perguntar quem ele é. João não se confunde com a luz; ele aponta para ela.",
-        "As respostas de João são humildes e firmes. Ele não é o Cristo, nem Elias, nem o profeta. É só a voz que pede: “Endireitai o caminho do Senhor”. E avisa que o esperado já está perto: “no meio de vós esteve alguém que não conheceis”. O Messias não chega de longe com barulho; ele já caminha entre o povo, e é preciso olhos atentos para reconhecê-lo.",
+        "As respostas de João são humildes e firmes. Ele não é o Cristo, nem Elias, nem o profeta. É só a voz que pede: “Endireitai o caminho do Senhor”. E avisa que o esperado já está perto: “no meio de vós está alguém que não conheceis”. O Messias não chega de longe com barulho; ele já caminha entre o povo, e é preciso olhos atentos para reconhecê-lo.",
         "O Advento nos coloca nessa mesma espera. A alegria cristã não nasce de tudo estar resolvido, mas da certeza de que o Senhor está próximo. Preparar o caminho é coisa concreta: endireitar o que está torto, reconciliar-se, procurar a confissão, dar lugar ao pobre. Como João, somos chamados a ser testemunhas, gente cuja vida faz os outros perguntarem pela luz.",
       ],
       pergunta: "Que caminho torto em mim o Senhor me pede para endireitar antes da sua vinda?",

@@ -168,7 +168,7 @@ const planos = [
     const u = ease(t / d), c = [540, lerp(900, 760, u), 1.04];
     return cam(c, ceu("tarde"), 0.08) + cam(c, clarao(540, 560, 1000, 1) + raios(540, 540, 1400, t, 32, 0.45), 0.6) + cam(c, monte(1040, 30, 1, "#a8644a"), 0.4) + cam(c, `<path d="M-1200 1200 Q240 1170 540 1020 Q840 1170 2300 1200 V2400 H-1200Z" fill="#5f3a44"/>` + crucificado(540, lerp(1130, 1040, sai(t / 1.4)), 1.3, t, {}));
   }, { tr: "funde", musica: "gloria", som: [[0.3, "coro"]] }),
-  Q12(32, 32, "atrairei a mim todas as coisas.”", (t, d) => {
+  Q12(32, 32, "atrairei todos a mim.”", (t, d) => {
     const u = ease(t / (d * 0.95)), c = [540, 800, lerp(1.12, 1, u)], l = [["idosa", 170, 1290, 1.7], ["menino", 330, 1310, 1.8], ["mulher2", 20, 1300, 1.8], ["homem", 910, 1290, 1.7], ["menina2", 760, 1310, 1.8], ["idoso", 1070, 1300, 1.8], ["mulher", -170, 1300, 1.8], ["homem2", 1260, 1300, 1.8]];
     return cam(c, ceu("ouro"), 0.08) + clarao(540, 600, 1200, 1) + raios(540, 600, 1700, t, 38, 0.55) + cam(c, `<path d="M-1200 1170 Q240 1140 540 1000 Q840 1140 2300 1170 V2400 H-1200Z" fill="#b5894f"/>` + crucificado(540, 1020, 0.95, t, {}) + l.map(([n, x, y, s], i) => P(n, x + (x < 540 ? -1 : 1) * 260 * (1 - u), y, s, t, { dir: x < 540 ? 1 : -1, anda: u < 0.97 ? "anda" : 0, pose: u < 0.97 ? undefined : i % 2 ? "ora" : "peito", cara: "riso", olhar: 0.6, cima: 0.8, k: i * 1.7 })).join("") + g(lerp(330, 460, u), 1330, 1.2, ovelha(t * 2)) + g(lerp(760, 640, u), 1340, 1.1, vira(ovelha(t * 2, 2)))) + bando(lerp(-60, 240, u), 420, t, 5, "#fff");
   }, { tr: "luz", som: [[0.3, "coro"], [0.8, "passos"]] }),

@@ -19,11 +19,11 @@ const planos = [
     const x = lerp(720, 900, t / d), c = [540, LARGO ? 850 : 820, 1.04];
     return campo([540 + t * 60, c[1], 1.04], t, "dia", { semFlor: 1 }) + cam(c, `<path d="M-900 1150 H2100 V1330 H-900Z" fill="#efd9a0"/>` + J(x, 1240, 2.15, t, { anda: "anda", pose: "leva", cara: "riso", olhar: -0.5 }) + seguem(t, x - 230, 1230, 1.85, ["filipe", "pedro", "joao", "tiago", "andre", "mateus"]) + g(1180 - t * 40, 1262, 1, ovelha(t)));
   }, { tr: "luz", som: [[0, "passaros"], [0.2, "passos"]] }),
-  Q14(4, 9, "e ainda não me conheceis?", (t, d) => {
+  Q14(4, 9, "e ainda não me conheces,", (t, d) => {
     const c = zum(t, d, 1.05, 1.18, 540, LARGO ? 850 : 820);
     return campo(c, t, "tarde") + cam(c, clarao(540, 880, 640, 0.8) + G14(t, [["J", 540, 1190, 2.2, { pose: "acolhe", fala: 1, olhar: [[0, -0.6], [1, 0.6]] }], ["filipe", 230, 1240, 2, { pose: "queixo14", cara: "triste", cima: 0.2 }], ["pedro", 850, 1240, 2, { pose: "maos", cara: "surpresa", cima: 0.2 }], ["joao", 30, 1200, 1.75], ["tiago", 1050, 1200, 1.75, { pose: "peito" }]]));
   }, { tr: "luz" }),
-  Q14(5, 9, "Filipe, quem me vê, vê também o Pai.", (t, d) => {
+  Q14(5, 9, "Filipe? Quem me vê, vê também o Pai.", (t, d) => {
     const u = ease(t / d);
     return salaPerto(t, { luz: 0.35 }) + op(u, cam([540, 740, 1], ceu("ouro"), 1)) + clarao(540, 820, 700 + 500 * u, 1) + raios(540, 820, 1500 * u, t, 34, 0.5 * u) + J(540, 1450, lerp(3, 3.25, u), t, { pose: [[0, "maos"], [0.8, "peito"]], fala: 1, cara: "feliz", olhar: 0 });
   }, { tr: "luz", som: [[0.6, "coro"]], pausa: 0.6 }),
@@ -53,11 +53,11 @@ const planos = [
     const c = zum(t, d, 1.04, 1.16, 540, LARGO ? 850 : 820), q = 0.9;
     return rua(c, t, "dia") + cam(c, clarao(540, 860, 300 + 400 * ease((t - q) / 0.5), 0.9) + J(350, 1235, 2.3, t, { pose: [[0, "leva"], [q, "sobre14"]], cara: "feliz", olhar: 0.7 }) + P("leproso", 700, 1245, 2.1, t, { dir: -1, pose: [[0, "ora"], [q, "peito"]], cara: [[0, "triste"], [q, "riso"]], olhar: 0.7, cima: 0.3, roupa: { faixas: t > q ? 0 : 1, tunica: t > q ? "#e8d3a0" : "#a9a398" } }) + G14(t, [["mulher2", 1010, 1200, 1.75, { pose: [[0, "maos"], [q, "alegria"]], cara: [[0, "surpresa"], [q, "riso"]] }], ["andre", 60, 1200, 1.75, { cara: "feliz" }]]));
   }, { tr: "luz", som: [[0.8, "coro"]] }),
-  Q14(9, 11, "Não credes que eu estou no Pai", (t, d) => {
+  Q14(9, 11, "Crede em mim: eu estou no Pai,", (t, d) => {
     const c = zum(t, d, 1, 1.1, 540, LARGO ? 840 : 800), u = 0.5 + 0.5 * ease(t / d);
     return cam(c, ceu("dia"), 0.08) + clarao(540, 560, 1200, u) + raios(540, 560, 1600, t, 34, 0.7 * u) + cam(c, `<path d="M-900 1500 L-300 1190 L80 1290 L540 1040 L1000 1290 L1400 1180 L2100 1500 V2400 H-900Z" fill="#8a86b4"/><path d="M540 1040 L400 1116 L470 1130 L540 1100 L620 1134 L680 1116Z" fill="#fff"/>` + clarao(540, 820, 520, 1) + J(540, 1070, 2, t, { pose: "abre14", cara: "feliz", olhar: 0, cima: 0.7, roupa: VESTE, fala: 1 }) + nuvem(-60, 1180, 1.6) + nuvem(760, 1200, 1.6) + nuvem(-420, 1240, 1.7) + nuvem(1240, 1230, 1.7));
   }, { tr: "luz" }),
-  Q14(9, 11, "e que o Pai está em mim?", (t, d) => {
+  Q14(9, 11, "e o Pai está em mim.", (t, d) => {
     const c = zum(t, d, 1.02, 1.14, 540, LARGO ? 850 : 820);
     return mar(c, t, { ceu: "ouro", atras: clarao(540, 960, 900, 1) + raios(540, 960, 1300, t, 30, 0.5) + `<path d="M430 1020 H650 L760 1400 H320Z" fill="#fff3c4" opacity=".55"/>` + J(540, 1160, 2.2, t, { pose: "peito", cara: "feliz", fala: 1, olhar: 0 }) + peitoAceso(550, 1150, 2.2, 0.9) }) + bando(200 + t * 90, 420, t, 6, "#fff");
   }, { som: [[0, "agua"]] }),

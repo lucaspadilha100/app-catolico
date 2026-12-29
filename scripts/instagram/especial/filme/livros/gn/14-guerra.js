@@ -3,7 +3,7 @@
 const retratoG = (lugar, n, b, nome, o = {}) => (t, d) => lugar(zumG(t, d, 1.02, 1.12, 540, 760), t, { ...o.cena, meio: g(xG(150, 40), 1190, 1.45, bandeiraG(t, b)) + lgG(g(1010, 1190, 1.45, bandeiraG(t, b, 1, 3))) + quemG(n, 560, 1450, 2.8, t, { pose: o.pose ?? "peito", cara: o.cara ?? "serio", olhar: [[0, -0.6], [d * 0.5, 0.5]], dir: o.dir ?? 1 }) }) + nomeG(nome, 330, 0.2, o.tam ?? 110)(t);
 const planos = [
   V14(1, "a", "Naquele tempo, aconteceu que Anrafel, rei de Senaar,", retratoG(sulG, "anrafel", 0, "ANRAFEL", { cena: { h: 0.62, arv: 0 } }), { tr: "luz", musica: "tenso", som: [[0.3, "vento"], [1.4, "passos"]] }),
-  V14(1, "b", "Arioc, rei do Ponto,", retratoG(sulG, "arioc", 1, "ARIOC", { cena: { h: 0.66, arv: 0 }, tam: 120 }), { tr: "desliza", som: [[0.2, "batida"]] }),
+  V14(1, "b", "Arioc, rei de Elasar,", retratoG(sulG, "arioc", 1, "ARIOC", { cena: { h: 0.66, arv: 0 }, tam: 120 }), { tr: "desliza", som: [[0.2, "batida"]] }),
   V14(1, "c", "Codorlaomor, rei dos elamitas,", retratoG(sulG, "codorlaomor", 2, "CODORLAOMOR", { cena: { h: 0.7, arv: 0 }, pose: "peito", tam: 92 }), { tr: "desliza", som: [[0.2, "batida"]] }),
   V14(1, "d", "e Tadal, rei das nações,", retratoG(sulG, "tadal", 3, "TADAL", { cena: { h: 0.74, arv: 0 }, tam: 120 }), { tr: "desliza", som: [[0.2, "batida"]] }),
   V14(2, "a", "fizeram guerra contra Bara, rei de Sodoma,", retratoG(sidimG, "reiDeSodoma", 4, "BARA", { cena: { h: 0.42 }, cara: "surpresa", dir: -1, tam: 120 }), { tr: "luz", som: [[0.3, "vento"]] }),

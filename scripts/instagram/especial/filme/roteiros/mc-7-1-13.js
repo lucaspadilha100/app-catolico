@@ -139,22 +139,14 @@ const planos = [
     const c = chaves(t, [[0, 540, 780, 1], [d, 620, 850, 1.25]]), x = lerp(120, 1180, ease(t / d));
     return casaDentro(c, t) + multiplica("#8078a0", 0.4) + cam(c, clarao(740, 900, 420, 0.8) + g(740, 1160, 1.5, tabuas(), 3) + `<path d="M600 760 Q660 810 600 880 M600 700 Q720 800 600 960 M600 700 L700 830 M600 700 L640 900" stroke="#fff" stroke-opacity=".55" stroke-width="4" fill="none"/>` + poeira(t, 14) + mestre(0, x, 1235, 2.5, t, { anda: "anda", pose: "carrega", cara: "feliz", olhar: 0.8, cima: 0.5, mao: g(34, 66, 0.72, jarra()) }));
   }, { tr: "funde", som: [[0, "passos"], [0.9, "passos"]] }),
-  M(10, "7,8", "observais com cuidado a tradição dos homens:", (t, d) => {
+  M(10, "7,8", "observais com cuidado", (t, d) => {
     const a = t * 7, z = lerp(3.2, 3.7, ease(t / d));
     return casaDentro([540, 720, 1.5], t) + mestre(1, 470, 1530, z, t, { pose: "maos", cara: [[0, "serio"], [d * 0.7, "riso"]], olhar: 0.45, cima: -0.25, inclina: S(t * 3) * 6 }) + g(690, 1130, 3, copo("#b5432f"), 6) + g(750 + C(a) * 60, 1030 + S(a) * 50, 1, `<path d="M-90 -30 Q-20 -70 70 -40 Q100 20 40 60 Q-50 70 -90 -30Z" fill="#fff6e4" stroke="#d9c59a" stroke-width="6"/><circle r="42" cx="6" cy="4" fill="${PELE[0]}"/><path d="M30 20 L620 640" stroke="#c9b27e" stroke-width="110" stroke-linecap="round"/>`) + vezes(4, (i) => estrelinha(610 + i * 80, 860 + (i % 2) * 60, 1.4 * Math.abs(S(t * 3 + i * 1.3)), t * 60)) + bolhas(t, 7, 540, 960, 980, 500);
   }, { som: [[0.3, "agua"]] }),
-  M(10, "7,8", "lavais os jarros e os copos,", (t, d) => {
+  M(10, "7,8", "a tradição dos homens.”", (t, d) => {
     const c = [540, 760, 1], b = S(t * 5) * (2 + 2.4 * t), pilhaDe = [jarra("#c9663f"), copo("#d98a4a", 1.2), jarra("#e0b04a", 0.8), copo("#c9663f", 1.1), copo("#8f5230", 1.05), jarra("#d98a4a", 0.65), copo("#e0b04a")], hs = [0, 150, 228, 348, 420, 488, 590];
     return casaDentro(c, t) + cam(c, mestre(2, 540 + b * 5, 1240, 2.25, t, { pose: "ergue", cara: "surpresa", olhar: S(t * 5) * 0.8, cima: 0.8, tomba: b }) + g(540 + b * 9, 660, 1, pilhaDe.slice(0, 3 + Math.floor(t * 3)).map((q, i) => g(b * i * 1.7, -hs[i] * 0.72, 0.8, q, b * 0.7)).join("")) + espuma(180, 900, 1240, t, 46, 16) + mestre(1, 160, 1260, 2.1, t, { pose: "nega", cara: "surpresa", olhar: 0.7, cima: 0.8 }) + bolhas(t, 14));
   }, { som: [[0.2, "agua"], [1, "sombra"]] }),
-  M(10, "7,8", "e fazeis muitas outras coisas", (t, d) => {
-    const y = lerp(1330, 860, ease(t / d)), c = [540, 780, 1.05], s = (i) => pop(t, 0.35 + i * 0.35, 0.5);
-    return casaDentro(c, t) + cam(c, [0, 1, 2].map((i) => mestre(i, 230 + i * 310, y + 390 - 90 * s(i), 2.05, t, { pose: ["ergue", "nega", "ergue"][i], cara: i === 1 ? "surpresa" : "riso", olhar: S(t * 3 + i) * 0.7, cima: 0.2, mao: i === 1 ? "" : g(0, 0, 0.8, i ? jarra() : copo("#e0b04a", 1.3), 180) })).join("") + vezes(4, (r) => espuma(-120, 1200, y + 60 + r * 120, t * (1 + r * 0.2) + r, 92, 15)) + g(560 + S(t * 2) * 60, y + 130, 1.9, ovelha(t) + espuma(-40, 60, -86, t, 20, 6)) + bolhas(t, 20, 0, 1080, y, 760));
-  }, { som: [[0.2, "agua"], [1.2, "agua"]] }),
-  M(10, "7,8", "parecidas com essas.”", (t, d) => {
-    const u = sai(t / 0.6), c = [540, 800, 1.04], x = (i) => 540 + (i - 1) * 330 * u;
-    return aldeia(c, t) + cam(c, g(540, 1130, 1.25, casarao()) + [[-310, -300], [290, -300]].map(([q, w], j) => espuma(540 + q * 1.25 - 80, 540 + q * 1.25 + 80, 1130 + w * 1.25 + 60 * u, t + j, 50 * u, 7) + espuma(540 + q * 1.25 - 60, 540 + q * 1.25 + 60, 1130 + w * 1.25 + 170 * u, t + j, 44 * u, 5)).join("") + vezes(4, (r) => espuma(540 - (150 + 160 * r) * u, 540 + (150 + 160 * r) * u, 960 + r * 72, t + r, 78 * u, 9 + r * 2)) + [1, 0, 2].map((i, j) => mestre(i, x(j), 1290 - (j === 1 ? 40 : 0) + S(t * 8 + j * 2) * 14, 1.8, t, { pose: ["ergue", "abre", "ergue"][j], cara: "surpresa", olhar: (1 - j) * 0.5, tomba: S(t * 7 + j) * 10 })).join("") + espuma(-60, 1140, 1240, t, 70, 14) + g(850, 1110 + S(t * 7) * 12, 1.3, ovelha(t))) + bolhas(t, 16, 0, 1080, 1100, 900);
-  }, { som: [[0, "porta"], [0.2, "agua"], [0.5, "risada"]] }),
   M(11, "7,9", "E dizia-lhes: “Vós sabeis muito bem", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1], [d, 540, 740, 1.3]]);
     return praia(c, t, "tarde") + cam(c, clarao(540, 740, 620, 0.6) + P("jesus", 540, 1200, 2.5, t, { pose: [[0, "peito"], [0.8, "abre"]], fala: 1, cara: "serio", olhar: [[0, -0.7], [1, 0.7]] }) + mestre(0, 130, 1250, 2.1, t, { pose: "peito", cara: [[0, "serio"], [1.1, "surpresa"]], olhar: [[0, 0.8], [1.2, 0]], tomba: -5 }) + mestre(2, 950, 1250, 2.1, t, { dir: -1, pose: "peito", cara: [[0, "bravo"], [1.4, "surpresa"]], olhar: [[0, 0.8], [1.5, 0]], tomba: -5 }));

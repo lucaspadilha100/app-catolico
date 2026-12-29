@@ -125,7 +125,7 @@ const planos = [
     const c = zum(t, d, 1, 1.1, 540, 900);
     return serra(c, t, "tarde", { semVila: 1 }) + cam(c, `<path d="M40 1150 Q60 640 540 600 Q1020 640 1040 1150Z" fill="#a89a88"/><path d="M700 1150 Q760 700 560 602 Q1020 640 1040 1150Z" fill="#000" opacity=".1"/><path d="M400 1150 V900 Q540 780 680 900 V1150Z" fill="#3a3038"/>` + clarao(540, 1020, 220, 0.6) + vezes(5, (i) => g(90 + i * 225, 1235, 0.9, flor(t, i, ["#fff", "#b9a2ff", "#fff1a0"][i % 3]))) + E(t, [["hebC", 210, 1250, 2.05, { pose: "ora", cara: "reza" }], [3, 880, 1250, 2.05, { dir: -1, pose: "peito", cara: "triste" }], ["hebD", -170, 1240, 1.95, { pose: "ora", cara: "triste" }], ["menino", 1220, 1245, 2, { dir: -1, pose: "peito", cara: "triste" }]]));
   }, { tr: "funde", som: [[0.4, "batida"]] }),
-  A7("16b1", "que Abraão tinha comprado, por certa quantia de prata,", (t, d) => {
+  A7("16b1", "que Abraão tinha comprado ali, por certa quantia de prata,", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 880);
     return serra(c, t, "ouro", { semVila: 1 }) + cam(c, g(545, 1190, 1.15, mesa(330, "")) + quem("abraao", 210, 1220, 2.2, t, { pose: "oferece", cara: "feliz", olhar: 0.7, cima: -0.3 }) + quem("hebB", 880, 1220, 2.15, t, { dir: -1, pose: "conta", cara: "riso", olhar: 0.7, cima: -0.4 }) + vezes(9, (i) => { const u = ease((t - 0.2 - i * 0.13) / 0.35); return u <= 0 ? "" : moeda7(lerp(330, 470 + (i % 3) * 62, u), lerp(980, 1142 - Math.floor(i / 3) * 20, u) - 60 * S(u * PI)); }) + quem("hebE", 1240, 1230, 1.95, t, { dir: -1, pose: "maos", olhar: 0.6 }));
   }, { tr: "funde", musica: "caminho", som: [[0.5, "porta"]] }),

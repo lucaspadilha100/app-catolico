@@ -71,8 +71,7 @@ O teste garante que todo Evangelho que o app mostra de 2025 a 2036 tem a sua.
   881-882, 1021, 1022, 1033, 1040, 1116, 1243, 1250-1252, 1335, 1435,
   1444-1445, 1504, 1614-1615, 1620, 1640, 2052-2053, 2055, 2150, 2240, 2242,
   2447, 2840.
-- Bíblia: Mt 25,1 "do esposo e da esposa" e Mt 28,1 "Na tarde do sábado, ao
-  amanhecer" seguem a Vulgata.
+- Bíblia: Mt 25,1 "ao encontro do esposo" e Mt 28,1 seguem a Nova Vulgata.
 
 ## Lucas 7 a 14 (LUK-2)
 - Doutrina: "irmãos" de Jesus como parentes próximos (CIC 500); blasfêmia

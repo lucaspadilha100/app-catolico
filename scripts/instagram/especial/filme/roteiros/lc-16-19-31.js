@@ -58,19 +58,19 @@ const planos = [
     const ab = ease((t - 0.15) / 0.4), c = [560, 800, 1.06], u = ease((t - 0.45) / (d - 0.4));
     return muro(c, t, "tarde", u > 0 ? "" : rico(860, 1130, 1.9, t, { pose: "peito", cara: "serio", cima: 0.8 })) + cam(c, portao(ab) + g(420, 1245, 1.7, `<path d="M-250 10 Q-230 -30 0 -26 T270 10Z" fill="#7d6c50"/>` + g(50, -14, 0.62, deitado("leproso", t, { manta: "#94866a", cara: "triste", roupa: { faixa: "#6b5f49" } }))) + (u > 0 ? rico(lerp(860, 660, u), lerp(1130, 1190, u), 2.15, t, { dir: 1, anda: "anda", pose: "peito", cara: "serio", cima: 0.9, olhar: 0.6 }) : ""));
   }, { som: [[0.2, "porta"]] }),
-  V(3, "Lc 16,21", "Ele queria matar a fome com as migalhas", (t, d) => {
+  V(3, "Lc 16,21", "Ele queria matar a fome", (t, d) => {
     const c = [540, 780, 1.3];
     return muro(c, t, "noite") + lazaro(360, 1420, 2.8, t, { ajoelha: 1, pose: [[0, "maos"], [1, "peito"]], cara: "triste", olhar: 0.7, cima: 0.6 }) + balao(740, 520, 1.45 * pop(t, 0.15), vezes(9, (i) => `<path d="M${n1(-86 + (i % 5) * 42)} ${n1(-90 + ((t * 120 + i * 37) % 150))} l20 6 l-4 18 l-20 -4Z" fill="#d99a4e"/>`)) + letreiro("ronc", 700, 1130, 110, t, 0.9, "#fff", 0.05);
   }, { tr: "funde", som: [[1, "sombra"]] }),
-  V(3, "Lc 16,21", "que caíam da mesa do rico,", (t, d) => {
+  V(3, "Lc 16,21", "com as migalhas", (t, d) => {
     const c = chaves(t, [[0, 540, 640, 1.35], [d, 540, 860, 1.3]]);
     return sala(c, t) + cam(c, rico(540, 1000, 2.2, t, { pose: "maos", cara: "riso", olhar: S(t * 6) * 0.5, mao: g(-44, -30, 1.2, pao(1), S(t * 14) * 14) }) + `<rect x="-200" y="910" width="1500" height="46" rx="14" fill="#a8408f"/><path d="M-200 956 H1300 V1000 ${vezes(15, () => "q-50 34 -100 0")}Z" fill="#fbf3df"/>` + vezes(16, (i) => { const u = (t * 0.75 + sem(i)) % 1; return g(300 + sem(i + 3) * 480, 940 + u * 260, 1 + sem(i), `<path d="M-14 -8 L10 -12 L16 6 L-8 12Z" fill="#d99a4e"/>`, t * 200 + i * 50); }) + g(330 + t * 90, 1215, 1.1, ave(t * 0.4, "#fff")) + `<ellipse cx="540" cy="1222" rx="300" ry="16" fill="#d99a4e" opacity=".35"/>`);
   }),
-  V(3, "Lc 16,21", "mas ninguém lhe dava.", (t, d) => {
+  V(3, "Lc 16,21", "que caíam da mesa do rico.", (t, d) => {
     const ab = 0.7 * (1 - ease((t - 0.5) / 0.35)), c = chaves(t, [[0, 640, 800, 1.1], [d, 520, 840, 1.4]]);
     return muro(c, t, "noite") + cam(c, portao(ab) + clarao(860, 900, 420 * (ab + 0.15), 0.8) + lazaro(420, 1240, 2.2, t, { ajoelha: 1, pose: [[0, "oferece"], [1, "maos"]], cara: "triste", olhar: [[0, 0.8], [0.9, 0.8], [1.3, 0]], cima: [[0, 0.3], [0.9, 0.3], [1.3, -0.7]] }) + g(t < 0.9 ? 640 : 520, t < 0.9 ? 985 : 1235, 1.1, tigela()));
   }, { som: [[0.7, "porta"]] }),
-  V(3, "Lc 16,21", "E os cães vinham lamber as suas feridas.", (t, d) => {
+  V(3, "Lc 16,21", "E até os cães vinham lamber as suas feridas.", (t, d) => {
     const c = chaves(t, [[0, 540, 790, 1], [d, 500, 850, 1.22]]), u = (i) => sai((t - i * 0.2) / 0.8);
     return muro(c, t, "madrugada") + cam(c, portao(0) + clarao(500, 960, 460, 0.45) + lazaro(500, 1220, 2.25, t, { ajoelha: 1, pose: [[0, "maos"], [1.2, "estende"]], cara: [[0, "triste"], [0.9, "feliz"], [1.8, "riso"]], olhar: [[0, -0.6], [1.1, 0.6]], cima: -0.4 }) + g(lerp(-300, 235, u(0)), 1240, 1.65, cao(t, { ...CAES[0], anda: u(0) < 0.96, lambe: u(0) > 0.96 })) + g(lerp(1400, 850, u(1)), 1240, [-1.7, 1.7], cao(t, { ...CAES[1], anda: u(1) < 0.96, lambe: u(1) > 0.96 })) + g(lerp(1700, 990, u(2)), 1290, [-1.3, 1.3], cao(t, { ...CAES[2], anda: u(2) < 0.96 })));
   }, { tr: "funde" }),

@@ -74,7 +74,7 @@ const planos = [
     const c = zum(t, d, 1, 1.1);
     return cam(c, ceu("noite"), 0.06) + cam(c, estrelas(t, 80, 700), 0.1) + cam(c, `<circle cx="800" cy="400" r="62" fill="#fdf3cf"/>` + clarao(800, 400, 300, 0.6), 0.12) + cam(c, g(540, 1010, 1.15, cidade15("#5a5f92", "#474c7c", 1)), 0.5) + cam(c, `<path d="M-1200 1000 Q540 960 2300 1010 V2400 H-1200Z" fill="#33406a"/>` + g(160, 1130, 1.8, oliveira15(t, 1, ["#2f3a66", "#3a4676", "#4c598a"])) + vezes(7, (i) => g(lerp(-300, 700, i / 7) + t * 60, 1120 + (i % 2) * 30, 0.7, at(["g0", "g1", "ch1", "g2", "ch3", "g3", "ch4"][i], 0, 0, 1, t, { anda: "anda", cara: "serio" }) + g(70, -190, 0.5, chama(t + i)))));
   }, { tr: "funde" }),
-  A4(37, 27, "contra o teu santo Filho Jesus, que tu ungiste.", (t, d) => {
+  A4(37, 27, "contra o teu santo Servo Jesus, que tu ungiste.", (t, d) => {
     const c = zum(t, d, 1.03, 1);
     return cam(c, ceu("ouro"), 0.06) + clarao(540, 420, 1000, 1) + raios(540, 420, 1500, t, 30, 0.45) + feixe(540, -200, 540, 1300, 90, 300, 0.45) + J(540, 1280, 2.35, t, { pose: "ora", cara: [[0, "reza"], [1.6, "sereno"]], olhar: 0, cima: [[0, 0], [1.6, 0.6]] }) + pombaDeLuz(540, lerp(280, 440, ease(t / 1.4)) + S(t * 2) * 8, 0.95, t) + cam(c, rio(t, 1185));
   }, { tr: "luz", som: [[0.3, "agua"], [0.8, "coro"]] }),
@@ -106,7 +106,7 @@ const planos = [
     const c = zum(t, d, 1, 1.05), k = 1.1;
     return rua4(c, t, "ouro") + cam(c, clarao(420, 860, 640 * ease(t / 1), 0.6) + at("tiago", 140, 1250, 2.1, t, { pose: "leva", cara: "riso", olhar: 0.7 }) + at("h4", 440, 1255, 2.15, t, { pose: [[0, "maos"], [k, "ergue"]], cara: [[0, "surpresa"], [k, "riso"]], olhar: 0.3, cima: [[0, 0], [k, 0.7]] }) + g(560 + 200 * sai((t - k) / 0.5), 1240 - 60 * S(cl((t - k) / 0.5) * PI), 1, `<path d="M0 0 V-250" stroke="#7d5230" stroke-width="16" stroke-linecap="round"/><path d="M-34 -250 H34" stroke="#7d5230" stroke-width="16" stroke-linecap="round"/>`, 80 * sai((t - k) / 0.5)) + at("m5", 860, 1250, 2.05, t, { dir: -1, pose: [[0, "maos"], [k, "tapa"]], cara: [[0, "feliz"], [k, "surpresa"]], olhar: 0.7 }) + at("c1", 1080, 1270, 1.9, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.7 }));
   }, { som: [[1.2, "batida"]] }),
-  A4(40, 30, "em nome do teu santo Filho Jesus.”", (t, d) => {
+  A4(40, 30, "em nome do teu santo Servo Jesus.”", (t, d) => {
     const u = ease(t / 1.2), c = zum(t, d, 1.05, 1);
     return sala4(c, t, { escuro: 0.1 }) + clarao(540, 500, 1000 * u, 1) + raios(540, 480, 1300 * u, t, 30, 0.5) + jesus(540, 910, 1.75, t, { pose: "acolhe", cara: "feliz", luz: u, olhar: 0 }) + nuvens(t, 930, 8, "#fff3d6", 1.2) + cam(c, [["m2", 90], ["pedro", 330], ["joao", 590], ["h3", 840], ["v1", -170], ["tiago", 1080], ["c2", 1290]].map(([q, x]) => at(q, x, 1340, 2, t, { ajoelha: 1, dir: x < 540 ? 1 : -1, pose: "ora", cara: "riso", olhar: 0.3, cima: 0.9 })).join(""));
   }, { tr: "luz", som: [[0.2, "coro"]], pausa: 0.8 }),

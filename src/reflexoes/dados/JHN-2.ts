@@ -78,7 +78,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 14:6-14": {
       paragrafos: [
-        "Na ceia, Jesus se apresenta: “Eu sou o caminho, a verdade e a vida.” Filipe pede: “Senhor, mostra-nos o Pai, e isso nos basta.” E ouve uma resposta cheia de paciência: “Há tanto tempo estou convosco, e ainda não me conheceis?” Quem vê Jesus vê o Pai.",
+        "Na ceia, Jesus se apresenta: “Eu sou o caminho, a verdade e a vida.” Filipe pede: “Senhor, mostra-nos o Pai, e isso nos basta.” E ouve uma resposta cheia de paciência: “Há tanto tempo estou convosco, e ainda não me conheces, Filipe?” Quem vê Jesus vê o Pai.",
         "Filipe, que no começo do Evangelho levou Natanael até Jesus, ainda tinha muito a aprender. Tiago, filho de Alfeu, também caminhou com o Mestre sem entender tudo de uma vez. Os Apóstolos não foram escolhidos por serem perfeitos, mas aprenderam aos poucos e, segundo a tradição, deram depois a vida pelo Evangelho que anunciavam.",
         "Também nós queremos ver Deus, ter uma prova, sentir algo forte. Jesus nos lembra que o Pai já se mostrou no rosto do Filho. Quem lê o Evangelho, recebe os sacramentos e reza em nome de Jesus está diante do Pai. E ele promete: o que pedirmos em seu nome, ele o fará.",
       ],
@@ -246,7 +246,7 @@ const parte: ParteDasReflexoes = {
     },
     "JHN 17:11b-19": {
       paragrafos: [
-        "Jesus reza pelos discípulos que vão ficar no mundo: “Pai Santo, guarda em teu nome aqueles que me deste, para que eles sejam um”. Ele não pede que o Pai os tire do mundo, “mas que os guardes do mal”. E pede: “Santifica-os na verdade. A tua palavra é a verdade.”",
+        "Jesus reza pelos discípulos que vão ficar no mundo: “Pai Santo, guarda-os em teu nome, que me deste, para que eles sejam um”. Ele não pede que o Pai os tire do mundo, “mas que os guardes do mal”. E pede: “Santifica-os na verdade. A tua palavra é a verdade.”",
         "O cristão não foge do mundo nem se fecha num canto. É enviado ao mundo, como Jesus foi enviado pelo Pai. Mas não pertence ao modo de viver que se fecha a Deus. Para viver assim, precisa ser guardado pelo Pai e santificado pela verdade da sua palavra. Jesus se oferece a si mesmo para que isso aconteça: “Por eles eu me santifico”.",
         "Esta oração vale para nós, que vivemos no trabalho, na família, no meio das tentações de cada dia. Jesus não nos quer longe da vida, mas firmes e santos no meio dela. A palavra de Deus, lida e rezada, é o alimento que nos guarda.",
       ],
@@ -383,7 +383,7 @@ const parte: ParteDasReflexoes = {
     "JHN 12:20-33": {
       paragrafos: [
         "Alguns gentios, vindos para a festa, procuram Filipe e pedem: “Senhor, queremos ver Jesus.” Jesus responde que chegou a hora de ser glorificado, e fala do grão de trigo que precisa morrer para dar fruto. Confessa que a sua alma está perturbada, mas não foge: “Pai, glorifica o teu nome.” E uma voz do céu responde.",
-        "O desejo daqueles estrangeiros mostra que Jesus veio para todos os povos. E ele explica como vai atrair todos: “E eu, quando for levantado da terra, atrairei a mim todas as coisas.” A glória de Jesus é a cruz, onde ele se entrega por amor. A sua perturbação diante da morte mostra que é verdadeiro homem; a sua obediência ao Pai mostra o caminho da nossa salvação.",
+        "O desejo daqueles estrangeiros mostra que Jesus veio para todos os povos. E ele explica como vai atrair todos: “E eu, quando for levantado da terra, atrairei todos a mim.” A glória de Jesus é a cruz, onde ele se entrega por amor. A sua perturbação diante da morte mostra que é verdadeiro homem; a sua obediência ao Pai mostra o caminho da nossa salvação.",
         "Muita gente ao nosso redor também quer ver Jesus, mesmo sem dizer. Eles o verão na vida dos cristãos que aceitam ser grão de trigo: que perdoam, servem e se doam sem buscar recompensa. Ao aproximar-se a Páscoa, olhemos para a cruz e deixemo-nos atrair por ela.",
       ],
       pergunta: "Quem perto de mim quer ver Jesus, e o que vê na minha vida?",

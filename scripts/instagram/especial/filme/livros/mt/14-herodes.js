@@ -4,7 +4,7 @@ const planos = [
   M14("a", 1, "Naquele tempo, o tetrarca Herodes", C13(salao14(), [1.02, 1.12], (t) => g(540, 1190, 1.75, trono) + rei14(540, 1190, 2.25, t, { ajoelha: 0.35, pose: "queixo", cara: "serio", olhar: S(t * 1.3) * 0.6 })), { tr: "luz", som: [[0.4, "vento"]] }),
   M14("a", 1, "ouviu falar de Jesus", [HD, "porque o nome dele tinha ficado famoso."], { tr: "funde", som: [[0.3, "coro"]] }),
   M14("a", 2, "e disse aos seus servos:", C13(salao14(), [1.02, 1.12], (t) => rei14(300, 1290, 2.35, t, { pose: "peito", fala: 1, cara: "surpresa", olhar: 0.7 }) + servoA13(700, 1290, 2.05, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.6 }) + nobre14(1, 925, 1280, 2, t, { dir: -1, pose: "queixo", cara: "surpresa", olhar: 0.6 })), { tr: "funde", som: [[0.3, "passos"]] }),
-  M14("b", 2, "“Esse homem é João Batista,", [HD, "E Herodes dizia: “É João Batista"], { som: [[0.4, "estouro"]] }),
+  M14("b", 2, "“Esse homem é João Batista,", [HD, "E diziam: “João Batista"], { som: [[0.4, "estouro"]] }),
   M14("b", 2, "que ressuscitou dos mortos.", [HD, "ele ressuscitou dos mortos.”"], { tr: "funde" }),
   M14("b", 2, "Por isso ele faz tantos milagres.”", [HD, "e por isso ele faz tantos milagres.”"], {}),
   M14("a", 3, "Pois Herodes tinha mandado prender João", [HD, "Pois o próprio Herodes tinha mandado prender João"], { tr: "funde", som: [[0.2, "passos"], [0.8, "passos"]] }),

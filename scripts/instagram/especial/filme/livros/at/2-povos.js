@@ -9,7 +9,7 @@ const planos = [
     const c = [lerp(640, 420, ease(t / d)), 790, 1.05];
     return olivalA("dia", { x: 560, z: 0.8, trilha: 1 })(c, t) + cam(c, g(560 - 20 + t * 34, 1210, 1.15, camelo2(t, 1)) + g(130 + t * 34, 1200, 1.05, camelo2(t, 1, 2, "#3f8f8a")) + andaA(t, [["mesopotamio", 860, 1240, 2], ["libio", 340, 1250, 1.95], ["romana", -150, 1245, 1.95], ["romano", -360, 1240, 1.95]], 34, { cara: "feliz" }));
   }, { tr: "desliza", som: [[0.2, "passos"], [0.9, "passos"]] }),
-  A2("6a", "Quando essa notícia correu,", (t, d) => {
+  A2("6a", "Quando se ouviu esse estrondo,", (t, d) => {
     const c = [lerp(420, 700, ease(t / d)), 790, 1.05];
     return viela(c, t, "dia") + cam(c, turmaA(t, [["meda", 110, 1240, 2.05, { pose: "cochicha", cara: "surpresa", fala: 1 }], ["asiana", 340, 1250, 2.05, { cara: "surpresa", pose: "tapa", dir: -1 }], ["frigio", 1020, 1240, 2.05, { cara: "surpresa", pose: "queixo", dir: -1 }], ["avo1", 1260, 1245, 2, { cara: "surpresa" }]]) + quemA("menino", 520 + t * 90, 1265, 2.1, t, { dir: 1, anda: "corre", cara: "riso", fala: 1, pose: "aponta" }) + g(430 + t * 95, 1285, 1.1, caoA(t, 0, { anda: 1, lingua: 1 })));
   }, { tr: "funde", som: [[0.1, "passos"], [0.6, "risada"]] }),

@@ -448,7 +448,7 @@ const vesperas = (t: Tempo): Bloco[] => {
   return [
     ...abertura(t),
     ...comAntifona(ant(0), salmo("PSA 110:1-7", "Salmo 109", "Disse o Senhor ao meu Senhor")),
-    ...comAntifona(ant(1), salmo("PSA 113:1-9", "Salmo 112", "Louvai o Senhor, ó meninos")),
+    ...comAntifona(ant(1), salmo("PSA 113:1-9", "Salmo 112", "Dai louvor, ó servos do Senhor")),
     ...comAntifona(ant(2), salmo("PSA 122:1-9", "Salmo 121", "Alegrei-me com o que me disseram")),
     ...comAntifona(ant(3), salmo("PSA 127:1-5", "Salmo 126", "Se o Senhor não edificar")),
     ...comAntifona(ant(4), salmo("PSA 147:12-20", "Salmo 147", undefined, "não lhes manifestou os seus juízos.")),

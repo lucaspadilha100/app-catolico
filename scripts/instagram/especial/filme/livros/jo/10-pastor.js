@@ -13,11 +13,11 @@ const planos = [
     const c = zum(t, d, 1.18, 1.02, 540, 860), u = ease(t / 0.8);
     return aprisco(c, t, "ouro", { vao: 1, dentro: clarao(540, 1080, 420, 0.5) + rebanho(t, [["canela", 260, 1080, 1.5], ["malha", 860, 1084, 1.5, { dir: -1 }], ["carvao", 60, 1074, 1.5], ["vovo", 1050, 1076, 1.5, { dir: -1 }], ["topete", -160, 1080, 1.5], ["mel", 1250, 1080, 1.5, { dir: -1 }]], { cara: "riso", olhar: 0.7, orelha: 0.8 }) }) + clarao(540, 860, 640 * u, 0.9) + raios(540, 840, 900 * u, t, 24, 0.35) + cam(c, J(540, 1230, 2.25, t, { pose: [[0, "maos"], [0.3, "acolhe"]], fala: [[0, 1], [d - 0.4, 0]], cara: "feliz", olhar: S(t * 2) * 0.4 }) + ov("pingo", 260, 1270, 1.8, t, { cara: "riso", olhar: 0.8, cima: 0.9 }) + ov("mel", 850, 1262, 1.9, t, { dir: -1, cara: "riso", olhar: 0.8, cima: 0.8, orelha: 1 }));
   }, { som: [[0.4, "coro"]] }),
-  cena(8, "8", "Todos os que vieram são ladrões e assaltantes,", (t, d) => {
+  cena(8, "8", "Todos os que vieram antes de mim são ladrões e assaltantes,", (t, d) => {
     const c = [540, 780, 1.05];
     return pasto(c, t, "noite", { semFlor: 1 }) + luaCheia(c, 230, 380) + cam(c, cerca(-760, 1860, 1200, 420, "noite", 2) + `<g opacity=".72">${[0, 1, 2, 3].map((i) => recorte(ladrao(-260 + i * 330 + t * 110, 1200, 2 - (i % 2) * 0.15, t, { anda: "anda", pose: "carrega", mao: g(20, 20, 0.9, sacoVazio), k: i * 2 }), i % 2 ? "#141430" : "#1b1b3c")).join("")}</g>` + `<path d="M-760 1198 H1860 V2300 H-760Z" fill="#33506e"/>` + ov("pingo", 330, 1255, 1.8, t, { cara: "susto", cima: 0.8, orelha: 0.6 }) + ov("mel", 160, 1265, 2, t, { cara: "susto", cima: 0.8, olhar: 0.6 }));
   }, { tr: "funde", musica: "noite", som: [[0.2, "passos"], [1.2, "sombra"]] }),
-  cena(8, "8", "e as ovelhas não lhes deram ouvidos.", (t, d) => {
+  cena(8, "8", "mas as ovelhas não lhes deram ouvidos.", (t, d) => {
     const c = zum(t, d, 1.03, 1.12, 540, 880), q = (i) => 0.25 + i * 0.18;
     return pasto(c, t, "madrugada", { semFlor: 1 }) + cam(c, ladrao(190, 1140, 1.5, t, { pose: "grita", fala: 1, cara: "triste", olhar: 0.7 }) + [["canela", 640, 1130, 1.7], ["topete", 860, 1140, 1.75], ["mel", 480, 1240, 2], ["vovo", 740, 1250, 2], ["carvao", 1000, 1240, 2], ["malha", 1240, 1200, 1.9]].map(([n, x, y, s], i) => ov(n, x, y, s, t, { dir: t > q(i) ? 1 : -1, cara: t > q(i) + 0.1 ? "dorme" : "feliz", orelha: t > q(i) ? -0.8 : 0.3, cima: 0.5, baixa: t > q(i) ? -12 : 0, k: i * 1.3 })).join("") + ov("pingo", 300, 1285, 1.9, t, { cara: "riso", orelha: -0.9, olhar: 0.6 }));
   }, { som: [[0.6, "risada"]] }),

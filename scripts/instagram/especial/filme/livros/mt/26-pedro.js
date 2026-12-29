@@ -12,7 +12,7 @@ const planos = [
   M26("a", 69, "Uma criada se aproximou dele e disse:", 0, { usa: [N14, "chegou uma das criadas do sumo sacerdote."], som: [[0.1, "passos"], [0.7, "passos"]] }),
   M26("a", 69, "“Tu também estavas com Jesus, o Galileu.”", 0, { usa: [N14, "“Tu também estavas com Jesus Nazareno.”"] }),
   M26("b", 70, "Mas ele negou diante de todos, dizendo:", 0, { usa: [N14, "Mas ele negou, dizendo:"], tr: "funde" }),
-  M26("b", 70, "“Não sei o que dizes.”", 0, { usa: [N14, "“Nem o conheço, nem sei o que dizes.”"] }),
+  M26("b", 70, "“Não sei o que dizes.”", 0, { usa: [N14, "“Não sei nem entendo o que dizes.”"] }),
   M26("c", 71, "Quando ele ia saindo pela porta,", 0, { usa: [N14, "E saiu para a entrada do pátio."], tr: "funde", som: [[0.1, "passos"], [0.8, "passos"]] }),
   M26("c", 71, "outra criada o viu", (t, d) => {
     const c = zum(t, d, 1.03, 1.11), u = ease(t / 0.9);

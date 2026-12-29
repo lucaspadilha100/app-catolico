@@ -169,11 +169,11 @@ const planos = [
     const c = [540, 790, lerp(1.04, 1.12, t / d)];
     return vila(c, t, "ouro") + cam(c, clarao(540, 820, 640, 0.6) + outro(540, 1170, 2.4, t, { pose: [[0, "peito"], [d * 0.5, "apontaAlto"]], fala: 1, cara: "riso", olhar: [[0, -0.6], [d * 0.6, 0.5]], cima: [[0, 0], [d * 0.6, 0.6]] }) + [["menina", 130, 1], ["menino", 290, 1], ["idoso", 800, -1], ["mulher2", 1000, -1]].map(([p, x, l], i) => P(p, x, 1235 + (i % 2) * 14, 1.9, t, { dir: l, pose: i % 2 ? "maos" : "peito", cara: i % 2 ? "riso" : "feliz", olhar: 0.7, cima: 0.5, k: i * 2 })).join(""));
   }, { tr: "desliza" }),
-  Q(16, 40, "Quem não é contra vós", (t, d) => {
+  Q(16, 40, "Quem não é contra nós", (t, d) => {
     const e = S(t * 9) * 5, c = [540, 790, 1.04];
     return colinas(c, t) + cam(c, chao() + g(690 + e, 1210, 1.9, rocha(0, 0, 1.15, "#a89d92")) + um(3, 370 + e, 1215, 2.2, t, { pose: "empurra", cara: "serio", olhar: 0.7, tomba: 14 }) + um(2, 180 + e, 1235, 2.1, t, { pose: "empurra", cara: "bravo", olhar: 0.7, tomba: 14 }) + outro(lerp(-420, -40, sai(t / d)), 1200, 2.1, t, { anda: "corre", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.2, "batida"], [0.9, "passos"]] }),
-  Q(16, 40, "está do vosso lado.", (t, d) => {
+  Q(16, 40, "está do nosso lado.", (t, d) => {
     const u = ease((t - 0.15) / 0.9), v = t > 1, x = 260 * u, c = [540 + x * 0.5, 790, 1.04];
     return colinas(c, t, "ouro") + cam(c, chao() + g(760 + x * 1.7, 1190, 1.9, `<g transform="translate(0 -60) rotate(${n1(200 * u)}) translate(0 60)">${rocha(0, 0, 1.15, "#a89d92")}</g>`) + [[2, 90], [9, 280], [3, 470]].map(([i, q], j) => (i === 9 ? outro : (...a) => um(i, ...a))(q + x, 1220 + (j % 2) * 16 + (v ? salto((t + j * 0.15) % 0.6, 0, 44, 0.5) : 0), 2.15, t, { pose: v ? "alegria" : "empurra", cara: v ? "riso" : "serio", olhar: v ? 0 : 0.7, tomba: v ? 0 : 14 })).join(""));
   }, { som: [[0.4, "batida"], [1, "risada"]] }),

@@ -89,8 +89,8 @@ const planos = [
     const c = zum(t, d, 1.05, 1.14);
     return patio(c, t, "tarde") + cam(c, [[0, 60], [1, 330], [3, 610]].map(([q, x], i) => ch(q, x, 1200 + (i % 2) * 20, 2.3, t, { pose: "peito", cara: "serio", fala: i === 1 ? 1 : i === 0 ? 2 : 0, cima: 0.4, olhar: 0.5 })).join("") + ch(2, -190, 1200, 2.2, t, { pose: "peito", cima: 0.4 }) + J(910, 1190, 2.2, t, { dir: -1, pose: "maos", olhar: 0.6 }) + G(t, [["levita", 1210, 1200, 2, {}]]));
   }, { tr: "desliza", som: [[0.3, "batida"]] }),
-  V(9, 39, "Jesus lhes disse: “Se sois filhos de Abraão,", (t, d) => patio([540, 750, 1.35], t, "tarde") + clarao(760, 740, 760, 0.6) + J(720, 1490, lerp(3.1, 3.25, t / d), t, { dir: -1, pose: "abre", fala: 1, cara: "feliz", olhar: 0.5 }) + ch(1, 150, 1480, 2.8, t, { cara: "surpresa", olhar: 0.7 }) + ch(0, -240, 1460, 2.7, t, { olhar: 0.7 })),
-  V(9, 39, "fazei as obras de Abraão.", (t, d) => {
+  V(9, 39, "Jesus lhes disse: “Se fôsseis filhos de Abraão,", (t, d) => patio([540, 750, 1.35], t, "tarde") + clarao(760, 740, 760, 0.6) + J(720, 1490, lerp(3.1, 3.25, t / d), t, { dir: -1, pose: "abre", fala: 1, cara: "feliz", olhar: 0.5 }) + ch(1, 150, 1480, 2.8, t, { cara: "surpresa", olhar: 0.7 }) + ch(0, -240, 1460, 2.7, t, { olhar: 0.7 })),
+  V(9, 39, "faríeis as obras de Abraão.", (t, d) => {
     const c = chaves(t, [[0, 440, 800, 1.04], [d, 640, 800, 1.08]]), v = sem;
     return acampamento(c, t, "ouro", { x: 960, s: 1.3 }) + cam(c, g(-150, 1180, 2, arvore(t, 1)) + abraao(470, 1210, 2.4, t, { pose: "oferece", cara: "riso", olhar: 0.7, mao: g(6, 4, 0.5, cesto()) }) + [["homem2", 760, "#f0e2c6", "#6f8fa0"], ["homem", 920, "#ead9b4", "#8a6a4a"], ["homem2", 1120, "#f3ead2", "#7a8a5a"]].map(([n, x, a, b], i) => P(n, x, 1200 + (i % 2) * 16, 2, t, { dir: -1, pose: i === 0 ? "estende" : "maos", cara: "riso", olhar: 0.6, k: i * 2, roupa: { tunica: a, manto: b } })).join("") + P("idosa", 180, 1200, 2, t, { pose: "maos", cara: "riso", olhar: 0.7 }));
   }, { tr: "funde", som: [[0.4, "passos"]] }),

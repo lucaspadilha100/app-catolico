@@ -34,8 +34,8 @@ const planos = [
     const c = zum(t, d, 1.03, 1.09);
     return praia([600, 770, 1.12], t, "ouro") + cam(c, jesus(730, 1280, 2.6, t, { dir: -1, pose: [[0, "maos"], [0.4, "leva"]], cara: "feliz", fala: [[0, 0], [0.5, 1]], olhar: 0.7, luz: 0.8 }) + D("pedro", 260, 1285, 2.35, t, { pose: "peito", cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde" }),
-  N21("a", 22, "“Eu quero que ele fique assim até que eu venha.", (t, d) => gloriaVem(t, d), { tr: "luz", som: [[0.3, "coro"]] }),
-  N21("a", 22, "Que te importa isso?", (t, d) => {
+  N21("a", 22, "“Se eu quero que ele fique até que eu venha,", (t, d) => gloriaVem(t, d), { tr: "luz", som: [[0.3, "coro"]] }),
+  N21("a", 22, "que te importa isso?", (t, d) => {
     const c = zum(t, d, 1.05, 1.12, 560);
     return praia([540, 770, 1.12], t, "ouro") + cam(c, jesus(330, 1290, 2.6, t, { pose: "acolhe", cara: "riso", fala: 1, olhar: 0.7, luz: 0.7 }) + D("pedro", 800, 1300, 2.4, t, { dir: -1, pose: "tapa", cara: "surpresa", olhar: 0.6 }) + D("joao", 1180, 1250, 2.05, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde" }),
@@ -55,8 +55,8 @@ const planos = [
     const c = zum(t, d, 1.03, 1.1);
     return casaDentro([540, 760, 1.12], t, { noite: 1 }) + cam(c, clarao(480, 860, 680, 0.8) + joaoVelho(480, 1300, 2.7, t, { pose: [[0, "maos"], [0.8, "nega"]], cara: "feliz", fala: [[0, 0], [0.5, 1]], olhar: [[0, 0.4], [1, 0]] }) + g(900, 1240, 1.6, lamparina(t)) + P("menino", 850, 1290, 2.1, t, { dir: -1, pose: "maos", cara: "surpresa", olhar: 0.7, cima: 0.4 }) + P("mulher", 1150, 1250, 2.05, t, { dir: -1, pose: "maos", cara: "feliz", olhar: 0.7 }) + P("homem2", 60, 1250, 2.05, t, { pose: "peito", cara: "feliz", olhar: 0.7 }));
   }, { tr: "funde" }),
-  N21("b", 23, "Ele disse: “Eu quero que ele fique assim até que eu venha.", (t, d) => gloriaVem(t + 4, d, 1.12, 1.02), { tr: "luz" }),
-  N21("b", 23, "Que te importa isso?”", (t, d) => pertoJ21(t, d)),
+  N21("b", 23, "Ele disse: “Se eu quero que ele fique até que eu venha,", (t, d) => gloriaVem(t + 4, d, 1.12, 1.02), { tr: "luz" }),
+  N21("b", 23, "que te importa isso?”", (t, d) => pertoJ21(t, d)),
   N21("a", 24, "É esse o discípulo", (t, d) => {
     const u = ease((t - 0.3) / 0.9), c = zum(t, d, 1.03, 1.1);
     return casaDentro([540, 760, 1.1], t, { noite: 1 }) + clarao(540, 800, 800, 0.8) + cam(c, op(1 - u, D("joao", 540, 1280, 2.7, t, { pose: "noPeito", cara: "riso" })) + op(u, joaoVelho(540, 1280, 2.7, t, { pose: "noPeito", cara: "riso" }))) + letreiroP("João", 540, 365, t, 0.3, 150);

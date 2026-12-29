@@ -21,7 +21,7 @@ const planos = [
   M11(10, "‘Eis que envio o meu mensageiro à tua frente,", ["7-joao", "‘Eis que envio o meu mensageiro à tua frente,"], { tr: "luz", som: [[0, "passos"], [0.5, "passos"]] }),
   M11(10, "e ele preparará o teu caminho diante de ti.’", ["7-joao", "e ele preparará o teu caminho diante de ti.’"], { som: [[0.2, "batida"], [0.6, "batida"], [1, "coro"]] }),
   M11(11, "Em verdade vos digo: de todos os que nasceram de uma mulher,", ["7-joao", "Pois eu vos digo: de todos os que nasceram de uma mulher,"], { tr: "funde", som: [[0.3, "risada"]] }),
-  M11(11, "nenhum foi maior que João Batista.", ["7-joao", "nenhum profeta é maior do que João Batista."], { som: [[0.3, "coro"]] }),
+  M11(11, "nenhum foi maior que João Batista.", ["7-joao", "ninguém é maior do que João."], { som: [[0.3, "coro"]] }),
   M11(11, "Mas o menor no Reino dos Céus", ["7-joao", "Mas o menor no Reino de Deus"], { tr: "luz", som: [[0.2, "coro"]] }),
   M11(11, "é maior do que João.", ["7-joao", "é maior do que ele.”"], { som: [[0.3, "risada"]] }),
   C11(12, "Desde os dias de João Batista até agora,", rio7("ouro"), [420, 800, 1.04], [660, 800, 1.04], (t) => clarao(1010, 760, 620, 0.95) + raios(1010, 740, 760, t, 20, 0.35) + gente(t, ["joao", 300, 1220, 2.2, "aponta", "feliz", { olhar: 0.7 }], ["jesus", 840, 1210, 2.2, "peito", "feliz", { olhar: 0.6 }], [disJ[1], -180, 1230, 1.95, "junto11m", "surpresa", { olhar: 0.7 }]), { tr: "funde", som: [[0.3, "agua"]] }),

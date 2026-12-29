@@ -55,11 +55,11 @@ const planos = [
     const c = zum(t, d, 1.1, 1.2);
     return relva(c, t, "ouro") + cam(c, alas(t, ["tome", "menor", "mateus", "bartolomeu"], 1210, 1.85) + clarao(370, 850, 420, 0.5) + J(350, 1230, 2.5, t, { pose: [[0, "maos"], [0.3, "ombro"]], fala: [[0, 0], [0.5, 1]], olhar: 0.7 }) + ap("filipe", 740, 1235, 2.4, t, { dir: -1, pose: "peito", cara: [[0, "feliz"], [0.7, "surpresa"]], olhar: 0.7 }));
   }),
-  V6("b", 5, "“Com que compraremos o pão", (t, d) => {
+  V6("b", 5, "“Onde compraremos pão", (t, d) => {
     const c = zum(t, d, 1, 1.08), b = S(t * 10) * 5;
     return vila(c, t, "ouro") + cam(c, `<path d="M380 1130 V840 M900 1130 V840" stroke="#7d5230" stroke-width="18"/><path d="M340 850 Q640 770 940 850 V900 H340Z" fill="#d9583c"/>${vezes(10, (i) => `<path d="M${340 + i * 60} 898 a30 30 0 0 0 60 0Z" fill="${i % 2 ? "#fff3da" : "#d9583c"}"/>`)}` + dono(1, 640, 1130, 1.9, t, { pose: "oferece", cara: "feliz", olhar: -0.6 }) + `<rect x="350" y="1040" width="580" height="120" rx="12" fill="#a56d3f"/>` + vezes(15, (i) => g(420 + (i % 7) * 73, 1030 - Math.floor(i / 7) * 34, 1.05, pao())) + ap("filipe", 150, 1230, 2.25, t, { pose: "oferece", cara: "surpresa", olhar: 0.7, cima: -0.2 }) + g(320, 1010 + b, 1.2, saco(0.9), b) );
   }, { tr: "desliza", som: [[0.4, "batida"]] }),
-  V6("b", 5, "de que eles precisam para comer?”", (t, d) => {
+  V6("b", 5, "para que eles comam?”", (t, d) => {
     const c = chaves(t, [[0, 380, 800, 1.18], [d, 700, 800, 1.18]]);
     return relva(c, t, "ouro") + cam(c, povo(t, 1060, 1130, 3, 0.8, 1, { ...LADOS, boca: "t" }) + elenco(t, [["idosa", 60, 1210, 2, { pose: "ora", cara: "triste", olhar: 0.5 }], ["menino2", 270, 1260, 2.4, { pose: "barriga", cara: "triste", cima: 0.4 }], ["mulher", 490, 1220, 2.1, { pose: "carrega", cara: "triste", olhar: 0.4, colo: { acordado: 1 } }], ["homem2", 720, 1215, 2.1, { dir: -1, pose: "barriga", cara: "surpresa", olhar: 0.4 }], ["menina2", 920, 1260, 2.4, { dir: -1, pose: "barriga", cara: "triste", olhar: 0.5, cima: 0.4 }], ["idoso", 1120, 1215, 2, { dir: -1, pose: "peito", cara: "triste", olhar: 0.5 }], ["mulher2", 1330, 1215, 2, { dir: -1, pose: "maos", cara: "triste" }]]));
   }),

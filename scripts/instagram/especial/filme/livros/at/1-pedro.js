@@ -40,7 +40,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, 1000);
     return campoA("tarde", { x: 960 })(c, t) + cam(c, g(540, 1150, 2.1, bolsinha(1)) + vezes(12, (i) => { const u = ease((t - 0.2 - i * 0.07) / 0.5); return u <= 0 ? "" : prata(560 + (i - 5) * 62 * u, lerp(1090, 1180 + (i % 3) * 26, u) - 90 * S(u * PI), 1.05, i * 30); }) + g(-210, 1120, 1.4, secaA(t)) + g(1310, 1120, 1.2, secaA(t + 2)));
   }, { tr: "funde", som: [[0.3, "batida"], [0.6, "vento"]] }),
-  A1("18a", "Depois se enforcou, e o seu corpo se partiu ao meio,", (t, d) => {
+  A1("18a", "Depois caiu de cabeça para a frente, o seu corpo se partiu ao meio,", (t, d) => {
     const c = [540, lerp(820, 780, ease(t / d)), lerp(1.12, 1, ease(t / d))];
     return campoA("noite", { x: 260, cor: ["#3b3a4e", "#2f2e44"] })(c, t) + cam(c, nuvens15(t * 3, "#2a2c44", 0.8, 330) + g(780, 1090, 0.9, vulto(secaA(t), "#15131f")) + `<path d="M-1200 1140 H2300" stroke="#1d1b2c" stroke-width="8"/>${vezes(18, (i) => `<rect x="${-1100 + i * 190}" y="1090" width="16" height="70" fill="#1d1b2c"/>`)}`) + multiplica("#8a8ac0", 0.15);
   }, { tr: "funde", musica: "noite", som: [[0.2, "vento"], [1.1, "trovao"]] }),

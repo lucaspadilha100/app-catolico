@@ -270,3 +270,14 @@ Critério do dono: seguir o Catecismo e o sentido comum das Bíblias católicas,
 - Salmos que mudaram uma decisão anterior: Sl 90,6 "nem da peste que anda nas trevas, nem da destruição que devasta ao meio-dia" (antes, "demônio do meio-dia"); Sl 104,18 "o ferro lhe apertou o pescoço"; Sl 83,7 "Ao atravessarem o vale seco"; Sl 67,36 "Tu és admirável, ó Deus, no teu santuário"; Sl 76,11 "a mão direita do Altíssimo mudou". Os títulos que só a Vulgata antiga tem (Sl 64, 70, 90, 92, 93) saíram.
 - Eclo 7,33 ficou como estava.
 - Antífona "Agradarei ao Senhor na terra dos vivos" (Ofício dos Defuntos): é a oração tradicional, não citação; fica.
+
+## Releitura inteira com a Ave-Maria ao lado (29/12/2026)
+
+O dono perguntou se estava tudo certo; a conferência anterior tinha deixado passar erros. A Bíblia inteira foi lida de novo, com o nosso texto, a Ave-Maria e a Nova Vulgata lado a lado. Quando as duas concordavam contra o nosso, o sentido foi corrigido, com frase nossa: 1.290 versículos, 51 deles com sentido errado. Antes e depois em `docs/biblia/nova-vulgata-2026-12-29.json` (do item 2.505 em diante).
+
+- Entre os mais sérios: Gn 8,4.7; Dt 26,5; Is 38,17; 49,5; 53,9; Jr 1,17; 27,1; Rm 1,32; 2Cor 7,12; Cl 4,8; Hb 3,16; 1Jo 5,17; Ap 6,8.
+- 1Jo 5,7-8 sem "no céu: o Pai, o Verbo e o Espírito Santo": nem a Nova Vulgata nem a Ave-Maria trazem a frase. Nada no app a citava.
+- Rm 5,12 "porque todos pecaram", como cita o Catecismo (CIC 402).
+- O Novo Testamento agora segue a Nova Vulgata e a Ave-Maria também onde uma nota antiga de `fontes/biblia/revisao/conferencia/` mandava seguir o Figueiredo: vale este registro.
+- Ficou de propósito: 1Cor 9,22 "salvar a todos" (a Ave-Maria diz o mesmo); 1Cor 13,1 "sino".
+- Os 207 capítulos em desenho e os Evangelhos do dia foram comparados palavra por palavra com o texto novo.

@@ -15,7 +15,7 @@ const planos = [
     const c = chaves(t, [[0, 540, 830, 1.12], [d, 540, 780, 1.02]]);
     return calvario(c, t, "tarde", { luz: [540, 540, 900] }) + cam(c, tres2(540, 930, 0.78, t) + gente23(1, 185, 1240, 1.7, t, { pose: "noPeito", lagrima: 1, olhar: 0.6, cima: 0.8 }) + gente23(0, 370, 1262, 1.75, t, { pose: "maos", olhar: 0.4, cima: 0.8 }) + gente23(5, 715, 1262, 1.75, t, { dir: -1, pose: "maos", cara: "sereno", olhar: 0.4, cima: 0.8 }) + gente23(4, 900, 1240, 1.7, t, { dir: -1, pose: "ora", olhar: 0.6, cima: 0.8 }) + gente23(2, -120, 1235, 1.65, t, { pose: "cruzados", olhar: 0.6, cima: 0.7 }) + gente23(6, 1210, 1235, 1.65, t, { dir: -1, pose: "ora", olhar: 0.6, cima: 0.7 }));
   }, { tr: "funde", som: [[0.3, "vento"]] }),
-  L23(53, 35, "E os chefes dos sacerdotes, com o povo,", CR15("Da mesma forma, os chefes dos sacerdotes,"), { tr: "funde", musica: "tenso" }),
+  L23(53, 35, "Também os chefes", CR15("Da mesma forma, os chefes dos sacerdotes,"), { tr: "funde", musica: "tenso" }),
   L23(53, 35, "zombavam dele, dizendo:", CR15("zombavam dele e diziam uns aos outros:")),
   L23(54, 35, "“Salvou os outros;", CR15("“Salvou os outros,"), { tr: "luz", som: [[0.2, "coro"]] }),
   L23(54, 35, "que salve a si mesmo,", CR15("e a si mesmo não pode salvar!"), { tr: "funde" }),

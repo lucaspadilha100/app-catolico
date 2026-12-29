@@ -43,5 +43,5 @@ const planos = [
   q(11, "Mas o Faraó, vendo que tinha alívio,", TERR3, { h: 0.5, k: 9 }, [1.04, 1.12, 540, 850], (t) => [kG("faraoEx", vG(540, 540), 1254, 1.7, t, { pose: [[0, "abre"], [1.4, "bracosCruzadosG"]], cara: [[0, "feliz"], [1.4, "serio"]] })], { tr: "luz" }),
   q(11, "endureceu o seu coração", TERR3, { h: 0.56, k: 9 }, [1.2, 1.4, 540, 780], (t, d) => [pedraEx3(kG("faraoEx", 540, 1290, 2.1, t * 0.3, { pose: "bracosCruzadosG", cara: "serio" }), ease(t / (d * 0.8)))], { som: [[0.4, "batida"]] }),
   q(11, "e não deu ouvidos a Moisés nem a Aarão,", PALEX, { h: 0.6, trono: 0, janelas: [], porta: { x: vG(780, 900), u: 1 }, colunas: LADO }, [1.02, 1.08, 540, 870], (t) => [kG("faraoEx", vG(300, 260), 1250, 1.6, t, { dir: -1, pose: "nega", cara: "serio", olhar: 0.4 }), costasEx(M, vG(740, 850), 1200 - t * 8, 1, t, { anda: "anda" }), costasEx(A, vG(870, 1000), 1206 - t * 8, 1, t, { anda: "anda" })], { som: [[0.4, "passos"], [0.9, "passos"]] }),
-  q(11, "nem obedeceu ao que o Senhor tinha mandado.", PORTAO3, (t) => ({ h: 0.78, u: 1 - ease((t - 0.3) / 0.8) }), [1.1, 1.0, 540, 860], (t) => [], { som: [[1.0, "porta"], [1.2, "batida"]] }),
+  q(11, "como o Senhor tinha dito.", PORTAO3, (t) => ({ h: 0.78, u: 1 - ease((t - 0.3) / 0.8) }), [1.1, 1.0, 540, 860], (t) => [], { som: [[1.0, "porta"], [1.2, "batida"]] }),
 ];

@@ -86,7 +86,7 @@ const parte: ParteDasReflexoes = {
     "LUK 11:1-13": {
       paragrafos: [
         "Os discípulos veem Jesus orando e pedem: “Senhor, ensina-nos a orar.” Ele lhes entrega o Pai-Nosso, que começa pelo nome do Pai e pelo seu Reino e depois pede o pão de cada dia, o perdão e a força na tentação. A Igreja chama essa oração de resumo de todo o Evangelho (CIC 2761).",
-        "Em seguida, Jesus conta a história do amigo que bate à porta à meia-noite e só consegue os pães por causa da insistência. E conclui: “pedi, e vos será dado; buscai, e achareis; batei, e vos será aberto.” Se um pai, mesmo sendo mau, não dá uma pedra ao filho que pede pão, quanto mais o Pai do céu dará o Espírito bom aos que lhe pedirem. O maior dom da oração é o próprio Espírito de Deus.",
+        "Em seguida, Jesus conta a história do amigo que bate à porta à meia-noite e só consegue os pães por causa da insistência. E conclui: “pedi, e vos será dado; buscai, e achareis; batei, e vos será aberto.” Se um pai, mesmo sendo mau, não dá uma pedra ao filho que pede pão, quanto mais o Pai do céu dará o Espírito Santo aos que lhe pedirem. O maior dom da oração é o próprio Espírito de Deus.",
         "Às vezes desanimamos porque não recebemos o que pedimos, ou não do jeito que queríamos. Jesus não promete que toda oração será atendida como imaginamos, mas garante que nenhuma fica sem resposta. A oração perseverante vai mudando o nosso coração, até pedirmos o que o Pai deseja nos dar. Rezar o Pai-Nosso devagar, sentindo cada palavra, já é começar.",
       ],
       pergunta: "Que pedido eu deixei de fazer a Deus por desânimo e posso retomar com confiança?",

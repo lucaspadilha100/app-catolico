@@ -16,7 +16,7 @@ const planos = [
   A15(2, "Eles não lavam as mãos antes de comer.”", [R7, "comiam com as mãos impuras,"], { g: "2b", som: [[0.6, "estouro"]] }),
   A15(3, "Jesus lhes respondeu: “E vós também,", [R7, "Ele lhes respondeu:"], { tr: "luz", som: [[0.1, "coro"]] }),
   A15(3, "por que desobedeceis ao mandamento de Deus", [R7, "Deixando o mandamento de Deus,"], { tr: "funde", som: [[0, "passos"], [0.9, "passos"]] }),
-  A15(3, "por causa da vossa tradição?", [R7, "observais com cuidado a tradição dos homens:"], { som: [[0.3, "agua"]] }),
+  A15(3, "por causa da vossa tradição?", [R7, "observais com cuidado"], { som: [[0.3, "agua"]] }),
   Z15(3, "Pois Deus disse:", (c, t) => cam(c, ceu("tempestade"), 0.08) + cam(c, clarao(540, 380, 900, 1) + raios(540, 380, 1200, t, 26, 0.55) + nuvem(-60 - t * 30, 330, 2, 0.9, "#4a5368") + nuvem(760 + t * 30, 300, 2, 0.9, "#566078"), 0.4) + cam(c, `<path d="M-900 2300 L250 1190 Q540 1110 830 1190 L1900 2300Z" fill="#8a6a5a"/><path d="M250 1190 Q540 1110 830 1190 L780 1246 Q540 1170 310 1250Z" fill="#b08a72"/>`), [540, 800, 1.12], [540, 770, 1], (t) => clarao(600, 640, 460, 0.9) + g(620, 660 + S(t * 2) * 12, 1.05, tabuas()) + P("moises", 330, 1215, 1.95, t, { ajoelha: [[0, 0.4], [0.6, 1]], pose: "estende", cara: "surpresa", olhar: 0.7, cima: 0.9 }), { g: "3b", tr: "luz", som: [[0.1, "trovao"], [0.4, "coro"]] }),
   A15(4, "‘Honra teu pai e tua mãe’,", [R7, "‘Honra teu pai e tua mãe’,"], { tr: "funde", musica: "sereno", som: [[0.1, "coro"], [0.8, "risada"]] }),
   A15(4, "e: ‘Quem amaldiçoar o pai ou a mãe", [R7, "e também: ‘Quem amaldiçoar o pai ou a mãe"], { som: [[0.55, "trovao"]] }),

@@ -47,7 +47,7 @@ const planos = [
     const c = chaves(t, [[0, 330, 780, 1.06], [d, 760, 780, 1.06]]);
     return campo(c, t, "dia", { semArvore: 1 }) + cam(c, g(-230, 1190, 2, oliveira(t, 0)) + g(200, 1200, 2.2, romazeira(t)) + g(620, 1190, 1.9, palmeira(t, 1)) + g(1010, 1200, 2.1, arvore(t, 3)) + g(1420, 1190, 2, oliveira(t, 2)) + g(420, 1275, 1.4, ovelha(t)) + P("menino2", 800, 1290, 2, t, { pose: "apontaAlto", cara: "riso", olhar: 0.4, cima: 0.7 }) + vezes(9, (i) => g(-300 + i * 200, 1290 + (i % 2) * 20, 0.8, flor(t, i, ["#ff8fa6", "#fff1a0", "#fff"][i % 3])))) + bando(200 + t * 90, 380, t, 5, "#fff");
   }, { som: [[0.3, "passaros"]] }),
-  L21(6, 30, "Quando elas começam a dar fruto,", (t, d) => {
+  L21(6, 30, "Quando elas começam a brotar,", (t, d) => {
     const c = chaves(t, [[0, 460, 740, 1.06], [d, 600, 740, 1.16]]);
     return cam(c, ceu("dia"), 0.08) + clarao(860, 300, 560, 0.9) + raios(860, 300, 900, t, 22, 0.35) + cam(c, monte(1150, 40, 1.2, "#a9cf7a"), 0.5) + cam(c, `<path d="M-900 620 Q100 540 540 640 Q900 720 1700 600" stroke="#8a6f52" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M330 590 Q420 480 560 440 M700 680 Q820 560 960 520" stroke="#8a6f52" stroke-width="24" fill="none" stroke-linecap="round"/>` + [[-250, 590, 40], [-60, 560, -30], [160, 560, 20], [400, 520, -30], [560, 440, 14], [760, 620, 30], [960, 520, 4], [1200, 670, -24]].map(([x, y, r], i) => g(x, y, 1.9, folhaFigo(["#5f9f52", "#7dbb62", "#6aa954"][i % 3], 1, r + S(t * 2 + i) * 5))).join("") + [[60, 640], [280, 660], [480, 700], [690, 740], [900, 740]].map(([x, y], i) => g(x, y, 1.55 * Math.min(1.08, pop(t, 0.15 + i * 0.25, 0.5)), figo(1, S(t * 2 + i) * 5))).join(""));
   }, { tr: "funde", som: [[0.3, "passaros"]] }),

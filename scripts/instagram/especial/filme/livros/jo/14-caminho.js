@@ -43,7 +43,7 @@ const planos = [
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 840 : 800), u = ease(t / 1.4);
     return jordao(c, t, "ouro") + feixe(540, -200, 540, 1240, 110, 420, 0.85) + clarao(540, 100, 900, 1) + raios(540, 100, 1300, t, 30, 0.45) + pombaDeLuz(t, 540, lerp(250, LARGO ? 330 : 420, u), 0.55) + cam(c, clarao(540, 860, 480, 0.8) + J(540, 1230, 2.2, t, { pose: "ora", cara: "feliz", olhar: 0, cima: 0.9 }) + P("joao", 830, 1225, 2, t, { dir: -1, pose: "ora", cara: "surpresa", olhar: 0.6, cima: 0.7 }) + `<path d="M-900 1165 Q200 1140 1000 1168 T2300 1150 V2400 H-900Z" fill="#4f9fc4" opacity=".78"/><path d="M380 1190 q80 -16 150 0 t160 0 M250 1230 q80 -16 150 0 t160 0 M700 1235 q80 -16 150 0" stroke="#d8f0fa" stroke-width="7" fill="none" opacity=".8"/>`);
   }, { tr: "luz", som: [[0, "agua"], [0.4, "coro"]] }),
-  Q14(7, 7, "Mas em breve o conhecereis,", (t, d) => {
+  Q14(7, 7, "Mas desde agora o conheceis,", (t, d) => {
     const c = zum(t, d, 1.02, 1.12, 540, LARGO ? 850 : 810), u = ease(t / d);
     return cenaculo(c, t, { semLampada: 1, luz: 0.3 + 0.4 * u, janela: "madrugada" }) + cam(c, clarao(540, 860, 560, 0.8) + G14(t, [["filipe", -60, 1195, 1.75, { cima: 0.4 }], ["tome", 110, 1205, 1.85, { cima: 0.4, pose: "queixo14" }], ["joao", 290, 1235, 2.05, { cima: 0.4, pose: "ora" }], ["pedro", 800, 1235, 2.05, { cima: 0.4, pose: "peito" }], ["mateus", 970, 1205, 1.85, { cima: 0.4 }], ["simao", 1140, 1195, 1.75, { cima: 0.4 }], ["J", 540, 1230, 2.35, { pose: "acolhe", fala: 1, olhar: [[0, 0.5], [1.1, -0.5]] }]]));
   }, { tr: "funde" }),

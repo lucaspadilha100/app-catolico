@@ -123,7 +123,7 @@ const planos = [
     const c = chaves(t, [[0, 300, 800, 1.1], [d, 760, 800, 1.04]]);
     return vila(c, t, "noite", { luz: 0.8 }) + cam(c, [["idosa", 80, 1200], ["homem2", 320, 1235], ["mulher", 560, 1200], ["menino", 780, 1265], ["idoso", 980, 1205]].map(([n, x, y], i) => clarao(x, y - 330, 260, 0.6) + P(n, x, y, TIPOS[n].crianca ? 2.2 : 2, t, { ajoelha: 1, pose: "ora", cara: "reza", cima: 0.4, dir: i > 2 ? -1 : 1, k: i * 2 })).join("")) + preces(t, [120, 330, 540, 760, 960], 780);
   }, { tr: "funde", musica: "sereno", som: [[0.3, "coro"]] }),
-  V11(24, 24, "acreditai que o recebereis,", (t, d) => {
+  V11(24, 24, "acreditai que já o recebestes,", (t, d) => {
     const u = ease(t / (d * 0.8)), y = lerp(300, 900, u), c = [540, 800, 1.12];
     return vila(c, t, "noite", { luz: 0.8 }) + feixe(540, -300, 540, 1250, 40, 300, 0.4) + cam(c, P("mulher", 540, 1255, 2.7, t, { pose: [[0, "ora"], [0.4, "maos"]], cara: [[0, "reza"], [0.5, "surpresa"], [d * 0.7, "riso"]], cima: [[0, 0.4], [0.5, 0.8], [d * 0.8, -0.3]] })) + luzViva(lerp(850, 540, u), y, 46, t);
   }, { som: [[0.3, "coro"]] }),

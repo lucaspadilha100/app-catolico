@@ -5,7 +5,7 @@ const planos = [
     const c = [lerp(470, 610, ease(t / d)), 790, 1.05];
     return quartoA(2)(c, t) + cam(c, turmaA(t, [["mateus", 540, 1180, 2.05, { pose: "segura28", fala: 1, cara: "feliz", olhar: S(t * 2) * 0.5 }], ["pedro", 250, 1175, 1.95, { pose: "maos", olhar: 0.6 }], ["joao", 830, 1175, 1.95, { pose: "peito", olhar: 0.6 }]]) + g(540, 1000, 0.75, rolo(t, 1, 1, 6)) + turmaA(t, [["libio", 60, 1330, 1.9], ["menina2", 300, 1335, 1.9], ["meda", 780, 1335, 1.9], ["capadocio", 1010, 1330, 1.9], ["romano", -200, 1325, 1.9], ["egipcia", 1270, 1325, 1.9]], (i) => ({ ajoelha: 1, cima: 0.7, olhar: 0.6, cara: varia(i, ["feliz", "surpresa"]), pose: varia(i, ["maos", "peito", "queixo"]) })));
   }, { tr: "luz", musica: "sereno", som: [[0.3, "papel"]] }),
-  A2("42a", "na comunhão da fração do pão", (t, d) => {
+  A2("42a", "na comunhão, na fração do pão", (t, d) => {
     const c = zum(t, d, 1.02, 1.1, 540, 800), l = [["maria", 60, 1250, 2.05, { pose: "ora", cara: "reza" }], ["joao", 1010, 1250, 2.05, { pose: "ora", cara: "reza" }], ["arabe", -190, 1240, 2, { pose: "ora", cara: "reza" }], ["dama0", 1260, 1240, 2, { pose: "ora", cara: "reza" }]];
     return quartoA(0, { noite: 1, breu: 0.25 })(c, t) + cam(c, doAlto(t, 540, 0.9) + clarao(540, 960, 520, 0.9) + turmaA(t, l, { olhar: 0.6 }) + at("pedro", 540, 1240, 2.45, t, { pose: "parte", cara: "reza", mao: "" }) + metadesA2(540, 905, 1.5, t) + mesaDeCasa2(t, 540, 1290, 330, g(-230, -100, 1.3, vela15(t)) + g(230, -100, 1.3, vela15(t + 1)) + g(100, -96, 1, copo)));
   }, { tr: "funde", som: [[0.3, "coro"]] }),

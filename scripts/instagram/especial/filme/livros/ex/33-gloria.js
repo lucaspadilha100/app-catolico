@@ -19,7 +19,7 @@ const planos = [
   q(20, "porque nenhum homem me verá sem morrer.”", CUME7, { h: 0.36, luz: [540, 320, 1], esc: 0, nub: 0.9 }, [1.0, 1.07, 540, 840], (t) => [luzRezaEx3(t, 540, 1240, 0.8), prostradoEx5(M, 500, vG(1262, 1170), 1.7, t, 1)], { som: [[0.3, "vento"]] }),
 
   f(21, "E o Senhor disse mais:", (t, d) => { const k = [540, 820, 1.02 + 0.06 * t / d]; return HOREB({ h: 0.32 })(k, t) + cam(k, vozEx3(t, 540, 420, 440, 0.7) + costasEx(M, 540, vG(1262, 1200), 1.2, t)); }, { tr: "luz", som: [[0.3, "coro"]] }),
-  f(21, "“Eis aqui o lugar onde costumo estar.", (t, d) => { const k = [540, 860, 1.12 - 0.1 * t / d]; return DUN({ h: 0.36 })([540, 860, 1], t) + cam(k, clarao(540, 560, 700, 0.5) + fenda(t, { sem: 1, s: vG(0.82, 0.86) })); }, { som: [[0.3, "vento"]] }),
+  f(21, "“Eis aqui um lugar junto de mim.", (t, d) => { const k = [540, 860, 1.12 - 0.1 * t / d]; return DUN({ h: 0.36 })([540, 860, 1], t) + cam(k, clarao(540, 560, 700, 0.5) + fenda(t, { sem: 1, s: vG(0.82, 0.86) })); }, { som: [[0.3, "vento"]] }),
   f(21, "Tu ficarás sobre a pedra.", (t, d) => { const k = [540, 840, 1.0 + 0.07 * t / d]; return DUN({ h: 0.4 })(k, t) + cam(k, clarao(540, 420, 520, 0.5) + g(540, vG(1290, 1250), 1.15, pedraBaseEx8(1)) + kG(M, 540, vG(1146, 1106), 1.35, t, { pose: "cajadoG", ...VX7, cara: "sereno", cima: 0.6 })); }, { som: [[0.3, "batida"]] }),
 
   f(22, "Quando a minha glória passar,", (t, d) => { const k = [540, 820, 1.0 + 0.05 * t / d]; return DUN({ h: 0.42 })(k, t) + cam(k, fenda(t, { x: vG(330, 200), s: 0.8, m: { cima: 0.4 } }) + luzQuePassaEx8(t, lerp(vG(1100, 1600), vG(760, 900), t / d), 640, 360, { dir: -1 })); }, { tr: "luz", som: [[0.2, "vento"], [0.7, "coro"]] }),

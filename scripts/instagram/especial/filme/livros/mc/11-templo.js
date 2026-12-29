@@ -84,7 +84,7 @@ const planos = [
     const c = chaves(t, [[0, 300, 820, 1.2], [d * 0.5, 760, 820, 1.2], [d, 540, 780, 0.98]]);
     return atrio(c, t, "ouro") + cam(c, povo(t, 1020, 1090, 3, 0.8, 1.05, { ...LADOS, boca: "a", cada: (j) => ({ boca: "a", olhar: 0, bracos: (j % 4) === 0, pula: 6 }) }) + clarao(540, 820, 620, 0.9) + g(540, 1220, 1.3, pedra()) + P("jesus", 540, 1105, 2.15, t, { pose: "prega", fala: 1, cara: "riso", olhar: S(t * 2.5) * 0.7 }) + [["homem2", 110, 1240, 1], ["mulher2", 300, 1275, 1], ["idosa", 780, 1275, -1], ["homem", 970, 1240, -1]].map(([n, x, y, e], i) => P(n, x, y, 1.95, t, { dir: e, pose: ["grita", "peito", "maos", "peito"][i], cara: "surpresa", olhar: 0.7, cima: 0.5, k: i * 2 })).join("") + P("menino", 1190, 1290, 2, t, { dir: -1, pose: "alegria", cara: "riso", olhar: 0.6 }));
   }, { musica: "sereno", som: [[0.4, "risada"]] }),
-  V11(19, 19, "Ao cair da tarde, Jesus saiu da cidade.", (t, d) => {
+  V11(19, 19, "Ao cair da tarde, Jesus e os discípulos saíram da cidade.", (t, d) => {
     const u = t / d, c = [540, 780, lerp(1.12, 0.98, u)];
     return porta(c, t, "tarde", { luz: 1, luzPorta: 0.8 }) + multiplica("#7a5a8a", 0.35 * u) + cam(c, [["tiago", 170, 60], ["andre", 910, 60], ["pedro", 330, 130], ["joao", 750, 130]].map(([n, x, y], i) => ap(n, lerp(lerp(540, x, 0.4), x, u), lerp(1090, 1120 + y, u), lerp(1.2, 1.75, u), t, { anda: "anda", cara: "feliz", olhar: x < 540 ? -0.3 : 0.3 })).join("") + clarao(540, 900, 420, 0.7) + P("jesus", 540, lerp(1120, 1260, u), lerp(1.35, 2.15, u), t, { anda: "anda", cara: "feliz", olhar: 0 })) + bando(850 - 420 * u, 360, t, 5, "#5a3b3a");
   }, { tr: "funde", musica: "noite", som: [[0.3, "passos"], [1.3, "passos"]] }),

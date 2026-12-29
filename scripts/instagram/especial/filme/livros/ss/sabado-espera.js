@@ -10,7 +10,7 @@ const planos = [
     const c = zum(t, d, 1, 1.07);
     return [cam(c, monte(1010, 40, 1.2, "#cfc0a0") + g(-120, 1120, 0.8, cidade15("#b8a27a", "#a8926a")) + `<path d="M-900 1130 Q540 1000 2000 1130 V1600 H-900Z" fill="#a8926a"/>` + [["mulher", 160, 1150, 1.15], ["homem", 300, 1140, 1.2], ["idoso", 790, 1140, 1.2], ["menina", 930, 1150, 1.2]].map(([q, x, y, s], i) => P(q, x, y, s, t, { k: i, dir: x < 540 ? 1 : -1, ajoelha: 1, pose: "ora", cara: "reza", inclina: 6 })).join("")), cam(c, clarao(540, 700, 480, 0.85) + raios(540, 690, 620, t, 24, 0.4) + `<path d="M522 500 H558 V600 H650 V636 H558 V1050 H522 V636 H430 V600 H522Z" fill="${OURO}"/>`)];
   }, { abre: 1 }), { tr: "funde", som: [[0.3, "vento"], [0.9, "coro"]] }),
-  Q(35, "1Pd 3,18", "o justo pelos injustos, para nos oferecer a Deus.", (t, d) => {
+  Q(35, "1Pd 3,18", "o justo pelos injustos, para vos levar a Deus.", (t, d) => {
     const c = zum(t, d, 1, 1.07), u = ease(t / 1.2);
     return cam(c, ceu("madrugada"), 0.06) + op(0.7, cam(c, estrelas(t, 70, 700), 0.1)) + feixe(540, -250, 540, 1200, 160, 560, 0.7 * u) + clarao(540, 120, 760, u) + cam(c, monte(1010, 40, 1.2, "#6a5a8a"), 0.4) + cam(c, `<path d="M-900 1140 Q540 1080 2000 1140 V2400 H-900Z" fill="#544c78"/>` + clarao(540, 860, 560, 0.9) + J(540, 1160, 2.1, t, { pose: [[0, "acolhe"], [1, "abre"]], cara: "sereno", cima: 0.7 }) + [["homem2", 90, 1235, 1.7], ["mulher", 270, 1255, 1.75], ["idoso", 830, 1255, 1.75], ["menino", 990, 1260, 1.8], ["mulher2", -120, 1225, 1.65], ["pastor", 1190, 1230, 1.7]].map(([q, x, y, s], i) => P(q, x, y, s, t, { k: i, dir: x < 540 ? 1 : -1, ajoelha: 1, pose: "ora", cara: i % 2 ? "triste" : "sereno", olhar: 0.8, cima: 0.5 })).join(""));
   }, { tr: "funde" }),

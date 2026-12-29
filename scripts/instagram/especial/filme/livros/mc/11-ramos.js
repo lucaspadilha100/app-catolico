@@ -11,7 +11,7 @@ const harpa = (t) => `<path d="M-40 60 Q-84 -40 -30 -110 Q16 -84 62 -96 Q50 -10 
 const nuvensOuro = (t, y, n = 9) => vezes(n, (i) => nuvem(-640 + i * 290 + S(t * 0.6 + i) * 20, y + (i % 2) * 46, 1.7, 1, i % 3 ? "#fff6dc" : "#ffeab8"));
 
 const planos = [
-  V11(1, 1, "Quando se aproximavam de Jerusalém", (t, d) => {
+  V11(1, 1, "Quando se aproximavam de Jerusalém, de Betfagé", (t, d) => {
     const x = lerp(520, 760, t / d), c = chaves(t, [[0, 420, 800, 1.18], [d, 640, 770, 1]]);
     return campo(c, t, "dia", { cidade: [900, 850, 0.9] }) + cam(c, emFila(t, x - 20, 1190, 1.65, ["pedro", "joao", "andre", "mateus", "tiago"], 118) + P("jesus", x + 60, 1205, 2, t, { anda: "anda", cara: "riso", olhar: 0.7, cima: 0.2 })) + bando(250 + t * 150, 420, t, 5, "#fff");
   }, { tr: "luz", musica: "caminho", som: [[0.2, "passos"], [1, "passaros"]] }),
@@ -52,8 +52,8 @@ const planos = [
     const c = [540, 800, lerp(1.1, 1.22, t / d)];
     return vila(c, t) + cam(c, g(1010, 1210, 1.6, vira(burrico(t, { baixa: 8 }))) + dono(0, 330, 1225, 2.5, t, { pose: [[0, "cruzados"], [0.45, "ombros"]], fala: 1, cara: "serio", olhar: 0.7 }) + ap("tadeu", 760, 1220, 2.2, t, { dir: -1, pose: "ombros", cara: "surpresa", olhar: 0.6 })) + pergunta(560, 400, 230, t, 0.2);
   }, { som: [[0.2, "batida"]] }),
-  V11(3, 3, "dizei que o Senhor precisa dele,", (t, d) => campo([540, 750, 1.35], t, "ouro") + clarao(540, 760, 820, 0.8) + raios(540, 740, 1000, t, 24, 0.35) + P("jesus", 540, 1500, lerp(3.2, 3.5, t / d), t, { pose: [[0, "oferece"], [d * 0.45, "peito"]], fala: 1, cara: "riso", olhar: [[0, 0.5], [d * 0.5, 0]] }), { tr: "luz", som: [[0.2, "coro"]] }),
-  V11(3, 3, "e logo deixarão que ele venha para cá.”", (t, d) => {
+  V11(3, 3, "dizei que o Senhor precisa dele", (t, d) => campo([540, 750, 1.35], t, "ouro") + clarao(540, 760, 820, 0.8) + raios(540, 740, 1000, t, 24, 0.35) + P("jesus", 540, 1500, lerp(3.2, 3.5, t / d), t, { pose: [[0, "oferece"], [d * 0.45, "peito"]], fala: 1, cara: "riso", olhar: [[0, 0.5], [d * 0.5, 0]] }), { tr: "luz", som: [[0.2, "coro"]] }),
+  V11(3, 3, "e logo o mandará de volta para cá.”", (t, d) => {
     const u = t / d, c = chaves(t, [[0, 420, 800, 1.05], [d, 660, 800, 1.05]]), x = lerp(360, 860, u);
     return vila(c, t) + cam(c, dono(0, 160, 1190, 2, t, { pose: "acena", cara: "riso", olhar: 0.7 }) + rasto(x - 130, 1210, t) + g(x, 1215 - Math.abs(S(t * 7)) * 46, 1.95, burrico(t * 1.3, { anda: 1, baixa: -8 })) + [0, 1].map((i) => g(x - 260 - i * 110, 1275, 1.1, galinha(t, i * 3, { anda: 1, cor: ["#d98f5a", "#f3e6cf"][i] }))).join(""));
   }, { som: [[0.1, "passos"], [0.8, "risada"]] }),

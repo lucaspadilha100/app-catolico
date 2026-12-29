@@ -41,11 +41,11 @@ const planos = [
     const c = zum(t, d, 1.02, 1.1, 540, 800), u = ease(t / 0.9);
     return horto(c, t, "dia", { tumulo: [300, 1140, 1.3, u, u], flor: 1 }) + cam(c, op(ease((t - 0.5) / 0.6), turmaA(t, [["jesus", 700, 1260, 2.45, { pose: "bencao", cara: "feliz" }]])) + borboletas(t, 3, 150, 440));
   }, { tr: "luz", musica: "gloria", som: [[0, "batida"], [0.4, "coro"]] }),
-  A2("24a", "livrando-o das dores do inferno,", (t, d) => {
+  A2("24a", "livrando-o das dores da morte,", (t, d) => {
     const c = zum(t, d, 1, 1.08, 540, 780), u = ease(t / 0.9);
     return caverna2(t, 0.5 + 0.5 * u) + cam(c, portao2(t, u) + turmaA(t, [["jesus", 540, lerp(1160, 1240, u), 2.45, { voa: 1, pose: "acolhe", cara: "feliz" }], ["abraao", 170, 1300, 1.95, { dir: 1, cara: "riso", pose: "ergue", olhar: 0.7 }], ["avo1", 910, 1300, 1.9, { dir: -1, cara: "riso", pose: "ora", olhar: 0.7 }], ["avoh", -90, 1290, 1.85, { dir: 1, cara: "riso", pose: "ora", olhar: 0.7 }], ["joel", 1160, 1290, 1.9, { dir: -1, cara: "riso", pose: "ergue", olhar: 0.7 }]]));
   }, { tr: "luz", som: [[0, "estouro"], [0.4, "coro"]] }),
-  A2("24a", "porque não era possível que este o retivesse.", (t, d) => {
+  A2("24a", "porque não era possível que ela o retivesse.", (t, d) => {
     const c = [540, lerp(860, 740, ease(t / d)), 1.05];
     return ceuA("ouro", 540, 700, 1200)(c, t) + cam(c, nuvem(-120, 1120, 2.2, 1, "#fff8e6") + nuvem(560, 1170, 2.4, 1, "#fff8e6") + nuvem(1180, 1120, 2.2, 1, "#fff8e6") + turmaA(t, [["jesus", 540, 1130 - 40 * ease(t / d), 2.7, { voa: 1, pose: "bencao", cara: "feliz" }]]) + vezes(5, (i) => { const u = ease((t - i * 0.06) / 1), a = (i - 2) * 0.7; return op(1 - u * 0.7, g(540 + S(a) * 520 * u, 940 + 200 * u * u, 1.3, `<ellipse rx="34" ry="22" fill="none" stroke="#6b5f78" stroke-width="13"/>`, u * 200 * (i - 2))); }));
   }, { tr: "luz", som: [[0.1, "batida"], [0.5, "coro"]] }),
